@@ -36,32 +36,25 @@ def script(data, en):
     return srp.pack(blocks)
 
 
-def write(data, at, new, by, log):
-    """Every edit goes through here, so verify.py can check the writes (romdiff's format)."""
-    if log is not None:  # past the original's end, romdiff reads 0xFF
-        log.append((at, bytes(data[at:at + len(new)]).ljust(len(new), b"\xff"), bytes(new), by))
-    data[at:at + len(new)] = new
-
-
-def put(data, row, value, log=None):
+def put(data, row, value):
     raw = extract.encode(value, row["encoding"])
     start, size = row["offset"], row["max"] + 1
     if len(raw) >= size:
         raise ValueError(row["id"])
-    write(data, start, raw.ljust(size, b"\0"), row["id"], log)
+    data[start:start + size] = raw.ljust(size, b"\0")
     if "ptr" in row:
-        write(data, row["ptr"] + 4, struct.pack("<I", len(raw) + 1), row["id"] + " length", log)
+        struct.pack_into("<I", data, row["ptr"] + 4, len(raw) + 1)
 
 
-def fields(data, rows, en, log=None):
+def fields(data, rows, en):
     out = bytearray(data)
     for row in rows:
         if row["id"] in en:
-            put(out, row, fit.final(row, en[row["id"]]), log)
+            put(out, row, fit.final(row, en[row["id"]]))
     return out
 
 
-def pictures(peta, boot, folder, names, log=None, boot_log=None):
+def pictures(peta, boot, folder, names):
     """Replace every folder/<group>/<peta offset>.png of names (the inventory). A member too big for its sectors moves to the end of the archive;
     boot (a bytearray) gets the new positions and sizes. The group "disc" holds XMB art, not archive members."""
     index = {}
@@ -91,9 +84,9 @@ def pictures(peta, boot, folder, names, log=None, boot_log=None):
         if len(packed) > slot:
             to, moved = len(out), moved + 1
             slot = len(packed) + (-len(packed) % gppk.SECTOR)
-        write(out, to, packed.ljust(slot, b"\0"), path.stem, log)
+        out[to:to + slot] = packed.ljust(slot, b"\0")
         for at, _ in index[pos]:
-            write(boot, at, struct.pack("<II", to // gppk.SECTOR, len(packed)), f"index of {path.stem}", boot_log)
+            struct.pack_into("<II", boot, at, to // gppk.SECTOR, len(packed))
     print(f"{len(files)} pictures replaced, {moved} of them moved to the end of peta.ptd", flush=True)
     return bytes(out)
 

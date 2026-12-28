@@ -1,5 +1,7 @@
-"""The three holes the phase 7 review reproduced: a lost redraw, a slot on the wrong line, a stray disc byte."""
+"""The holes the phase 7 reviews reproduced: a lost redraw, a slot on the wrong line, a stray disc byte, a changed
+category byte, a truncated picture length, an unexcused Japanese name."""
 import io
+import struct
 import sys
 from pathlib import Path
 
@@ -8,10 +10,13 @@ from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 import build
+import extract
 import gfx
+import gppk
 import inject
 import iso9660
 import srp
+import tim2
 import verify
 
 
@@ -40,6 +45,38 @@ def test_misdirected_slot_is_caught():
     block.messages[1] = (block.messages[1][0], block.messages[0][1])
     assert verify.script_errors(old, srp.pack([(key, block)]), {}) == [
         "script: 0a101050:0001 does not select its line"]
+
+
+@pytest.mark.skipif(not build.ROM.is_file(), reason="requires the Japanese disc")
+def test_changed_category_byte_is_caught():
+    with build.ROM.open("rb") as src:
+        boot = build.reader(src)(extract.BOOT)
+    rows = [r for g in extract.boot_rows(boot).values() for r in g]
+    en = {r["id"]: "A" for r in rows if r["id"] in ("boot:04e99a", "boot:04e9bc")}
+    good = inject.fields(boot, rows, en)
+    assert len(en) == 2 and verify.field_errors("EBOOT", boot, good, rows, en) == []
+    good[0x4E9FD] ^= 1
+    assert verify.field_errors("EBOOT", boot, good, rows, en)
+
+
+def test_truncated_picture_length_is_caught(monkeypatch, tmp_path):
+    old, new = b"old!" * 100, b"new!" * 100
+    peta = gppk.compress(old)
+    built = gppk.compress(new)
+    peta, built = peta.ljust(2048, b"\0"), built.ljust(2048, b"\0")
+    monkeypatch.setattr(inject, "TABLE", 0)
+    monkeypatch.setattr(inject, "MEMBERS", 1)
+    monkeypatch.setattr(tim2, "encode", lambda raw, path: new)
+    boot = struct.pack("<II", 0, len(gppk.compress(old)))
+    for size, ok in ((len(gppk.compress(new)), True), (1, False), (4096, False)):
+        errors, _ = verify.picture_errors(peta, boot, built, struct.pack("<II", 0, size), ["cards/0.png"], tmp_path)
+        assert (errors == []) is ok
+
+
+def test_japanese_name_needs_english_whatever_its_status():
+    row = dict(id="0a101050:0000", box="speaker", jp="【天満】", status="keep")
+    assert verify.required_rows([(row, "speaker")], {})[1]
+    assert verify.required_rows([(row, "speaker")], {row["id"]: "Tenma"})[1] == []
 
 
 @pytest.mark.parametrize("at", [0, 18 * 2048 + 2048 + 5])

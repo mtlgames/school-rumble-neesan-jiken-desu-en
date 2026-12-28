@@ -6,9 +6,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Phase 7 done:** `docs/polish.md` fully ticked (fixed or waived), codex re-read the edited chapters until all 23 were
   ok; the last re-read's Minors are not collected (the phase 7 review's Minor, left open). `tools/verify.py` (also run
   by `tools/check.py`, so by the pre-commit hook, ~100 s) = polish ticked, lint, fresh build, then the built disc
-  against the original (every changed byte is a logged write, every script slot selects its own line, every picture of
-  `gfx/inventory.txt` is in), `boxes.py` on the final English and `jp_left.py` (exceptions: script block 0,
-  `tools/jp_known.txt`). A new redraw needs its line in `gfx/inventory.txt`.
+  against the original (each edited file equals the original plus only its English fields and redraws, every script slot
+  selects its own line, every picture of `gfx/inventory.txt` is in), every originally Japanese row has English (or an
+  id in `script/keep_jp.txt`), `boxes.py` on the final English and `jp_left.py` (exceptions: script block 0,
+  `tools/jp_known.txt`). The second phase 7 review's three Important findings are fixed, with a test each. A new redraw needs its line in `gfx/inventory.txt`.
 - **Phase 6 done:** all 23,061 rows are handled and `batches.py lint` finds 0 problems. Codex reviewed all 114
   batches, then read every one of the 23 chapters in story order (`tools/review.py`, `--story`). The phase review found
   that reading unsafe, so the chapter files now follow the script's bytecode (`tools/flow.py`: slot order, active speaker,
