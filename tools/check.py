@@ -12,7 +12,8 @@ PY = [sys.executable, "-X", "utf8"]
 
 
 def steps():
-    yield "dump", PY + ["tools/check_rom.py"]
+    # This verifies rom.sha1 before exercising both archive writers and comparing the entire disc.
+    yield "identity", PY + ["tools/build.py", "--identity"]
     for test in sorted((ROOT / "tests").glob("test_*.py")):
         yield test.name, PY + ["-m", "pytest", "-q", "-p", "no:cacheprovider", str(test)]
 

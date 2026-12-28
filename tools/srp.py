@@ -7,11 +7,13 @@ u32 used size, u8 scripts (0x10), u8 encrypted (0x11), u16 messages (0x12), u32 
 import struct
 
 MAGIC = b"\xbd\xb8\xd7\xdd"
+INDEX = 0x4000
+SECTOR = 0x800
 
 
 class Block:
     def __init__(self, data, pos):
-        self.pos, b = pos, data[pos:]
+        self.pos, b = pos, memoryview(data)[pos:]
         (self.header, self.used, self.scripts, self.encrypted, self.count, self.code_at, self.table_at,
          self.text_at, self.text_size) = struct.unpack_from("<IIBBHIIIH", b, 8)
         self.raw = data[pos:pos + self.used]
@@ -24,6 +26,58 @@ class Block:
             text = bytes(table[(-i & 0xFF) ^ c] for i, c in enumerate(text))
         self.text = text
 
+    def pack(self):
+        """Serialize the message table and pool. Multiple IDs can share one offset."""
+        if len(self.text) > 0xffff:
+            raise ValueError(f"block {self.pos:#x}: text exceeds 65535 bytes")
+        out = bytearray(self.raw[:self.code_at])
+        out.extend(self.code)
+        table_at = len(out)
+        for msg, offset in self.messages:
+            if not 0 <= offset < len(self.text):
+                raise ValueError(f"block {self.pos:#x}, message {msg}: invalid offset {offset}")
+            out.extend(struct.pack("<HH", msg, offset))
+        text_at = len(out)
+        if self.encrypted:
+            inverse = bytearray(256)
+            for i, c in enumerate(out[0x100:0x200]):
+                inverse[c] = i
+            out.extend(inverse[c] ^ (-i & 255) for i, c in enumerate(self.text))
+        else:
+            out.extend(self.text)
+        struct.pack_into("<IBBHIIIH", out, 0x0c, len(out), self.scripts, self.encrypted,
+                         len(self.messages), self.code_at, table_at, text_at, len(self.text))
+        return out
+
 
 def blocks(data):
-    return [Block(data, p) for p in range(0, len(data), 0x800) if data[p:p + 4] == MAGIC]
+    return [Block(data, p) for p in range(0, len(data), SECTOR) if data[p:p + 4] == MAGIC]
+
+
+def unpack(data):
+    """Yield (key, block) in index order. The first key is zero, so test the sector count."""
+    for key, entry in struct.iter_unpack("<II", data[:INDEX]):
+        sectors = entry >> 24
+        if not sectors:
+            break
+        pos = INDEX + (entry & 0xffffff) * SECTOR
+        if data[pos:pos + 4] != MAGIC:
+            raise ValueError(f"key {key:#x}: no script block at {pos:#x}")
+        block = Block(data, pos)
+        if block.used > sectors * SECTOR or len(block.raw) != block.used:
+            raise ValueError(f"key {key:#x}: truncated block")
+        yield key, block
+
+
+def pack(entries):
+    out = bytearray(INDEX)
+    for i, (key, block) in enumerate(entries):
+        raw = block.pack()
+        sector = (len(out) - INDEX) // SECTOR
+        count = (len(raw) + SECTOR - 1) // SECTOR
+        if i >= INDEX // 8 or sector >= 1 << 24 or count >= 256:
+            raise ValueError(f"key {key:#x} does not fit in the script index")
+        struct.pack_into("<II", out, i * 8, key, sector | (count << 24))
+        out.extend(raw)
+        out.extend(bytes(-len(raw) % SECTOR))
+    return bytes(out)

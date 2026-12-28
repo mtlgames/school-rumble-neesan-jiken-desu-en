@@ -1,6 +1,10 @@
 # Disc files and archives
 
-Unpacked to `work/disc/` with `iso9660.py x`.
+Unpacked to `work/disc/` with the skill's `iso9660.py x`. The build reads the verified ISO directly.
+`tools/iso9660.py` streams the 20 files in sector order, preserves gaps and rewrites the directory
+locations, sizes and volume sector count in both byte orders. Files that outgrow their original sectors
+move to the end. **Verified** by comparing every byte of the unedited rebuild with the original ISO
+(`python -X utf8 tools/build.py --identity`). Relocation has a synthetic test only.
 
 | File | What |
 |---|---|
@@ -14,11 +18,14 @@ Unpacked to `work/disc/` with `iso9660.py x`.
 
 Members start on 0x800 boundaries. 1010 are GPPK-packed (verified: all decompress to their declared size,
 `tools/gppk.py`), others are stored raw (TIM2, PNG, RIFF). **Guess**: the game finds them by an offset table
-elsewhere (not located yet; needed only if a member grows past its sector slack, check in phase 3/5).
+elsewhere (not located yet, needed if a member grows past its sector slack).
 
-GPPK: run-length only, no back references. Token format in `tools/gppk.py`, read from the decompressor at
-EBOOT 0x186c8 (`tools/elfdis.py dis 0x186c8 200`). A compressor is still to be written (phase 3); any valid token
-stream decodes, so it need not match the original bytes.
+GPPK uses run lengths with no back references. Token format in `tools/gppk.py`, read from the decompressor
+at EBOOT 0x186c8 (`tools/elfdis.py dis 0x186c8 200`). **Verified** on all 1010 members by the identity build.
+The header is 16 bytes with a final u32 of 0x300. The repacker records run lengths, pattern widths and
+prefix choices while expanding each member, then regenerates the tokens, payload and zero sector padding.
+Edits use a greedy compressor and a decode check. If a member exceeds its original rounded-up size the
+build stops. Raw members keep their original offsets and bytes.
 
 ## Pictures
 

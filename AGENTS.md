@@ -4,9 +4,9 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 
 ## Commands (run from repo root)
 - Clone setup: `git config core.hooksPath tools/hooks`
-- Build:    `python -X utf8 tools/build.py`  -> `build/school-rumble-neesan-jiken-desu_en.iso` (checks the dump against `rom.sha1` first; written in phase 3)
-- Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
-- Smoke:    `python -X utf8 tools/skill.py emu.py build/school-rumble-neesan-jiken-desu_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke --timeout 3600` (before phase 3: the ISO in `rom/`; ends on the title menu)
+- Build:    `python -X utf8 tools/build.py`  -> `build/school-rumble-neesan-jiken-desu_en.iso` (checks the dump against `rom.sha1` first). Add `--identity` for a separate unedited `_identity.iso` with byte comparison.
+- Check:    `python -X utf8 tools/check.py`  (identity build and pytest, also run by the pre-commit hook)
+- Smoke:    `python -X utf8 tools/skill.py emu.py build/school-rumble-neesan-jiken-desu_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke --timeout 3600` (ends on the title menu)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; never publish without the user; written in phase 9)
 - Warp:     `python -X utf8 tools/debug/warp.py --scene 0xa101050 --out work/qa/w` or `--string BLOCK:MSG` (string viewer); `warp.py regen` = every row of `tools/debug/scenes.tsv` into `work/states/`
 - Clean:    `python -X utf8 tools/skill.py clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)

@@ -5,7 +5,10 @@ Parser: `tools/srp.py`. 1110 blocks, 35,983 messages (16,125 unique, about 440k 
 ## Index (file offset 0, 0x4000 bytes) — verified from the loader at EBOOT 0x2878c
 
 Up to 0x800 entries of 8 bytes: u32 block key, u24 sector (from 0x4000), u8 sector count.
-The counts add up to the file size.
+The counts add up to the file size. The first key is zero. A zero sector count ends the index.
+`srp.unpack` yields (key, block) pairs in index order. `srp.pack` rebuilds the message tables and
+encoded text, then recalculates block sizes and sector positions. **Verified** by the phase 3 identity
+build across all 1110 blocks, including the zero padding after each block.
 
 ## Block
 
