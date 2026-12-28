@@ -12,7 +12,7 @@ Every row below is redrawn in English (phase 6): text in `gfx/<group>.tsv`, gene
 
 | Group | Ids | Count | Content |
 |---|---|---|---|
-| Thought shouts | 5503000..556a800 | 106 | vertical (32x160) and horizontal (160x32) brush lettering, black with white edge |
+| Thought shouts | 5503000..556a800 | 106 | vertical (32x160) and horizontal (160x32) brush lettering, black with white edge. Vertical strips hang from y 40 at x 10, 40, 138..288: the dialogue box starts at y 184, the thought cloud at 174, the name plate (left of x 113) at 153, so `make_shouts` ends the English above them |
 | Comment sheets | 5015800, 5029000, 5038000, 5045800, 5057800 | 5 | grids of short two-line comments, several hundred cells, with icons |
 | Chapter cards | 5066800, 5092000, 50c3800, 50f0000, 511b800, 5152800 | 6 | 第1章..第6章 and titles, 480x272 |
 | Title logo | 4e24000 | 1 | kana name and 姉さん事件です！ (keep the English "School Rumble") |

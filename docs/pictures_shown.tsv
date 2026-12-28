@@ -1,0 +1,58 @@
+# Redrawn picture (gfx/inventory.txt) that no script block shows	its shot in work/qa/menus (tools/debug/menus.py), or "unused: why"
+cards/5066800.png	card1/card
+cards/5092000.png	card2/card
+cards/50c3800.png	card3/card
+cards/50f0000.png	card4/card
+cards/511b800.png	card5/card
+cards/5152800.png	card6/card
+comments/5015800.png	chart0/00
+comments/5029000.png	chart1/00
+comments/5038000.png	chart2/00
+comments/5045800.png	chart3/00
+comments/5057800.png	chart4/00
+credits/4e04000.png	title/title
+credits/65fe000.png	credits/005
+credits/6625000.png	credits/014
+credits/6642800.png	credits/023
+credits/6664000.png	credits/032
+credits/6683800.png	credits/041
+credits/66a1000.png	credits/048
+disc/icon0.png	filled/ask
+disc/pic1.png	unused: only the PSP system menu shows it behind the game's icon; the disc check compares its bytes
+logos/4e24000.png	title/title
+logos/4e35000.png	unused: no sprite of the table at 0x4c404 and no code names member 627
+logos/4e58000.png	select/1
+logos/4fd9000.png	gallery/gallery
+logos/521e000.png	phone748/phone
+logos/5223000.png	phone750/phone
+logos/5228000.png	phone752/phone
+menus/4e37000.png	extras/menu
+menus/4e48800.png	pause/menu
+menus/4e56800.png	select2/2
+menus/4e89000.png	options/page0
+menus/4e8d800.png	options/page2
+menus/4e92000.png	options/page3
+menus/4eae800.png	music/playing
+menus/4fd3800.png	names/0
+shouts/5509000.png	unused: no thought of the table at 0x47b10 has member 804
+shouts/550a000.png	unused: no thought of the table at 0x47b10 has member 805
+shouts/5512000.png	unused: no thought of the table at 0x47b10 has member 813
+shouts/554d800.png	unused: thought 7 of the table at 0x47b10, which no script block calls
+shouts/554e800.png	unused: thought 7 of the table at 0x47b10, which no script block calls
+signs/2a93800.png	unused: sepia copy that no script block loads
+signs/2b5f800.png	unused: sepia copy that no script block loads
+signs/2b7e800.png	unused: sepia copy that no script block loads
+signs/2b9c000.png	unused: sepia copy that no script block loads
+signs/22c3000.png	gate/card
+signs/2c09800.png	unused: sepia copy that no script block loads
+signs/2d61000.png	unused: sepia copy that no script block loads
+signs/2d81800.png	unused: sepia copy that no script block loads
+signs/2eb6000.png	unused: sepia copy that no script block loads
+signs/2ef4000.png	unused: sepia copy that no script block loads
+signs/30b9000.png	unused: sepia copy that no script block loads
+signs/30d8000.png	unused: sepia copy that no script block loads
+signs/5f2d800.png	pictures/1
+signs/5f41800.png	pictures/2
+signs/5f6b800.png	pictures/4
+signs/5f6c800.png	pictures/4
+signs/6485000.png	slide/001

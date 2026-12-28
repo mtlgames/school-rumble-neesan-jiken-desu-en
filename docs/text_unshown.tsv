@@ -119,3 +119,5 @@
 0e601010:0000	opcode 0x24 reads the slot number and never looks the text up (handler 0x29188, docs/re/widths.md)
 0e701010:0000	opcode 0x24 reads the slot number and never looks the text up (handler 0x29188, docs/re/widths.md)
 0f101010:0000	opcode 0x24 reads the slot number and never looks the text up (handler 0x29188, docs/re/widths.md)
+boot:045c78	save data title: only the PSP system menu shows it; the save dialog shows chapter and place (docs/re/eboot.md), verify.py reads it from the disc
+sfo:000158	game title in PARAM.SFO: only the PSP system menu shows it, no emulator screen does; verify.py reads it from the disc

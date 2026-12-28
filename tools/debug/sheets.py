@@ -3,8 +3,8 @@
     python -X utf8 tools/debug/sheets.py [--tour work/qa/tour] [--menus work/qa/menus] --out work/qa/sheets
 
 Full frames at their own size, six to a sheet, each labelled with its block and shot. From the tour: three lines of
-every block, every choice, the first line of every name plate, and the frames between lines that show redrawn
-lettering. readback.py reads the text of all the other lines. From the menus: every shot. Sheets keep their names as
+every block, every choice, the first line of every name plate, a shot that proves each redrawn picture by its pixels
+(listed in work/qa/proof.tsv) and the frames between lines that show redrawn lettering. readback.py reads the text of all the other lines. From the menus: every shot. Sheets keep their names as
 long as their frames do, so qa_gate.py can carry the verdicts of the ones that did not change.
 """
 import argparse
@@ -15,8 +15,10 @@ from pathlib import Path
 
 from PIL import Image, ImageChops, ImageDraw
 
+import tour  # before readback: it settles which iso9660 is imported
 import readback
 
+PROOF = readback.ROOT / "work/qa/proof.tsv"      # redrawn picture, the shot on a sheet that shows it
 COLS, ROWS, LABEL = 2, 3, 14
 EVERY = 3                               # lines of a block that are always on a sheet
 
@@ -64,10 +66,12 @@ def main():
     ap.add_argument("--out", type=Path, default=readback.ROOT / "work/qa/sheets")
     a = ap.parse_args()
     size, jobs, seen, chapters = COLS * ROWS, [], set(), {}
+    proof = tour.proofs(a.tour)
     for folder in sorted(p.parent for p in a.tour.glob("*/shown.tsv")):
         lines, art = chapters.setdefault(folder.name[:4], ([], []))
-        lines += picks(folder, seen)
-        art += changing(sorted(folder.glob("p*.png")))
+        proofs = {shot for shot in proof.values() if shot.parent == folder}
+        lines += sorted({*picks(folder, seen), *(p for p in proofs if p.name[0] != "p")})
+        art += sorted({*changing(sorted(folder.glob("p*.png"))), *(p for p in proofs if p.name[0] == "p")})
     for name, groups in chapters.items():
         for kind, shots in zip(("lines", "art"), groups):
             jobs += [(a.out / kind / f"{name}-{i // size:03d}.png", shots[i:i + size], a.tour)
@@ -77,6 +81,7 @@ def main():
         jobs += [(a.out / "menus" / f"{folder.name}-{i // size:03d}.png", shots[i:i + size], a.menus)
                  for i in range(0, len(shots), size)]
     shutil.rmtree(a.out, ignore_errors=True)
+    PROOF.write_text("".join(f"{n}\t{p.relative_to(a.tour).as_posix()}\n" for n, p in proof.items()), encoding="utf-8")
     with ThreadPoolExecutor(6) as pool:
         list(pool.map(lambda job: sheet(*job), jobs))
     print(f"{len(jobs)} sheets in {a.out}")

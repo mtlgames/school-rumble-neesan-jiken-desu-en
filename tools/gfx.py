@@ -100,6 +100,11 @@ def paste(canvas, im, box, align="center", valign="center"):
     canvas.alpha_composite(im, (x, y))
 
 
+# thoughts that hang over the name plate (x 10 or 40)
+LEFT = ("5506000 5508000 551e000 5520000 5522000 5532800 5545000 5546800 5548800 5550800 5553800 555e000 5560800 "
+        "5562800 5564800 5567800").split()
+
+
 def make_shouts(rows):
     """Thoughts that fly over a scene. Upright strips (32x160) get the English turned clockwise, so that strips shown
     side by side still read in order from right to left."""
@@ -108,14 +113,21 @@ def make_shouts(rows):
         w, h = max(old.size), min(old.size)
         lines = english.split("|")
         size = 23 if len(lines) == 1 else 16
-        im = text(lines, "LilitaOne-Regular.ttf", size, stroke=2 if len(lines) == 1 else 1.5, leading=0.78, max_width=w,
-                  levels=6)
+        # strips hang from y 40; the thought cloud starts at 174, the name plate at the left edge at 153
+        room = w if old.width > old.height else 112 if name in LEFT else 133
+        while True:
+            style = dict(stroke=2 if len(lines) == 1 else 1.5, leading=0.78, levels=6)
+            im = text(lines, "LilitaOne-Regular.ttf", size, **style)
+            if im.width <= room or size <= 17:
+                break
+            size -= 1
+        im = im if im.width <= room else text(lines, "LilitaOne-Regular.ttf", size, max_width=room, **style)
         out = Image.new("RGBA", (w, h), (255, 255, 255, 0))
         if name == "5565800":  # keep the pink hearts behind the lettering
             px = np.asarray(old).copy()
             px[(px[..., 0].astype(int) - px[..., 1]) < 60] = 0
             out.alpha_composite(Image.fromarray(px))
-        paste(out, im, (0, 0, w, h))
+        paste(out, im, (0, 0, room, h))
         yield name, out if old.width > old.height else out.transpose(Image.Transpose.ROTATE_270)
 
 

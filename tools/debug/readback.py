@@ -23,10 +23,12 @@ from PIL import Image  # noqa: E402
 
 TEXT = 16, 192                          # first cell of the dialogue (docs/boxes.tsv)
 PLATE = 56, 160                         # centre of the name plate, top of its line
-CHOICE = 240                            # centre of the options
+CHOICE = 96                             # left edge of the options
+OPTIONS = {1: (128, 0), 2: (108, 40), 3: (92, 36), 4: (80, 32)}     # count: first y, step (EBOOT 0x46318, y + 4)
 LINE = 16
 INK, PAPER = 13, 2                      # font alpha that must be drawn white, and that must not
-WHITE, NOT_WHITE = 232, 228
+WHITE, NOT_WHITE = 226, 228             # ink of alpha 13 on the blue band of an option is 230
+THOUGHT = "★"                           # ends the plate of a thought: the game shows a cloud and no plate
 
 
 @lru_cache(None)
@@ -34,16 +36,16 @@ def face():
     with build.ROM.open("rb") as src:
         data = font.edits(build.reader(src)(build.PICTURES))[0x1000]
     table, _, pixels = struct.unpack_from("<3I", data, 12)
-    return data, table, pixels
+    codes = struct.unpack_from(f"<{(len(data) - pixels) // 128}H", data, table)     # the character of each glyph
+    return data, {code: pixels + 128 * i for i, code in enumerate(codes)}
 
 
 @lru_cache(None)
 def glyph(char):
     """(width, rows of 4-bit alpha)."""
-    data, table, pixels = face()
+    data, places = face()
     raw = char.encode("cp932")
-    index, = struct.unpack_from("<H", data, table + 2 * int.from_bytes(raw, "big"))
-    at, width = pixels + 128 * index, 8 * len(raw)
+    at, width = places[int.from_bytes(raw, "big")], 8 * len(raw)
     return width, [[data[at + 8 * y + x // 2] >> 4 * (x & 1) & 15 for x in range(width)] for y in range(16)]
 
 
@@ -91,6 +93,7 @@ def centred(px, text, centre, y):
     return f"{text!r} not found"
 
 
+@lru_cache(4)
 def rows_of(key):
     """{slot: the lines the box should show}."""
     out = {}
@@ -99,11 +102,6 @@ def rows_of(key):
         lines = [fit.TOKEN.sub("", line).replace("{slash}", "/") for line in fit.shown(row, text)]
         out.update(dict.fromkeys(row["slots"], (row["box"], lines)))
     return out
-
-
-def options_top(count):
-    """y of the first option: the list is centred between the top and the dialogue box."""
-    return 88 - 12 * (count - 1)
 
 
 def check(folder):
@@ -116,11 +114,16 @@ def check(folder):
         if kind == "dialogue":
             found = dialogue(px, lines)
             name = rows.get(int(slot) - 1)
-            if name and name[0] == "speaker" and name[1][0].strip():
+            if name and name[0] == "speaker" and name[1][0].strip() and not name[1][0].endswith(THOUGHT):
                 found += filter(None, [centred(px, name[1][0].strip(), *PLATE)])
         else:
-            found = filter(None, [centred(px, line, CHOICE, options_top(len(lines)) + 24 * i)
-                                  for i, line in enumerate(lines)])
+            top, step = OPTIONS[len(lines)]
+            found = [f"option {i + 1} {line!r}: {''.join(bad)!r} not as drawn" for i, line in enumerate(lines)
+                     if (bad := wrong(px, line, CHOICE, top + step * i))]
+            for i, line in enumerate(lines):    # three cells on: the band fades out into the picture at the right
+                x, y = CHOICE + 8 * fit.cells(line), top + step * i
+                if x + 24 <= 370 and not blank(px, (x, y, x + 24, y + LINE)):
+                    found.append(f"option {i + 1}: ink after {line!r}")
         out += [f"{folder.name}/{n}-{slot}.png: {what}" for what in found]
     return out
 

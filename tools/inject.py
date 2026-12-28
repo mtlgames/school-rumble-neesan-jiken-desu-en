@@ -6,6 +6,7 @@ from pathlib import Path
 
 import extract
 import fit
+import font
 import gppk
 import srp
 import tim2
@@ -68,9 +69,15 @@ def pictures(peta, boot, folder, names):
     if len({p.stem for p in files}) != len(files):
         raise ValueError("two groups redraw the same picture")
     moved = 0
-    for path in files:
-        pos = int(path.stem, 16)
-        if peta[pos:pos + 4] == b"TIM2" and pos in index:  # a few are stored unpacked: same size, same place
+    for path in [*files, None]:         # None: the vertical font
+        pos = int(path.stem, 16) if path else font.VERTICAL
+        if not path:
+            raw, end = gppk.decompress(peta, pos, layout=(layout := []))
+            new = font.sideways(raw, gppk.decompress(peta, font.LATIN)[0])
+            packed = gppk.compress(new, layout=gppk.relayout(layout, raw, new))
+            if gppk.decompress(packed) != (new, len(packed)):
+                raise ValueError("the vertical font did not roundtrip")
+        elif peta[pos:pos + 4] == b"TIM2" and pos in index:  # a few are stored unpacked: same size, same place
             end = pos + index[pos][0][1]
             packed = tim2.encode(peta[pos:end], path)
         else:
@@ -80,7 +87,7 @@ def pictures(peta, boot, folder, names):
             if gppk.decompress(packed) != (new, len(packed)):
                 raise ValueError(f"{path}: did not roundtrip")
         if pos not in index or any(size != end - pos for _, size in index[pos]):
-            raise ValueError(f"{path}: no index entry of {end - pos} bytes at {pos:#x}")
+            raise ValueError(f"{path or 'font'}: no index entry of {end - pos} bytes at {pos:#x}")
         slot = end - pos + (-(end - pos) % gppk.SECTOR)
         to = pos
         if len(packed) > slot:

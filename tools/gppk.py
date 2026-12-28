@@ -77,6 +77,18 @@ def runs(data):
         pos += n
 
 
+def relayout(layout, old, new):
+    """The original's layout for an edit of the same size: only the runs that hold a changed byte are split anew."""
+    pos = 0
+    for width, times, extended in layout:
+        end = pos + width * (times or 1)
+        if old[pos:end] == new[pos:end]:
+            yield width, times, extended
+        else:
+            yield from runs(new[pos:end])
+        pos = end
+
+
 def compress(data, *, layout=None):
     """Encode fresh tokens and payload bytes from the unpacked member."""
     out = bytearray(struct.pack("<4sIII", b"GPPK", 16, len(data), 0x300))

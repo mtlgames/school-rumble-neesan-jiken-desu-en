@@ -26,5 +26,23 @@ def latin(font):
     return bytes(out)
 
 
+LATIN = 0x1000                          # the main font
+VERTICAL = 0xf5000                      # the font of the chart comments, whose Latin letters lie on their side
+
+
+def sideways(font, latin_font):
+    """The vertical font with the plain ! and ? of the main font. Its own are the two halves of one upright "!?"."""
+    out = bytearray(font)
+    for code in b"!?":
+        cells = []
+        for data in (font, latin_font):
+            table, _, pixels = struct.unpack_from("<3I", data, 12)
+            if struct.unpack_from("<H", data, table + 2*code)[0] != code:
+                raise ValueError("unexpected ASCII map")
+            cells.append(pixels + 128*code)
+        out[cells[0]:cells[0] + 128] = latin_font[cells[1]:cells[1] + 128]
+    return bytes(out)
+
+
 def edits(archive):
-    return {pos: latin(gppk.decompress(archive, pos)[0]) for pos in (0x1000, 0xf5000)}
+    return {pos: latin(gppk.decompress(archive, pos)[0]) for pos in (LATIN, VERTICAL)}

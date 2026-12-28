@@ -1,5 +1,6 @@
 """Exercise changes which an unedited identity build can't cover."""
 import io
+import struct
 import sys
 from pathlib import Path
 
@@ -7,6 +8,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 import build
+import font
 import gppk
 import iso9660
 import srp
@@ -28,6 +30,21 @@ def test_patterns(width, count):
     encoded = gppk.compress(data)
     assert gppk.decompress(encoded) == (data, len(encoded))
     assert len(encoded) < len(data)
+
+
+def test_vertical_font_gets_plain_marks_and_keeps_its_other_runs():
+    with build.ROM.open("rb") as src:
+        peta = build.reader(src)(build.PICTURES)
+    raw, end = gppk.decompress(peta, font.VERTICAL, layout=(layout := []))
+    latin = gppk.decompress(peta, font.LATIN)[0]
+    new = font.sideways(raw, latin)
+    packed = gppk.compress(new, layout=gppk.relayout(layout, raw, new))
+    assert gppk.decompress(packed) == (new, len(packed))
+    pixels, = struct.unpack_from("<I", raw, 20)
+    changed = {(i - pixels) // 128 for i, (a, b) in enumerate(zip(raw, new)) if a != b}
+    assert changed == set(b"!?") and len(new) == len(raw)
+    old = peta[font.VERTICAL:end]
+    assert packed[16:1900] == old[16:1900] and packed[-85000:] == old[-85000:]
 
 
 def test_packed_edit_preserves_neighbors():
