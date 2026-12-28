@@ -43,5 +43,6 @@ u32 map offset, u32 palette offset, u32 glyph data offset. Map: u16 per glyph (c
 | 0x1000 | 8076 | 16x16 4bpp |
 | 0xf5000 | 917 | 16x16 4bpp |
 
-**Verified**: sizes add up (bytes per glyph 18 / 128 / 128). **Guess**: the map values are Shift-JIS codes, and
-which font draws the dialogue box; phase 5 confirms both.
+**Verified**: sizes add up (bytes per glyph 18 / 128 / 128). Both 16px maps use the ASCII codes as
+indices. Mirroring slash into the yen cell in both fonts changed the dialogue backslash in PPSSPP
+(`../boxes/ascii.png`). See `widths.md`. The individual font selection and non-ASCII maps remain unverified.

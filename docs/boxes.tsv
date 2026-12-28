@@ -1,0 +1,24 @@
+# group	wrap	line_max	shot	note	lines
+speaker	none	10	docs/boxes/dialogue.png	80px centred in x12..100, exclude name brackets	1
+dialogue	px	400	docs/boxes/dialogue.png	x16..415, wait arrow x419 on line 4, 8px ASCII	4
+log_speaker	none	10	docs/boxes/logsquare.png	x32 after voice icon, same string as nameplate	1
+log_dialogue	px	400	docs/boxes/logsquare.png	x32..431, 64-byte log line, 8px ASCII	4
+choice	stored	36	docs/boxes/choice.png	x96..383, each LF starts a new option, count fixed by opcode	4
+comment	px	256	docs/boxes/reading.png	Rotated 8px advances y8..263	1
+reading	none	64	docs/boxes/reading.png	Rotated 4px advances y8..263, reading above base text	1
+completion	px	224	docs/boxes/scenario2.png	x238..461, 8px ASCII, 3 lines of 16px	3
+music	none	31	docs/boxes/track00.png	Shared track strip x96..383 centred at x232, see drama3 for 31 cells	1
+drama	none	31	docs/boxes/drama3.png	Title x108..355 inside strip, 8px ASCII	1
+locked	none	3	docs/boxes/locked.png	Same strip, locked placeholder has a three-byte slot	1
+unlock	none	44	docs/boxes/clear.png	x64..415, 22 full cells per constructor, trailing LF separates notices	1
+prompt_28x1	none	28	docs/boxes/pause2.png	x128..351 including the two formatted digits	1
+prompt_22x1	none	22	docs/boxes/title.png	x152..327, return to title	1
+prompt_36x3	stored	36	docs/boxes/checking.png	x96..383, three lines during slot scan	3
+prompt_38x1	none	38	docs/boxes/p4508c.png	x88..391, missing Memory Stick	1
+prompt_26x1	none	26	docs/boxes/p450b4.png	x136..343, no save data	1
+prompt_32x1	none	32	docs/boxes/confirm.png	x112..367, save and load prompts	1
+prompt_16x1	none	16	docs/boxes/p45118.png	x176..303, load confirmation	1
+prompt_30x1	none	30	docs/boxes/p45150.png	x120..359, save system data	1
+prompt_26x2	stored	26	docs/boxes/p45170.png	x136..343, exit without system save	2
+save_os	self	36	docs/boxes/os.png	PSP utility, proportional, prewrap to 36 ASCII per row inside 400px	4
+save_label	none	18	docs/boxes/saved.png	x8 below icon, fixed copy of 19 bytes including NUL	1
