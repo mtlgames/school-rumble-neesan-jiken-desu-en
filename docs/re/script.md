@@ -41,7 +41,8 @@ take a larger file (`iso9660.patch` moves it to the end).
 One byte of opcode, then operands. Handler table at EBOOT 0x46184, expression evaluator 0x2b498, its tokens 0x46338.
 
 - Expression: tokens in postfix order, closed by 0xFF. 0x80..0x84 = a constant of 1 to 5 groups of seven bits, low
-  first; 0x88 variable, 0x89 flag, 0xCE "equal".
+  first; 0x88 variable, 0x89 flag; 0xCA >, 0xCB >=, 0xCC <, 0xCD <=, 0xCE =, 0xCF !=, 0xD3 logical and (read from the
+  handlers). Variables 11 and 13 are the points in the beach match: Harima's side, the other side.
 - 0x02 jump if false (u16 target, expression), 0x03/0x04 jump. Only forward if/else occurs.
 - 0x23 show message (speaker, message), 0x20 dialogue, 0x21 choice (answer in variable 1, counted from 1),
   0x24 title (never shown), 0x18 set variable; variable 2 holds the next block, 0x13 calls a block.

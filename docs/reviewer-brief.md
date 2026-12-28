@@ -12,7 +12,8 @@ The outer 「」 are dropped on purpose; `\n` separates options; `{T:..}`...`{t}
 - Accuracy: mistranslation, omission, addition, wrong subject, speaker or addressee, reversed meaning.
 - Jokes and wordplay that lost their punch, or that no longer fit the lines around them.
 - Voice, against the speaker's row in the style reference: register or quirk flattened into neutral prose, wrong form
-  of address (Harima aloud says "Tsukamoto", in thought "Tenma-chan").
+  of address. The form the Japanese line itself uses wins: Harima aloud mostly says "Tsukamoto" and thinks "Tenma-chan",
+  but where he says 天満ちゃん aloud, "Tenma-chan" is right.
 - English that is awkward or a calque.
 Do not report lines that are merely different from how you would put them. An empty report is a good report.
 

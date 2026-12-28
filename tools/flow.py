@@ -18,6 +18,9 @@ OPS = {0x00: "", 0x02: "ue", 0x03: "u", 0x04: "u", 0x11: "e", 0x12: "u", 0x13: "
        0x54: "eeeee", 0x55: "eeee", 0x56: "eeee", 0x57: "eeee", 0x58: "eeeeee", 0x59: "eeeeee", 0x5a: "eeeeeee",
        0x5b: "eeeeeeeeeee", 0x5c: "ee", 0x5d: "ee", 0x60: ""}
 REFS = {0x88: "var", 0x89: "flag"}
+# operators the script's conditions use, read from their handlers (jump table at EBOOT 0x46338)
+COMPARE = {0xCA: ">", 0xCB: ">=", 0xCC: "<", 0xCD: "<=", 0xCE: "="}
+AND = 0xD3
 # constants hold 7 bits a byte, low bits first, bit 7 always set; so FF can occur inside one
 CONST = {0x80: 1, 0x81: 2, 0x82: 3, 0x83: 4, 0x84: 5}
 
@@ -107,3 +110,34 @@ def routes():
             if sets and (new := frozenset.intersection(*sets)) != held[key]:
                 held[key], changed = new, True
     return into, held
+
+
+def order(keys):
+    """The blocks so that each comes after every block that leads to it, else lowest key first. A loop stays together
+    and starts where the story enters it."""
+    into, _ = routes()
+    return arrange({k: {p for p, _ in into[k]} & set(keys) for k in keys})
+
+
+def arrange(before):
+    """order() for {block: blocks before it}."""
+    past = {}
+    for k in before:
+        past[k], todo = set(), [k]
+        while todo:
+            new = before[todo.pop()] - past[k]
+            past[k] |= new
+            todo += new
+    out, left = [], sorted(before)
+    while left:
+        for k in left:
+            loop = {j for j in left if j == k or j in past[k] and k in past[j]}
+            if past[k] <= loop.union(out):
+                break
+        if len(loop) == 1:
+            out.append(k)
+        else:
+            entry = min((j for j in loop if before[j] - loop), default=min(loop))
+            out += [entry, *arrange({j: before[j] & loop - {entry} for j in loop - {entry}})]
+        left = [j for j in left if j not in loop]
+    return out

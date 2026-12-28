@@ -1,5 +1,5 @@
-"""The opening movie (USRDIR/sr.pmf) without its Japanese: the kana logo under "School Rumble" goes, and the words that
-circle Hanai are English (gfx/movie.tsv). Needs ffmpeg with libx264.
+"""The opening movie (USRDIR/sr.pmf) without its Japanese: the kana logo under "School Rumble" goes, Akira's teacup says
+LUCK and the words that circle Hanai are English (gfx/movie.tsv). Needs ffmpeg with libx264.
 
     python -X utf8 tools/movie.py      # -> gfx/out/movie/sr.pmf, when a source is newer (the build does this too)
 
@@ -26,7 +26,7 @@ MOVIE = "/PSP_GAME/USRDIR/sr.pmf"
 OUT = gfx.GFX / "out/movie/sr.pmf"
 SIZE = 480, 272
 PICTURE = 58, 422  # the 4:3 picture between black bars
-LOGO, HANAI = (70, 190), (1806, 1865)  # whole runs of pictures between two IDRs
+LOGO, CUP, HANAI = (70, 190), (1755, 1806), (1806, 1865)  # whole runs of pictures between two IDRs
 
 
 def video(pmf):
@@ -351,9 +351,37 @@ def hanai(old, rows):
     return [made[f] for f in film]
 
 
+# where 寿 stands on Akira's cup: from that picture on, the green left of the fingers and the middle of the lettering
+CUPS = {1797: ("58,145 70,145 71,150 69,154 66,158 65,162 66,168 66,174 58,174", (62, 160)),
+        1800: ("110,148 124,148 125,153 121,156 120,160 120,166 121,172 123,177 110,177", (115, 163)),
+        1802: ("172,151 187,151 189,156 186,159 185,163 185,172 187,178 184,180 172,180", (179, 166)),
+        1805: ("228,155 243,155 246,158 243,162 242,166 242,172 243,178 244,182 241,184 228,184", (235, 170))}
+
+
+def cup(old):
+    """寿 (long life, good luck) on Akira's teacup as LUCK, one letter under the other: it is as narrow as the kanji."""
+    word = Image.new("RGBA", (8, 31))
+    for i, letter in enumerate("LUCK"):
+        big = gfx.text([letter], "LiberationSansNarrow-Bold.ttf", 40, fill=(38, 46, 28, 255), levels=256)
+        word.paste(big.resize((8, 7), Image.Resampling.BOX), (0, 8 * i))
+    out = []
+    for n, px in enumerate(old, CUP[0]):
+        if n >= min(CUPS):
+            corners, (x, y) = CUPS[max(k for k in CUPS if k <= n)]
+            green = drawn([tuple(map(int, p.split(","))) for p in corners.split()])
+            glaze = np.median(px[green & (px.max(-1) > 125)], 0)
+            ink = grown(np.abs(px - glaze).max(-1) > 14, 3) & green
+            im = Image.fromarray(np.where(ink[..., None], glaze, px).round().astype(np.uint8))
+            im.paste(word, (x - word.width // 2, y - word.height // 2), word)
+            px = np.array(im)
+        out.append(px)
+    return out
+
+
 def make(pmf):
     stream, runs = video(pmf)
     new = replace(stream, LOGO[0], logo(decode(stream, *LOGO)))
+    new = replace(new, CUP[0], cup(decode(stream, *CUP)))
     new = replace(new, HANAI[0], hanai(decode(stream, *HANAI), gfx.rows("movie")))
     out = bytearray(pmf)
     for at, place, size in runs:

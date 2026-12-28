@@ -64,6 +64,8 @@ SPEAKERS = {
     "男子生徒": "Schoolboy", "女子生徒": "Schoolgirl", "少女": "Girl", "母親": "Mother", "女性": "Woman",
     "男性": "Man", "メッセージ": "Message", "男の声": "Male Voice", "校内放送": "School PA", "": "",
 }
+# the two scores of the beach volleyball match, the only variables compared with each other
+POINTS = {("var", 11): "Harima's side's points", ("var", 13): "other side's points"}
 MARKS = str.maketrans({"…": "...", "！": "!", "？": "?", "、": ",", "。": ".", "～": "", "―": "-", "─": "-", "　": " "})
 
 _LOADED = None
@@ -180,19 +182,36 @@ def story(synopsis):
 
 def when(conditions):
     """Route conditions (tools/flow.py) in words, a choice with its options' English."""
-    asked, out = {}, []
+    asked, compared, out = {}, {}, []
     for test, wanted in conditions:
         if test[0] == "pick":
             asked.setdefault(test[1:3], []).append((test[3], wanted))
+        elif len(test) == 3:  # what is left of < = > after every test of the same two values: neither > nor < is a tie
+            left = {s for s in "<=>" if (s in flow.COMPARE[test[2][1]]) == wanted}
+            compared[test[:2]] = compared.get(test[:2], left) & left
         else:
-            facts = " ".join(f"{t[0]} {t[1]}" if isinstance(t, tuple) else str(t) for t in test[:-1])
-            out.append(f"hidden check ({facts}) {'passes' if wanted else 'fails'}")
+            stack = []
+            for t in test:
+                if isinstance(t, tuple) and t[0] == "op":
+                    b, a = stack.pop(), stack.pop()
+                    stack.append(f"{a} {'and' if t[1] == flow.AND else flow.COMPARE[t[1]]} {b}")
+                else:
+                    stack.append(value(t))
+            out.append(f"hidden check: {'' if wanted else 'not '}({stack[0]})")
+    for (a, b), left in compared.items():
+        sign = "".join(s for s in "<>=" if s in left).replace("<>", "!=")
+        out.append(f"hidden check: {value(a)} {sign} {value(b)}")
     for (key, slot), tests in sorted(asked.items()):
         entry = slots(key)[slot]
         options = lines(entry["en"])
         left = [n for n, _ in enumerate(options, 1) if all((n == k) == wanted for k, wanted in tests)]
         out.append(f"choice {entry['id']} = " + " or ".join(f'{n} "{options[n - 1].strip()}"' for n in left))
     return "; ".join(out)
+
+
+def value(token):
+    """A constant, variable or flag of a condition in words."""
+    return POINTS.get(token, " ".join(map(str, token))) if isinstance(token, tuple) else str(token)
 
 
 def slots(key):
@@ -590,8 +609,8 @@ def chapters(synopsis, out):
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
         path = out / f"{n:02d}_{slug}.txt"
         # script blocks (ids "0a108050:0003") in play order with their routes; everything else as it is stored
-        blocks = dict.fromkeys(int(e["id"][:8], 16) for e in entries if e["id"][8:9] == ":")
-        rows = [row for key in blocks for row in told(key)]
+        blocks = {int(e["id"][:8], 16) for e in entries if e["id"][8:9] == ":"}
+        rows = [row for key in flow.order(blocks) for row in told(key)]
         rows += [(f">> {entry_key(e)} | {e['box'].upper()} | {box_fit.source(e)}\n   {e['en']}", True)
                  for e in entries if translatable(e) and e["id"][8:9] != ":"]
         path.write_text("".join(text + "\n" for text, _ in rows) + f"## END - {sum(r[1] for r in rows)} entries\n",

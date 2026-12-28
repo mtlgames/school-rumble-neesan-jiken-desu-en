@@ -6,10 +6,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Phase 6 done:** all 23,061 rows are handled and `batches.py lint` finds 0 problems. Codex reviewed all 114
   batches, then read every one of the 23 chapters in story order (`tools/review.py`, `--story`). The phase review found
   that reading unsafe, so the chapter files now follow the script's bytecode (`tools/flow.py`: slot order, active speaker,
-  routes and where they rejoin) and all 23 were read again until each had an ok verdict on its current text. A verdict
+  routes and where they rejoin, each block after every block that leads to it, hidden checks written out as
+  comparisons) and all 23 were read again until each had an ok verdict on its current text. A verdict
   only comes from a reading; open Minors are in `docs/polish.md`.
   Every picture listed in `docs/re/graphics.md` is redrawn (181 archive pictures, 2 XMB pictures), with the signs in
-  backgrounds and event pictures (`gfx/signs.tsv`) and the two opening-movie scenes with Japanese (`tools/movie.py`).
+  backgrounds and event pictures (`gfx/signs.tsv`) and the three opening-movie scenes with Japanese (`tools/movie.py`).
 - **What exists:** `tools/build.py` makes the English ISO: text through `tools/fit.py` and `tools/inject.py`, pictures
   through `tools/gfx.py`, the movie through `tools/movie.py` (ffmpeg with libx264). 15 pictures outgrew their sectors and
   sit at the end of `peta.ptd`. Seen in PPSSPP: opening movie, title,
@@ -27,10 +28,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   tool; 1 is the recon in `docs/re/`.
 - **Open bugs:** none.
 - **Waiting on the user:** nothing blocking. Non-blocking:
-  - 66 staff names in the credits have readings nobody could source (note `?` in `gfx/credits.tsv`); the most common
+  - 65 staff names in the credits have readings nobody could source (note `?` in `gfx/credits.tsv`); the most common
     reading is used. Corrections welcome.
   - Agent defaults to confirm: D10 to D12 in `docs/decisions.md` (no quote marks around speech, the subtitle "Sis, We've
     Got a Case!", English nicknames).
-  - The good-luck character 寿 on a teacup in the opening movie is left as is (D13). OK to keep?
   - The changed movie plays in PPSSPP; nobody has tried it on a real PSP.
   - Keyboard input in the windowed emulator is not tested (unattended run).

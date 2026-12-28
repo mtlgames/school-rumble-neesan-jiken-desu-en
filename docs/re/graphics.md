@@ -57,14 +57,12 @@ In dd8000 (2b46800) only the tip of one letter shows above a head.
 
 ## Opening movie
 
-`tools/movie.py` (words in `gfx/movie.tsv`) changes two scenes of `sr.pmf` and leaves every other byte: the kana
-reading スクールランブル that flies in under the English "School Rumble" logo is gone (pictures 103 to 189), and the
-words circling Hanai (1806 to 1864: 好きだ, 塚本, 八雲, お茶サイコー, 袴姿見たい) are English.
+`tools/movie.py` (words in `gfx/movie.tsv`) changes three scenes of `sr.pmf` and leaves every other byte: the kana
+reading スクールランブル that flies in under the English "School Rumble" logo is gone (pictures 103 to 189), 寿 on Akira's
+teacup is LUCK (1797 to 1805, left of the fingers; its whole run 1755 to 1805 is encoded again), and the words circling Hanai (1806 to 1864: 好きだ, 塚本, 八雲, お茶サイコー, 袴姿見たい) are English.
 How it fits: the video is H.264 Main, I and P pictures only, one reference, POC type 2; the 54 PPSs differ in their
 first quantizer. Each GOP is encoded with x264, each slice gets the header the movie's own SPS/PPS expect, and zero
 bytes fill the picture up to its old size, so PSMF packets, time stamps and sound stay.
-Left: 寿 on Akira's teacup (about picture 1780 to 1805), a good-luck character that is part of the cup.
-
 ## Already English
 
 VS cards, Save/Load Menu, Auto/Skip, YES/NO, Back/Next, CG Gallery and other extra headings, Now Loading,

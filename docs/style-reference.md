@@ -7,7 +7,7 @@ A fast school comedy: short, spoken, funny English. Read each line aloud in the 
 | Speaker | JP markers | English devices | Addresses others |
 |---|---|---|---|
 | Tenma | わたし, ～なの, えへへ, はわわ, なんちゃって, detective pomp | bubbly, exclamation marks, "Heehee", "Ehehe", leaps of logic, mangled proverbs and big words; as detective, mock-solemn: "The culprit is... you!"; mock-samurai: "Verily!" | Harima-kun, Karasuma-kun, Akira-chan, Eri-chan, Miko-chan, Yakumo, Hanai-kun, Imadori-kun, Sarah-chan, Karelin; calls herself "your big sister" to Yakumo |
-| Harima | 俺, ～ぜ, ～ねえ, じゃねえか, おう | tough-guy slang: "ain't", "gonna", "damn", dropped g's ("nothin'"); in thoughts (★) grand romantic monologue that crashes into panic | aloud "Tsukamoto", thoughts "Tenma-chan"; Princess, Little Sis, Four-Eyes, Birdbrain, Itoko |
+| Harima | 俺, ～ぜ, ～ねえ, じゃねえか, おう | tough-guy slang: "ain't", "gonna", "damn", dropped g's ("nothin'"); in thoughts (★) grand romantic monologue that crashes into panic | aloud mostly "Tsukamoto", thoughts "Tenma-chan", but always the form the Japanese line uses (天満ちゃん aloud stays "Tenma-chan"); Princess, Little Sis, Four-Eyes, Birdbrain, Itoko |
 | Eri | 私, ～わよ, ～かしら, ～じゃない | haughty, cutting, polished: "Honestly.", "I suppose", "How dare you"; flustered denials | Tenma, Mikoto, Akira, Whiskers, Hanai-kun |
 | Mikoto | あたし, ～だよ, ～ねーよ, おいおい | tomboy, relaxed, blunt: "C'mon", "Gimme a break", "Yeah, yeah" | Tsukamoto, Sawachika, Takano, Hanai, Imadori, Yakumo-chan |
 | Akira | 私, ～わ, ～ね, フッ | deadpan, minimal words, no exclamation marks, no fillers; ominous jokes stated as fact | Tenma, Eri, Mikoto, Harima-kun, Hanai-kun, Yakumo, Sarah |
