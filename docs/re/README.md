@@ -1,15 +1,8 @@
-# Reverse-engineering notes
+# RE notes
 
-One file per subsystem (text engine, pointers, compression, font, graphics). Mark every finding with how far it is
-proven, so a later session doesn't build on a guess:
+- `archives.md`: disc files, GPPK packing, TIM2 pictures, fonts.
+- `script.md`: `sclrmbl.srp` script format and message control codes.
+- `eboot.md`: the executable and its strings.
+- `graphics.md`: every place Japanese is drawn as a picture.
 
-- **verified** - and how: a decoded known string, a corrupt-and-boot test, a breakpoint hit on the drawing path, a
-  passing roundtrip test. Name the test or savestate.
-- **guess** - and why it seems likely (byte pattern, another game, an earlier patch's notes). Promote it to verified
-  before code depends on it.
-
-Addresses are for the dump in `rom.sha1` unless a note says otherwise.
-
-| File | Covers | State |
-|---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+Each finding is marked **verified** (with how) or **guess** (with why).

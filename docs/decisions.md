@@ -16,3 +16,4 @@ D1-D8 are the owner's standing answers from the harness prompt (one-shot run, 20
 | D6 | 2026-12-28 | Specs and plans | need approval, pre-approved | Pre-approved; every checkpoint too. Never `gh release create`, never change the repo's visibility: the run ends at a built and verified release zip. |
 | D7 | 2026-12-28 | Existing saves or savestates | - | None provided; build the debug tool. |
 | D8 | 2026-12-28 | Review agent (no subagents) | claude, codex, opencode, antigravity | codex, through the skill's `scripts/review_agent.py`. |
+| D9 | 2026-12-28 | Japanese inside artwork and the opening movie (agent default, not the owner's ruling) | redraw, keep | Keep: signs painted into backgrounds/CGs and the song-only opening are art. UI, shouts, comment sheets, cards, credits and XMB art are redrawn (D5). |
