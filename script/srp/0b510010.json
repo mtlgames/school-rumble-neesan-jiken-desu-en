@@ -335,7 +335,7 @@
   "offset": 898,
   "jp": "「凶器らしきモノは、何もないわね」{K}{L}",
   "box": "dialogue",
-  "en": "There is nothing here that looks like a weapon.",
+  "en": "Nothing here looks like a weapon.",
   "status": "done",
   "notes": ""
  },
@@ -495,7 +495,7 @@
   "offset": 1415,
   "jp": "「大きなお世話よ。\nそれよりアンタ、怪我の方は大丈夫なの？」{K}{L}",
   "box": "dialogue",
-  "en": "Mind your own business. More importantly, are your injuries all right?",
+  "en": "Mind your own business. More importantly, how's that injury of yours?",
   "status": "done",
   "notes": ""
  },
@@ -519,7 +519,7 @@
   "offset": 1519,
   "jp": "「別に……。\nただ、思ったより深く入った……」{K}{L}",
   "box": "dialogue",
-  "en": "Nothing... It's just, it went in deeper than I thought...",
+  "en": "Nothing... It's just, that blow landed harder than I thought...",
   "status": "done",
   "notes": ""
  },
@@ -531,7 +531,7 @@
   "offset": 1569,
   "jp": "「……じゃなくて！\n深い傷みたいだったから、大丈夫かな……って」{K}{L}",
   "box": "dialogue",
-  "en": "...I mean! It looked like a deep wound, so I wondered... if you were all right...",
+  "en": "...I mean! It looked like you'd taken a hard hit, so I wondered... if you were all right...",
   "status": "done",
   "notes": ""
  },

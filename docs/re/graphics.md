@@ -6,6 +6,10 @@ means every picture between them.
 
 ## To redraw
 
+Every row below is redrawn in English (phase 6): text in `gfx/<group>.tsv`, generators in `tools/gfx.py` and
+`tools/gfx_<group>.py` (groups shouts, comments, cards, logos, menus, credits, disc), pictures in `gfx/out/` (built).
+`tools/gfx.py GROUP --sheet OUT` shows original and English side by side.
+
 | Group | Ids | Count | Content |
 |---|---|---|---|
 | Thought shouts | 5503000..556a800 | 106 | vertical (32x160) and horizontal (160x32) brush lettering, black with white edge |
@@ -20,7 +24,7 @@ means every picture between them.
 | Option screen | 4e89000, 4e8d800, 4e92000 | 3 | setting labels and character names |
 | Play/stop | 4eae800 | 1 | 再生 停止 |
 | Secret tile | 4fd9000 | 1 | ひみつ |
-| Phone portraits | 5219000..522a800 | 9 | 通話中 |
+| Phone portraits | 5219000..522a800 | 8 | 通話中 |
 | Item icon | 51ce800 | 1 | うみのいえ ticket |
 | Credits | 65fe000, 6625000, 6642800, 6664000, 6683800, 66a1000 | 6 | staff roll pages and 制作/製作 headings |
 | Copyright line | 4e04000 | 1 | © holders |

@@ -136,7 +136,7 @@
   "offset": 248,
   "jp": "「あ、あの、皆さん……\n{T:C8818080}姉さんがご迷惑をおかけして、すみませんでした」{K}{L}{t}",
   "box": "dialogue",
-  "en": "U-Um, everyone... {T:C8818080}I'm sorry that my sister caused you so much trouble.{t}",
+  "en": "U-Um, everyone... {T:C8818080}I'm sorry Nee-san caused you all so much trouble...{t}",
   "status": "done",
   "notes": ""
  },
@@ -732,7 +732,7 @@
   "offset": 2068,
   "jp": "「わざわざ密室に八雲君を呼び出し\n彼女をたぶらかそうというお前の魂胆、\n{T:CB818080}僕にはすべてお見通しだ！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "You called Yakumo-kun to a closed room in order to lead her astray. {T:CB818080}I have seen through your entire scheme!{t}",
+  "en": "You went to all that trouble to get Yakumo-kun alone behind closed doors so you could lead her astray. {T:CB818080}I have seen through your entire scheme!{t}",
   "status": "done",
   "notes": ""
  },
@@ -938,7 +938,7 @@
   "offset": 2976,
   "jp": "「………逃げる？\n誰に言ってんだ、コラ。\nいいぜ、この勝負、受けてやる。\n――来い」{K}{L}",
   "box": "dialogue",
-  "en": ".........Run? Who do you think you're talkin' to, huh? Fine, I accept your challenge. --Bring it.",
+  "en": "...Run? Who do you think you're talkin' to, huh? Fine, I accept your challenge. --Bring it.",
   "status": "done",
   "notes": ""
  },

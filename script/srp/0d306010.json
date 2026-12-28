@@ -446,7 +446,7 @@
   "offset": 1174,
   "jp": "「近寄っちゃイカーン！　現場保存は捜査の鉄則だ！」{K}{L}",
   "box": "dialogue",
-  "en": "Do not come any closer! Preserving the crime scene is the cardinal rule of any investigation!",
+  "en": "Do not come any closer! Preserving the scene is the iron rule of any investigation!",
   "status": "done",
   "notes": ""
  },
@@ -458,7 +458,7 @@
   "offset": 1229,
   "jp": "「捜査の鉄則？\nそのセリフ……{T:9E828080}最近、どっかで聞いたような……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "The cardinal rule of any investigation? That line... {T:9E828080}I'm sure I heard it somewhere just recently...{t}",
+  "en": "The iron rule of any investigation? That line... {T:9E828080}I'm sure I heard it somewhere just recently...{t}",
   "status": "done",
   "notes": ""
  },
@@ -554,7 +554,7 @@
   "offset": 1769,
   "jp": "「第一発見者が一番怪しいって、{T:9F828080}刑事ドラマで\nよく言ってるわっ」{K}{L}{t}",
   "box": "dialogue",
-  "en": "The first one to find the body is always the most suspicious. {T:9F828080}They say so on cop shows all the time!{t}",
+  "en": "Whoever finds the victim first is always the prime suspect! {T:9F828080}They say so on cop shows all the time!{t}",
   "status": "done",
   "notes": ""
  },
@@ -578,7 +578,7 @@
   "offset": 1874,
   "jp": "「そうだ、こいつは第一発見者……ということは、\nアリバイがない！」{K}{L}",
   "box": "dialogue",
-  "en": "That's right, she's the one who found the body... Which means she's got no alibi!",
+  "en": "That's right, she found him first... Which means she's got no alibi!",
   "status": "done",
   "notes": ""
  },

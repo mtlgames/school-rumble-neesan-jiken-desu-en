@@ -410,7 +410,7 @@
   "offset": 1006,
   "jp": "「あっ……そうそう、それよ！\n天満が誰と結婚したいって？」{K}{L}",
   "box": "dialogue",
-  "en": "Ah... Yes, yes, that's right! Tenma, who is it that's getting married?",
+  "en": "Oh... That's right! So, Tenma, who do you want to marry?",
   "status": "done",
   "notes": ""
  },
@@ -458,7 +458,7 @@
   "offset": 1172,
   "jp": "「言ってたじゃない。『したいの、結婚が～』って」{K}{L}",
   "box": "dialogue",
-  "en": "You said it yourself. \"There's somebody's bridal train!\"",
+  "en": "You said it yourself. \"I want a bridal train!\"",
   "status": "done",
   "notes": ""
  },
@@ -470,7 +470,7 @@
   "offset": 1225,
   "jp": "「……したいの……結婚？」{K}{L}",
   "box": "dialogue",
-  "en": "...Somebody's... bridal train?",
+  "en": "...I want a... bridal train?",
   "status": "done",
   "notes": ""
  },
@@ -518,7 +518,7 @@
   "offset": 1313,
   "jp": "「天満が言ったのは『死体の血痕』。\n{T:D2818080}それが愛理には『したいの結婚』と\n聞こえた……と」{K}{L}{t}",
   "box": "dialogue",
-  "en": "What Tenma said was \"some body's bloodstain.\" {T:D2818080}To Eri, it sounded like \"somebody's bridal train.\"{t}",
+  "en": "Tenma found a bloodstain from the body. {T:D2818080}Eri heard \"I found a bloodstain\" as \"I want a bridal train.\"{t}",
   "status": "done",
   "notes": ""
  },
@@ -590,7 +590,7 @@
   "offset": 1639,
   "jp": "「……で、その死体の血痕って何のこと？\n穏やかじゃないわね」{K}{L}",
   "box": "dialogue",
-  "en": "...So, what is this about some body's bloodstain? That doesn't sound pleasant.",
+  "en": "...So, what's this about a bloodstain from a dead body? That sounds rather alarming.",
   "status": "done",
   "notes": ""
  },
@@ -650,7 +650,7 @@
   "offset": 2115,
   "jp": "「あうぅ……烏丸くぅん……」{K}{L}",
   "box": "dialogue",
-  "en": "Awww... Karasuma-kuuun...",
+  "en": "Waaah... Karasuma-kuuun...",
   "status": "done",
   "notes": ""
  },

@@ -9,6 +9,8 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/school-rumble-neesan-jiken-desu_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke --timeout 3600` (ends on the title menu)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; never publish without the user; written in phase 9)
 - Warp:     `python -X utf8 tools/debug/warp.py --scene 0xa101050 --out work/qa/w` or `--string BLOCK:MSG` (string viewer); `warp.py regen` = every row of `tools/debug/scenes.tsv` into `work/states/`
+- Text:     `python -X utf8 tools/batches.py lint` (whole script) / `fix FILE` (`id<TAB>English` lines); reviews: `tools/review.py` (`--story` reads changed chapters again)
+- Pictures: `python -X utf8 tools/gfx.py GROUP [--sheet OUT.png]` (`gfx/<group>.tsv` -> `gfx/out/`; the build runs it when a source is newer)
 - Clean:    `python -X utf8 tools/skill.py clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
 ## Paths

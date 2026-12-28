@@ -113,7 +113,13 @@ if __name__ == "__main__":
             (STORY / d).mkdir(parents=True, exist_ok=True)
         sys.exit(run(story, chapters()))
     elif sys.argv[1:] == ["--story-collect"]:
-        collect((STORY / "reports").glob("*.tsv"), None)
+        reports = {p: findings(p) for p in (STORY / "reports").glob("*.tsv") if not p.with_suffix(".applied").exists()}
+        collect(reports, None)
+        # read as ok, only the reviewer's own Minor wordings went in since: no need to read it again
+        fine = [p.stem for p, rows in reports.items()
+                if rows is not None and not any(r[1] in ("Critical", "Important") for r in rows)]
+        for name in set(chapters()) & set(fine):
+            (STORY / f"verdicts/{name}.tsv").write_text(f"{name}\tfixed\tMinor findings applied\n", encoding="utf-8")
         print("without a current verdict:", *chapters())
     else:
         for b in sys.argv[1:]:

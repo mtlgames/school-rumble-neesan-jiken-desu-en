@@ -193,7 +193,7 @@
   "offset": 617,
   "jp": "「うん。まず最初はわたしと播磨君、\nそして晶ちゃんが補習を受けるため、\n２－Ｃの教室へやってきた」{K}{L}",
   "box": "dialogue",
-  "en": "Okay! First, you and I and Akira-chan came to classroom 2-C for our remedial classes, Harima-kun.",
+  "en": "Okay! First, Harima-kun, you and I went to classroom 2-C for our remedial class, and Akira-chan came along to help.",
   "status": "done",
   "notes": ""
  },
@@ -445,7 +445,7 @@
   "offset": 1716,
   "jp": "計画的犯行\n衝動的犯行\n偶然の犯行{K}{L}",
   "box": "choice",
-  "en": "A premeditated crime\\nA crime of passion\\nA crime of opportunity",
+  "en": "A premeditated crime\\nA crime of passion\\nA crime of coincidence",
   "status": "done",
   "notes": ""
  }

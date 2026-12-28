@@ -21,7 +21,7 @@
   "offset": 11,
   "jp": "「本当は紅茶の採れた産地の名前だけど……\nわざと間違えて、面白くしてみようかな……」{K}{L}",
   "box": "dialogue",
-  "en": "It's really named after the place where the tea is grown... but maybe I'll get it wrong on purpose, just for fun...",
+  "en": "They're really named after the places where they're grown... but maybe I'll get it wrong on purpose, just for fun...",
   "status": "done",
   "notes": ""
  },
@@ -49,7 +49,7 @@
   "offset": 108,
   "jp": "「ずばり、カレーの名前からとった！\nやっぱりインドといえばカレーですよね！」{K}{L}",
   "box": "dialogue",
-  "en": "The answer is: it was named after a curry! When you think of India, you think of curry, after all!",
+  "en": "They're named after curries, of course! When you think of India, you think of curry!",
   "status": "done",
   "notes": ""
  },
@@ -150,7 +150,7 @@
   "offset": 360,
   "jp": "「はい……」{K}{L}",
   "box": "dialogue",
-  "en": "You're welcome...",
+  "en": "Yes, ma'am...",
   "status": "done",
   "notes": ""
  },

@@ -71,7 +71,7 @@
   "offset": 68,
   "jp": "「……ふぅ」{K}{L}",
   "box": "dialogue",
-  "en": "...Phew.",
+  "en": "...*sigh*",
   "status": "done",
   "notes": ""
  },
@@ -393,7 +393,7 @@
   "offset": 1293,
   "jp": "「まぁ、これはひとり言だから、聞き流してもらって\nかまわないんだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "Well, I'm only talking to myself, so you're free to let this go in one ear and out the other...",
+  "en": "I'm just talking to myself. Feel free to ignore me...",
   "status": "done",
   "notes": ""
  },
@@ -453,7 +453,7 @@
   "offset": 1624,
   "jp": "「でもまぁ、みんな楽しんでくれたみたいだから、\nよしとすべきなのかな……」{K}{L}",
   "box": "dialogue",
-  "en": "But everyone seems to have enjoyed themselves, so perhaps I should call it a success...",
+  "en": "But everyone seems to have enjoyed themselves, so I suppose it's all right...",
   "status": "done",
   "notes": ""
  },
@@ -525,7 +525,7 @@
   "offset": 1867,
   "jp": "「それはね、すべては夏のせい……」{K}{L}",
   "box": "dialogue",
-  "en": "You see, it was all the summer's fault...",
+  "en": "You see, it was all summer's fault...",
   "status": "done",
   "notes": ""
  },
@@ -537,7 +537,7 @@
   "offset": 1906,
   "jp": "{T:DD828080}「……そういう話よ、きっと」{K}{L}{t}",
   "box": "dialogue",
-  "en": "{T:DD828080}...That's the kind of story it was. I'm sure of it.{t}",
+  "en": "{T:DD828080}...That's our story, I suppose.{t}",
   "status": "done",
   "notes": ""
  },
@@ -597,7 +597,7 @@
   "offset": 2138,
   "jp": "「きっと先輩の思っていることが\n見えるようになっても、\n{T:DE828080}本当のことは私には理解できないんだろうな……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "Even if I could learn to see what Takano-senpai's thinking, {T:DE828080}I doubt I'd ever really understand the truth...{t}",
+  "en": "Even if I could see what Takano-senpai was thinking, {T:DE828080}I doubt I'd ever really understand the truth...{t}",
   "status": "done",
   "notes": ""
  }

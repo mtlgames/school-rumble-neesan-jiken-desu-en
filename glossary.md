@@ -22,14 +22,16 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 塚本天満 | Tenma Tsukamoto | | | Tsukamoto Tenma |
 | 塚本 天満 | Tenma Tsukamoto / Tenma | | captions only (32 characters): "Tenma" alone when the full name can't fit | |
 | 天満 | Tenma | | heroine, 2-C | Temma |
-| 塚本八雲 / 塚本 八雲 | Yakumo Tsukamoto | | | |
+| 塚本八雲 | Yakumo Tsukamoto | | | |
+| 塚本 八雲 | Yakumo Tsukamoto / Yakumo | | captions only (32 characters): "Yakumo" alone when the full name can't fit | |
 | 八雲 | Yakumo | | Tenma's younger sister, 1st year | |
 | 塚本 | Tsukamoto / Tenma | | "Tsukamoto" in all dialogue; "Tenma" only in 32-character captions | |
 | 播磨拳児 / 播磨 拳児 | Kenji Harima | | | |
 | 播磨 | Harima | | | |
 | 拳児 | Kenji | | | |
-| 沢近愛理 / 沢近 愛理 | Eri Sawachika | | | |
-| 沢近 | Sawachika | | | |
+| 沢近愛理 | Eri Sawachika | | | |
+| 沢近 愛理 | Eri Sawachika / Eri | | captions only (32 characters): "Eri" alone when the full name can't fit | |
+| 沢近 | Sawachika / Eri: | | "Sawachika" in all dialogue; "Eri:" only opens a caption | |
 | 愛理 | Eri | | | |
 | 周防美琴 / 周防 美琴 | Mikoto Suou | | | Suo |
 | 周防 | Suou | | | Suo |
@@ -37,7 +39,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 高野晶 / 高野 晶 | Akira Takano | | president of the Tea Club | |
 | 高野 | Takano | | | |
 | 晶 | Akira | | | |
-| 花井春樹 / 花井 春樹 | Haruki Hanai | | class rep of 2-C | |
+| 花井春樹 | Haruki Hanai | | class rep of 2-C | |
+| 花井 春樹 | Haruki Hanai / Hanai | | captions only (32 characters): "Hanai" alone when the full name can't fit | |
 | 花井 | Hanai | | | |
 | 今鳥恭介 / 今鳥 恭介 | Kyousuke Imadori | | | Kyosuke |
 | 今鳥 | Imadori | | | |
@@ -102,7 +105,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 ## Items / terms
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| 女子高生探偵 | schoolgirl detective | | Tenma's self-given title ("Schoolgirl Detective Tenma Tsukamoto") | high school girl detective |
+| 女子高生探偵 | schoolgirl detective / real detective / detective heaven | | "The real detective?" and "in detective heaven" only in two 32-character captions; Tenma's self-given title ("Schoolgirl Detective Tenma Tsukamoto") | high school girl detective |
 | 探偵 | detective | | | |
 | 助手 | assistant | | | |
 | 補習 | remedial / make-up class | | "remedial class(es)" first | summer school |

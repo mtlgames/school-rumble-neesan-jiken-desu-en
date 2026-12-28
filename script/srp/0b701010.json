@@ -212,7 +212,7 @@
   "offset": 530,
   "jp": "{T:B9818080}「……わたし……あなたのことが……！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "{T:B9818080}...I... About you... I...!{t}",
+  "en": "{T:B9818080}...I... The way I feel about you...!{t}",
   "status": "done",
   "notes": ""
  },
@@ -430,7 +430,7 @@
   "offset": 1479,
   "jp": "「お、おう」{K}{L}",
   "box": "dialogue",
-  "en": "R-Right!",
+  "en": "M-Mornin'.",
   "status": "done",
   "notes": ""
  },
@@ -514,7 +514,7 @@
   "offset": 1911,
   "jp": "「２－Ｃの補習組は、俺と天満ちゃんの二人だけ」{K}{L}",
   "box": "dialogue",
-  "en": "The only two people in 2-C stuck in remedial are me and Tenma-chan.",
+  "en": "The only two in 2-C stuck in remedial classes are me and Tenma-chan.",
   "status": "done",
   "notes": ""
  },
@@ -718,7 +718,7 @@
   "offset": 3102,
   "jp": "「そうね」{K}{L}",
   "box": "dialogue",
-  "en": "True.",
+  "en": "Let's.",
   "status": "done",
   "notes": ""
  },
@@ -742,7 +742,7 @@
   "offset": 3132,
   "jp": "「がんばれ、俺！」{K}{L}",
   "box": "dialogue",
-  "en": "Hang in there, me!",
+  "en": "C'mon, Harima! You got this!",
   "status": "done",
   "notes": ""
  }

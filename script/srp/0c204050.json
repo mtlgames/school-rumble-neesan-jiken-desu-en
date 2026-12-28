@@ -107,7 +107,7 @@
   "offset": 213,
   "jp": "「さらに倍！」{K}{L}",
   "box": "dialogue",
-  "en": "And double it!",
+  "en": "Double that.",
   "status": "done",
   "notes": ""
  },
@@ -303,7 +303,7 @@
   "offset": 881,
   "jp": "「愛理……しっかりね」{K}{L}",
   "box": "dialogue",
-  "en": "Eri... Do it properly.",
+  "en": "Eri... Give it your best.",
   "status": "done",
   "notes": ""
  },
@@ -389,7 +389,7 @@
   "offset": 1228,
   "jp": "裏通りから捜す\n表通りから捜す\nメルカド近辺から捜す{K}{L}",
   "box": "choice",
-  "en": "Search from the back streets\\nSearch from the main street\\nSearch from around Mercado",
+  "en": "Start with the back streets\\nStart with the main street\\nStart around Mercado",
   "status": "done",
   "notes": ""
  }

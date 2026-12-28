@@ -33,7 +33,7 @@
   "offset": 73,
   "jp": "「ということは、播磨さんは私を……」{K}{L}",
   "box": "dialogue",
-  "en": "Then that means Harima-san doesn't...",
+  "en": "So... the way Harima-san feels about me...",
   "status": "done",
   "notes": ""
  },
@@ -142,7 +142,7 @@
   "offset": 369,
   "jp": "「で、ですからなんとも……」{K}{L}",
   "box": "dialogue",
-  "en": "L-Like I said, I'm perfectly...",
+  "en": "I-I'm perfectly fine...",
   "status": "done",
   "notes": ""
  },
@@ -262,7 +262,7 @@
   "offset": 898,
   "jp": "播磨さんを許す\n播磨さんを怒る{K}{L}",
   "box": "choice",
-  "en": "Forgive Harima-san\\nGet angry with Harima-san",
+  "en": "Forgive Harima-san\\nScold Harima-san",
   "status": "done",
   "notes": ""
  }

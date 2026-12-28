@@ -289,7 +289,7 @@
   "offset": 532,
   "jp": "「……記憶が完全に飛んじゃってるのね。これは……」{K}{L}",
   "box": "dialogue",
-  "en": "...He's lost the memory completely. Which means...",
+  "en": "...He doesn't remember a thing. Which means...",
   "status": "done",
   "notes": ""
  },
@@ -349,7 +349,7 @@
   "offset": 757,
   "jp": "「試しに一口どーだ？」{K}{L}",
   "box": "dialogue",
-  "en": "Wanna try a bite?",
+  "en": "Wanna have a taste?",
   "status": "done",
   "notes": ""
  },
@@ -373,7 +373,7 @@
   "offset": 854,
   "jp": "{T:8A828080}「来るぜー。なんせ俺自身、\n味見したかどうかすらハッキリ覚えてねーんだ。\nお嬢なんか木っ端微塵になっちまうかもな」{K}{L}{t}",
   "box": "dialogue",
-  "en": "{T:8A828080}You bet it does. I can't even remember for sure if I tasted it or not. A princess like you might get blown to smithereens!{t}",
+  "en": "{T:8A828080}You bet it does. I can't even remember for sure if I tasted it or not. You might get blown to smithereens, Princess!{t}",
   "status": "done",
   "notes": ""
  },
@@ -894,7 +894,7 @@
   "offset": 2937,
   "jp": "「あ、いい顔。いただき」{K}{L}",
   "box": "dialogue",
-  "en": "Oh, nice face. I'll take that.",
+  "en": "Now that's a face. Got it.",
   "status": "done",
   "notes": ""
  },
@@ -1014,7 +1014,7 @@
   "offset": 3344,
   "jp": "「そこにヒゲがいるからよっ！」{K}{L}",
   "box": "dialogue",
-  "en": "The fact that Whiskers is there!",
+  "en": "Because Whiskers is there!",
   "status": "done",
   "notes": ""
  },

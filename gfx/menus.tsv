@@ -1,6 +1,6 @@
 # sheet	region x,y,w,h	max width	style	English	Japanese
 4e37000	0,0,114,24	108	title	New Game	はじめから
-4e37000	0,24,114,24	108	title	Continue	つづきから
+4e37000	0,24,114,24	108	title	Load Game	つづきから
 4e37000	0,48,114,24	108	title	Options	オプション
 4e37000	0,72,114,24	108	title	Extras	おまけ
 4e37000	114,0,110,24	107	title	Gallery	ギャラリー

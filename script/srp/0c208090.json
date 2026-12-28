@@ -33,7 +33,7 @@
   "offset": 9,
   "jp": "「あぅあ～、\nこのままじゃ迷宮入りになっちゃうよ～」{K}{L}",
   "box": "dialogue",
-  "en": "Awawaaa, at this rate it's going to end up a cold case!",
+  "en": "Waaah! At this rate it's going to end up a cold case!",
   "status": "done",
   "notes": ""
  },
@@ -150,7 +150,7 @@
   "offset": 255,
   "jp": "「実はこんな遺留品が……」{K}{L}",
   "box": "dialogue",
-  "en": "The truth is, I have this. It was left behind.",
+  "en": "I did find some evidence...",
   "status": "done",
   "notes": ""
  },
@@ -162,7 +162,7 @@
   "offset": 286,
   "jp": "「えっ……遺留品！？」{K}{L}",
   "box": "dialogue",
-  "en": "What...? Left behind!?",
+  "en": "What...? Evidence!?",
   "status": "done",
   "notes": ""
  },
@@ -305,7 +305,7 @@
   "offset": 686,
   "jp": "「でも……遺留品って言ったって、\n誰の持ち物か分からないでしょ？\nクラスの誰かの忘れ物かも知れないし……」{K}{L}",
   "box": "dialogue",
-  "en": "But... even if they were left there, we can't know whose they are, can we? Someone in class may simply have forgotten them...",
+  "en": "But... you call these evidence, and we don't even know whose they are. Someone in class may simply have left them behind...",
   "status": "done",
   "notes": ""
  },

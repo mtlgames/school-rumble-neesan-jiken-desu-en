@@ -77,7 +77,7 @@
   "offset": 126,
   "jp": "「言いたいことは」{K}{L}",
   "box": "dialogue",
-  "en": "What you want to say?",
+  "en": "As for what you're about to say...",
   "status": "done",
   "notes": ""
  },
@@ -251,7 +251,7 @@
   "offset": 788,
   "jp": "「うん。同感」{K}{L}",
   "box": "dialogue",
-  "en": "Yes. I feel the same.",
+  "en": "Yes. Same here.",
   "status": "done",
   "notes": ""
  },
@@ -287,7 +287,7 @@
   "offset": 966,
   "jp": "「そーそー。あたしなんか推理しよーとすら\n思わなかったからなー」{K}{L}",
   "box": "dialogue",
-  "en": "Yeah, yeah. Me, I never even felt like trying to deduce anything.",
+  "en": "Yeah, yeah. Me, it never even crossed my mind to try and figure it out.",
   "status": "done",
   "notes": ""
  },
@@ -299,7 +299,7 @@
   "offset": 1034,
   "jp": "「同感」{K}{L}",
   "box": "dialogue",
-  "en": "Agreed.",
+  "en": "Same.",
   "status": "done",
   "notes": ""
  },

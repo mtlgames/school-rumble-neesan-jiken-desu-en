@@ -2,35 +2,30 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translation and graphics redraws, not started.
-- **Phase 5 done:** `python -X utf8 tools/marker.py check` passed with 22,716 markers and 44,420
-  placements in 23 measured layouts. The signed marker ISO passed PPSSPP smoke in 6.3s and the
-  fresh ASCII, dialogue and history crops matched. SHA-1 of this run's marker ISO
-  `244f8fa8b4c4889eaf255d95d5b761d743363760`. See `docs/re/widths.md`, `docs/boxes.tsv` and
-  `docs/boxes/`. The regular build still produces Japanese. Only the diagnostic build inserts text.
-- **Phase 4 done:** `python -X utf8 tools/extract.py check` verified all 23,061 source rows against
-  the original ISO, including 910,279 bytes of SRP text, 822 BOOT.BIN fields and PARAM.SFO TITLE.
-  `tools/check.py` runs this alongside identity and pytest (47 tests). See `docs/re/script.md` for
-  IDs and shared slots and `docs/re/eboot.md` for reference addresses and field sizes.
-- **Phase 3 done:** `python -X utf8 tools/build.py --identity` rebuilt all 1,110 script blocks and 1,010
-  GPPK members from the verified dump. All 1,734,868,992 bytes matched. Headless PPSSPP reached the title
-  menu (`work/qa/identity/final.png`). `tools/check.py` runs the identity build and pytest. Both build
-  modes still produce the original Japanese game. Edited GPPK members must fit their existing sectors.
-- **Phase 2 done:** `tools/debug/warp.py` (warp to any script block, `--string BLOCK:MSG` viewer, `regen` of
-  `tools/debug/scenes.tsv`: 27 scenes incl. chapters 1-6, menus, credits, cleared-game gallery). PSP has no
-  `scene_states.py`. No save editor: warps and mashing reach everything listed. Chapter title cards of chapters
-  2-6 are not a row yet (the warp happens after chapter 1's card): needed for phase 8.
-- **Done:** phase 0 (setup); phase 1 recon (`docs/re/`): script format and cipher cracked (`tools/srp.py`),
-  GPPK unpacker (`tools/gppk.py`), TIM2 renderer (`tools/tim2.py`), ELF disassembler (`tools/elfdis.py`),
-  graphics-text survey (`docs/re/graphics.md`).
-- **Next:** Set phase 6's full check. Prepare the glossary, batches, story and graphics manifests
-  and agent briefs per the skill. Use `marker.choices` to split the 279 option lists from dialogue
-  and root debug rows. Preserve the option count. Use `marker.boxes` and the limits in `docs/boxes.tsv`
-  for lint. The comic comments and readings are live text in addition to the relationship art.
-  Independent reviews use codex through the skill's review_agent.py.
-- **Size of the job:** 16,211 distinct SRP strings including controls, 478 BOOT fields marked todo,
-  the XMB title, and a large graphics set
-  (106 shout sprites, 5 comment sheets with hundreds of cells).
+- **Phase:** 7. Insert, fit, check, not started.
+- **Phase 6 done:** all 23,061 rows are handled and `batches.py lint` finds 0 problems. Codex reviewed all 114
+  batches, then read every one of the 23 chapters in story order (`tools/review.py`, `--story`); findings are in the script.
+  15 Critical and 47 Important in the first story pass, none open now. Chapter 23 (standalone captions) got its last two
+  Important wordings after its final reading. A few Minors that break a glossary ruling were not taken.
+  Every picture listed in `docs/re/graphics.md` is redrawn (145 archive pictures and 2 XMB pictures).
+- **What exists:** `tools/build.py` makes the English ISO: text through `tools/fit.py` and `tools/inject.py`, pictures
+  through `tools/gfx.py`. 10 pictures outgrew their sectors and sit at the end of `peta.ptd`. Seen in PPSSPP: title,
+  options, extras, pause menu, relationship chart, credits, dialogue, thoughts, choices, chapter openings, Sarah's story
+  (13 scenes in `work/qa/en/`).
+- **Editing text:** one `id<TAB>English` file, `batches.py fix FILE --dry`, then `fix FILE --since none`. A changed
+  chapter loses its story verdict: `review.py --story` reads only the changed ones again.
+- **Next (phase 7):** set its check in `docs/status.json` (lint, control codes, `romdiff.py` against allowed ranges),
+  create `docs/polish.md`. Phase 8 must look at the pictures not yet seen in the game: names on the voice and viewpoint screens,
+  option pages SOUND/VOICE/ETC, chapter cards 1-6, phone portraits, shouts, "Secret" tile, ticket icon, Sarah's banner. `warp.py regen NAME --iso build/..._en.iso --out work/qa/en` shoots a row of
+  `tools/debug/scenes.tsv`; `tools/debug/film.py BLOCK` shoots a scene line by line. Chapter title cards of chapters 2-6
+  are not a row yet (the warp happens after chapter 1's card).
+- **Earlier phases:** 5 measured 23 text boxes (`docs/re/widths.md`, `docs/boxes.tsv`); 4 extracted the script
+  (`docs/re/script.md`, `docs/re/eboot.md`); 3 rebuilds the disc byte for byte (`build.py --identity`); 2 made the warp
+  tool; 1 is the recon in `docs/re/`.
 - **Open bugs:** none.
-- **Waiting on the user:** nothing blocking. Non-blocking: input was checked headless (`emu.py --selfcheck` plus
-  the title menu reacting to Start); keyboard input in the windowed emulator is not tested (unattended run).
+- **Waiting on the user:** nothing blocking. Non-blocking:
+  - 66 staff names in the credits have readings nobody could source (note `?` in `gfx/credits.tsv`); the most common
+    reading is used. Corrections welcome.
+  - Agent defaults to confirm: D9 to D12 in `docs/decisions.md` (Japanese signs in artwork kept, no quote marks around
+    speech, the subtitle "Sis, We've Got a Case!", English nicknames).
+  - Keyboard input in the windowed emulator is not tested (unattended run).
