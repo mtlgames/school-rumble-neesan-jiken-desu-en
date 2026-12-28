@@ -9,6 +9,7 @@ A scene is a block key of sclrmbl.srp (docs/re/script.md). The warp breaks on th
 regen saves work/states/<name>.ppst and <name>.png per row and exits 1 if any row misses its key.
 """
 import argparse
+import hashlib
 import os
 import shutil
 import struct
@@ -34,9 +35,14 @@ TITLE = "900 -;6 start;300 -"           # cold boot to the title menu
 NEW_GAME = [(900, set()), (6, {"start"}), (400, set())]
 
 
+def sha1(iso):
+    with open(iso, "rb") as f:
+        return hashlib.file_digest(f, "sha1").hexdigest()
+
+
 class Game:
-    def __init__(self, iso, out):
-        self.run = psp.Run(psp.find_emu(None), str(iso), str(out))
+    def __init__(self, iso, out, state=None):
+        self.run = psp.Run(psp.find_emu(None), str(iso), str(out), state and str(state))
         self.ws = self.run.ws
         self.ws.s.settimeout(120)
         self.frame = 0

@@ -156,6 +156,7 @@ def picture_errors(peta, boot, new_peta, exe, names, folder):
     """Every inventory picture is in the archive the built index points at, every other entry is as it was, and the
     archive holds nothing else new. Returns (errors, offsets of the index entries allowed to change)."""
     redraw = {int(Path(n).stem, 16): folder / n for n in names if not n.startswith("disc/")}
+    redraw |= {pos: folder / n for n, pos in inject.SAVE_ART.items() if n in names}
     errors, changed, moves = [], [], {}
     for i in range(inject.MEMBERS):
         at = inject.TABLE + i * 8
@@ -170,8 +171,12 @@ def picture_errors(peta, boot, new_peta, exe, names, folder):
             changed.append(at)
             if moves.setdefault(pos, (to, n0, n1)) != (to, n0, n1):
                 errors.append(f"peta.ptd: entry {i} disagrees with its alias")
-            before, after = member(peta, pos, n0), member(new_peta, to, n1)
-            if after is None or after == before or after != tim2.encode(before, redraw[pos]):
+            if pos in inject.SAVE_ART.values():
+                before, after, new = peta[pos:pos + n0], new_peta[to:to + n1], redraw[pos].read_bytes()
+            else:
+                before, after = member(peta, pos, n0), member(new_peta, to, n1)
+                new = after and tim2.encode(before, redraw[pos])
+            if not after or after == before or after != new:
                 errors.append(f"peta.ptd: {redraw[pos].stem} (entry {i}) is not the redraw")
     errors += [f"peta.ptd: no index entry for {p:x}" for p in sorted(redraw.keys() - moves.keys())]
     want = bytearray(peta)

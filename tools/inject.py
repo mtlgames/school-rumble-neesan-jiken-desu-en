@@ -12,6 +12,8 @@ import tim2
 
 # BOOT.BIN: (u32 sector, u32 byte size) of every member of peta.ptd, in order
 TABLE, MEMBERS = 0x578b4, 1105
+# Plain PNG copies of the XMB art in peta.ptd: the game writes them into every save as its icon and background
+SAVE_ART = {"disc/icon0.png": 0x84b0800, "disc/pic1.png": 0x84b4000}
 
 
 def english(lang="en"):
@@ -87,6 +89,14 @@ def pictures(peta, boot, folder, names):
         out[to:to + slot] = packed.ljust(slot, b"\0")
         for at, _ in index[pos]:
             struct.pack_into("<II", boot, at, to // gppk.SECTOR, len(packed))
+    for name, pos in SAVE_ART.items():
+        if name in names:
+            png, (at, size) = (Path(folder) / name).read_bytes(), index[pos][0]
+            slot = size + (-size % gppk.SECTOR)
+            if len(png) > slot or len(index[pos]) != 1:
+                raise ValueError(f"{name}: {len(png)} bytes do not fit the {slot} of the save picture at {pos:#x}")
+            out[pos:pos + slot] = png.ljust(slot, b"\0")
+            struct.pack_into("<I", boot, at + 4, len(png))
     print(f"{len(files)} pictures replaced, {moved} of them moved to the end of peta.ptd", flush=True)
     return bytes(out)
 

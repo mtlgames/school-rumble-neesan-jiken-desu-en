@@ -29,6 +29,7 @@ Every row below is redrawn in English (phase 6): text in `gfx/<group>.tsv`, gene
 | Credits | 65fe000, 6625000, 6642800, 6664000, 6683800, 66a1000 | 6 | staff roll pages and 制作/製作 headings |
 | Copyright line | 4e04000 | 1 | © holders |
 | XMB art | `ICON0.PNG`, `PIC1.PNG`, `PARAM.SFO` title | 3 | subtitle, blurb, title (text in `script/xmb.json`) |
+| Save art | 84b0800, 84b4000 | 2 | plain PNG copies of the XMB art, written into every save; the build reuses the XMB redraws (`inject.SAVE_ART`; found in phase 8) |
 
 ## Signs in the art
 

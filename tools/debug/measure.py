@@ -15,14 +15,14 @@ def write(g, addr, value):
     g.ws.call("memory.write", address=BASE+addr, base64=base64.b64encode(data).decode())
 
 
-def tour(name):
-    with TemporaryDirectory(dir=OUT) as tmp:
-        g = Game(ISO, tmp)
+def tour(name, iso=ISO, out=OUT):
+    with TemporaryDirectory(dir=out) as tmp:
+        g = Game(iso, tmp)
 
         def shot(label, steps):
             g.route(steps)
             g.run.shot(label+".png")
-            (Path(tmp) / (label+".png")).replace(OUT / (label+".png"))
+            (Path(tmp) / (label+".png")).replace(out / (label+".png"))
             print(label, flush=True)
 
         try:
