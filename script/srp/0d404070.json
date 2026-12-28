@@ -43,8 +43,8 @@
   "offset": 33,
   "jp": "「さっきより楽にかわすとは……！\n侮れません！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You dodged that more easily than before...! I can't take you lightly!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 96,
   "jp": "「そいつは、どーも！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why, thank you!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 125,
   "jp": "「たあ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hah!!",
+  "status": "done",
   "notes": ""
  }
 ]

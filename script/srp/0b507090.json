@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「あの、播磨さん……\nやっぱり、姉さんたちを追うんですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, Harima-san... Are you still going after Nee-san and the others?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 82,
   "jp": "「ああ、これでも塚本の助手だからな。\n最後まで面倒は見ねぇと」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah. I'm Tsukamoto's assistant, after all. I gotta look after her to the end.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 148,
   "jp": "「じゃ、行ってくるぜ。\n何かあったら、携帯に連絡するからな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, I'm off. If anythin' happens, I'll call your cell.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 212,
   "jp": "「はい……くれぐれもお気を付けて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes... Please be very careful.",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -20,8 +20,8 @@
   "offset": 11,
   "jp": "「だけど……ヘンに手助けして、\nまた擦り寄られるのもイヤだし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Still... If I go and help him, he'll just start cuddling up to me again, and no thanks to that...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 90,
   "jp": "「何やってるの、美琴？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What are you doing, Mikoto?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 128,
   "jp": "「お、おう！　今行く！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Oh! Coming!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 157,
   "jp": "「ま、大丈夫そうだから、いいか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eh, he looks like he'll be fine, so whatever...",
+  "status": "done",
   "notes": ""
  }
 ]

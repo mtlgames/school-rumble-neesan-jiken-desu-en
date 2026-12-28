@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「ねえ、播磨君……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Harima-kun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 43,
   "jp": "「どうした？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's up?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 62,
   "jp": "「もしかして、刑部先生が犯人って可能性はないかな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Do you think Osakabe-sensei could be the culprit?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 117,
   "jp": "「それはないだろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nah, no way.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 140,
   "jp": "「でも、捜査の妨害をしてるし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But she's obstructing our investigation...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 179,
   "jp": "「だって、動機がないだろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She's got no motive, though, does she?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 210,
   "jp": "「そうだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I guess not, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 242,
   "jp": "「二人とも、何をコソコソ話してるのかな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And what are you two whispering about?",
+  "status": "done",
   "notes": ""
  }
 ]

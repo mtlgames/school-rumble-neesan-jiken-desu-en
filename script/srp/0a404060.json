@@ -25,8 +25,8 @@
   "offset": 11,
   "jp": "「カレーピラフにしよっと！\nさすがにカレーライスは飽きちゃったし、カレーピラフ\nなら、ちょっとおいしく食べられるかもしれない……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll have the curry pilaf! Even I'm tired of curry rice by now, and I might be able to enjoy a pilaf a little more...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 153,
   "jp": "「すみませーん、カレーピラフお願いしまーす！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Excuse me! One curry pilaf, please!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 204,
   "jp": "「大丈夫、カレーピラフでも確かめられるハズ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It'll be fine. I should be able to check with curry pilaf, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 257,
   "jp": "「……え？　カレーライス……？\nわたし、ちゃんとカレーピラフくださいって\n言ったよね？　絶対言ったよ！　文句言わなきゃ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Huh? Curry rice...? I said curry pilaf, didn't I? I know I did! I'm going to complain!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 382,
   "jp": "「……でも……言いにくいな……カレーピラフって\n言った気がするけど自信はないし……\nこのカレーライス……返品したら捨てられちゃうの\nかな……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...But... it's hard to say it... I think I said curry pilaf, but I'm not so sure now... And if I send this curry rice back, will they just throw it away...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 528,
   "jp": "「……食べよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I'll eat it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 551,
   "jp": "「……やっぱりこのカレーは疑惑のスパイス使ってない\nよ……あれとはぜんぜん違う……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I knew it. This curry doesn't have the suspicious spice in it... It's totally different...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 639,
   "jp": "「それにしても……く、苦しい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But still... Ugh, I'm so full...",
+  "status": "done",
   "notes": ""
  }
 ]

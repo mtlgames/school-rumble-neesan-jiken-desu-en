@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「まさか烏丸君、世をはかなんで自殺したんじゃ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh no, maybe Karasuma-kun lost all hope in this world and killed himself...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 73,
   "jp": "「アイツはそういうタイプじゃねえような気がするけど\nな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He don't strike me as the type...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 137,
   "jp": "「そうだよね……。\nでも、もしかしたら、他人には見せない弱さがあったの\nかも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I guess not... But maybe he had a weak side he never showed to anybody...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 233,
   "jp": "「自殺なら遺書があるんじゃない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If it was suicide, wouldn't there be a note?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 272,
   "jp": "「遺書は……なかったよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There wasn't... any note, was there?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 303,
   "jp": "「ああ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 316,
   "jp": "「じゃあ、自殺じゃないわよ。\nそれに普通、自殺するなら教室じゃなくて、屋上から飛\nび降りたりするんじゃないかしら」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then it wasn't suicide. Besides, wouldn't people normally jump off the roof or something, instead of using a classroom?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 433,
   "jp": "「ぶっそうな話だが、まあそうだろうな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's a grim way to put it, but yeah, guess so.",
+  "status": "done",
   "notes": ""
  }
 ]

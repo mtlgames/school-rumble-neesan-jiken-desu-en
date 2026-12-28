@@ -19,8 +19,8 @@
   "offset": 9,
   "jp": "「姉さん、八つ当たりしないで……。\n少し落ち着かなきゃ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san, please don't take it out on others... You need to calm down a little.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "offset": 78,
   "jp": "「八雲君の言う通りだぞ、塚本君。\n君も姉なら、妹に心配をかけちゃいけない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo-kun is quite right, Tsukamoto-kun. You are the elder sister. You must not worry your little sister so.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 163,
   "jp": "「で……どうする、天満？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So... what will you do, Tenma?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 203,
   "jp": "「……捜すわ。\n烏丸君……ごめんね……！\n必ずあなたを見つけ出すから……！\nそしてわたしがこの事件の謎を解いてみせる！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I'll search for him. Karasuma-kun... I'm so sorry...! I promise I'll find you...! And I'm going to solve the mystery of this case!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 334,
   "jp": "「天満ちゃん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma-chan...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 368,
   "jp": "「そんなにも、そんなにも烏丸が大切なのか……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Does Karasuma really... really mean that much to you...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 421,
   "jp": "「そう、決めたのね。\nじゃあ、帰りましょうか、街へ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see. You've decided. Then let's go back to town.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 477,
   "jp": "「え、でも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? But...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,8 +184,8 @@
   "offset": 498,
   "jp": "「ここには烏丸君はいないわ。\n捜すだけ時間の無駄よ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun isn't here. Searching would be a waste of time.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -210,8 +210,8 @@
   "offset": 563,
   "jp": "「どうして分かるの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How do you know that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -222,8 +222,8 @@
   "offset": 590,
   "jp": "「……バイトしながら捜していたから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I was searching while I worked.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,8 +234,8 @@
   "offset": 631,
   "jp": "「晶ちゃん……！\nわたしたちが遊んでいる間に、\n一人で捜しててくれたのね！？\n嬉しい……ありがとう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Akira-chan...! While we were off having fun, you were searching for him all by yourself!? I'm so happy... Thank you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -246,8 +246,8 @@
   "offset": 735,
   "jp": "「じゃあ、帰ろう、みんな！\n烏丸君を捜しに！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, everybody, let's go home! We've got to find Karasuma-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,8 +270,8 @@
   "offset": 798,
   "jp": "「美コちゃん？　行くよ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Miko-chan? We're leeeaving!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,8 +282,8 @@
   "offset": 829,
   "jp": "「あ、うん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, uh, yeah.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "offset": 846,
   "jp": "「……天満ちゃん……。\nそんなにも……烏丸のことを……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Tenma-chan... You really care... that much... about Karasuma...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -306,8 +306,8 @@
   "offset": 906,
   "jp": "「……さようなら、俺の夏。\nさようなら、マイ・サンシャイン……天満ちゃん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Farewell, my summer. Farewell, my sunshine... Tenma-chan...",
+  "status": "done",
   "notes": ""
  }
 ]

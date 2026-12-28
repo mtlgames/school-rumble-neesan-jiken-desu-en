@@ -19,8 +19,8 @@
   "offset": 9,
   "jp": "「塚本……諦めろ。\n見ればわかるだろ、そいつは、もう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto... give it up. You can see for yourself. He's already...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 80,
   "jp": "「ひどい……！\nなんでそんなこと言うの！？\nまだ助かる！　助けてみせるもん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's horrible...! How can you say that!? We can still save him! I'm going to save him!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 172,
   "jp": "「し、しまったァ～～！\n天満ちゃんを怒らせちまったァァ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aw, craaap! I went and made Tenma-chan mad!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 236,
   "jp": "「烏丸君！　ねぇ、烏丸君！\n起きて、起きてよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun! Come on, Karasuma-kun! Wake up, wake up!",
+  "status": "done",
   "notes": ""
  }
 ]

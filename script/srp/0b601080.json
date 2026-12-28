@@ -19,8 +19,8 @@
   "offset": 9,
   "jp": "「そ、そうだったのか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "S-So that's what happened!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 51,
   "jp": "「と、ここは大袈裟に驚いてあげなきゃな。\n助手だし、俺……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gotta make a big show of bein' shocked here. I'm her assistant, after all...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,8 +56,8 @@
   "offset": 115,
   "jp": "「なんか、先行き不安になってきたぜ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Man, I'm startin' to get worried about where this is headed...",
+  "status": "done",
   "notes": ""
  }
 ]

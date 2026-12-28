@@ -25,8 +25,8 @@
   "offset": 11,
   "jp": "「さて、愛理ちゃんは……っと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now then, where's Eri-chan...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -37,8 +37,8 @@
   "offset": 50,
   "jp": "「あ、いたいた……ん？　愛理ちゃん…これは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, there she is... Hm? Eri-chan, could this be...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,8 +66,8 @@
   "offset": 112,
   "jp": "「……ええ、日本の海は初めてなんだけど\n思ったよりキレイで良かったわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Yes, this is my first time at the sea in Japan, but it's prettier than I expected. I'm glad I came.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,8 +78,8 @@
   "offset": 186,
   "jp": "「ナンパされてますよ、ナンパ！\nさすが愛理ちゃん、オトコが放っておきませんね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She's getting hit on! He's totally hitting on her! That's Eri-chan for you. The men just won't leave her alone!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,8 +90,8 @@
   "offset": 268,
   "jp": "「相手は……たいしたこと無いなぁ……あれじゃ\n愛理ちゃんをゲットするのは無理ね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And the guy is... nothing special, really... He'll never win Eri-chan over like that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,8 +102,8 @@
   "offset": 352,
   "jp": "「せっかくだけど、連れもいるし時間もないので…」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's kind of you to offer, but I'm here with friends, and I haven't the time...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -114,8 +114,8 @@
   "offset": 405,
   "jp": "「ほーらね。でも、相手のオトコは諦めないと見た！\nいいじゃん、いいじゃんよ～～とか言ってんのよ\nきっとあれは」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "See? But I can tell this guy won't give up! I bet he's saying something like, \"C'mooon, baby, why nooot?\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "offset": 518,
   "jp": "「これだけ言ってもわからないなら仕方がない……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If you still don't understand after all that, you leave me no choice...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 580,
   "jp": "「しつけーんだよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You don't know when to quit, do ya...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 607,
   "jp": "「おおっと、播磨君の登場だぁ～～愛理ちゃん、\n播磨君をボディガードに使っているようね。\nあ、ナンパオトコあっさり退散……\nそりゃあ播磨君に睨まれちゃね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa, enter Harima-kuuun! Eri-chan must be using him as a bodyguard. Oh, the pick-up guy's already gone... Well, sure, with Harima-kun glaring at him.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "offset": 761,
   "jp": "「海のナンパって本当にしつこいわ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The men who prowl the beach really are persistent...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,8 +188,8 @@
   "offset": 804,
   "jp": "「そんなことはどーでもいいけどよ、俺はいつまで\nこんなコトしなきゃなんねーんだ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I don't give a damn about that. How long do I gotta keep doin' this!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "offset": 892,
   "jp": "「私の気が晴れるまで」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Until I feel better.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,8 +212,8 @@
   "offset": 919,
   "jp": "「塚本、どこいっちまったんだ？\nまさか、ナンパ野郎に引っかかってんじゃ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Where the heck did Tsukamoto run off to? Don't tell me some pick-up creep's got his hooks in her...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,8 +224,8 @@
   "offset": 999,
   "jp": "「天満なら平気よ、いろんな意味で……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma will be fine. In more ways than one...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,8 +236,8 @@
   "offset": 1042,
   "jp": "「二人ともわたしを捜してくれていたの？\n悪いコトしちゃったな、すぐに行こう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Were they both looking for me? I feel bad now. I'd better go right away!",
+  "status": "done",
   "notes": ""
  }
 ]

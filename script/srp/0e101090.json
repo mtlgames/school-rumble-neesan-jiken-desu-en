@@ -25,8 +25,8 @@
   "offset": 9,
   "jp": "「そういえば、途中でお茶菓子を買ってきたって言っ\nてたけれど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "By the way, you said you bought some sweets on the way here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,8 +52,8 @@
   "offset": 88,
   "jp": "「うん。今日はちょっと珍しいお菓子を買ってきたん\nだよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yep! I got something a little unusual today.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -64,8 +64,8 @@
   "offset": 148,
   "jp": "「これって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Are these...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,8 +76,8 @@
   "offset": 169,
   "jp": "「フォーチュンクッキー……知ってる？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Fortune cookies... Have you heard of them?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -88,8 +88,8 @@
   "offset": 212,
   "jp": "「中におみくじが入っているクッキーだよね？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "They're the cookies with a paper fortune inside, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 261,
   "jp": "「そうそう、運試しに八雲もひとつ、やってみなよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's right! Try one and test your luck, Yakumo.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 314,
   "jp": "「う、うん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Okay...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 335,
   "jp": "「どう？　何が出た？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well? What did you get?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 362,
   "jp": "「こ、これは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Th-This is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 385,
   "jp": "大吉\n中吉\n吉{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Great Luck\\nMiddling Luck\\nLuck",
+  "status": "done",
   "notes": ""
  }
 ]

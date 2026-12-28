@@ -19,8 +19,8 @@
   "offset": 9,
   "jp": "「ッ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tch!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 31,
   "jp": "「あッ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 55,
   "jp": "「ああっ、惜しいッ！\n愛理ちゃん、レシーブミス！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aww, so close! Eri-chan flubs the receive!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 109,
   "jp": "「あー、もう！\nなにやってんのよ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, for heaven's sake! What are you doing!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,8 +104,8 @@
   "offset": 160,
   "jp": "「お、俺のせいかよ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-How's that my fault!?",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「俺のこと、心配してくれてるのかよ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What, are you actually worried about me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 61,
   "jp": "「そ、そんなワケないでしょ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Of course I'm not!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 96,
   "jp": "「ただ、アンタにもしものことがあったら……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's just, if anything were to happen to you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 145,
   "jp": "「そっか……。\nオメーにはまだ謝ってなかったもんな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, right... 'Cause I still haven't apologized to you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 222,
   "jp": "「もういいわよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Never mind that now...",
+  "status": "done",
   "notes": ""
  }
 ]

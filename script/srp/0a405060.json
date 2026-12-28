@@ -22,8 +22,8 @@
   "offset": 11,
   "jp": "「とりあえず、先生とおしゃべりしてみよっと。\nカレー交換してって頼みやすくなるかもしんない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "For now, I'll try chatting with Sensei. That might make it easier to ask her to swap my curry.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "offset": 107,
   "jp": "「なんの話しよーかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What should we talk about...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 138,
   "jp": "「恋愛相談に乗ってもらっちゃおうかな……\n先生、なんだか得意そうだし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe I'll ask her for love advice... She looks like she'd be good at that...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,8 +77,8 @@
   "offset": 225,
   "jp": "「ねえ、先生？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Sensei?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 257,
   "jp": "「ン？　なあに？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? What is it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 280,
   "jp": "「先生って、告白したことありますか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Have you ever told somebody you loved them, Sensei?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 323,
   "jp": "「告白？\nそーねー。でも最近はあんまりしてないなー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Confessed my love? Let me see... I haven't done that much lately.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -144,8 +144,8 @@
   "offset": 379,
   "jp": "「なんで？　好きな人いないの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why not? Don't you have anyone you like?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,8 +156,8 @@
   "offset": 416,
   "jp": "「ううん、いても言わないの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's not that. Even when I do, I don't say it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -168,8 +168,8 @@
   "offset": 449,
   "jp": "「でも言わなかったら分かってもらえないよ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But if you don't say it, they'll never know!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -180,8 +180,8 @@
   "offset": 498,
   "jp": "「大人になるとね、ハッキリ告白しなくてもなんとなく\nそうなったりするのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "When you're a grown-up, you don't need to come right out and say it. It just sort of... happens.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -192,8 +192,8 @@
   "offset": 576,
   "jp": "「ええ～～～！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaaat!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "offset": 599,
   "jp": "「どーゆーこと！？\nそうなるって一体……どうなるの～？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What does THAT mean!? It just happens...? WHAT happens!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "offset": 659,
   "jp": "「でも……\nわたしもガンバって告白したこと、あったナ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Still... There was a time when I worked up my courage and confessed, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -228,8 +228,8 @@
   "offset": 721,
   "jp": "「そんなことより、食べないとカレー冷めちゃうよー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But never mind that! Your curry will get cold if you don't eat up!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -240,8 +240,8 @@
   "offset": 776,
   "jp": "「あ、あの……でもカラくて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Um... But it's so spicy...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -252,8 +252,8 @@
   "offset": 813,
   "jp": "「そっか。まだ激辛は刺激が強すぎるかー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see. Super-spicy is still a bit too stimulating for you, hm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -276,8 +276,8 @@
   "offset": 873,
   "jp": "「じゃあ、こっそり……\n普通のＢＯＮＧオリジナルカレー食べていいよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then, just between us... you can have the normal BONG Original Curry.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -288,8 +288,8 @@
   "offset": 945,
   "jp": "「わ～、先生ありがとー！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yaaay! Thank you, Sensei!",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "播磨さんを捜せ！",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Find Harima-san!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,8 +33,8 @@
   "offset": 26,
   "jp": "「どうだった？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Any luck?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 56,
   "jp": "「だめ、こっちにはいなかった」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nope, he wasn't over here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -81,8 +81,8 @@
   "offset": 100,
   "jp": "「庭にもいなかったわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He wasn't in the garden, either.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "offset": 136,
   "jp": "「トイレにもいなかったぞ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nor was he in the toilet!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -129,8 +129,8 @@
   "offset": 176,
   "jp": "「玄関にはまだ、彼の靴があったわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "His shoes were still at the front door.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,8 +154,8 @@
   "offset": 224,
   "jp": "「ということは、まだ家の中にいるのね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Which means he's still in the house!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -166,8 +166,8 @@
   "offset": 269,
   "jp": "「さあ、急ぎましょう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come on, we have to hurry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -191,8 +191,8 @@
   "offset": 309,
   "jp": "「……ヒマだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I have nothing to do.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "offset": 330,
   "jp": "「ここでぼおっとしていてもしかたないよね……\nこれからどうしよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's no good just sitting around here... What should I do now?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "offset": 400,
   "jp": "お茶をいれる\n伊織の世話をする\n播磨さんの心配をする{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Make tea\\nTake care of Iori\\nWorry about Harima-san",
+  "status": "done",
   "notes": ""
  }
 ]

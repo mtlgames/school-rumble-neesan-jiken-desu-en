@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「八雲は花井君に期待してるって言ってたよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo said she has high hopes for you, Hanai-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "offset": 67,
   "jp": "「え？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Pardon?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
   "offset": 80,
   "jp": "「もし花井君がおとりをやめて戻ったら、\n八雲はきっとがっかりするよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If you quit being the decoy and go back, Hanai-kun, Yakumo's going to be so disappointed!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 154,
   "jp": "「なに！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 171,
   "jp": "「だって八雲は、一緒に行きたいけど\n留守番をしなきゃいけないからって\n仕方なく家に居るんだもん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo wanted to come with us, but somebody had to watch the house, so she had no choice but to stay home.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 277,
   "jp": "「花井君に任せていれば大丈夫だって、\n私たちで説得してきたのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We convinced her it would be fine. We told her she could leave it to you, Hanai-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 345,
   "jp": "「そうだったのか！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So that is how it was!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 379,
   "jp": "「期待に応えてあげないと、八雲かわいそーよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Poor Yakumo, if you don't live up to her hopes.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 439,
   "jp": "「ナイスフォローよ、晶ちゃん！　愛理ちゃん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nice cover, Akira-chan! Eri-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 490,
   "jp": "「そうか！　すまない、八雲君！\n君がそんなにまで僕を頼りにしてくれていたなんて！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see! Forgive me, Yakumo-kun! To think that you were relying on me so deeply!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,8 +197,8 @@
   "offset": 576,
   "jp": "「僕は君にそばに居てほしいがために、大事なことを\n見失ってしまうところだった……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In my longing to have you by my side, I nearly lost sight of what truly matters...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,8 +209,8 @@
   "offset": 664,
   "jp": "「よおし、僕は君のために戦ってくるぞ！\n待っていてくれたまえ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Very well! I go now to fight for you! Wait for me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,8 +233,8 @@
   "offset": 741,
   "jp": "「すごい効果だな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wow, that worked like a charm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,8 +245,8 @@
   "offset": 768,
   "jp": "「ちょっと言い過ぎたかも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We may have laid it on too thick.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,8 +257,8 @@
   "offset": 803,
   "jp": "「ま～いーんじゃない？\n本人、幸せそうだし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, why not? He looks happy enough.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,8 +269,8 @@
   "offset": 851,
   "jp": "「よかったぁ！　花井君、やる気になってくれて！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What a relief! Hanai-kun's all fired up!",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "刑部先生がやってくる",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Osakabe-sensei Drops By",
+  "status": "done",
   "notes": ""
  },
  {
@@ -40,8 +40,8 @@
   "offset": 30,
   "jp": "「おはよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good morning.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 56,
   "jp": "「あ、おはようございます」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, good morning!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 96,
   "jp": "「おはようございます、刑部先生」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good morning, Osakabe-sensei.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -118,8 +118,8 @@
   "offset": 133,
   "jp": "「ん？　部長はまだ来ていないのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? The president isn't here yet?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   "offset": 174,
   "jp": "「ええ、そうなんです……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, not yet...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -142,8 +142,8 @@
   "offset": 205,
   "jp": "「いつもなら真っ先に来ているのに」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She's usually the very first one here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,8 +154,8 @@
   "offset": 244,
   "jp": "「ふむ。めずらしいこともあるものだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm. Wonders never cease.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -166,8 +166,8 @@
   "offset": 287,
   "jp": "「あ、座ってください先生。今お茶をいれます」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, please have a seat, Sensei. I'll make some tea.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -178,8 +178,8 @@
   "offset": 336,
   "jp": "「ああ、それなんだが……実はこれから、急に\n補習授業をやることになってしまったんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, about that... As it happens, I've suddenly been roped into teaching a remedial class.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "offset": 424,
   "jp": "「あ……そうなんですか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... Have you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,8 +202,8 @@
   "offset": 453,
   "jp": "「まったく、困った連中だよ。どこから聞いたのか\n知らないが、私が今日部活で登校するのを聞きつけて\n補習を申し出てきたんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good grief, what a troublesome bunch. Somehow they got wind that I'd be at school for the club today, and came begging for remedial lessons.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -214,8 +214,8 @@
   "offset": 578,
   "jp": "「ふぅん、みなさん勉強熱心なんですね～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wooow, they're all so eager to study!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "offset": 625,
   "jp": "「ま、本当に熱心な理由は違うところにあるようだが\nね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, I suspect what they're really eager about is something else entirely...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -238,8 +238,8 @@
   "offset": 687,
   "jp": "「とにかく補習が終わったらまた来るから、そのときに\nお願いするとしよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Anyway, I'll be back once this remedial class is over. I'll take you up on that tea then.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,8 +250,8 @@
   "offset": 763,
   "jp": "「はい、わかりました。お待ちしています」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right. We'll be waiting for you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -262,8 +262,8 @@
   "offset": 808,
   "jp": "「いってらっしゃい、先生」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Have a nice class, Sensei!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -274,8 +274,8 @@
   "offset": 839,
   "jp": "「じゃあ、あとはよろしく」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Right. I leave the rest to you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -286,8 +286,8 @@
   "offset": 870,
   "jp": "「刑部先生も大変だねぇ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Osakabe-sensei sure has it tough.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -312,8 +312,8 @@
   "offset": 910,
   "jp": "「姉さんはたしか数学の補習だったから、刑部先生の\n担当じゃないんだよね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san's remedial class was for math, so Osakabe-sensei wouldn't be the one teaching it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -344,8 +344,8 @@
   "offset": 997,
   "jp": "「……おはよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Good morning.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,8 +356,8 @@
   "offset": 1018,
   "jp": "「あ、高野先輩、おはようございます」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, Takano-senpai. Good morning.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -368,8 +368,8 @@
   "offset": 1059,
   "jp": "「おはようございます、先輩」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good morning, Senpai!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,8 +380,8 @@
   "offset": 1092,
   "jp": "「あの、刑部先生とは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, did you see Osakabe-sensei...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -392,8 +392,8 @@
   "offset": 1123,
   "jp": "「ああ、今そこで会ったよ。あとはよろしく、と」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, I ran into her just now. She said she leaves the rest to us.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -404,8 +404,8 @@
   "offset": 1174,
   "jp": "「今日は珍しいですね。先輩が遅刻するなんて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This is unusual. You're never late, Senpai.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -416,8 +416,8 @@
   "offset": 1223,
   "jp": "「今日はちょっと野暮用があってね……。\n待たせて悪かったね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I had a small errand to run today... Sorry to keep you waiting.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -428,8 +428,8 @@
   "offset": 1287,
   "jp": "「お詫びのしるしに、珍しいインドの茶葉が手に入った\nから、みんなにもおすそわけしよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "By way of apology, I'll share some rare Indian tea leaves I came across.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -440,8 +440,8 @@
   "offset": 1377,
   "jp": "「珍しい茶葉ですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Rare tea leaves?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -452,8 +452,8 @@
   "offset": 1404,
   "jp": "「ああ、インド奥地のベラマッチャ地方にのみ伝わると\nいう、幻の茶葉らしい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. Phantom tea leaves, it seems, known only in the Beramatcha region, deep in the heart of India.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -464,8 +464,8 @@
   "offset": 1482,
   "jp": "「うーん、聞いたことのない産地ですねぇ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm, I've never heard of tea from there.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "offset": 1527,
   "jp": "「私も味わったことはないんだけど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Not that I've ever tasted it myself.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -488,8 +488,8 @@
   "offset": 1566,
   "jp": "「はい？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Excuse me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -500,8 +500,8 @@
   "offset": 1581,
   "jp": "「いや、ひとりごと」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nothing. Just talking to myself.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,8 +512,8 @@
   "offset": 1606,
   "jp": "「じゃあさっそく、入れてきますね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then I'll go and brew some right away!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -524,8 +524,8 @@
   "offset": 1645,
   "jp": "「で、できました……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-It's ready...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -536,8 +536,8 @@
   "offset": 1672,
   "jp": "「ほう、これはまた……未知の香りだね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh. Now this is... an aroma unknown to man.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -548,8 +548,8 @@
   "offset": 1715,
   "jp": "「こ、これは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Th-This is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -560,8 +560,8 @@
   "offset": 1738,
   "jp": "「では、さっそくテイスティングしてみよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's proceed with the tasting.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -572,8 +572,8 @@
   "offset": 1785,
   "jp": "「は、はい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Okay...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -584,8 +584,8 @@
   "offset": 1806,
   "jp": "「こ、この味は、なんといっていいのか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Th-This taste... I don't know how to describe it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -596,8 +596,8 @@
   "offset": 1853,
   "jp": "意外といける\nこれはちょっと……\n………{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "It's surprisingly good\\nThis is a bit...\\n......",
+  "status": "done",
   "notes": ""
  }
 ]

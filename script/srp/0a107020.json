@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「先生、違うんです。\n補習を受けようと思って教室に行ったら……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You've got it wrong, Sensei! We went to the classroom for our remedial classes, and...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 86,
   "jp": "「死体でも転がっていたのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And there was a dead body lying there?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 130,
   "jp": "「何で知ってるんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How'd you know that!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 157,
   "jp": "「キミ達の考えそうなことぐらいお見通しだよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I can see right through anything you two are likely to come up with.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 206,
   "jp": "「まったく、そんな作り話をしてまで、補習をサボりた\nいのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good grief. Do you want to skip your remedial classes so badly that you'd make up a story like that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 272,
   "jp": "「作り話じゃないんです」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We didn't make it up!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 301,
   "jp": "「本当に死体が転がってるんだって」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm tellin' ya, there's really a dead body lyin' there!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 340,
   "jp": "「はいはい。\n夏休みで遊びたいって気持ちは分かるがね、苦手なとこ\nろをほったらかしにしたままだと、後で苦労するのは自\n分なんだぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, yes. It's summer vacation, you want to have fun, I understand. But leave your weak subjects to rot, and you're the ones who'll suffer for it later.",
+  "status": "done",
   "notes": ""
  }
 ]

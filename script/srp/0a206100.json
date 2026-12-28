@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「高野、お前今鳥相手に何話してたんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Takano, what were you talking to Imadori about, anyway?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 61,
   "jp": "「何って、聞き込みよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I was questioning him. What else?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 88,
   "jp": "「えっ、それだけ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? That's all?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 113,
   "jp": "「それだけ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 139,
   "jp": "「今鳥君にはわたし達も聞き込みしたけど、何も知らな\nかったよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We questioned Imadori-kun, too, but he didn't know anything.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "offset": 205,
   "jp": "「ええ、そうね。\n彼、女性以外は視界に入らないんだって」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. He says nothing but women enters his field of vision.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 265,
   "jp": "「そうだろうな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, that sounds about right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 286,
   "jp": "「で、これからどうする？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So. What now?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -146,8 +146,8 @@
   "offset": 317,
   "jp": "「う～ん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   "offset": 336,
   "jp": "晶ちゃんに相談\n美コちゃんに相談{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Ask Akira-chan for advice\\nAsk Miko-chan for advice",
+  "status": "done",
   "notes": ""
  }
 ]

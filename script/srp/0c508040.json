@@ -25,8 +25,8 @@
   "offset": 9,
   "jp": "「じゃあ美琴と行くわ、右の道ね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then I'll go with Mikoto. That's the road on the right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   "offset": 55,
   "jp": "「よっしゃ、百人力だ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right! You're as good as an army!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 93,
   "jp": "「じゃ、そーゆーことでガンバろー！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, that's that! Let's all do our best!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 141,
   "jp": "「ええ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -118,8 +118,8 @@
   "offset": 154,
   "jp": "「行こうか！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's go!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   "offset": 173,
   "jp": "「いないわね、花井君……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He isn't here, is he? Hanai-kun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -142,8 +142,8 @@
   "offset": 204,
   "jp": "「アイツのこった、そう簡単にゃ\nやられねーと思うが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Knowing him, I don't think he'd go down that easy, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -167,8 +167,8 @@
   "offset": 275,
   "jp": "「……花井君のコト、信頼してるのね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...You trust Hanai-kun, don't you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -179,8 +179,8 @@
   "offset": 320,
   "jp": "「しかし播磨をのしちまうぐれーの相手だ。\n油断はできねーな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Still, we're up against somebody who flattened Harima. We can't let our guard down.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -191,8 +191,8 @@
   "offset": 384,
   "jp": "「あう……そのセリフ、今の私には痛烈すぎ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urgh... Those words cut far too deep right now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "offset": 431,
   "jp": "「警戒しろよ。\n敵は実力行使に出てくっかも知れねー。\n沢近なんかイチコロだぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Watch yourself. They might try to use force. They'd take you out in one hit, Sawachika.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "offset": 512,
   "jp": "「そ、そうね……気を付けるわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yes, true... I'll be careful.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -227,8 +227,8 @@
   "offset": 547,
   "jp": "「あっ……天満だわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... It's Tenma.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -239,8 +239,8 @@
   "offset": 572,
   "jp": "「もしもーし、愛理ちゃん？\nそっちはどう？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hellooo, Eri-chan? How is it over there?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -251,8 +251,8 @@
   "offset": 620,
   "jp": "「ごめん、残念だけど……。天満の方も？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sorry, I'm afraid not... You either, Tenma?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -263,8 +263,8 @@
   "offset": 665,
   "jp": "「そーなの。晶ちゃんもダメみたい。\n完全に裏をかかれたわね！\nとりあえず、別れた場所に集まろう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nope. No luck for Akira-chan, either. They've completely outfoxed us! For now, let's all meet back where we split up.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -275,8 +275,8 @@
   "offset": 764,
   "jp": "「分かった、すぐ行く」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right, we'll be right there.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -287,8 +287,8 @@
   "offset": 791,
   "jp": "「じゃー、あとでね～♪」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, see you laterrr♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -299,8 +299,8 @@
   "offset": 820,
   "jp": "「塚本か。そのよーすじゃアウトだな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Was that Tsukamoto? From the sound of it, they struck out, huh.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -311,8 +311,8 @@
   "offset": 863,
   "jp": "「らしいわ。さっきのトコに集合だって」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So it seems. She says to meet back at that spot.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -323,8 +323,8 @@
   "offset": 906,
   "jp": "「しゃーない。行こーぜ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, well. Let's go!",
+  "status": "done",
   "notes": ""
  }
 ]

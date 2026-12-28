@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「あの……私、そろそろ練習に戻らないと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... I'm sorry, I should really get back to practice...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 67,
   "jp": "「そっか、いろいろありがとうね。\n部活、がんばって！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, okay. Thanks for everything! Good luck with your club!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 125,
   "jp": "「うん。塚本さんも捜査がんばってね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you. Good luck with your investigation, Tsukamoto-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 166,
   "jp": "「うん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thanks!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 188,
   "jp": "「さて、次はどこに行く？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So, where to next?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "offset": 219,
   "jp": "「どこにしよっか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Where should we go...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 257,
   "jp": "「どこかリラックス出来るところないかな……。\nじっくり考えをまとめたいんだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Isn't there anywhere we can relax...? I want to take my time and put my thoughts together...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -146,8 +146,8 @@
   "offset": 345,
   "jp": "「そうだ、茶道部に行こう！\nあそこなら飲み物もあるし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I know, let's go to the Tea Club! They'll have something to drink there!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   "offset": 403,
   "jp": "「茶道部？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The Tea Club?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,8 +170,8 @@
   "offset": 420,
   "jp": "「播磨君、行こっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun, let's go!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "offset": 445,
   "jp": "「お、おう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "R-Right!",
+  "status": "done",
   "notes": ""
  }
 ]

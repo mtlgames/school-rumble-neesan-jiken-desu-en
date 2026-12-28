@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「喰らえ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Take this!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 37,
   "jp": "「うっ！！　くっ　くう………」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urk!! Ngh... Nnngh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 72,
   "jp": "「お、おい！　大丈夫か？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-Hey! Are you okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 103,
   "jp": "「こ、これしきのことで……！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Th-This is nothing...!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 140,
   "jp": "「なあ、もうやめにしないか？\nあたしにはアンタとやり合う理由がないんだから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "C'mon, can we just quit already? I've got no reason to fight you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 220,
   "jp": "「周防さんになくても、私にはある！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe you don't, Suou-san, but I do!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 272,
   "jp": "「いったい、何なんだよ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What the heck is this about!?",
+  "status": "done",
   "notes": ""
  }
 ]

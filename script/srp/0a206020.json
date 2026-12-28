@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「やっぱり、今鳥君のことだから、晶ちゃんをナンパし\nてるのかな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's Imadori-kun, so I guess he must be trying to pick up Akira-chan.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 86,
   "jp": "「今鳥のヤツ……怖いもの知らずだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Man, Imadori... The guy knows no fear.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 127,
   "jp": "「チャレンジャーだよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He's a real daredevil!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 156,
   "jp": "「ただ、高野がナンパに応じるとは思えないけどな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I can't see Takano ever saying yes, though.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 209,
   "jp": "「うん、想像できないね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, I can't imagine it, either.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 238,
   "jp": "「どうする？\nこのまま見なかったことにして、別のところへ聞き込み\nしに行くか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So what do we do? Pretend we didn't see anything and go ask around someplace else?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 321,
   "jp": "「ううん。もしかしたら、晶ちゃんが烏丸君の新情報を\nどこかでキャッチしてきたかもしれないし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No. Akira-chan might have picked up some new information about Karasuma-kun somewhere.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 417,
   "jp": "「じゃあ、合流するか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, let's go join them, then.",
+  "status": "done",
   "notes": ""
  }
 ]

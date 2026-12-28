@@ -28,8 +28,8 @@
   "offset": 11,
   "jp": "「よかったぁ、普通のカレーにしてもらえて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Phew, I'm so glad she let me have the normal curry.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,8 +52,8 @@
   "offset": 69,
   "jp": "「じゃあ、ゆっくりしてってね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Take your time, okay...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -64,8 +64,8 @@
   "offset": 108,
   "jp": "「……わがまま言っといてなんだけど、もうカレーは見\nるだけで苦しいんだよね……。\nでも、ちゃんと食べなきゃ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I know I'm the one who made a fuss, but by now it hurts just to look at curry... But I have to eat it like a good girl...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,8 +76,8 @@
   "offset": 223,
   "jp": "「いただきま～す……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's eat...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -88,8 +88,8 @@
   "offset": 250,
   "jp": "「……これも、ちがう……あーあ、いつになったら犯人\nに辿り着けるんだろ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...This isn't it, either... Sigh, when am I ever going to track down the culprit...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 330,
   "jp": "「でもこのお店の人が犯人じゃなくて良かったかも。\nだって、姉ヶ崎先生がグルだったりしたらショックだも\nんね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But maybe it's good that the culprit isn't someone from this shop. It'd be a real shock if Anegasaki-sensei was in on it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 441,
   "jp": "「う……もうダメ～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urk... I can't take any mooore!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 468,
   "jp": "「まだあと半分くらいあるけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's still about half of it left...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 507,
   "jp": "「せっかく激辛のやつと取り替えてくれたのに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And after she went and swapped the super-spicy one for me, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 560,
   "jp": "「どうしようかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What should I do...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 587,
   "jp": "全部食べる\n少し残す{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Eat it all\\nLeave a little",
+  "status": "done",
   "notes": ""
  }
 ]

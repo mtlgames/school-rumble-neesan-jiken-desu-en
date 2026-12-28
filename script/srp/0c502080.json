@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「じゃ、私から話すわね。えっと……\nほんと言うと、やる気がなくてサボってたの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then I'll go first. Well... to be honest, I wasn't in the mood, so I was slacking off.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "offset": 91,
   "jp": "「……でも美琴と天満ががんばってるから、\n二人と会った後は、できるだけ\nカレー屋さん行ったのよ。\nでも収穫はなかったわ、残念だけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...But Mikoto and Tenma, you were both trying so hard that after I met you, I went to as many curry shops as I could. I came up with nothing, though, I'm afraid...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 238,
   "jp": "「収穫ねぇのはあたしもだよ。\n途中で脱線しちまってさ、\n学校行くハメになったんだ。\nそうそう。そん時、花井が来たんだっけ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I came up with nothing, too. I got sidetracked halfway and wound up stuck going to school. Oh yeah, that's when Hanai showed up.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -88,8 +88,8 @@
   "offset": 371,
   "jp": "「あ。\nそれって多分、あたしが花井君と話した後ね。\n八雲を捜してるって言うから、\n学校にいるはずよって教えてあげたの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh. That was probably right after I talked to Hanai-kun. He said he was looking for Yakumo, so I told him she should be at school.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 491,
   "jp": "「なるほど……しかし、\nしつッこいヤツだな、花井は」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That explains it... Man, that Hanai just doesn't know when to quit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 547,
   "jp": "「わたしはねー、最後に行ったお店で\n重大な手掛かりをゲットしたわよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "As for me, I got my hands on a super important clue at the very last shop!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 621,
   "jp": "「え？　まさか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What? You don't mean...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 646,
   "jp": "「ふふっ……そのまさかよ！\nあのスパイスを使った\nカレーを見つけちゃったの！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heehee... Oh, but I do! I found a curry made with that very spice!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 727,
   "jp": "「やるなー、塚本！\nそれで、どーして気を失ったんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Not bad, Tsukamoto! So how come you passed out?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 785,
   "jp": "「えっとね。……えっと～～～？\nああ～っ！　分からな～～～い！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, you see... Ummm, wellll...? Aaaah! I have no ideaaa!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 853,
   "jp": "「あれっ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Say what?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,8 +184,8 @@
   "offset": 870,
   "jp": "「そこは訊かない方がいいみたいね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I think we'd better not ask about that part...",
+  "status": "done",
   "notes": ""
  }
 ]

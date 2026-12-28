@@ -8,8 +8,8 @@
   "offset": 0,
   "jp": "夏休みなのに",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "But It's Summer Vacation",
+  "status": "done",
   "notes": ""
  },
  {
@@ -40,8 +40,8 @@
   "offset": 24,
   "jp": "「青い空、白い雲、そして……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Blue skies, white clouds, and...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,8 +52,8 @@
   "offset": 59,
   "jp": "「待ちに待った夏休み！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The summer vacation I've been waiting for!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -64,8 +64,8 @@
   "offset": 88,
   "jp": "「それなのに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And yet...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,8 +76,8 @@
   "offset": 111,
   "jp": "「それなのに……わたしは補習なの～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And yet... here I am, stuck in remedial classes! Waaah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -88,8 +88,8 @@
   "offset": 152,
   "jp": "「せっかくのお休みだっていうのに、学校でお勉強だな\nんて……。もっと、ちゃんと授業聴いとくんだった」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's my precious vacation, and I'm stuck studying at school... I should've paid more attention in class.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 256,
   "jp": "「んもう、わたしのバカバカバカ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ugh! Stupid me, stupid, stupid, stupid!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 295,
   "jp": "「あ～あ～、みんな今頃、夏を満喫してるんだろうな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aaaah... I bet everyone else is out there right now, enjoying summer to the fullest.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 350,
   "jp": "「わたしもどこか遊びに行きたいなあ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I wanna go somewhere fun, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,8 +150,8 @@
   "offset": 404,
   "jp": "「あ、ゴホン……あれ？　天…塚本じゃねえか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, ahem... Huh? If it ain't Ten-- Tsukamoto!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "offset": 455,
   "jp": "「えっ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,8 +188,8 @@
   "offset": 479,
   "jp": "「あっ、播磨君！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, Harima-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "offset": 502,
   "jp": "「奇遇だな、こんなところで何してんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What a coincidence. What're ya doin' in a place like this?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,8 +212,8 @@
   "offset": 547,
   "jp": "「えへへ……わたし、これから補習なんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ehehe... I've got a remedial class now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,8 +224,8 @@
   "offset": 592,
   "jp": "「そ、そうか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Oh yeah?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,8 +236,8 @@
   "offset": 611,
   "jp": "「播磨君は学校に何しに来たの……あ、わかった！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What brings you to school, Harima-kun? Ah, I know!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,8 +248,8 @@
   "offset": 664,
   "jp": "播磨君も補習？\nもしかして部活？{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun, remedial class, too?\\nMaybe it's your club?",
+  "status": "done",
   "notes": ""
  }
 ]

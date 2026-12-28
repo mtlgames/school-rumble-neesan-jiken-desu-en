@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「残念だけど……ここは涙を飲んで万石を諦めよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's a shame... but I'll swallow my tears and give up on Mangoku.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,8 +33,8 @@
   "offset": 64,
   "jp": "「いくら好きな時代劇でも、捜査には代えられないよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No matter how much I love period dramas, the investigation comes first!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 119,
   "jp": "「ごめんね……万石」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Forgive me... Mangoku.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 151,
   "jp": "「天満、大丈夫？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma, are you all right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 183,
   "jp": "「お、おい……どうした塚本、元気出せよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-Hey... What's wrong, Tsukamoto? Cheer up!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 228,
   "jp": "「本当に見たかったのね、時代劇」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You really wanted to watch it. That period drama.",
+  "status": "done",
   "notes": ""
  }
 ]

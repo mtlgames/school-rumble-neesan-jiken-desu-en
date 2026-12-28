@@ -20,8 +20,8 @@
   "offset": 11,
   "jp": "「う～ん、なかなか犯人像がつかめないなぁ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm, I just can't get a picture of the culprit...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,8 +32,8 @@
   "offset": 62,
   "jp": "「そういえば、みんなはどう思ってるんだろ？\n晶ちゃんとか、実は何か分かってそう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come to think of it, what does everybody else think? I bet Akira-chan's already figured something out!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
   "offset": 157,
   "jp": "「ねぇねぇ、みんなの推理も聞かせてよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, hey, let me hear your deductions, too!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 211,
   "jp": "「え？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 233,
   "jp": "「どうしたんだ、急に？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Where'd that come from?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 262,
   "jp": "「ほら、３人いればなんかいいことあるって\n言うじゃない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You know how they say something good happens when you get three people together?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   "offset": 331,
   "jp": "「文殊の知恵と言いたいのね、たぶん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I think she means \"two heads are better than one.\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,8 +170,8 @@
   "offset": 372,
   "jp": "「そう、それそれ！\nねぇ、なんかない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, that's the one! So, have you got anything?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "offset": 416,
   "jp": "「あたしは、沢近が怪しいと思う」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I think Sawachika's the fishy one.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -194,8 +194,8 @@
   "offset": 453,
   "jp": "「えっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -206,8 +206,8 @@
   "offset": 470,
   "jp": "「愛理ちゃんが？　どうして？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eri-chan? How come?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,8 +218,8 @@
   "offset": 505,
   "jp": "「第一発見者のくせに、あまり詳しく\n状況を話さないところが怪しい！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She's the one who found him, but she won't give us any details. That's fishy!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -230,8 +230,8 @@
   "offset": 577,
   "jp": "「うん、動機もありそうだしね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. She seems to have a motive, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "offset": 612,
   "jp": "「ど、動機ってなによ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What motive!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -254,8 +254,8 @@
   "offset": 643,
   "jp": "「よく播磨君に悪態ついてる」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're always calling Harima-kun names.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,8 +266,8 @@
   "offset": 676,
   "jp": "「あ、そーいえば……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, now that you mention it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -291,8 +291,8 @@
   "offset": 712,
   "jp": "「愛理ちゃんが播磨のこと成敗しちゃったのかも？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe Eri-chan totally took Harima down?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -303,8 +303,8 @@
   "offset": 765,
   "jp": "「え！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -315,8 +315,8 @@
   "offset": 780,
   "jp": "「播磨が無断で天満ちゃんの部屋に入ったと思ってさ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Like, she figured Harima'd snuck into Tenma-chan's room without asking.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -339,8 +339,8 @@
   "offset": 844,
   "jp": "「なるほど……考えられるな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see... That is conceivable.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -363,8 +363,8 @@
   "offset": 890,
   "jp": "「でも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -375,8 +375,8 @@
   "offset": 907,
   "jp": "「愛理ちゃんはさっき知らないって言ったから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eri-chan told us just now that she doesn't know anything...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -387,8 +387,8 @@
   "offset": 960,
   "jp": "「わたしは愛理ちゃんを信じるよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So I believe in Eri-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -399,8 +399,8 @@
   "offset": 999,
   "jp": "「天満……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma...",
+  "status": "done",
   "notes": ""
  }
 ]

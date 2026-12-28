@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "スパーリングの理由を訊く",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Why Does She Want to Spar?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "offset": 34,
   "jp": "「ここなら、思い切りやれますね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We can go all out here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -64,8 +64,8 @@
   "offset": 84,
   "jp": "「一条……スパーリングの前に教えてくれ。\nどうして、そうまであたしと戦いたがるんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ichijo... Before we spar, tell me something. Why do you want to fight me so badly?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,8 +76,8 @@
   "offset": 174,
   "jp": "「判らないんですか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You don't know!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,8 +102,8 @@
   "offset": 214,
   "jp": "「何を怒っているんだ、こいつ……？\n全然、身に憶えがないぞ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's she so mad about...? I've got no clue what I'm supposed to have done...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -114,8 +114,8 @@
   "offset": 282,
   "jp": "「理由を知りたいのなら、私に勝つことです！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If you want to know the reason, you'll have to beat me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "offset": 331,
   "jp": "「ふふふ……っ。\nもっとも、あなたが私に勝てるはずないけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh heh... Not that you could ever beat me, of course...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "offset": 399,
   "jp": "「いつになく強気じゃねーか。\nだが……無意味な戦いはやりたくねー……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She's sure acting tougher than usual. Still... I don't want to get into some pointless fight...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,8 +150,8 @@
   "offset": 473,
   "jp": "「どうしたの、周防さん？\nこの期に及んで、戦いたくないなんて言い出すんじゃな\nいでしょうね？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's wrong, Suou-san? You're not going to tell me you don't want to fight, not at this point, are you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "offset": 570,
   "jp": "「し、しかし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "B-But...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,8 +174,8 @@
   "offset": 593,
   "jp": "「私は……どうしてもあなたを倒さなければ\nならないんです！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I... I have to defeat you, no matter what!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,8 +186,8 @@
   "offset": 659,
   "jp": "「行きます！　周防さん！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Here I come, Suou-san!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -198,8 +198,8 @@
   "offset": 692,
   "jp": "「問答無用ってことだな……。\nこの勝負、受けて立たなきゃならねーのか！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So there's no talking her out of it... Guess I've got no choice but to accept!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -210,8 +210,8 @@
   "offset": 768,
   "jp": "先手必勝\nまずは防御\n技を見極める{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Strike first\\nDefend first\\nRead her moves",
+  "status": "done",
   "notes": ""
  }
 ]

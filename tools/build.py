@@ -1,4 +1,4 @@
-"""Build the PSP image. Phase 3 has no translation edits yet.
+"""Build the PSP image with the English from script/ and the pictures in gfx/out/.
 
     python -X utf8 tools/build.py --identity   # no edits, compare the entire disc
     python -X utf8 tools/build.py              # normal build
@@ -19,16 +19,41 @@ ROM = ROOT / "rom/School Rumble - Neesan Jiken Desu!.iso"
 BUILD = ROOT / "build"
 SCRIPT = "/PSP_GAME/USRDIR/sclrmbl.srp"
 PICTURES = "/PSP_GAME/USRDIR/peta.ptd"
+EBOOT = "/PSP_GAME/SYSDIR/EBOOT.BIN"
+GFX = ROOT / "gfx/out"
 
 
-def archives(src):
+def reader(src):
     files = {path: (lba, size) for path, lba, size, _ in iso9660.listing(src)}
 
     def read(path):
         lba, size = files[path]
         src.seek(lba * iso9660.SECTOR)
         return src.read(size)
+    return read
 
+
+def translated(src, stage):
+    import extract  # these import this module's constants
+    import gfx
+    import inject
+    gfx.fresh()
+    read, en = reader(src), inject.english()
+    boot = read(extract.BOOT)
+    rows = [r for group in extract.boot_rows(boot).values() for r in group]
+    boot = inject.fields(boot, rows, en)
+    sfo = read(extract.SFO)
+    pictures = inject.pictures(read(PICTURES), boot, GFX)
+    out = {SCRIPT: inject.script(read(SCRIPT), en), PICTURES: pictures,
+           extract.SFO: inject.fields(sfo, [extract.title_row(sfo)], en), EBOOT: inject.signed(boot, stage)}
+    for path in sorted((GFX / "disc").glob("*.PNG")):  # XMB art
+        out[f"/PSP_GAME/{path.name}"] = path.read_bytes()
+    print(f"{len(en):,} English rows", flush=True)
+    return out
+
+
+def archives(src):
+    read = reader(src)
     entries = list(srp.unpack(read(SCRIPT)))
     script = srp.pack(entries)
     pictures, count = gppk.repack(read(PICTURES))
@@ -64,7 +89,7 @@ def build(identity):
     with TemporaryDirectory(dir=BUILD) as staging:
         temp = Path(staging) / output.name
         with ROM.open("rb") as src, temp.open("w+b") as dst:
-            count = iso9660.rebuild(src, dst, archives(src))
+            count = iso9660.rebuild(src, dst, archives(src) if identity else translated(src, Path(staging)))
             print(f"Rebuilt {count} ISO files", flush=True)
             if identity:
                 compare(src, dst)

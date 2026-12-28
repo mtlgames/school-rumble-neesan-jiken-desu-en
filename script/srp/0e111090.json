@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「さあ、八雲君……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come, Yakumo-kun...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 45,
   "jp": "「あ、あの……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Um...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 66,
   "jp": "「さあ！　さあ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come! Come!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 89,
   "jp": "「で、ですから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A-As I was saying...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 114,
   "jp": "「さあ！　さあ！　さあ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come! Come! Come!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "offset": 156,
   "jp": "「ここで行く行かないの押し問答をしていると、話が\nよけいにややこしくなりそう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If we keep arguing over whether he's coming or not, things will only get messier...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 242,
   "jp": "「わ、わかりました。これから一度家に戻りますので\n先輩も途中までごいっしょに」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A-All right. I'm going to stop by my house first, so please come with me part of the way, Senpai.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 324,
   "jp": "「いやあ、そうかそうか！　では、参ろうか八雲君！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aha, splendid, splendid! Then let us be off, Yakumo-kun!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -146,8 +146,8 @@
   "offset": 381,
   "jp": "「は、はい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yes...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   "offset": 402,
   "jp": "「はあ……これでよかったのかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "*sigh*... I wonder if that was the right thing to do...",
+  "status": "done",
   "notes": ""
  }
 ]

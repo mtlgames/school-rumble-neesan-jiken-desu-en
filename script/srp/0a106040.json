@@ -27,8 +27,8 @@
   "offset": 11,
   "jp": "「さっきから事件がどうとか言ってたけど、何かあった\nの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You keep talking about some case. Did something happen?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -54,8 +54,8 @@
   "offset": 82,
   "jp": "「うちのクラスに烏丸って、ぼーっとしたヘンな野郎が\nいるだろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's a guy in our class called Karasuma. Weird guy, always spacin' out.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,8 +66,8 @@
   "offset": 148,
   "jp": "「烏丸くんね、知ってるわ。\n彼がどうしたの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun? Yes, I know him. What about him?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "offset": 207,
   "jp": "「今日ここに来ませんでしたか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Did he come here today?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "offset": 244,
   "jp": "「今日？\nいいえ、来てないわよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Today? No, he hasn't been in.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "offset": 280,
   "jp": "「そうですか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, okay...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "offset": 303,
   "jp": "「彼がどうかしたの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Did something happen to him?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "offset": 330,
   "jp": "「実は……かくかくしかじかで……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The truth is... blah blah blah, and so on and so forth...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "offset": 369,
   "jp": "「うちの学校でそんなことが……怖いわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "To think that something like that happened at our school... How scary.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "offset": 414,
   "jp": "「それでわたしと播磨君で犯人を捜しているんです」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So Harima-kun and I are looking for the culprit!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "offset": 467,
   "jp": "「そういうことだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's about the size of it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "offset": 490,
   "jp": "「でも、犯人はどうして烏丸くんを襲ったのかしら？\n動機が不明ね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But why would the culprit attack Karasuma-kun, I wonder? There's no clear motive, is there?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "offset": 558,
   "jp": "「動機……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A motive...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "offset": 588,
   "jp": "「いわれてみれば確かにそうだわ。\nどうして犯人は烏丸君を襲ったんだろう？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now that she mentions it, that's true! Why did the culprit attack Karasuma-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -249,8 +249,8 @@
   "offset": 666,
   "jp": "「今のところ分かってることは三つ。\n夏休みと早朝と教室……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So far, we know three things. Summer vacation, early morning, and a classroom...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -261,8 +261,8 @@
   "offset": 730,
   "jp": "「ここから導き出される推理は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And from that, I can deduce...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -273,8 +273,8 @@
   "offset": 769,
   "jp": "「わかった！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I've got it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -285,8 +285,8 @@
   "offset": 788,
   "jp": "「な、何がわかったんだ、塚本」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What've you got, Tsukamoto?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -297,8 +297,8 @@
   "offset": 823,
   "jp": "「動機よ。\nどうして犯人が烏丸君を襲ったかがわかったわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The motive! I know why the culprit attacked Karasuma-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -309,8 +309,8 @@
   "offset": 883,
   "jp": "「おお！　ホントか。犯人はなんで犯行に及んだんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa! For real? Why'd the culprit do it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -321,8 +321,8 @@
   "offset": 938,
   "jp": "「それは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Because of...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "offset": 957,
   "jp": "「それは宿題よ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Because of homework!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -345,8 +345,8 @@
   "offset": 980,
   "jp": "「宿題？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Homework?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -357,8 +357,8 @@
   "offset": 995,
   "jp": "「そう。犯人は烏丸君に夏休みの宿題を見せてもらおう\nとして、教室に呼び出したのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes! The culprit wanted to copy Karasuma-kun's summer homework, so they called him to the classroom!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -369,8 +369,8 @@
   "offset": 1081,
   "jp": "「朝早く呼び出したのは、犯人がそのことを他の人に知\nられたくなかったからだわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And it was early in the morning because the culprit didn't want anybody else to find out.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -381,8 +381,8 @@
   "offset": 1163,
   "jp": "「でも、烏丸君は誠実な人だから、宿題を見せることを\n断った……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But Karasuma-kun is an honest person, so he refused to let them copy it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -393,8 +393,8 @@
   "offset": 1231,
   "jp": "「それで犯人は怒って、烏丸君を……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And that made the culprit so angry that Karasuma-kun was...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -405,8 +405,8 @@
   "offset": 1272,
   "jp": "「これが事件の全てよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And that's everything there is to know about this case!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -417,8 +417,8 @@
   "offset": 1299,
   "jp": "播磨君に感想を聞く\n姉ヶ崎先生に感想を聞く\n自分の推理を自画自賛する{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Ask what Harima-kun thinks\\nAsk what Anegasaki-sensei thinks\\nSing my deduction's praises",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -22,8 +22,8 @@
   "offset": 11,
   "jp": "「私が出しゃばるコトもないか……。\nみんな揃ってるんだもんね。\n少し様子を見ましょう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It isn't my place to push myself forward... Everyone's here, after all. I'll wait and see for now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 109,
   "jp": "「……姉さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Nee-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 132,
   "jp": "「え……八雲？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh... Yakumo?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 162,
   "jp": "「ん？　何、八雲？　何でも訊きなさい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? What is it, Yakumo? Ask me anything you like.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 205,
   "jp": "「その推理だけど……自信は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "About those deductions... How sure are you...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 242,
   "jp": "「みんなも緊張して話を聞いてる……\n考えてることは同じみたいね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Everyone's listening, all tense... I suppose we're all thinking the same thing...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 314,
   "jp": "「ん？　自信はバッチリ！！\nどーだまいったか！！って感じよー！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? I'm absolutely sure!! It's like, \"How do you like THEM apples!!\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 382,
   "jp": "「そう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 399,
   "jp": "「…………。\nん……ええーーーっ？\nそれで終わり？　もういいのーーー？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "... Hm... Whaaat? That's it? You're leaving it at thaaat?",
+  "status": "done",
   "notes": ""
  }
 ]

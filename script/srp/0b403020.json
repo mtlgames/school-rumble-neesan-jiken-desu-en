@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「今回も妹さんのお世話になるか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Guess I'll be leanin' on Little Sis again this time...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 61,
   "jp": "「……駅前で待ってます、と。\nタイトルは、『路線変更』で伝わるだろ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "\"...I'll be waitin' at the station.\" And if I title it \"Change of course,\" she'll get it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,8 +56,8 @@
   "offset": 137,
   "jp": "「じゃ、送信……と」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay... send.",
+  "status": "done",
   "notes": ""
  }
 ]

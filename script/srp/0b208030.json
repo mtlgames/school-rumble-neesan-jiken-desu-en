@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「あー、俺はホラ、塚本を追って街に出たはいいが、\nなんだかんだ邪魔が入ってよ、\n捜査に集中するどころの騒ぎじゃなかったんだ。\n悪いな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uhh, well, see, I went into town after ya, Tsukamoto, but one nuisance after another got in my way. I had no chance to focus on the investigation. Sorry.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 154,
   "jp": "「……ちょっと。\nその邪魔って……もしかして私のこと！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Excuse me. This nuisance... You wouldn't happen to mean me, would you!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 216,
   "jp": "「い、いや、そういうワケじゃ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-No, that ain't what I...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 255,
   "jp": "「じゃあ、誰のことだって言うのよ！？\nキリンをけしかけて\nヒトのこと拉致したくせに、\n邪魔者扱いするなんて、サイッテー！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then who do you mean!? You sicced a giraffe on me and had me abducted, and now I'm a nuisance? You are the absolute worst!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 381,
   "jp": "「だから、あれは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Like I said, that was...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 417,
   "jp": "「マジ！？\n沢近が怪我でもしたら、\nどーするつもりだったんだ、播磨！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Seriously!? What if Sawachika had gotten hurt, huh, Harima!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 501,
   "jp": "「播磨君……酷いよ……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun... That's horrible...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -144,8 +144,8 @@
   "offset": 532,
   "jp": "「だから、誤解だって！\nピョートルはいいヤツなんだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm tellin' ya, you got it all wrong! Pyotr's a good guy!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -168,8 +168,8 @@
   "offset": 599,
   "jp": "「播磨さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -192,8 +192,8 @@
   "offset": 629,
   "jp": "「やれやれ、女子を怒らせたな。\nこうなると、もう何を言っても無駄だぞ、播磨。\nただの言い訳にしか聞こえなくなるからな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good grief, you have angered the ladies. Once that happens, nothing you say will help, Harima. To them it will all sound like excuses.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "offset": 759,
   "jp": "「そーそー。\nテキトーなこと言って誤魔化そうとしたのが、\n間違いだったな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yup, yup. Trying to fake your way out of it, that's where you messed up.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -228,8 +228,8 @@
   "offset": 836,
   "jp": "「そ、そんなぁ～～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aw, c'mooon!",
+  "status": "done",
   "notes": ""
  }
 ]

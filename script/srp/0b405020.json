@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「よく言ってくれた、妹さん！\n今の感想、ズシッときたぜ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Damn, that was well said, Little Sis! That one hit me right in the gut!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 80,
   "jp": "「あっ……いえ……。\n描いた人の前で、偉そうなことを……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah... No, I... I shouldn't lecture the person who drew it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 142,
   "jp": "「いや、そんなコトねぇよ！\nやっぱアンタ、いい目してるぜ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, don't say that! You've got a real good eye, you know that!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 206,
   "jp": "「主人公の微妙な恋心が分かるとは……\n妹さんにも好きなヤツがいるんだな、きっと」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "To pick up on the hero's delicate feelin's like that... I bet there's somebody you like too, huh, Little Sis?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 290,
   "jp": "「そ、そんなことは……！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-No, there isn't...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 323,
   "jp": "「いないのか……？\n妹さんくらいの年頃なら、好きな男の一人や二人……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There ain't...? A girl your age oughta have a boy or two she likes...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 397,
   "jp": "「一人も二人もいません……。\n私には、まだ早いというか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I don't have one or two... I think it's still too early for me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 461,
   "jp": "「恋愛には興味ありますけど……\nさっきのは、思ったことを言っただけですから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I am interested in love, but... what I said before was only what came to mind...",
+  "status": "done",
   "notes": ""
  }
 ]

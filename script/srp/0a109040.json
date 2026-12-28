@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「きっと、証拠隠滅を狙ったんだわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "They must have been trying to destroy the evidence!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 57,
   "jp": "「俺達がこの教室を離れたのはそんなに長い時間じゃな\nかったよな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We weren't away from this classroom for all that long, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 125,
   "jp": "「ええ、犯人はまだ近くにいる可能性があるわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Right. The culprit could still be nearby.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 174,
   "jp": "「もしかしたら……死体と一緒にすぐ近くに隠れてるの\nかもしれねえな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe... they're hidin' real close by, along with the body.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 246,
   "jp": "「あるいは、この教室のどこかに\n潜んでいるかも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Or maybe they're lurking somewhere in this very classroom...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 302,
   "jp": "ロッカーの中を調べる\nカーテンの裏を調べる\n教卓の下を調べる{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Look inside the locker\\nLook behind the curtains\\nLook under the teacher's desk",
+  "status": "done",
   "notes": ""
  }
 ]

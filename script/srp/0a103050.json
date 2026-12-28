@@ -25,8 +25,8 @@
   "offset": 9,
   "jp": "「ねえ、播磨君、晶ちゃんは？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Harima-kun, where's Akira-chan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -54,8 +54,8 @@
   "offset": 53,
   "jp": "「あの女なら、部活がどうとか言ってたな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Her? She said somethin' about her club.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,8 +66,8 @@
   "offset": 98,
   "jp": "「そっか。\nじゃあ、部室に顔を出しに行ったのかな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, okay. Maybe she went to drop in at the clubroom.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,8 +78,8 @@
   "offset": 152,
   "jp": "「呑気なもんだぜ……。\n殺人事件が起こったっていうのによ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Must be nice, bein' that laid-back... when there's just been a murder.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,8 +90,8 @@
   "offset": 214,
   "jp": "「きっと、晶ちゃんは気を利かせて、茶道部へ聞き込み\nに行ってくれたんだよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I bet Akira-chan was being thoughtful and went to question the Tea Club for us!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,8 +102,8 @@
   "offset": 292,
   "jp": "「ほら、部外者のわたし達よりも、部長さんの晶ちゃん\nが聞いたほうが有力情報が得られやすいだろうし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "See, we're outsiders, but Akira-chan's the president. She's much more likely to get the really good information!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -114,8 +114,8 @@
   "offset": 394,
   "jp": "「なるほど……さすが塚本、鋭い読みだぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I get it... That's Tsukamoto for ya. Sharp as a tack.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "offset": 439,
   "jp": "「えへへ……そんな大した事じゃないよ。\nじゃあ、茶道部は晶ちゃんに任せるとして、他に夏休み\nも活動してる部活って、どこかあったかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ehehe... It's nothing, really. So we'll leave the Tea Club to Akira-chan. Are there any other clubs that meet during summer vacation...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "offset": 578,
   "jp": "「うーん、グラウンドには誰もいなかったからな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm, there wasn't anybody out on the sports field...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,8 +150,8 @@
   "offset": 633,
   "jp": "「教室もグラウンドも人がいないとなると……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If there's nobody in the classrooms or on the field, then...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "offset": 682,
   "jp": "「あ、体育館なら誰かいるかもしれねえな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, there might be somebody in the gym.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,8 +174,8 @@
   "offset": 727,
   "jp": "「そっか！\nじゃあ、今すぐ体育館に行こっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's it! Then let's go to the gym right now!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,8 +186,8 @@
   "offset": 773,
   "jp": "「おうっ！　聞き込み再開だ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You got it! Back to the legwork!",
+  "status": "done",
   "notes": ""
  }
 ]

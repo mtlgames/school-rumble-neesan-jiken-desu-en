@@ -20,8 +20,8 @@
   "offset": 11,
   "jp": "「やっぱりここは、姉さんのためにも\nきちんと話をしよう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I should talk to Nee-san properly after all. It's for her own good...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 84,
   "jp": "「姉さん、あのね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san, listen...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 120,
   "jp": "「じゃあじゃあ、烏丸君を襲ったのは花井君で、\n今鳥君を襲ったのも花井君、\n播磨君を襲ったのが今鳥君、\n最後に花井君を襲ったのが播磨君ってのはどう？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, okay, how about this? Hanai-kun attacked Karasuma-kun and Imadori-kun, Imadori-kun attacked Harima-kun, and last of all, Harima-kun attacked Hanai-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 279,
   "jp": "「どう？　ってなぁ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "\"How about this?\" Look...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 308,
   "jp": "「あの、だからね、姉さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, Nee-san, what I'm saying is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 343,
   "jp": "「と、とにかく、烏丸君が誰かを襲うなんてことは、\n絶っ対にありえないから、容疑者からは除くでしょ？\nそうなると犯人は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A-Anyway, there's absolutely no way Karasuma-kun would attack anybody, so he's off the list of suspects, right? That means the culprit is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 477,
   "jp": "「待ちたまえ塚本君！\nどうして烏丸が容疑者にならないんだ！？\nおかしいぞ、それは」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait, Tsukamoto-kun! Why is Karasuma not a suspect!? That is absurd!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 571,
   "jp": "「そーだそーだ、えこひいき反対～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, yeah! No playing favorites!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,8 +184,8 @@
   "offset": 610,
   "jp": "「だってだって、烏丸君は、烏丸君は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But, but, Karasuma-kun is... Karasuma-kun is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -196,8 +196,8 @@
   "offset": 655,
   "jp": "「だいたいだなぁ、\n犯人が男子とは限らないではないのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And in the first place, who says that the culprit must be a boy?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -208,8 +208,8 @@
   "offset": 717,
   "jp": "「そーだそーだ。ここにいる女子だって、\n容疑者かも知れねぇんだぞ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, yeah! The girls here might be suspects too, y'know!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,8 +233,8 @@
   "offset": 800,
   "jp": "「ぎくっ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "*gulp*...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,8 +245,8 @@
   "offset": 819,
   "jp": "「ちょい待て、お前たち。\n今のセリフ、聞き捨てならないよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hold it, you guys. I can't let that one slide.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,8 +257,8 @@
   "offset": 881,
   "jp": "「ぼ、僕はあくまで、一般論を言ったまででな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-I was merely speaking in general terms...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "offset": 941,
   "jp": "「まぁ、こういうときは全員怪しいってのが、\n推理ドラマのお約束だね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, at times like this, everyone is a suspect. It's traditional in detective dramas.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,8 +293,8 @@
   "offset": 1013,
   "jp": "「あ、晶！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A-Akira!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,8 +317,8 @@
   "offset": 1041,
   "jp": "「俺ぁ無実だぁ……むしろ被害者なんだぜぇ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm innocent, I tell ya... If anything, I'm a victim here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,8 +329,8 @@
   "offset": 1092,
   "jp": "「あ～ん、もう！　何が何だか全然わかんないよぉ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aaargh! I don't understand any of this at aaall!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,8 +341,8 @@
   "offset": 1147,
   "jp": "「姉さん、すっかり冷静さを失っている……これじゃ\n話しかけるタイミングが見つからない……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san has completely lost her cool... I can't find the right moment to talk to her...",
+  "status": "done",
   "notes": ""
  }
 ]

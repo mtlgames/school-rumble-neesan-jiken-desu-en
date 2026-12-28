@@ -3,7 +3,6 @@ import argparse
 from collections import Counter
 import hashlib
 import re
-import struct
 import subprocess
 import sys
 from pathlib import Path
@@ -17,10 +16,10 @@ import gppk
 import iso9660
 import srp
 from fit import PROMPTS
+from inject import put, signed
 
 ISO = build.BUILD / "school-rumble-neesan-jiken-desu_marker.iso"
 OUT = build.ROOT / "work/qa/marker"
-EBOOT = "/PSP_GAME/SYSDIR/EBOOT.BIN"
 
 
 def fill(label, size):
@@ -113,29 +112,6 @@ def field(row):
     return fill(tag, n)
 
 
-def put(data, row, value):
-    raw = extract.encode(value, row["encoding"])
-    start, size = row["offset"], row["max"] + 1
-    if len(raw) >= size:
-        raise ValueError(row["id"])
-    data[start:start+size] = raw.ljust(size, b"\0")
-    if "ptr" in row:
-        struct.pack_into("<I", data, row["ptr"]+4, len(raw)+1)
-
-
-def signed(boot, stage):
-    import pyeboot
-    original = stage / "edited.elf"
-    output = stage / "EBOOT.BIN"
-    verified = stage / "verified.elf"
-    original.write_bytes(boot)
-    pyeboot.sign(str(original), str(output), "1")
-    pyeboot.decrypt(str(output), str(verified))
-    if verified.read_bytes() != boot:
-        raise ValueError("EBOOT roundtrip failed")
-    return output.read_bytes()
-
-
 def marker():
     check_rom.check()
     build.BUILD.mkdir(exist_ok=True)
@@ -165,7 +141,7 @@ def marker():
         pictures = read(build.PICTURES)
         fixed, _ = gppk.repack(pictures, font.edits(pictures))
         with (stage / ISO.name).open("w+b") as dst:
-            iso9660.rebuild(src, dst, {build.SCRIPT: sr, EBOOT: signed(boot, stage),
+            iso9660.rebuild(src, dst, {build.SCRIPT: sr, build.EBOOT: signed(boot, stage),
                                        extract.SFO: sfo, build.PICTURES: fixed})
         (stage / ISO.name).replace(ISO)
     print(f"{len(report)} markers in {ISO.name}")

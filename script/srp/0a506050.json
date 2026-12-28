@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「姉さん、この事件、まだ続くのかもしれない……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san, this case... might not be over yet...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 71,
   "jp": "「え？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 91,
   "jp": "「そうね、まだ続きそうね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. It doesn't seem to be over.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,8 +101,8 @@
   "offset": 131,
   "jp": "「それって、また同じような被害者が\n出るってことか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You mean somebody else is gonna end up like them?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,8 +113,8 @@
   "offset": 189,
   "jp": "「そんなぁ～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh nooo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "offset": 219,
   "jp": "「オレ、もう狙われたから一抜け～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "They already got me, so I'm out!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "offset": 258,
   "jp": "「お前ってやつは！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're unbelievable!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "offset": 283,
   "jp": "「そのおかげで、もしも美コちんが狙われたら\nオレが守ってやれるのさ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But hey, that means if they come after you, Miko-chin, I can protect you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "offset": 357,
   "jp": "「な……\nお、お前の手助けなんかいらねーよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wha...? I-I don't need any help from you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "offset": 407,
   "jp": "「ちぇ～、少しくらい頼ってくれたって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Awww, you could lean on me just a little...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "offset": 454,
   "jp": "「ねえ！　今まで狙われたのって、\n烏丸君、今鳥君、播磨君……\nいずれもクラスメート男子よ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey! The victims so far are Karasuma-kun, Imadori-kun and Harima-kun... They're all boys from our class!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "offset": 549,
   "jp": "「そういえば……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now that you mention it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "offset": 572,
   "jp": "「てことは、次狙われるのは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So the next target is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "offset": 609,
   "jp": "「そう、次狙われるのは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Right. The next target is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,8 +247,8 @@
   "offset": 642,
   "jp": "「花井君、あなたよ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai-kun, it's you!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,8 +272,8 @@
   "offset": 680,
   "jp": "「な、なにぃ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,8 +284,8 @@
   "offset": 703,
   "jp": "「てことは、お前が\nおとりになれば\n犯人を捕まえられるってことだな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So if we use you as a decoy, we can catch the culprit!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -308,8 +308,8 @@
   "offset": 785,
   "jp": "「良かったじゃない、花井君強いんだし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How nice for you, Hanai-kun. You're strong, after all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "offset": 828,
   "jp": "「なんてことを言うのだ！\nおとりなんて僕はイヤだぞ！　断る！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How can you say such a thing!? I have no wish to be a decoy! I refuse!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -332,8 +332,8 @@
   "offset": 894,
   "jp": "わたしが花井君を説得する\n八雲に花井君を説得させる{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Persuade Hanai-kun myself\\nHave Yakumo persuade Hanai-kun",
+  "status": "done",
   "notes": ""
  }
 ]

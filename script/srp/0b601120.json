@@ -24,8 +24,8 @@
   "offset": 11,
   "jp": "「お、俺が犯人って……、本気で言ってるのかよ？\nハッ！　そ、そうだ！\n俺にはアリバイがあるじゃねーか！\n今鳥が倒れた時、俺は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-I'm the culprit...? Is she serious? Hah! Th-That's right! I've got an alibi! When Imadori went down, I was...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 152,
   "jp": "「そうそう！\nさっすが播磨君、分かってるぅ～♪」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I know, right!? Harima-kun, you totally get it♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 204,
   "jp": "「忘れるもんか、\nあの時はずっと天満ちゃんと一緒にいたんだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Like I could ever forget! I was with Tenma-chan that whole time!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 270,
   "jp": "「って、ちょっと待て！\n一緒にいた天満ちゃんが、\nわざわざ俺を犯人扱いするってことは……\n俺のアリバイ不成立！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait, hold on a sec! If Tenma-chan was with me and she's still callin' me the culprit... then my alibi's no good!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 386,
   "jp": "「俺の無実を証明するヤツはいねぇってことか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's nobody who can prove I'm innocent!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 448,
   "jp": "「ちょっと、そこのヒゲ。\nジュースおかわり」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You there, Whiskers. Another juice.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 496,
   "jp": "「そうだ……お嬢がいる！\nお嬢が俺のアリバイを証明してくれるハズだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's it... There's Princess! Princess can back up my alibi!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 570,
   "jp": "「は～、よかったー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Haaah, thank god!",
+  "status": "done",
   "notes": ""
  }
 ]

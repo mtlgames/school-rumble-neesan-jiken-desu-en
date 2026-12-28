@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「て、天満ちゃん……、\nそうなのか？　花井が犯人なのか！？\nだが、正直なところ、事件の真偽なんて\nどうでもいいと思っている自分がいるぜ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "T-Tenma-chan... Is that it? Hanai's the culprit!? But to be honest, part of me's thinkin' I don't even care what the truth of this case is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,8 +33,8 @@
   "offset": 153,
   "jp": "「天満ちゃんがどんな迷推理を繰り広げてくれるのか、\nそっちの方が気になって仕方ねぇ！\n……やべぇよ、癖になりそうだぜ、天満ちゃん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What brilliant misdeduction are you gonna treat us to next? That's all I can think about! ...This is bad. I'm gettin' hooked on 'em, Tenma-chan.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 286,
   "jp": "「さぁ……言ってくれ、一思いにオチを！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Go on... Say it! Hit me with the punch line and put me outta my misery!",
+  "status": "done",
   "notes": ""
  }
 ]

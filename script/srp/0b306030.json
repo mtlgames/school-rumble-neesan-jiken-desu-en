@@ -20,8 +20,8 @@
   "offset": 11,
   "jp": "「天満ちゃんに冷静になってもらわなきゃな。\nそれには、事実を受け止めさせるしかねぇ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I gotta get Tenma-chan to cool down. And the only way is to make her face facts!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 110,
   "jp": "「そんなに自分を責めるなよ、塚本。\n烏丸の事件っつったって、\n俺たちはただアイツが倒れてるところを\n見ただけじゃねぇか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't be so hard on yourself, Tsukamoto. You call it the Karasuma case, but all we did was see the guy lyin' there.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 232,
   "jp": "「一体なんの義理があってそこまで……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What do you owe him that you'd go so far...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -81,8 +81,8 @@
   "offset": 284,
   "jp": "「播磨君、ひどい！\n烏丸君はわたしの大切な……友達だよ！\n心配するのは当然でしょ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun, that's mean! Karasuma-kun is my precious... friend! Of course I'm worried!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 371,
   "jp": "「て、天満ちゃん……！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "T-Tenma-chan...!!",
+  "status": "done",
   "notes": ""
  }
 ]

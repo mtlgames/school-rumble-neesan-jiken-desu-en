@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「美コちゃんもそう思うでしょ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You think so too, don't you, Miko-chan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 55,
   "jp": "「犯人って烏丸を襲った犯人のことか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "By \"culprit,\" you mean the one who attacked Karasuma?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 98,
   "jp": "「そうよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's right!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 113,
   "jp": "「ちょっと待った。\n烏丸は無事なんだろ、沢近が目撃してるんだし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hang on a sec. Karasuma's okay, isn't he? I mean, Sawachika saw him...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 185,
   "jp": "「それはわたし達を欺くために今鳥君が変装したニセ烏\n丸君よ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That was a fake Karasuma-kun! It was Imadori-kun in disguise, to deceive us!",
+  "status": "done",
   "notes": ""
  }
 ]

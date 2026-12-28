@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「そりゃ、播磨なんかにやらせたら\n試合にならなくなっちまいそうだし、\n今鳥は面倒くさがるだろうけど……。\nあたしにできるのかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sure, if we let Harima do it, it'd stop being a match at all, and Imadori would call it a pain... But am I really up to it...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 154,
   "jp": "「自信を持って。美コちんなら大丈夫さっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Have some confidence. You'll do great, Miko-chin!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 208,
   "jp": "「い、今鳥……アンタ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-Imadori... You...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,8 +92,8 @@
   "offset": 239,
   "jp": "「あたしの不安を見抜いて、励ましてくれるのか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He could tell I was nervous, so he's cheering me up...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,8 +104,8 @@
   "offset": 294,
   "jp": "「美コちんが審判席に座れば\n否応なくローアングルで……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Once you're up in the referee's chair, Miko-chin, it's, like, automatically a low angle...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "offset": 354,
   "jp": "「……今鳥」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Imadori.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,8 +128,8 @@
   "offset": 371,
   "jp": "「ん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,8 +140,8 @@
   "offset": 384,
   "jp": "「一瞬でもアンタを見直したあたしが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "For one second there, I actually thought better of you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 429,
   "jp": "「バカだったよーーーーーーーっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What an idiot I waaaaaaaas!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 470,
   "jp": "「ひょえぇぇぇぇぇぇぇぇ～～～っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hyeeeeeeeeek!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "offset": 513,
   "jp": "「ったく、もう！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, for crying out loud!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "offset": 545,
   "jp": "「で、審判は引き受けてくれるの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So, will you be the referee or not?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,8 +212,8 @@
   "offset": 584,
   "jp": "「え……あ、そっか、そうだったな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...? Oh, right, we were talking about that...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -239,8 +239,8 @@
   "offset": 636,
   "jp": "「いやっ、僕が引き受けよう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, I shall take it on!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -251,8 +251,8 @@
   "offset": 671,
   "jp": "「花井！　そうか、お前がいたんだよな。\nすっかり忘れてた」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai! Oh yeah, we've got you. I totally forgot.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -263,8 +263,8 @@
   "offset": 733,
   "jp": "「失敬な！　僕ほど審判に相応しい人物はいないぞ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How rude! No one is better suited to be a referee than I!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -275,8 +275,8 @@
   "offset": 788,
   "jp": "「うーん……それもそうだ。よし、任せたよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm... Good point, actually. All right, it's all yours!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -287,8 +287,8 @@
   "offset": 837,
   "jp": "「おう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Very well!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -299,8 +299,8 @@
   "offset": 852,
   "jp": "「ただし……八雲ちゃんの水着姿に見とれて、\nジャッジを疎かにするんじゃねーぞっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But... don't you dare get so busy ogling Yakumo-chan in her swimsuit that you mess up the calls!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -311,8 +311,8 @@
   "offset": 936,
   "jp": "「心配ご無用！\n八雲君に見とれるのが第一の目的だが、\n審判役も完璧にこなしてみせる！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Your worries are unfounded! Gazing upon Yakumo-kun is my primary objective, but I shall perform my duties as referee to perfection as well!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -323,8 +323,8 @@
   "offset": 1027,
   "jp": "「結局、八雲ちゃんが目当てだったのか……\n確かに審判は特等席に座れるよな。\nこれはこれで、イマイチ不安だ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So he was after Yakumo-chan all along... The referee does get the best seat in the house, that's for sure. This gives me a whole different kind of bad feeling...",
+  "status": "done",
   "notes": ""
  }
 ]

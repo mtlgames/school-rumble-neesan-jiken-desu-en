@@ -26,8 +26,8 @@
   "offset": 9,
   "jp": "「ふう～、いろいろ考えたらお腹空いてきちゃったよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Phew, all this thinking's making me hungry...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -54,8 +54,8 @@
   "offset": 71,
   "jp": "「確か、冷蔵庫にケーキがあったはず」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I believe there's cake in the fridge.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "offset": 121,
   "jp": "「私、用意します」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll get it ready!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "offset": 144,
   "jp": "「よろしくね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "offset": 163,
   "jp": "「わ～い、ケーキ、ケーキ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yaaay! Cake, cake!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "offset": 203,
   "jp": "「もう、姉さんったら……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Honestly, Nee-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "offset": 234,
   "jp": "「お待ちどうさま～。\nケーキ、三種類ありますけど、どれがいいですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you for waiting! We have three kinds of cake. Which would you like?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "offset": 308,
   "jp": "「どれどれ……チョコレートケーキにイチゴショート。\nそれとモンブランか……迷っちゃうな～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let me see, let me see... Chocolate cake, strawberry shortcake, and a Mont Blanc... Oooh, I can't decide!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "offset": 402,
   "jp": "「どれでも好きなのをど～ぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Take whichever you like.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "offset": 435,
   "jp": "「うーーーーーん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmmmmmm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "offset": 458,
   "jp": "「決まった？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Have you decided?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "offset": 477,
   "jp": "「どれもおいしそうで決められないよ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "They all look so yummy, I just can't chooose!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "offset": 520,
   "jp": "「じゃあ、誰かに選んでもらったら？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then why not let someone choose for you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "offset": 561,
   "jp": "「そっか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ohhh, right!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "offset": 576,
   "jp": "晶ちゃんに選んでもらう\n八雲に選んでもらう\n播磨君に選んでもらう{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Let Akira-chan choose\\nLet Yakumo choose\\nLet Harima-kun choose",
+  "status": "done",
   "notes": ""
  }
 ]

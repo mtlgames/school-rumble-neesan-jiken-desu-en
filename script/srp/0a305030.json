@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「ワリカン反対！　身分の高い方はいつもそうだ、\nワシらが必死に働いて得た\nわずかばかりの賃金を\n年貢だと言って取り立てるだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Down with splittin' the bill! You high-born folk are all the same! We break our backs for a few measly coins, and you come and take 'em as tribute!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 146,
   "jp": "「なにそれ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What are you doing?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 172,
   "jp": "「我々は不当に取り立てているわけではない。\n市民から徴収した税金を公平に再分配する……\nただそれだけのことだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Our collection is not unjust. We take the taxes levied on the citizens and redistribute them fairly. Nothing more.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 285,
   "jp": "「だからなんなのアナタたち」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I said, what are you two doing?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "offset": 318,
   "jp": "「ううう……そうやって\n上から無理やり押しつけることばかりじゃ……\nもう我慢ならん、一揆じゃ一揆じゃ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urrrgh... Always forcin' things on us from up high like that... We won't stand for it no more! Revolt! Revooolt!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "offset": 425,
   "jp": "「国家への反逆は死刑に値する！\nそれでも良いのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Treason against the state is punishable by death. Is that what you want?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "offset": 481,
   "jp": "「ううう……この世には、神も仏もないのか～～っ！\nというわけで、晶ちゃんあとよろしくー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urrrgh... Is there no mercy left in this wooorld!? And with that, the rest is all yours, Akira-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 573,
   "jp": "「了解」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Roger.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 586,
   "jp": "「だからなんだって言うのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I said, what is this all about!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -159,8 +159,8 @@
   "offset": 621,
   "jp": "「んっと…………わたしは時代劇だったんだけど\n晶ちゃんは現代の政治物って感じだったのかな？\nそんな遊び」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ummm... I was doing a period drama, but I think Akira-chan was more of a modern political thriller? It's that kind of game.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "offset": 728,
   "jp": "「アンタたちに\nついていけないことが\nたまにあるのよね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now and then, I simply can't keep up with you two...",
+  "status": "done",
   "notes": ""
  }
 ]

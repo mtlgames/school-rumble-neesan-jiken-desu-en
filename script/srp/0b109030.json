@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「てことは、事件は迷宮入りってことか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So does that make this a cold case?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 74,
   "jp": "「そうだろ？\n肝心かなめの死体は消えちまったんだから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I mean, don't it? The body was the whole point, and it's up and vanished.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 132,
   "jp": "「そんな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It can't be...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 151,
   "jp": "「女子高生探偵・塚本天満の力を持ってしても、\n解けない謎……か」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A mystery that not even the great Schoolgirl Detective Tenma Tsukamoto can solve... huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 219,
   "jp": "「播磨君……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 238,
   "jp": "「……知らなかった？\nわたしに解けない謎はないわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Didn't you know? There's no mystery I can't solve.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 316,
   "jp": "「な、なんだ、そのふてぶてしいまでの自信は？\nつい今までパニクってたくせに……！\nしかも、さっきまで落ち込んでたくせに……。\nだが、そんなキミもステキだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-Where'd that downright cocky confidence come from? She was panickin' a second ago...! And down in the dumps before that... But you're lovely that way, too!",
+  "status": "done",
   "notes": ""
  }
 ]

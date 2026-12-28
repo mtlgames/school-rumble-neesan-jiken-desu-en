@@ -30,6 +30,8 @@ def limit(row):
         return PROMPTS[row["offset"]]
     if row.get("offset") == 0x45cb0 and row["box"] == "save_os":
         return 18, 1
+    if row.get("offset") == 0x45c78:  # save title, shown by the system: only its slot limits it
+        return None
     return FIXED.get(row["box"])
 
 

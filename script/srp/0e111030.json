@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「……うん。花井先輩を先に介抱しなくちゃ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Yes. I should look after Hanai-senpai first.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 67,
   "jp": "「しっかりしてください、先輩」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Please hang in there, Senpai.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,8 +77,8 @@
   "offset": 111,
   "jp": "「うう……っ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uugh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,8 +89,8 @@
   "offset": 130,
   "jp": "「先輩、花井先輩」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Senpai, Hanai-senpai.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,8 +101,8 @@
   "offset": 153,
   "jp": "「ん……っ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nn...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,8 +113,8 @@
   "offset": 170,
   "jp": "「ダメ……起きてくれない……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's no use... He won't wake up...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "offset": 205,
   "jp": "「や、やくも……くん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ya-Yakumo... kun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,8 +137,8 @@
   "offset": 236,
   "jp": "「えっ？　は、はいっ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Y-Yes...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 267,
   "jp": "「八雲君……キミのことは、僕が必ず……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo-kun... I shall always... keep you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "offset": 312,
   "jp": "「こ、こんなときに、先輩ってば……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "S-Senpai, at a time like this...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 353,
   "jp": "「せ、先輩……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "S-Senpai...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -198,8 +198,8 @@
   "offset": 383,
   "jp": "「くっ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ngh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -210,8 +210,8 @@
   "offset": 400,
   "jp": "「あっ……播磨さん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... Harima-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -222,8 +222,8 @@
   "offset": 425,
   "jp": "「だいじょうぶですか？　どこか痛みませんか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Are you all right? Does it hurt anywhere?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,8 +234,8 @@
   "offset": 476,
   "jp": "「ああ、これくらいどうってこたぁねぇよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nah, this ain't nothin'.",
+  "status": "done",
   "notes": ""
  }
 ]

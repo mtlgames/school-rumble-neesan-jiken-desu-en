@@ -20,8 +20,8 @@
   "offset": 11,
   "jp": "「……困ったな。なんていえばいいんだろう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...This is difficult. How should I put it...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 67,
   "jp": "「ん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,8 +76,8 @@
   "offset": 89,
   "jp": "「べ、別になんとも思ってないから、その……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-I don't really feel anything for him, so, um...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -88,8 +88,8 @@
   "offset": 138,
   "jp": "「ホントに？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Really?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 157,
   "jp": "「う、うん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Okay...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 178,
   "jp": "「そっか……すべては花井先輩の一人相撲ってわけ\nかぁ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see... So Hanai-senpai is dancing all by himself, then...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 240,
   "jp": "「普通の女の子なら、あそこまで積極的に思われてい\nれば、何かしら反応するものだけれどねぇ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If a boy came on that strong, a normal girl would react one way or another, you know.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 334,
   "jp": "「でも、その、私の場合その思いが眼に見えてしまう\nから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But, um, in my case, I can actually see those feelings...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 398,
   "jp": "「なんかこうなってくると、花井先輩を応援したく\nなってきちゃうな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You know, when it gets this bad, I almost want to start rooting for Hanai-senpai.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 468,
   "jp": "「サ、サラ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "S-Sarah...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 489,
   "jp": "「ふふっ、心配しないで。私はいつでも八雲の味方だよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hee hee, don't worry. I'm always on your side, Yakumo.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,8 +184,8 @@
   "offset": 546,
   "jp": "「ありがとう、サラ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you, Sarah...",
+  "status": "done",
   "notes": ""
  }
 ]

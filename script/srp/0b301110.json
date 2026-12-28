@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「さっき、チラッと耳にしたんだけどよ……。\nあそこの崖、今日は飛び込み禁止デーらしいぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I happened to hear somethin' a while back... Seems today's a No Jumpin' Day at that cliff over there.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 110,
   "jp": "「それなら大丈夫！\n花井君が、飛び込み許可を取ってくれたもん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, that's no problem! Hanai-kun got us permission to jump!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,8 +56,8 @@
   "offset": 176,
   "jp": "「あ……そうですか。\nそれはまた、手回しのいいことで……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... Did he, now? Well, ain't he on top of things...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 249,
   "jp": "「あのメガネ……\n次に会ったらぶっ飛ばす！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That damn Four-Eyes... Next time I see him, I'm gonna knock him into orbit!",
+  "status": "done",
   "notes": ""
  }
 ]

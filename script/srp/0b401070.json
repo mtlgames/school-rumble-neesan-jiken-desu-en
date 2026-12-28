@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「そんなことはねェ！\n天満ちゃんだって、俺のことが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That ain't true! Tenma-chan's got feelin's for me, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 78,
   "jp": "「好きだったとでも？\nそれは直接、アプローチがあったのかい？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You think she loved you? Did she ever make a move on you herself?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 144,
   "jp": "「それは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 172,
   "jp": "「播磨君……窓閉めよっか？\nすきま風が吹き込んでるし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun... should I close the window? I'd love to, you know. It's drafty in here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 241,
   "jp": "「なにっ！？　『播磨君（中略）すき』だって！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat!? \"Harima-kun (part omitted) love (part omitted) you\"!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 294,
   "jp": "「播磨君……\n日本最大のスキー場って知ってる？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun... I love skiing! You know which ski resort is the biggest in Japan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 346,
   "jp": "「うおぉっ！？　『播磨君、大好き』だってぇ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uoooh!? \"Harima-kun, I love you\"!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 399,
   "jp": "「どうだい？\n塚本君は、キミに脈があるのかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well? Would you say Tsukamoto-kun has any interest in you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 451,
   "jp": "「……ない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Nope.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 468,
   "jp": "「つまりは、すべて拳児君の妄想……と」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In short, it was all in your head, Kenji-kun...",
+  "status": "done",
   "notes": ""
  }
 ]

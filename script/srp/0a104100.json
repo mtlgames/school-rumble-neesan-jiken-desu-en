@@ -25,8 +25,8 @@
   "offset": 9,
   "jp": "「あれ？　どのポケットだったかな…ハナ眼鏡……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Which pocket were they in...? My Groucho glasses...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,8 +52,8 @@
   "offset": 71,
   "jp": "「ハ、ハナ眼鏡？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "G-Groucho glasses?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -64,8 +64,8 @@
   "offset": 94,
   "jp": "「そう。気まずい雰囲気になって困ったとき、ハナ眼鏡\nをつければいっぺんに和むこと間違いなしよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yep! When things get awkward and you don't know what to do, just put on the Groucho glasses and I guarantee everybody'll loosen right up!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,8 +90,8 @@
   "offset": 201,
   "jp": "「確かにシリアスな雰囲気は壊れるな、間違いなく」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "They'd kill a serious mood, all right. Guaranteed.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,8 +102,8 @@
   "offset": 254,
   "jp": "「そんな物、いつも持ち歩いてるんですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Do you always carry something like that around?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -114,8 +114,8 @@
   "offset": 301,
   "jp": "「そうよ。\nピンチはいつ襲ってくるか分からないからね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Of course! You never know when a crisis will strike.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "offset": 359,
   "jp": "「備えあれば憂いなしだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Better safe than sorry, huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "offset": 390,
   "jp": "「そうそう。播磨君いいこというね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Exactly! Well said, Harima-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,8 +150,8 @@
   "offset": 429,
   "jp": "「なーに、大したことじゃねぇぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aw, it's nothin'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "offset": 466,
   "jp": "「カレリン、ちょっと待ってね。今、出すから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hang on a second, Karelin. I'll get them out...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,8 +174,8 @@
   "offset": 515,
   "jp": "「いえ、あの……気持ちだけで……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, um... It's the thought that counts...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,8 +186,8 @@
   "offset": 554,
   "jp": "「えーっ、遠慮しなくてもいいのに」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Awww, you don't have to be shy!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -198,8 +198,8 @@
   "offset": 593,
   "jp": "「本当に……結構です」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Really... No, thank you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -210,8 +210,8 @@
   "offset": 620,
   "jp": "「効果てきめんなのに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But it works like a charm...",
+  "status": "done",
   "notes": ""
  }
 ]

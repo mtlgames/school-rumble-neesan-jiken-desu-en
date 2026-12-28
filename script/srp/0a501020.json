@@ -30,8 +30,8 @@
   "offset": 9,
   "jp": "「これはもう２－Ｃへ逃げるしかない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The only thing to do now is run to 2-C!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -42,8 +42,8 @@
   "offset": 52,
   "jp": "「２－Ｃへ行けば、みんながいるはずよ！\nみんなでカレーライスに立ち向かえば……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If I get to 2-C, everybody should be there! And if we all stand up to the curry rice together...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -54,8 +54,8 @@
   "offset": 136,
   "jp": "「あんたたちなんか一瞬で\n食べられちゃうんだからね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...you lot will be gobbled up in no time, you hear me!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,8 +66,8 @@
   "offset": 194,
   "jp": "「誰か助けて～～～！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Somebody help meee!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,8 +78,8 @@
   "offset": 223,
   "jp": "「きゃあああっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eeeeek!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,8 +90,8 @@
   "offset": 248,
   "jp": "「烏丸君っ！　どうしたの！？\nねぇ、起きてよ……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun! What's wrong!? Come on, wake up...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,8 +102,8 @@
   "offset": 304,
   "jp": "「イヤ……！　……死んじゃイヤ～～～っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No...! ...Don't die! Please don't dieee!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -114,8 +114,8 @@
   "offset": 353,
   "jp": "「か、烏丸君？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "K-Karasuma-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "offset": 374,
   "jp": "「大丈夫なの……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Are you okay...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -153,8 +153,8 @@
   "offset": 408,
   "jp": "「うん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -165,8 +165,8 @@
   "offset": 421,
   "jp": "「あ～よかったぁ！\n烏丸君が死んじゃったらどうしようと思って\nわたし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, thank goodness! I didn't know what I'd do if you died, Karasuma-kun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "offset": 498,
   "jp": "「ありがとう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,8 +189,8 @@
   "offset": 517,
   "jp": "「きゃああっ！！\nそうだった！　烏丸君、助けて！！\nカレーライスに追われてるの！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eeeek!! I forgot! Karasuma-kun, help me!! I'm being chased by curry rice!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -201,8 +201,8 @@
   "offset": 604,
   "jp": "「カレー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Curry.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -213,8 +213,8 @@
   "offset": 619,
   "jp": "「食べてあげる」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll eat it for you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -225,8 +225,8 @@
   "offset": 640,
   "jp": "「ほんと！？　烏丸君、うれしい！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Really!? Oh, Karasuma-kun, I'm so happy!",
+  "status": "done",
   "notes": ""
  }
 ]

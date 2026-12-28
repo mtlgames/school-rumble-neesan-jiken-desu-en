@@ -24,8 +24,8 @@
   "offset": 9,
   "jp": "「みんな、お待たせ～。……あら、また人数が\n増えてるわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sorry to keep you waiting, everyone! ...Oh, there are even more of you now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 80,
   "jp": "「愛理ちゃん、遅いよ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eri-chan, you're laaate!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 109,
   "jp": "「ごめんごめん。\nヘンなのが一緒のせいで遅れちゃった」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sorry, sorry. I was held up by the oddball I have with me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 167,
   "jp": "「ヘンなの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oddball?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "offset": 195,
   "jp": "{T:9A808080}「うっーす」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:9A808080}'Sup.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "offset": 229,
   "jp": "「あ、播磨さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, Harima-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 261,
   "jp": "「愛理と一緒にいた男って、播磨君だったのね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So the man with Eri was Harima-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,8 +174,8 @@
   "offset": 321,
   "jp": "「烏丸君じゃなかったんだ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So it wasn't Karasuma-kun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -201,8 +201,8 @@
   "offset": 365,
   "jp": "「何！　播磨だと」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!? Harima, did you say!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -213,8 +213,8 @@
   "offset": 388,
   "jp": "{T:9B808080}「メガネ……テメエここで何してやがる」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:9B808080}Four-Eyes... What the hell are you doin' here?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -225,8 +225,8 @@
   "offset": 439,
   "jp": "{T:9C808080}「貴様こそ、八雲君に付きまとうのは止めたまえ！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:9C808080}I should ask you that, cur! Cease hanging around Yakumo-kun at once!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "offset": 500,
   "jp": "「えっ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -249,8 +249,8 @@
   "offset": 515,
   "jp": "「八雲君、安心したまえ。君は僕が守る！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Rest easy, Yakumo-kun. I shall protect you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -261,8 +261,8 @@
   "offset": 560,
   "jp": "「いえ、あの……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, um...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -273,8 +273,8 @@
   "offset": 583,
   "jp": "「ちょ、ちょっと、やめなさいよ、二人とも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-Hey, stop it, both of you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -285,8 +285,8 @@
   "offset": 634,
   "jp": "「止めるな……メガネとは一度決着をつけなきゃなら\nねえ運命なんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't try and stop me... Me and Four-Eyes are fated to settle this once and for all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -297,8 +297,8 @@
   "offset": 704,
   "jp": "「何言ってるのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What are you talking about?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -309,8 +309,8 @@
   "offset": 727,
   "jp": "「分かってるじゃないか……。\n播磨、勝負だ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So you do understand... Harima, I challenge you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -321,8 +321,8 @@
   "offset": 777,
   "jp": "「ど、どうしよう……。\nなんだか分からないけどケンカが始まっちゃう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What do I do...? I don't really get it, but a fight's about to break out!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "offset": 851,
   "jp": "自ら止める\n八雲に頼む\n愛理ちゃんに頼む{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Stop them myself\\nAsk Yakumo to do it\\nAsk Eri-chan to do it",
+  "status": "done",
   "notes": ""
  }
 ]

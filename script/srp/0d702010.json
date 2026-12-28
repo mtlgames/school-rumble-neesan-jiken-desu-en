@@ -7,8 +7,8 @@
   "offset": 0,
   "jp": "あらためてスパーリング",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Sparring, Take Two",
+  "status": "done",
   "notes": ""
  },
  {
@@ -35,8 +35,8 @@
   "offset": 34,
   "jp": "「しかし、この間の事件にゃ～まいったな。\n海で遊べたのはよかったけど、その後、\nカレー屋巡りなんかさせられてさ。結局、塚本の\n独り相撲みたいなものだったんだから、もう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Man, that last case wore me out. The beach was fun, sure, but then we got dragged all over town to curry shops. And in the end Tsukamoto was just chasing her own tail. Sheesh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 208,
   "jp": "「そう言えば、あの日、一条が\nやたらと突っかかってきたよな。\nどうしてだったんだろう？\nうーん……何か無性に気になってきたぞっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come to think of it, Ichijo was really picking a fight with me that day. What was that all about? Hmm... Now it's seriously bugging me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 338,
   "jp": "「一条、今日もここにいるのかなぁ？\n……おっ、いたいた！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wonder if Ichijo's here again today... Oh, there she is!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 411,
   "jp": "「あ……周防さん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah... Suou-san?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 445,
   "jp": "「よおっ、一条。\nまた独りでトレーニングしてたのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Ichijo! Training all by yourself again?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 503,
   "jp": "「何か用ですか？\nスパーリングの続きでもやろうというのなら、\n相手になります」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Do you need something? If you'd like to continue our sparring match, I'll be your opponent.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 584,
   "jp": "「いや……そうじゃなくってさ。\nアンタ、あたしに敵意燃やしてただろ？\n理由を教えてもらわねーことには、\nどうにも気分が悪くってな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nah... it's not that. You were all fired up to take me down, right? I'm not gonna feel right till you tell me why.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 716,
   "jp": "「とぼけないでください。\n{T:B1828080}海辺で今鳥さんにひどいことしたくせに……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Please don't play innocent. {T:B1828080}Not after the horrible thing you did to Imadori-san at the beach...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,8 +184,8 @@
   "offset": 796,
   "jp": "「ひどいこと……？\nいや、あれは一種の正当防衛だよ。\n今鳥があたしにちょっかい出してくるから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Horrible thing...? C'mon, that was basically self-defense. Imadori kept trying to put the moves on me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -196,8 +196,8 @@
   "offset": 897,
   "jp": "「だからって、血にまみれて意識を失うような\nことをしなくても……！\n{T:B2828080}ひどいです、周防さん。だから、私……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Even so, you didn't have to leave him unconscious and covered in blood...! {T:B2828080}That was cruel, Suou-san. That's why I...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -208,8 +208,8 @@
   "offset": 1014,
   "jp": "「敵討ちの果たし合い……いや、スパーリングを？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You wanted a duel to avenge him... I mean, a sparring match?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -220,8 +220,8 @@
   "offset": 1067,
   "jp": "「あちゃー！\nもしかして、あたし、すっごく誤解されてる？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, jeez! Has she had totally the wrong idea about me this whole time?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -232,8 +232,8 @@
   "offset": 1129,
   "jp": "「違うんだ。烏丸スパイス事件の\n犠牲者になっちまったんだよ、今鳥のヤツ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You've got it wrong. Imadori was just another victim of the Karasuma Spice Case, the poor sap.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -244,8 +244,8 @@
   "offset": 1205,
   "jp": "{T:B3828080}「スパイス事件？　何ですか、それ？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:B3828080}The Spice Case? What's that?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -256,8 +256,8 @@
   "offset": 1254,
   "jp": "「烏丸が作った強烈なスパイスを舐めて、\n男子が次々と倒れた事件さ。\n一応、もう解決したんだけどな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma made this insanely strong spice, and the guys who tasted it dropped one after another. That was the whole case. It's been solved now, more or less.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "offset": 1355,
   "jp": "「今鳥さんも、スパイスを？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So Imadori-san had some of that spice, too?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -280,8 +280,8 @@
   "offset": 1388,
   "jp": "「ああ、海辺で……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, at the beach...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,8 +292,8 @@
   "offset": 1413,
   "jp": "「……ご、ごめんなさいっ。\n私、その……周防さんのこと、誤解してたみたいです！\n本当に、ごめんなさい！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I-I'm sorry! I, um... I think I completely misunderstood you, Suou-san! I'm so, so sorry!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -304,8 +304,8 @@
   "offset": 1522,
   "jp": "「そんなに頭下げるなよ。\n分かってくれたんなら、いいからさ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, quit bowing so much. As long as you get it now, we're good!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -316,8 +316,8 @@
   "offset": 1588,
   "jp": "「すみません、すみません、すみません……！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sorry, I'm sorry, I'm sorry...!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -328,8 +328,8 @@
   "offset": 1639,
   "jp": "「いや、もういいって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "C'mon, I said it's fine...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -340,8 +340,8 @@
   "offset": 1670,
   "jp": "「敵意むき出しであたしに向かってきたのと\n同じヤツとは思えねーな、この腰の低さは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hard to believe this is the same girl who came at me with murder in her eyes. She couldn't get any humbler...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -352,8 +352,8 @@
   "offset": 1760,
   "jp": "「なあ、一条。もう一度、手合わせ願えねーかな？\n今度は花井が邪魔したりしないだろうから、\n決着をつけよう。ただし、純粋にスポーツとして」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Ichijo. How about another round with me? Hanai shouldn't butt in this time, so let's settle it. But purely as a sport.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -364,8 +364,8 @@
   "offset": 1899,
   "jp": "「もう一度……スパーリングを？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Another round... of sparring?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -376,8 +376,8 @@
   "offset": 1936,
   "jp": "「ああ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -388,8 +388,8 @@
   "offset": 1951,
   "jp": "「ええ、喜んで！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, I'd love to!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -400,8 +400,8 @@
   "offset": 1974,
   "jp": "「よし！　いつでも来いっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right! Come at me whenever you want!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -412,8 +412,8 @@
   "offset": 2009,
   "jp": "「行きます！！\nたあぁぁぁぁぁぁぁぁぁ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Here I come!! Haaaaaaaaaaah!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "offset": 2057,
   "jp": "「むっ！　なんの！！\nアンタの動きは見きったぜ！\n先手必勝、必殺の……！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hup! Not bad!! But I've got your moves all figured out! Strike first, win first! Take my deadly...!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -436,8 +436,8 @@
   "offset": 2136,
   "jp": "「させません！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I won't let you!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "offset": 2168,
   "jp": "{T:B4828080}「いかんいかん、ケンカはいかーん！\n君たち、いい加減にしたまえ！！！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:B4828080}No, no, no! There will be no fighting! You two, that is quite enough!!!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -475,8 +475,8 @@
   "offset": 2250,
   "jp": "「ぐふっ！\nか、かかと……落とし……か……！　お見事！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gwah! A... An axe... kick... was it...!? Magnificent!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -487,8 +487,8 @@
   "offset": 2312,
   "jp": "「と……とどめは……ジャーマンスープレッ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A-And... to finish... a German supl...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -499,8 +499,8 @@
   "offset": 2363,
   "jp": "「――ク……ス……うぐぅぅぅ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "--e... x... Urrrgh!!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -511,8 +511,8 @@
   "offset": 2402,
   "jp": "「花井？　おいっ、花井？？\nったく……スパーリングの間に入ってくるから、\nこんな目に遭うんだぞ。\nしょーがねーなー、お前は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai? Hey, Hanai?? Sheesh... That's what you get for jumping into the middle of a sparring match. You're hopeless, you know that...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -523,8 +523,8 @@
   "offset": 2532,
   "jp": "「でも……花井さん、一生懸命だったですね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But... Hanai-san was trying so very hard, wasn't he?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -535,8 +535,8 @@
   "offset": 2579,
   "jp": "{T:B5828080}「……何が？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:B5828080}...Trying to do what?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -547,8 +547,8 @@
   "offset": 2606,
   "jp": "「分からないのですか？　……なら、いいです」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You don't know? ...Then never mind.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -559,8 +559,8 @@
   "offset": 2655,
   "jp": "「何だよ、教えてくれよ。気になるじゃねーか！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What? C'mon, tell me! Now I'm dying to know!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -571,8 +571,8 @@
   "offset": 2706,
   "jp": "「ふふふ♪」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hee hee hee♪",
+  "status": "done",
   "notes": ""
  }
 ]

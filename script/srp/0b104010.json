@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "ロシアの英雄！？",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "The Hero of Russia!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 28,
   "jp": "「アマレスか……。\n格闘技っつっても、しょせんはスポーツだろ？\n実戦向きじゃねぇし、興味ねぇな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Amateur wrestling, huh... Call it a martial art if you want, but it's still just a sport. No use in a real fight. Don't do a thing for me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 131,
   "jp": "「ま、中にはとんでもねー猛者もいるけどよ。\nたとえば、ロシアの英雄……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then again, there's some real monsters in that game. Take the hero of Russia, for example...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,8 +101,8 @@
   "offset": 216,
   "jp": "「あ、いたいた！\nおーい、カレリーン！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, there you are! Heeey, Karelin!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 269,
   "jp": "「そうそう、よく知ってるな、塚本。\n冷蔵庫を片手で担いで、\nマンション七階まで運んだっつー伝説を持つ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, that's the guy! You know your stuff, Tsukamoto. Legend has it he hauled a fridge up to the seventh floor with one arm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -144,8 +144,8 @@
   "offset": 378,
   "jp": "「なにぃーーーっ！！\nウチの学校に、そんな大物がっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "WHAAAT!? A big shot like that goes to our school!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,8 +156,8 @@
   "offset": 438,
   "jp": "{T:DF808080}「やべぇ……やべぇよ……。\nこんなことなら、色紙持ってくるんだったぜ！\n（なぜなら俺は、格闘技好き）」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:DF808080}Oh man... Oh man, oh man... If I'd known, I would've brought somethin' for him to autograph! (Because I happen to love martial arts.){t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,8 +188,8 @@
   "offset": 560,
   "jp": "{T:E0808080}「塚本さん……。\n部員の前で、その呼び方はちょっと……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:E0808080}Tsukamoto-san... Could you please not call me that in front of the team...?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "offset": 628,
   "jp": "{T:E1808080}「カレリン、練習中にゴメンね。\nちょっと聞きたいことがあって……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:E1808080}Sorry to bug you during practice, Karelin! There's something I wanted to ask you...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,8 +212,8 @@
   "offset": 706,
   "jp": "「なんだ……コイツのことかよ。\n期待して損したぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, great... It's just her. Got my hopes up for nothin'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,8 +224,8 @@
   "offset": 760,
   "jp": "「にしても……。\nこんなクソ暑いトコで、\nよく練習なんてしてられんな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Still... how the hell do they practice in a sweatbox like this...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,8 +236,8 @@
   "offset": 837,
   "jp": "「しかも、窮屈そうなモン身につけて。\nそういう格好は、海でこそ映えるってもんだぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And in those tight little outfits, too. Get-ups like that are meant for the beach.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,8 +248,8 @@
   "offset": 923,
   "jp": "「そう……。\n天満ちゃんなら、きっと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah... And on Tenma-chan, I just know it'd look...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -260,8 +260,8 @@
   "offset": 969,
   "jp": "「播磨君……。\n新しい水着、似合うかな……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun... Does my new swimsuit look good on me...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,8 +272,8 @@
   "offset": 1019,
   "jp": "「ああ……最高だぜ、天満ちゃん。\n君は浜辺に舞い降りた天使。\n恋するマーメイドさ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah... You're a knockout, Tenma-chan. You're an angel who's fluttered down to the shore. A mermaid in love!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,8 +284,8 @@
   "offset": 1106,
   "jp": "「うれしい！\n播磨君には、一番きれいなわたしを\n見てもらいたかったから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm so happy! I wanted you to be the one to see me at my prettiest, Harima-kun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -296,8 +296,8 @@
   "offset": 1185,
   "jp": "「イエス！\n夏といえば海！　海といえば恋！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes! Summer means the sea! And the sea means romance!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -308,8 +308,8 @@
   "offset": 1233,
   "jp": "「補習で二人きりになったこのチャンス、\n逃すわけにはいかないぜ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Remedial classes gave me this shot at bein' alone with her, and I ain't gonna blow it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "offset": 1303,
   "jp": "「なぁ、塚本。\n今度の日曜、俺と一緒に……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Tsukamoto. This Sunday, how 'bout you and me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -332,8 +332,8 @@
   "offset": 1351,
   "jp": "「この学校で、そんなことが？\nなんだか怖い……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Something like that, at our school? That's kind of scary...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -344,8 +344,8 @@
   "offset": 1403,
   "jp": "「うん、わたしもまだ信じられないよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I know. I still can't believe it myself...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,8 +356,8 @@
   "offset": 1448,
   "jp": "「でも、このまま放っておけないでしょ？\nそこでこの難事件を解決すべく、\n烏丸君の目撃情報を集めてるってワケ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But we can't just leave it like this, can we? So to solve this baffling case, I'm collecting eyewitness reports on Karasuma-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -368,8 +368,8 @@
   "offset": 1559,
   "jp": "「チッ……忘れてたぜ。\n今はとても、天満ちゃんを海に誘う\n雰囲気じゃないよな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tch... Forgot about that. No way I can ask Tenma-chan to the beach with the mood like this.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,8 +380,8 @@
   "offset": 1640,
   "jp": "「恨むぜぇ、烏丸をヤッた野郎……。\nてめぇをソッコーしょっ引いて、\nグレイトミッション、ゴーだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Damn you, whoever did Karasuma in... I'm gonna haul your ass in on the double, and then it's Great Mission: Go!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -392,8 +392,8 @@
   "offset": 1741,
   "jp": "「あ、烏丸さんといえば……。\nたしか、朝練のインターバルの時……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, speaking of Karasuma-san... I think it was during a break in morning practice...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -404,8 +404,8 @@
   "offset": 1811,
   "jp": "「えっ！？\n烏丸君を目撃したのっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh!? You saw Karasuma-kun!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -416,8 +416,8 @@
   "offset": 1851,
   "jp": "「でかしたぞ、アマレス女！\nこれで天満ちゃんとの\nスゥイートな思い出に一歩近づいた！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nice work, wrestler girl! That's one step closer to makin' suh-weet memories with Tenma-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -428,8 +428,8 @@
   "offset": 1940,
   "jp": "「うん。\n体育館の前を通り過ぎるのを、見かけたような……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. I think I saw him walk past the gym...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -440,8 +440,8 @@
   "offset": 2002,
   "jp": "「烏丸君が、ここを……？\nう～～～ん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun came by here...? Hmmmmm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -452,8 +452,8 @@
   "offset": 2048,
   "jp": "「すいません……。\nこんな情報、役に立ちませんよね？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sorry... That isn't any help at all, is it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -464,8 +464,8 @@
   "offset": 2106,
   "jp": "「ああ、その通りだぜ。\n通りかかったのを見かけただけじゃ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, you said it. Just seein' the guy walk by ain't gonna...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "offset": 2172,
   "jp": "「でかした、カレリン！\nおかげで事件が解決したわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nice work, Karelin! Thanks to you, the case is solved!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -488,8 +488,8 @@
   "offset": 2228,
   "jp": "「なんだって～～～っ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Say whaaat!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -500,8 +500,8 @@
   "offset": 2257,
   "jp": "「えっ！？\n事件が解決って……本当に！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh!? The case is solved...? Really!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,8 +512,8 @@
   "offset": 2303,
   "jp": "「それと、その呼び方は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And, um, about that nickname...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -524,8 +524,8 @@
   "offset": 2336,
   "jp": "「まさかこんなに早く、解決するなんて！\nわたしって、探偵の才能があるかも」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I never dreamed I'd solve it this fast! Maybe I've got a gift for being a detective!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -536,8 +536,8 @@
   "offset": 2414,
   "jp": "「どういうことなんだ、塚本？\n俺にはさっぱり分かんねぇ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's goin' on here, Tsukamoto? You lost me completely.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -548,8 +548,8 @@
   "offset": 2474,
   "jp": "「ふっふっふ……。\nさすれば教えてしんぜよう、ワトソン君」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh heh... Then allow me to enlighten thee, my dear Watson!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -560,8 +560,8 @@
   "offset": 2536,
   "jp": "「……ゴクリ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...*gulp*",
+  "status": "done",
   "notes": ""
  },
  {
@@ -572,8 +572,8 @@
   "offset": 2555,
   "jp": "「ところで……ワトソン君って誰だ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "By the way... who the heck's Watson?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -584,8 +584,8 @@
   "offset": 2596,
   "jp": "「わたしが推理するに……烏丸君はきっと、\nアマレス部の練習を見学していたんだわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "According to my deductions... Karasuma-kun must have been watching the wrestling team practice!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -596,8 +596,8 @@
   "offset": 2682,
   "jp": "「そこで、カレリン達の練習する姿に\n心打たれた烏丸君は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And then, deeply moved by the sight of Karelin and the others hard at work, Karasuma-kun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -608,8 +608,8 @@
   "offset": 2746,
   "jp": "「烏丸は……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -620,8 +620,8 @@
   "offset": 2767,
   "jp": "「教室で、ひとりアマレスを始めたのよっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Went to the classroom and started wrestling all by himself!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,8 +632,8 @@
   "offset": 2814,
   "jp": "「は……？？？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -644,8 +644,8 @@
   "offset": 2835,
   "jp": "「ほら、よくアクション映画を見た後で、\n主人公になりきっちゃうことってあるでしょ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You know how after you watch an action movie, you get totally caught up in being the hero?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -656,8 +656,8 @@
   "offset": 2923,
   "jp": "「烏丸君も同じ。\n教室で、見えない敵相手に……。\nひとりタックル！　ひとりフォール！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It was the same for Karasuma-kun. In the classroom, against an invisible foe... Solo tackle! Solo pin!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -668,8 +668,8 @@
   "offset": 3012,
   "jp": "「それって……。\nあんまり見たくない光景かも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... I don't think I'd really want to see that...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -680,8 +680,8 @@
   "offset": 3066,
   "jp": "「烏丸選手、見えない敵のバックを取って……。\nでた～～～！　ひとりジャーマン！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma gets behind his invisible foe, and... There it iiis! The solo German suplex!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -692,8 +692,8 @@
   "offset": 3152,
   "jp": "「……という具合に、\n弾みで床に思い切り頭を打ったってワケ！\nね？　名推理でしょ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...And that's how he ended up slamming his head on the floor! Well? Brilliant deduction, isn't it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -704,8 +704,8 @@
   "offset": 3239,
   "jp": "「はぁ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... I guess...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -716,8 +716,8 @@
   "offset": 3256,
   "jp": "「さすがは天満ちゃん。\n常人にはとても思いつかない発想だ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's my Tenma-chan. No ordinary mortal could've come up with that one...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -728,8 +728,8 @@
   "offset": 3322,
   "jp": "疑問を口にする\n全面肯定\n一条に聞く{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Voice a doubt\\nAgree completely\\nAsk Ichijo",
+  "status": "done",
   "notes": ""
  }
 ]

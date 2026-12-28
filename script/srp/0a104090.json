@@ -24,8 +24,8 @@
   "offset": 9,
   "jp": "「あれ？\nどのポケットだったかな…ドジビロンのマスク……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Which pocket was it in...? My Dojibiron mask...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 80,
   "jp": "「ドジビロンのマスク？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A Dojibiron mask?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 109,
   "jp": "「そう。正義のヒーロードジビロン。\nそのマスクを被れば勇気百倍。\n身体の奥から力が湧いてくるから、デートだってきっと\n緊張しないで済むよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yep! Dojibiron, the hero of justice! Put on his mask and you'll have a hundred times the courage! Power wells up from deep inside, so you won't even be nervous on a date!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -88,8 +88,8 @@
   "offset": 258,
   "jp": "「マスクを被ってデートするんですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'd wear a mask on the date?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 301,
   "jp": "「そう、心強いでしょ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yep! Doesn't it make you feel braver?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 328,
   "jp": "「は、恥ずかしいです……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Th-That's embarrassing...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 359,
   "jp": "「赤面ものだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Your face'd be bright red.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 380,
   "jp": "「大丈夫だよ。\nマスクで顔色は分からないもん。\nちょっと待ってね、今出すから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It'll be fine! Nobody can see what color your face is under a mask. Hang on, I'll get it out...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 465,
   "jp": "「いえ、あの……気持ちだけで……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, um... It's the thought that counts...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 504,
   "jp": "「えーっ、遠慮しなくてもいいのに」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Awww, you don't have to be shy!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 543,
   "jp": "「本当に……結構です」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Really... No, thank you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,8 +184,8 @@
   "offset": 570,
   "jp": "「効果てきめんなのに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But it works like a charm...",
+  "status": "done",
   "notes": ""
  }
 ]

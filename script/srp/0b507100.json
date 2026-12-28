@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「それから、姉さんのことをよろしくお願いします」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And also, please take good care of my sister.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 71,
   "jp": "「妹さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Little Sis...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 90,
   "jp": "「は、はいっ……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yes...!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 115,
   "jp": "「いまの言葉、もう一度聞かせてもらえないか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Could I hear you say that one more time?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 166,
   "jp": "「あの……\n姉さんのことをよろしくお願いします……ですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... \"Please take good care of my sister\"... is that what you mean?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 241,
   "jp": "「姉のことをよろしく……。\nあぁ……なんて甘美な響きなんだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "\"Take good care of my sister...\" Ahh... What a sweet, sweet sound...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 307,
   "jp": "「よろしく頼まれたぜ、妹さん！\nじゃ、アディオス！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Consider her taken care of, Little Sis! Okay, adios!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 363,
   "jp": "「アディオス……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Adios...?",
+  "status": "done",
   "notes": ""
  }
 ]

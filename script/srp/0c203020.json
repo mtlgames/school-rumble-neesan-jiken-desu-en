@@ -19,8 +19,8 @@
   "offset": 11,
   "jp": "「隠すこともないわね……よし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's no reason to hide it... All right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 55,
   "jp": "「私、見たわよ。烏丸君」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I saw him, you know. Karasuma-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 93,
   "jp": "「なっ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 117,
   "jp": "「どっ、どこでどこで！？\nいつ見たのいつ見たの！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-Where, where!? When did you see him, when did you see him!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 173,
   "jp": "「つ、ついさっきよ。\nＹＡＧＡＭＩ銀座でチラッと」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "J-Just a little while ago. I caught a glimpse of him at Yagami Ginza.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -118,8 +118,8 @@
   "offset": 227,
   "jp": "「え～っ？？？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   "offset": 248,
   "jp": "「……マジか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...For real?",
+  "status": "done",
   "notes": ""
  }
 ]

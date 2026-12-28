@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "天満ちゃんの危機",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma-chan in Peril",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 26,
   "jp": "「ふぅ……。\n近くに砂浜があってよかったぜ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Phew... Good thing there was a beach nearby...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,8 +56,8 @@
   "offset": 78,
   "jp": "「おい、塚本……。塚本……っ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Tsukamoto... Tsukamoto...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 115,
   "jp": "「はぁ……やっぱ気を失ってるみてーだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Haah... Looks like she really is out cold.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 158,
   "jp": "「ったく、無茶なことしやがって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sheesh, pullin' a crazy stunt like that...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   "offset": 231,
   "jp": "「ゴクリ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gulp...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -142,8 +142,8 @@
   "offset": 250,
   "jp": "「って、おい！　播磨拳児！！\nなに妙な想像働かせてるんだよ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa, hey! Kenji Harima!! What kinda weird stuff are ya imaginin'!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,8 +154,8 @@
   "offset": 318,
   "jp": "{T:80818080}「そりゃ、天満ちゃんは可愛い！\nこの世に可愛い罪（？）があれば、\n間違いなく懲役一億年はくらうほどになっ！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:80818080}Sure, Tenma-chan's cute! If bein' cute was a crime (?), she'd get a hundred million years behind bars, easy!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -166,8 +166,8 @@
   "offset": 437,
   "jp": "「そしていま、これ以上ないほど無防備な状態だ。\nだから……だからこそっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And right now, she couldn't be more defenseless. That's why... That's exactly why...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -178,8 +178,8 @@
   "offset": 515,
   "jp": "「男の価値が試されるってもんだぜ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This is where a man's worth gets put to the test!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "offset": 556,
   "jp": "「甘くみるなよ、カモメのジョニー。\n俺はたしかに不良だが、性根まで歪んじゃいねぇ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't underestimate me, Johnny the seagull. Sure, I'm a delinquent, but I ain't rotten to the core.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,8 +202,8 @@
   "offset": 642,
   "jp": "{T:81818080}「ストイックさにかけちゃ、ちょっとは自信が……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:81818080}When it comes to self-restraint, I'm pretty confident I...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "offset": 712,
   "jp": "「う……ん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mm... nn...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -238,8 +238,8 @@
   "offset": 733,
   "jp": "「うおぉーーーっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uoooooh!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,8 +250,8 @@
   "offset": 760,
   "jp": "{T:82818080}「あ、危ねぇ危ねぇ……。\nいま確実に、何かのメーターが振り切ったぜ……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:82818080}Th-That was close... Some kinda meter in me just went clean off the scale...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -262,8 +262,8 @@
   "offset": 844,
   "jp": "「まったく天満ちゃん……。\n君って奴ァ、どこまで俺を試せば気が済むんだ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Honestly, Tenma-chan... How far are ya gonna test me before you're satisfied...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -274,8 +274,8 @@
   "offset": 924,
   "jp": "「ここはとりあえず……。\n自制心が壊れちまう前に、天満ちゃんを起こそう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Anyway... I'd better wake Tenma-chan up before my self-control gives out...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -286,8 +286,8 @@
   "offset": 1004,
   "jp": "「おい、塚本……目ぇ覚ませよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Tsukamoto... Wake up.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -310,8 +310,8 @@
   "offset": 1050,
   "jp": "「……これって、思ったよりヤバくねぇか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Ain't this a lot worse than I thought?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -322,8 +322,8 @@
   "offset": 1097,
   "jp": "「たぶん、大量に水を飲んじまったんだな……。\n早いトコ、なんとかしねーと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She must've swallowed a ton of water... I gotta do somethin', and fast...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -334,8 +334,8 @@
   "offset": 1179,
   "jp": "「っても、誰かを助けに呼ぶ時間はねぇし……。\nここは、人工呼吸で……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's no time to go call for help, though... So it's gotta be artificial respiration...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "offset": 1253,
   "jp": "「じ、人工呼吸……！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A-Artificial respiration...!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -358,8 +358,8 @@
   "offset": 1282,
   "jp": "「それって、マウス・トゥ・マウス……\nよーするに、キ、キ、キ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's mouth-to-mouth... In other words, a k-k-k...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -370,8 +370,8 @@
   "offset": 1352,
   "jp": "「キスってことだよなぁっ、おい！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A kiss! That's what that is, right!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -382,8 +382,8 @@
   "offset": 1393,
   "jp": "「お、落ち着け、播磨拳児……。\n冷静になって考えろ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "C-Calm down, Kenji Harima... Cool your head and think...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -394,8 +394,8 @@
   "offset": 1453,
   "jp": "「たしかに、無防備な女にキスするってのは、\n男としてサイテーな行為だ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sure, kissin' a defenseless woman's the lowest thing a man can do.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -406,8 +406,8 @@
   "offset": 1527,
   "jp": "「だが、これは純粋な人命救助だろ？\n俺に不純な気持ちなど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But this is purely to save a life, right? As if I'd have any impure...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -418,8 +418,8 @@
   "offset": 1593,
   "jp": "ちょっとだけなら……\n不純じゃなく、本気だ\nあるわけない！{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe just a little...\\nIt ain't impure, it's for real\\nNo way in hell!",
+  "status": "done",
   "notes": ""
  }
 ]

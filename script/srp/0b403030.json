@@ -19,8 +19,8 @@
   "offset": 9,
   "jp": "「お姉さんのお世話になるか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Guess I'll lean on Onee-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 57,
   "jp": "「いや、待てよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, wait a sec...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 93,
   "jp": "「う～ん……。\nハリオ、あのコにフラれちゃったんだね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm... So that girl turned you down, Hario.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 151,
   "jp": "「それでそんな暗い顔してるんだ？\nでも、深刻に考えるコトないよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is that why you're wearing such a gloomy face? Now, now, no need to take it so hard...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 223,
   "jp": "「だって……恋なんていくらでもできるんだから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "After all... you can fall in love as many times as you like.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 274,
   "jp": "「どう……？\n目の前に、キミに興味津々の女子がいるんだけど？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What do you say...? There's a girl right in front of you who's very interested in you, you know?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 340,
   "jp": "「いや……やめとこう。\nお姉さんはなぜか親身になってくれるが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nah... Better not. For some reason Onee-san's always real good to me, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 410,
   "jp": "「こんな漫画見せたら、\nいまの状況をさらけ出すみてーなもんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Showin' her this manga would be like layin' my whole situation bare.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 476,
   "jp": "「ま、ここはいつも通り妹さんに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eh, I'll go with Little Sis, same as always...",
+  "status": "done",
   "notes": ""
  }
 ]

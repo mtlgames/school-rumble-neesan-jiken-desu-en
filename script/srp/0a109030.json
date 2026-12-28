@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「死体が忽然と姿を消すなんて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "For a dead body to just suddenly vanish...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 57,
   "jp": "「死体は独りでに消えたりしないぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Dead bodies don't vanish on their own.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 96,
   "jp": "「ということは、やっぱり誰かが烏丸君の亡骸を隠した\nってことになるよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Which means somebody must have hidden Karasuma-kun's remains.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 172,
   "jp": "「ああ、おそらく犯人だろうな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, probably the culprit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 207,
   "jp": "「犯人は校内にいたのね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So the culprit was inside the school!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 236,
   "jp": "「俺達が聞き込みをしている隙に現場に舞い戻ってくる\nなんざ、いい度胸してるぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sneakin' back to the scene while we were off questionin' people... They got some nerve.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 318,
   "jp": "「事件はまだ続いていたのね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So the case isn't over yet...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 355,
   "jp": "「問題は何のために死体を隠したか、だな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The question is, why'd they hide the body?",
+  "status": "done",
   "notes": ""
  }
 ]

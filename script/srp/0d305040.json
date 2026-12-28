@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「と、ところでさ、今鳥！\nえーと、そのカレーって甘口かな？　辛口かな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "S-So hey, Imadori! Uh, is that curry mild? Or is it hot?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 94,
   "jp": "「こういうところのカレーは、たいてい中辛じゃん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The curry at places like this is pretty much always medium.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 147,
   "jp": "「そ、そうだよなー、当たり前だよなー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah, of course it is. Obviously.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 190,
   "jp": "「ってゆーか、美コちんはオレのタンコブよりも\nカレーの味の方が心配なんだね？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So, like, you're more worried about how the curry tastes than about my lump, huh, Miko-chin?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 272,
   "jp": "「い、いや、別にそーゆーわけでは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-No, it's not like that or anything...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 315,
   "jp": "「美コちんのせいで、オレはとっても\n痛い思いをしているのに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm in so much pain here, and it's all your fault, Miko-chin...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 383,
   "jp": "「分かった、分かったよ！\n手当てしてやるから、見せてみ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, okay! I'll patch you up, so let me see it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 445,
   "jp": "「なーんちゃって……ウソだよ～。\nちっとも心配してくれないから、イジケてみただけ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Juuust kidding! You weren't worried about me at all, so I was, like, pretending to sulk.",
+  "status": "done",
   "notes": ""
  }
 ]

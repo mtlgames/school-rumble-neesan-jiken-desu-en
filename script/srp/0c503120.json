@@ -19,8 +19,8 @@
   "offset": 11,
   "jp": "「ここはひとつ……意表を突いて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Just this once... let's try the unexpected.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 57,
   "jp": "「八雲かしら？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo, perhaps?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 87,
   "jp": "「え」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 107,
   "jp": "「この狼藉者ーーーっ！！\nそこになおれーーーっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You SCOUNDREL!! On your knees and face your judgmeeent!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 163,
   "jp": "「えぇ～っ！？\nそー言われても～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat!? Don't yell at meee!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,8 +140,8 @@
   "offset": 210,
   "jp": "「はい花井君、安心して。\n八雲は犯人ではないわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, Hanai-kun, you can relax. Yakumo is not the culprit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 262,
   "jp": "「とーぜんだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But of course!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 283,
   "jp": "「愛理ちゃん、その推理の理由は？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's the reason for your deduction, Eri-chan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "offset": 322,
   "jp": "「はあ？　理由が必要なの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What? I need a reason?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,8 +188,8 @@
   "offset": 355,
   "jp": "「ないよーね。\nでも八雲も被疑者の一人だったのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I guess you don't have one. But Yakumo was one of my suspects, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "offset": 409,
   "jp": "「バカなーーーっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "IMPOSSIBLE!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,8 +212,8 @@
   "offset": 436,
   "jp": "「なぜ八雲が被疑者か……\nだって八雲はカレー料理が得意！！\nとうぜんカレースパイスにも興味津々！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why was Yakumo a suspect...? Because she's great at making curry!! So naturally, she'd be super interested in curry spice!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,8 +224,8 @@
   "offset": 537,
   "jp": "「……そうね……興味は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...That's true... I am interested...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,8 +236,8 @@
   "offset": 570,
   "jp": "「なッ……！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wha...!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,8 +248,8 @@
   "offset": 591,
   "jp": "「でも八雲の性格で烏丸君を脅すことは不可能！\nすなわち、犯人は他にいる！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But with her personality, Yakumo could never threaten Karasuma-kun! Therefore, the culprit is someone else!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -260,8 +260,8 @@
   "offset": 669,
   "jp": "「え……と言うと？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh...? Meaning?",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -19,8 +19,8 @@
   "offset": 11,
   "jp": "「しゃーないなぁ、ここまで関わっちまったんだ、最後\nまで付き合ってやるか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, for crying out loud. I'm in this deep already, guess I'll stick with her to the end.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 98,
   "jp": "「まさか、協力しようなんて思ってるんじゃないでしょ\nうね、美琴！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't tell me you're actually thinking of helping her, Mikoto!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 179,
   "jp": "「え？　思ってるよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Yeah, I am...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 208,
   "jp": "「あきれた！　天満の言ってることは、カレー限定の食\nいだおれよ。冗談じゃないわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Unbelievable! What Tenma wants is for us to eat till we drop, on nothing but curry. You can't be serious.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 292,
   "jp": "「塚本１人にやらせたらホントに食いだおれちまうかも\nしれねーけど、みんなで手分けしてやれば……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If we let Tsukamoto do it alone, she might really eat till she drops. But if we all split up...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 401,
   "jp": "「ありがとう、美コちゃん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you, Miko-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 443,
   "jp": "「私もできる限り協力するね、姉さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll help as much as I can too, Nee-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 495,
   "jp": "「私も……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So will I.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -181,8 +181,8 @@
   "offset": 512,
   "jp": "「ありがとう、八雲、晶ちゃん！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you, Yakumo, Akira-chan!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 551,
   "jp": "「……だとさ。どうする、沢近？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...You heard 'em. What about you, Sawachika?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   "offset": 588,
   "jp": "「し、仕方がないわね。やればいいんでしょ、やれば」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-I suppose I have no choice. Fine, I'll do it. Happy?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,8 +217,8 @@
   "offset": 643,
   "jp": "「ありがとう！　愛理ちゃんっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you! Eri-chan!!",
+  "status": "done",
   "notes": ""
  }
 ]

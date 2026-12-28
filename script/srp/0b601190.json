@@ -19,8 +19,8 @@
   "offset": 9,
   "jp": "「それは……どういう意味だ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's... that supposed to mean?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 53,
   "jp": "「ビーチバレーで、愛理ちゃんと播磨君ペアは\n花井君たちに負けたわよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In beach volleyball, you and Harima-kun lost to Hanai-kun's team, didn't you, Eri-chan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 136,
   "jp": "「それがなに？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What of it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 157,
   "jp": "「まさかとは思うけど、\nヒゲが負けた腹いせに花井君を襲って、\n返り討ちにあってしまった……とでも言うつもり？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You can't possibly mean that Whiskers attacked Hanai-kun out of spite for losing, and got himself beaten instead...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 270,
   "jp": "「あ～っ、ずる～い！\n今から言おうと思ってたところなのに～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aaah, no faaair! I was just about to say that!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 347,
   "jp": "「って、図星なのかよ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait, she nailed it!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 378,
   "jp": "「推理したのは\nわたしなんだから！\n証人は発言を慎みなさいっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm the one who made the deduction! The witness will kindly watch what she says!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 443,
   "jp": "「天満、あんた……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma, you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 477,
   "jp": "「……沢近、この際だから、\n塚本の気の済むまで、\n付き合ってやろうよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Sawachika, we've come this far. Let's just play along till Tsukamoto's satisfied.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -181,8 +181,8 @@
   "offset": 550,
   "jp": "「ええー、もう帰りたい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ugh, I want to go home...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 583,
   "jp": "「そこっ！　私語は慎むっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You there! No talking!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,8 +217,8 @@
   "offset": 625,
   "jp": "「本当にごめんなさい……姉が迷惑をかけて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm really sorry... My sister is causing you so much trouble...",
+  "status": "done",
   "notes": ""
  }
 ]

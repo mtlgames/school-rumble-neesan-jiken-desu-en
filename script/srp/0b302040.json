@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「泳いであそこまで行ったら間に合わねぇ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If I swim all the way over there, I'll never make it in time...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,8 +33,8 @@
   "offset": 58,
   "jp": "「こうなれば、イチかバチか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then it's all or nothin'...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 95,
   "jp": "「播拳蹴！！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima Fist: Kick!!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 127,
   "jp": "「よっしゃ！\n播拳蹴の起こした波が、\nいい具合に天満ちゃんを浜辺に運んでるぜ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Awright! The waves from my Harima Fist: Kick are carryin' Tenma-chan to the beach, nice and smooth!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 210,
   "jp": "「さーて、俺もあそこに向かうとするか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, guess I'll head over there, too.",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「ごめんなさい、さわちかさん。\nわたしがわるかったです」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I am sorry, Sawachika-san. It was my fault.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,8 +32,8 @@
   "offset": 69,
   "jp": "「……以上、終わり！　じゃあな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...That's it, the end! See ya.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,8 +56,8 @@
   "offset": 115,
   "jp": "「なによ！\nその、まったく気持ちのこもっていない謝り方は！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What was that!? There wasn't one bit of feeling in that apology!",
+  "status": "done",
   "notes": ""
  }
 ]

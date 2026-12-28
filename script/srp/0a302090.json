@@ -27,8 +27,8 @@
   "offset": 9,
   "jp": "「ところでよ、塚本……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Say, Tsukamoto...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 47,
   "jp": "「ん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 60,
   "jp": "「せ、せっかく海に来たんだからよ……なにか\nしたいことはねーのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "S-Since we came all the way to the sea... ain't there somethin' you wanna do?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 132,
   "jp": "「したいこと？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Something I want to do?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 153,
   "jp": "「……俺…つ、つき合うぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I'll... I-I'll go with ya.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 184,
   "jp": "「あーそれって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ohhh, I know what this is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -118,8 +118,8 @@
   "offset": 209,
   "jp": "「お、俺は、や、やましいことを\n考えている訳じゃなくて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-I ain't thinkin' about nothin' sh-shady here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   "offset": 273,
   "jp": "「またみんなと\nはぐれて迷子になっちゃうと思ったんでしょ～～、\nも～そんなことしないよ～～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You thought I'd get separated from everybody and get lost again, didn't yooou? Oh, come on, I won't do that agaaain!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -142,8 +142,8 @@
   "offset": 368,
   "jp": "「あ、いや……そのなんだ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uh, nah... It's, y'know...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,8 +154,8 @@
   "offset": 403,
   "jp": "「でも……そーまで言うんなら、ボディガードを\nやってもらおっかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But... if you insist, maybe I'll have you be my bodyguard...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -166,8 +166,8 @@
   "offset": 477,
   "jp": "「ボ、ボ、ボ、ボ、ボディガード！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "B-B-B-B-Bodyguard!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -178,8 +178,8 @@
   "offset": 518,
   "jp": "「播磨君なら安心だもんね♪」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I know I'm safe with you, Harima-kun♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "offset": 551,
   "jp": "「ま……任せな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "L... Leave it to me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,8 +202,8 @@
   "offset": 576,
   "jp": "「播磨君どうしたの？　お腹でも痛いの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's wrong, Harima-kun? Does your tummy hurt?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -214,8 +214,8 @@
   "offset": 621,
   "jp": "「大丈夫だ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm fine!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "offset": 640,
   "jp": "「じゃー夏の海を満喫しよ～～っ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, let's enjoy the summer sea to the fullest!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -238,8 +238,8 @@
   "offset": 679,
   "jp": "「おうっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah!",
+  "status": "done",
   "notes": ""
  }
 ]

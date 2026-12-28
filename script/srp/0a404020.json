@@ -23,8 +23,8 @@
   "offset": 11,
   "jp": "「あのオープンカー、雨宿りかな……オープンカーって\nこんなとき最悪よね。あれに乗ってるカップル、デート\nが台無しだよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is that convertible waiting out the rain...? A convertible's the worst at a time like this. That couple's date is totally ruined...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -35,8 +35,8 @@
   "offset": 136,
   "jp": "「……ええ！？　ウエディングドレス姿！？\nあ、白いタキシードの男の人も見えた！\nそっか！　あれって、結婚式の後に新郎新婦が街を車で\n走るってやつね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Whaaat!? She's in a wedding dress!? And there's a man in a white tuxedo! I get it! It's the bride and groom driving through town after the wedding!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 288,
   "jp": "「こんな雨になっちゃって……\nデートが台無しどころじゃないよね、\nせっかく一生の思い出づくりなのに！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And now it's raining on them... That's way worse than a ruined date! This was supposed to be the memory of a lifetime!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 393,
   "jp": "「でも、もしかしたらこんなハプニングがあったほうが\nかえって盛り上がるのかな？\n一生忘れられないかも……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But maybe a little mishap like this makes it even more exciting? Maybe they'll never forget it as long as they live...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 513,
   "jp": "「僕は幸せだなぁ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm so happy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 545,
   "jp": "「わたしも幸せ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm happy, too!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 568,
   "jp": "「雨の中をオープンカーでドライブすることになっても\n幸せかい？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Are you happy even if we have to drive a convertible in the rain?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 636,
   "jp": "「もちろんよ！　あなたがいればなんだって……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Of course I am! As long as I have you, I don't care about anything else...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 689,
   "jp": "「いいなあ……！\nわたしもあれ、やりた～い！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's so nice...! I want to do that tooo!",
+  "status": "done",
   "notes": ""
  }
 ]

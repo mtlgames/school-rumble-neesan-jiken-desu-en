@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「まず気になるのは、犯人の目的です」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What puzzles me first of all is the culprit's motive.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 59,
   "jp": "「おう、それは俺も気になってる」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, I've been wonderin' about that, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 96,
   "jp": "「そもそも今回の事件が一人の犯人による、\n連続犯行なのか……それもまだ不明ですよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "To begin with, we still don't even know whether this case is a series of crimes by a single culprit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 184,
   "jp": "「たしかにそうだが……逆に\nこれだけ立て続けに事件が起きていながら、\nそれが偶然連続したってのも\nちょっとおかしくないか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "True, but... flip it around. All these incidents one right after another, and it's just a coincidence? Don't that seem kinda weird?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 310,
   "jp": "「ええ……私もそれが引っかかるんです」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes... That bothers me, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 353,
   "jp": "「偶然か、それとも仕組まれた連続事件なのか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is it a coincidence, or did somebody plan the whole series...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 406,
   "jp": "「それがわからねぇと、犯人の目的も\n見えてこねぇってことだよな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And unless we know that, we ain't gonna figure out the culprit's motive, either.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 474,
   "jp": "「はい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes...",
+  "status": "done",
   "notes": ""
  }
 ]

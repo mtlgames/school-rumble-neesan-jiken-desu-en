@@ -23,8 +23,8 @@
   "offset": 11,
   "jp": "「……よし。右に曲がろう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Okay. I'll turn right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -35,8 +35,8 @@
   "offset": 42,
   "jp": "「ふぅ……ここまで来れば……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "*Phew*... Now that I've come this far...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,8 +65,8 @@
   "offset": 86,
   "jp": "「きゃっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eek!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "offset": 116,
   "jp": "「おわっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "offset": 135,
   "jp": "「痛……っ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ow...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "offset": 152,
   "jp": "「バカ野郎！！　危ねぇじゃねぇかっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Dumbass!! Watch it, will ya!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "offset": 197,
   "jp": "「ご、ごめんなさい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-I'm sorry...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "offset": 226,
   "jp": "「ったく、どこに眼ぇ付けて歩いてやがる！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sheesh, where the hell were you lookin'!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "offset": 273,
   "jp": "「……播磨、さん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Harima-san?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -181,8 +181,8 @@
   "offset": 307,
   "jp": "「おう、俺ぁ播磨拳児だ……って……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, that's me, Kenji Harima... Wait...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 348,
   "jp": "「えっと、この体勢は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, the position we're in is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   "offset": 379,
   "jp": "「ア、アンタは妹さん……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A-Ain't you... Little Sis...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,8 +217,8 @@
   "offset": 412,
   "jp": "「こんなに間近に播磨さんの顔があるってことは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If Harima-san's face is this close to mine...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -241,8 +241,8 @@
   "offset": 484,
   "jp": "「播磨さんが、私の上にいるわけで……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That means Harima-san is on top of me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -253,8 +253,8 @@
   "offset": 527,
   "jp": "「あ、あの……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Um...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,8 +265,8 @@
   "offset": 548,
   "jp": "「……へ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -277,8 +277,8 @@
   "offset": 565,
   "jp": "「あの、動けないんですが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, I can't move...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -289,8 +289,8 @@
   "offset": 600,
   "jp": "「おあっと！　わ、悪ぃ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa, jeez! M-My bad!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,8 +301,8 @@
   "offset": 633,
   "jp": "「これはいわば出会い頭の突発事故だ！　決してやま\nしい思いがあるわけじゃないんだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It was a freak accident, see!? We just ran smack into each other! I swear I wasn't tryin' anything funny!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -313,8 +313,8 @@
   "offset": 721,
   "jp": "「だ、だからだな、このことはお姉さんにはくれぐれ\nも秘密にしておいて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "S-So, uh, whatever you do, keep this a secret from your big sister, okay...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -325,8 +325,8 @@
   "offset": 799,
   "jp": "「は、はあ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Oh, I see...",
+  "status": "done",
   "notes": ""
  }
 ]

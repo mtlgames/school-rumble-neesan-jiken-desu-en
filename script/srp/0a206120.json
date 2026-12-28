@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「美コちゃん、どうしよう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Miko-chan, what should we do...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 53,
   "jp": "「そうだな……。\nもしかしたら、沢近が何か新しい情報をつかんでるかも\nしれないから、それに期待しよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's see... Sawachika might've gotten hold of something new, so let's pin our hopes on that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 158,
   "jp": "「愛理ちゃん、どうしてるかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I wonder how Eri-chan's doing...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 204,
   "jp": "「ケータイで連絡してみたら」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Try calling her cell.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 237,
   "jp": "「そうだな、沢近のとこに電話してみるわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good idea. I'll give Sawachika a call.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 282,
   "jp": "「美コちゃん、お願い」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Please do, Miko-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 309,
   "jp": "「ちょっと待ってろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hang on a sec.",
+  "status": "done",
   "notes": ""
  }
 ]

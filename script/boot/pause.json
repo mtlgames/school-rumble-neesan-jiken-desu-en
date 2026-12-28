@@ -11,8 +11,8 @@
   "max": 31,
   "jp": "クイックセーブしました。(%02d)",
   "box": "pause",
-  "en": "",
-  "status": "todo",
+  "en": "Quicksave complete. (%02d)",
+  "status": "done",
   "notes": ""
  },
  {
@@ -27,8 +27,8 @@
   "max": 23,
   "jp": "タイトルに戻りますか？",
   "box": "pause",
-  "en": "",
-  "status": "todo",
+  "en": "Return to title?",
+  "status": "done",
   "notes": ""
  }
 ]

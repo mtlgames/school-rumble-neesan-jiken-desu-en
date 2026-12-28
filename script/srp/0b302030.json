@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「そうだ！\nたしかこの辺りに、アザラシのあいつが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's it! I'm pretty sure that seal I know lives around here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "offset": 67,
   "jp": "「久しぶりだなぁ、おめー。\nだが、再会を喜んでるヒマはねぇんだ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Long time no see, buddy. But we got no time to celebrate...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 139,
   "jp": "「悪いが、その女の子を浜辺に運んでくれ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sorry to ask, but carry that girl to the beach!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 186,
   "jp": "「ありがとよ……。\nやっぱ動物との友情は永遠だぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thanks, pal... Friendship with animals really is forever.",
+  "status": "done",
   "notes": ""
  }
 ]

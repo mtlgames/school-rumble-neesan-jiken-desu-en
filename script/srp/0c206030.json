@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「空に浮いてる……ってことは……\nまさかとは思うけど……ＵＦＯ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm floating in the air... which means... no, it couldn't be... a UFO!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 92,
   "jp": "「ええっ！　私、さらわれちゃうの！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat!? I'm being abducted!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 135,
   "jp": "「って、なに考えてるのよ……。\nそんなこと、あり得ないじゃない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait, what am I thinking...? That's simply not possible!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 205,
   "jp": "「と言っても……こうして空に\n浮いてること自体、あり得ないけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That said... floating in the air like this isn't possible in the first place...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 277,
   "jp": "「だいたい、ＵＦＯだったら\nあんなに揺れたりしないわよね。\nじゃあ……何？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Besides, a UFO wouldn't have shaken that much. Then... what is it?",
+  "status": "done",
   "notes": ""
  }
 ]

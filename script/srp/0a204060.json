@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「じゃあ、愛理ちゃん、一緒に烏丸君を捜そっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, Eri-chan, let's look for Karasuma-kun together!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 69,
   "jp": "「えっ、私？　私は一人でいいわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What, me? I'm fine on my own.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -62,8 +62,8 @@
   "offset": 106,
   "jp": "「えーっ、どうして？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat? How come?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,8 +74,8 @@
   "offset": 133,
   "jp": "「足手まといはいらないもの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I don't need any dead weight.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "offset": 166,
   "jp": "「がーーーん、愛理ちゃん、ヒドイ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gaaasp! Eri-chan, that's so mean!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -114,8 +114,8 @@
   "offset": 214,
   "jp": "「キツイな沢近。もうちょっとオブラートに包めよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harsh, Sawachika. You could sugarcoat it a little.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "offset": 267,
   "jp": "「そんなこと言うなら、\n美琴が天満と組めばいいでしょ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If that's how you feel, then why don't you team up with Tenma, Mikoto?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "offset": 325,
   "jp": "「なっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wha--!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,8 +150,8 @@
   "offset": 340,
   "jp": "「あら、ヤなの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh? You don't want to?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "offset": 363,
   "jp": "「バ、バカ言うなよ。\nいいぜ、あたしが塚本と組むよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "D-Don't be stupid. Fine, I'll team up with Tsukamoto.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,8 +174,8 @@
   "offset": 419,
   "jp": "「美コちゃんよろしくね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm counting on you, Miko-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,8 +186,8 @@
   "offset": 448,
   "jp": "「お、おお……よろしくな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah... Same here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -198,8 +198,8 @@
   "offset": 479,
   "jp": "「さすが美琴、頼りになるわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's our Mikoto. So dependable.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -210,8 +210,8 @@
   "offset": 512,
   "jp": "「ま、まかせろよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "L-Leave it to me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,8 +234,8 @@
   "offset": 546,
   "jp": "「顔が引きつってるよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Your face is twitching.",
+  "status": "done",
   "notes": ""
  }
 ]

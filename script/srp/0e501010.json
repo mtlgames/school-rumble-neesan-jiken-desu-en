@@ -8,8 +8,8 @@
   "offset": 0,
   "jp": "播磨さんと自宅へ",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Home with Harima-san",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,8 +32,8 @@
   "offset": 26,
   "jp": "「う～ん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -62,8 +62,8 @@
   "offset": 54,
   "jp": "「姉さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 82,
   "jp": "「待ってろよ、塚本。もうじき家に着くからな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hang on, Tsukamoto. We're almost at your place.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 131,
   "jp": "「たしかこの道をまっすぐだったな、妹さん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It was straight down this road, right, Little Sis?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -118,8 +118,8 @@
   "offset": 178,
   "jp": "「は、はい。あと２、３分だと思います」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yes. I think it's another two or three minutes.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   "offset": 221,
   "jp": "「わかった」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Got it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -142,8 +142,8 @@
   "offset": 238,
   "jp": "「あの、播磨さん……姉さん重くないですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, Harima-san... Isn't Nee-san heavy?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,8 +154,8 @@
   "offset": 287,
   "jp": "「ああ、だいじょうぶ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nah, I'm fine.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -166,8 +166,8 @@
   "offset": 314,
   "jp": "「ただいま」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm home.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -178,8 +178,8 @@
   "offset": 331,
   "jp": "「お、おじゃまするぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "S-Sorry to barge in.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "offset": 358,
   "jp": "「ふぅ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Phew...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,8 +202,8 @@
   "offset": 375,
   "jp": "「あ、あの……部屋に上がっていただけますか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Um... would you please come inside?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -214,8 +214,8 @@
   "offset": 426,
   "jp": "「い、いや、滅相もねぇぜ！　俺はここで……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-No, no way, I couldn't! I'll just stay right here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "offset": 475,
   "jp": "「いえ、その……私一人では\n姉さんを部屋まで\n連れて行けそうにもないので……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, um... I don't think I can get Nee-san to her room all by myself...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -238,8 +238,8 @@
   "offset": 556,
   "jp": "「あ……ああ。そ、そりゃあそうだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... Yeah. R-Right, guess you can't.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,8 +250,8 @@
   "offset": 597,
   "jp": "「とりあえず居間に布団を敷きますから、\nそこまで運んでもらえますか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll lay out a futon in the living room for now. Could you carry her that far?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -262,8 +262,8 @@
   "offset": 671,
   "jp": "「おう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sure thing.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -274,8 +274,8 @@
   "offset": 684,
   "jp": "声をかける\n声をかけない{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Say something to him\\nDon't say anything",
+  "status": "done",
   "notes": ""
  }
 ]

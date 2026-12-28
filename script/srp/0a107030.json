@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「播磨君、先生に事情を説明して」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun, explain the situation to her!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 55,
   "jp": "「えっ、俺が？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 76,
   "jp": "「お願い」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Please!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 91,
   "jp": "「わ、分かった。任せろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "G-Got it. Leave it to me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 120,
   "jp": "「あ、あのよ……俺達は今、殺人事件の捜査で忙しいん\nだよ。だから、補習なんか受けてる場合じゃねえんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "S-So, listen... We're busy investigatin' a murder case right now. We ain't got time to be takin' remedial classes.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "offset": 235,
   "jp": "「そんなこと言って、本当は塚本君と二人っきりで遊び\nに行きたいだけなんじゃないのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So you say, but isn't the truth that you just want to go off and have fun alone with Tsukamoto-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 325,
   "jp": "「バ、バカ、そんなんじゃねえよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "D-Dummy! It ain't like that!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 362,
   "jp": "「鼻が膨らんでるぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Your nostrils are flaring.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -146,8 +146,8 @@
   "offset": 387,
   "jp": "「い、いけね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-Whoops.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   "offset": 406,
   "jp": "「デートも構わないが、その前にやるべきことはちゃん\nとやらないとな。また進級が危なくなるぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I don't mind you going on dates, but first you have to do what needs doing. Or you'll be in danger of being held back again.",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -25,8 +25,8 @@
   "offset": 9,
   "jp": "「これは、きっとカレリンの落し物だよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This must be something Karelin dropped!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -37,8 +37,8 @@
   "offset": 54,
   "jp": "「てことはまさか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Which means... it can't be...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 81,
   "jp": "「カレリンが犯人！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karelin's the culprit!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 117,
   "jp": "「ええっ！？\nどーしたらそういう結論になるのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!? How on earth do you arrive at that conclusion!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 180,
   "jp": "「２－Ｃって文字と一条先輩にどんな関係があるの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What do the characters \"2-C\" have to do with Ichijo-senpai?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 244,
   "jp": "「やな予感してきたよ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uh-oh, I've got a bad feeling about this...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 282,
   "jp": "「なあ塚本、おまえ２－Ｃを何だと思ってるんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Tsukamoto, just what do you think 2-C is?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 335,
   "jp": "「え～？　美コちゃん、わかんなかったの？\n２－Ｃは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? You mean you didn't get it, Miko-chan? 2-C is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 395,
   "jp": "「２階のＣ号室って意味じゃない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It means second floor, room C, of course!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -208,8 +208,8 @@
   "offset": 460,
   "jp": "「えっとつまり……\n一条は２階のＣ号室に住んでいるとでも……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, so what you're saying is... Ichijo lives on the second floor, in room C...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -220,8 +220,8 @@
   "offset": 528,
   "jp": "「そうだね！\n行ったことないけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's right! I've never been there, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -232,8 +232,8 @@
   "offset": 570,
   "jp": "「なるほどな～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, I see, I see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -244,8 +244,8 @@
   "offset": 591,
   "jp": "「なわけねーだろ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Like hell she does!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -256,8 +256,8 @@
   "offset": 616,
   "jp": "「ごめ～ん。だって２－Ｃってなんだか\nわかんないんだもん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sorryyy! It's just that I don't know what 2-C is supposed to mean...",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -22,8 +22,8 @@
   "offset": 11,
   "jp": "「……やっぱり、高野先輩が言っていた通りこのまま\nにしておいた方がいいかも」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Maybe we really should leave him like this, as Takano-senpai said.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,8 +56,8 @@
   "offset": 100,
   "jp": "「しばらく起きそうにないから、このまま寝かせてお\nいてあげよ、サラ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He doesn't look like he'll wake up for a while, so let's just let him sleep, Sarah.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 181,
   "jp": "「うん、そうだね。冬じゃないから、凍死する心配も\nないしね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, you're right. It's not winter, so at least he won't freeze to death.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 245,
   "jp": "「う、うん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Okay...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "offset": 266,
   "jp": "「一応、花井先輩が部室にいることを刑部先生に報告\nしてから、帰ろう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Before we go home, let's at least tell Osakabe-sensei that Hanai-senpai is in the clubroom.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 338,
   "jp": "「うん、そうだ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, good ide...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 363,
   "jp": "「サラ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sarah...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   "offset": 393,
   "jp": "「ヤークーモーン……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yaaa... kuuu... mooon...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,8 +170,8 @@
   "offset": 420,
   "jp": "「は、花井先輩……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-Hanai-senpai...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "offset": 456,
   "jp": "「ヤークーモーン……どーこーだぁぁぁ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yaaakuuumooon... Where aaare youuu...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "offset": 503,
   "jp": "「で、出たぁぁぁっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-It's aliiive!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -227,8 +227,8 @@
   "offset": 532,
   "jp": "「……ぬ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Hm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -239,8 +239,8 @@
   "offset": 549,
   "jp": "「あっ……眼が合っちゃった……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... Our eyes met...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -251,8 +251,8 @@
   "offset": 586,
   "jp": "「そこにいたのかぁ、ヤ・ク・モン♪」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So there you aaare, Ya-ku-mon♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -263,8 +263,8 @@
   "offset": 627,
   "jp": "「あ、あの……おはようございます」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Um... Good morning.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -275,8 +275,8 @@
   "offset": 666,
   "jp": "「ああ、おはよう、八雲君」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, good morning, Yakumo-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -287,8 +287,8 @@
   "offset": 697,
   "jp": "「よかった……花井先輩、元に戻って……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank goodness... Hanai-senpai is back to normal...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -299,8 +299,8 @@
   "offset": 742,
   "jp": "「……じゃあ、さっきの続きをしようか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Now then, shall we pick up where we left off?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -311,8 +311,8 @@
   "offset": 787,
   "jp": "「えっ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -323,8 +323,8 @@
   "offset": 806,
   "jp": "「さあ、八雲君！！　今再び、僕のあふれんばかりの\n愛を、その身体で受け止めて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now, Yakumo-kun!! Once again, let that body of yours catch my overflowing love...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -335,8 +335,8 @@
   "offset": 892,
   "jp": "「──きゃっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eek!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -347,8 +347,8 @@
   "offset": 915,
   "jp": "「……ん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Hm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "offset": 932,
   "jp": "「八雲っ！　早く逃げてっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo! Hurry, run!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -371,8 +371,8 @@
   "offset": 965,
   "jp": "「サ、サラ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "S-Sarah...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -383,8 +383,8 @@
   "offset": 986,
   "jp": "「な、何をするんだね、サラ君！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What are you doing, Sarah-kun!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -395,8 +395,8 @@
   "offset": 1023,
   "jp": "「話がややこしくなる前に、早く……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Quick, before this gets any more complicated...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -407,8 +407,8 @@
   "offset": 1066,
   "jp": "「離したまえ、サラ君。僕はだな、八雲君に用が……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Unhand me, Sarah-kun. I have business with Yakumo-kun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -419,8 +419,8 @@
   "offset": 1121,
   "jp": "「先輩、そんなつれないこと言わないで、私とお話し\nましょうよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't be so cold, Senpai. Why don't you stay and chat with me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -431,8 +431,8 @@
   "offset": 1187,
   "jp": "「えっと……お先に失礼します……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... Please excuse me, I'll be going now...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -443,8 +443,8 @@
   "offset": 1228,
   "jp": "「ああっ、待ちたまえ、八雲君……！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aah, wait, Yakumo-kun...!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,8 +455,8 @@
   "offset": 1271,
   "jp": "「ごめんね、サラ……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sorry, Sarah...!",
+  "status": "done",
   "notes": ""
  }
 ]

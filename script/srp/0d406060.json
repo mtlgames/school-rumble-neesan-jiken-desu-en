@@ -23,8 +23,8 @@
   "offset": 11,
   "jp": "「あれ……沢近？\nまだウロウロしていたのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...? Sawachika? Is she still wandering around?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -54,8 +54,8 @@
   "offset": 70,
   "jp": "「あ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 94,
   "jp": "「やあ、沢近君！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good day, Sawachika-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 126,
   "jp": "「……アンタ、帰ったんじゃなかったのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I thought you went home.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 173,
   "jp": "「み、美琴こそ……約束とやらはどうしたのよ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What about you, Mikoto...? What happened to that promise of yours?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 224,
   "jp": "「約束？　何のことだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Promise? What are you talking about?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 253,
   "jp": "「その……ちょっと、いろいろあってね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's just... You know, a bunch of stuff happened...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 296,
   "jp": "「そうか……。ま、周防が約束を無碍にするようなヤツ\nではないことは、僕が一番よく知っているからな。野暮\nな詮索はせんよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see... Well, nobody knows better than I that you are not one to treat a promise lightly, Suou. I shall not be so boorish as to pry.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 419,
   "jp": "「やっべーぇ……すっかり忘れてた……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, craaap... I totally forgot about it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -181,8 +181,8 @@
   "offset": 462,
   "jp": "「で、どうなのよ？　例のスパイスは見つかったの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So, how is it going? Did you find that spice?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 517,
   "jp": "「あ、ああ……それが、なかなか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uh, yeah... It's, uh, not going so great...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   "offset": 558,
   "jp": "「そ、そう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-I see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,8 +217,8 @@
   "offset": 579,
   "jp": "「どうして今更そんなこと訊くんだ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why are you asking about that now, after all this...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "offset": 624,
   "jp": "「あのね、美琴……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Listen, Mikoto...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -241,8 +241,8 @@
   "offset": 649,
   "jp": "「何だよ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -253,8 +253,8 @@
   "offset": 666,
   "jp": "「その……さっきは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... About earlier...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,8 +265,8 @@
   "offset": 695,
   "jp": "「さっきは、ごめんなさいっ。\n私、あなたに八つ当たりしちゃったわ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sorry about earlier! I took it all out on you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -277,8 +277,8 @@
   "offset": 769,
   "jp": "「え……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -289,8 +289,8 @@
   "offset": 786,
   "jp": "「私、ちょっとイライラしていて……それで、あなたに\n愚痴っちゃったの。あの後、天満にも当たっちゃったん\nだけど、そんな自分がだんだんイヤになってきて……。\nホントっ、ごめんなさい！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I was a little irritable... so I ended up griping at you. I took it out on Tenma afterward, too, and I started to hate myself for it... I'm really, truly sorry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,8 +301,8 @@
   "offset": 970,
   "jp": "「驚いたなぁ……。\n沢近のヤツが、こんなに素直に謝るなんて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, I'll be... I never thought I'd hear Sawachika apologize this honestly...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -313,8 +313,8 @@
   "offset": 1038,
   "jp": "あっさり許す\n少し意地悪を言う\nすっかり忘れていた{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Forgive her right away\\nTease her a little\\nI'd forgotten all about it",
+  "status": "done",
   "notes": ""
  }
 ]

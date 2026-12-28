@@ -27,8 +27,8 @@
   "offset": 9,
   "jp": "「これは花井君の大事なものだよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This is Hanai-kun's prized possession!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,8 +52,8 @@
   "offset": 57,
   "jp": "「大事なもの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Prized possession?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -64,8 +64,8 @@
   "offset": 78,
   "jp": "「はっきり言ってしまうと、お守りね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "To put it plainly, it's a lucky charm!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,8 +90,8 @@
   "offset": 130,
   "jp": "「お守り？　どういうことだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A lucky charm? What do you mean?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,8 +102,8 @@
   "offset": 165,
   "jp": "「花井君てば、実は意外と占い好きだったのね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Who'd have thought Hanai-kun was so into fortune-telling...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -114,8 +114,8 @@
   "offset": 218,
   "jp": "「そうなの？　幼なじみの美琴、知ってた？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is he? You're his childhood friend, Mikoto. Did you know?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "offset": 265,
   "jp": "「知らない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nope.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "offset": 282,
   "jp": "「おそらく、花井君の今日のラッキーナンバーは２！\nラッキーアルファベットはＣね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Most likely, Hanai-kun's lucky number for today is 2! And his lucky letter is C!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "offset": 377,
   "jp": "「そんなこと……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Would he really...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,8 +174,8 @@
   "offset": 402,
   "jp": "「そして、このビンの中に入っていたスパイス！\nこれこそが、彼の今日のラッキーアイテムよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And then there's the spice that was in this bottle! That is his lucky item for today!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,8 +186,8 @@
   "offset": 496,
   "jp": "「つまりこのビンは、今日の花井君のお守りなのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In other words, this bottle is Hanai-kun's lucky charm of the day!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -198,8 +198,8 @@
   "offset": 551,
   "jp": "「どうせ、根拠はないんだろ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And let me guess, you've got no proof.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -210,8 +210,8 @@
   "offset": 586,
   "jp": "「なのに……そうまでしてラッキーを求めて\n努力した花井君なのに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And yet... poor Hanai-kun, after he tried so hard to be lucky...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -222,8 +222,8 @@
   "offset": 658,
   "jp": "「こんな目に遭ってしまうなんて！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "To think that this would happen to him!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -246,8 +246,8 @@
   "offset": 704,
   "jp": "「占いなんてあてにならないわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You can't rely on fortune-telling.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -258,8 +258,8 @@
   "offset": 741,
   "jp": "「ほんとに！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You really can't!",
+  "status": "done",
   "notes": ""
  }
 ]

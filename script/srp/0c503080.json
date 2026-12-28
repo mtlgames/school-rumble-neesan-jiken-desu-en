@@ -19,8 +19,8 @@
   "offset": 11,
   "jp": "「……ここは私が全力で突っ込むべきだわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...It's up to me, then. I shall pick this apart with all my might!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 67,
   "jp": "「ねえ、天満。\n犯人はどうして烏丸君に目を付けたのかしら？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Say, Tenma. Why do you suppose the culprit singled out Karasuma-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 140,
   "jp": "「それはホラァ、烏丸君だからよ～。\n烏丸君の魅力が分かってる犯人なのね～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, duh! Because he's Karasuma-kun! The culprit knows just how wonderful he is!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 218,
   "jp": "「え……それって天満が犯人ってコト？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh...? Then wouldn't that make you the culprit, Tenma?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 261,
   "jp": "「ちょっとちょっとー。\nそれおかしいでしょー。わたしが探偵なのに～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, wait a minute! That doesn't make sense! I'm the detective!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 340,
   "jp": "「探偵や刑事が実は真犯人……割とよくあるオチね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The detective or the inspector was the real culprit all along... A fairly common ending.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -143,8 +143,8 @@
   "offset": 402,
   "jp": "「パターン破りが、いつの間にかパターン化してな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It was supposed to break the mold, and before you know it, it's a mold too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -155,8 +155,8 @@
   "offset": 455,
   "jp": "「とにかく真犯人は分かってるの！\nわたしは犯人じゃないの！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Anyway, I know who the real culprit is! And it's not me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -167,8 +167,8 @@
   "offset": 519,
   "jp": "「……わがままね～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...She has to have it all her own way...",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -24,8 +24,8 @@
   "offset": 9,
   "jp": "「よし！　わたしが男心をゲットする方法をアドバイス\nしてあげる」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right! I'll give you some advice on how to capture a man's heart!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "offset": 86,
   "jp": "「男心？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A man's heart?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
   "offset": 101,
   "jp": "「大事なのは相手の好きなものを知ることよ。\n共通の話題があれば会話に困らないわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The important thing is knowing what he likes! If you have something in common to talk about, you'll never run out of conversation.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 194,
   "jp": "「なるほどいい手だ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I get it, that's a good move.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "offset": 219,
   "jp": "「次のステップは運命的な出会いよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The next step is a fateful encounter!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "offset": 258,
   "jp": "「運命的な出会い？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A fateful encounter?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "offset": 283,
   "jp": "「例えば、曲がり角でワザとぶつかるとか、紙袋の中の\nオレンジを道に巻き散らしてそれを拾ってもらうとか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Like bumping into him on purpose at a street corner, or spilling a bag of oranges all over the road so he'll pick them up for you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 389,
   "jp": "「相手の善意につけ込むみたいで、気が引けます」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'd feel bad... It's like taking advantage of his kindness.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 440,
   "jp": "「ダメよ、そんなことを気にしてちゃ！\n恋は戦いなのよ！　ラブ・イズ・ウォーよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You can't let that bother you! Love is a battle! All's fair in love and war, and love IS war!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -159,8 +159,8 @@
   "offset": 524,
   "jp": "「でも、私に出来るかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But I wonder if I can do it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "offset": 557,
   "jp": "「大丈夫、自信を持って！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You'll be fine! Have some confidence!",
+  "status": "done",
   "notes": ""
  }
 ]

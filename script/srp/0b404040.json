@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「ああ……。\n漫画のアイデアが浮かんでな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah... I came up with an idea for my manga.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 64,
   "jp": "「すごいですね……。\nどんなアイデアか、お聞きしてもいいですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's wonderful... May I ask what kind of idea it is?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 134,
   "jp": "「驚くなよ？\nヒロインを争う主人公のライバルキャラが、\n実はヒロインの父親だったんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Brace yourself, okay? The rival who's fightin' the hero for the heroine... is really the heroine's father!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 223,
   "jp": "「しかも、こいつが主人公たちと同じ高校生！\nどうよ、斬新だろ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And get this, he's a high schooler, same as them! Pretty fresh, huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 312,
   "jp": "「すいません……\nもう一度お話ししてもらえますか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sorry... Could you please explain that once more?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 368,
   "jp": "「きっと、すごいアイデアだと思うんですけど……。\n私の理解が足りないみたいで……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sure it's an amazing idea... I just don't think I quite understand it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 454,
   "jp": "「悪ィ……今のは忘れてくれ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sorry... Forget I said anythin'.",
+  "status": "done",
   "notes": ""
  }
 ]

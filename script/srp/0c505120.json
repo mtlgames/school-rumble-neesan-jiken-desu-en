@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「もしかしたら……\n自分で作ったんじゃないかしら？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Could it be that... he made it himself?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 74,
   "jp": "「ええっ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 100,
   "jp": "「なんで作る必要があるんだよ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why would he need to make it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 137,
   "jp": "「欲しいからよ。\n苦心して作ってようやく完成して、\nこっそりこの部屋でペロペロ味見した。\nでも思ってた以上に辛すぎた……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Because he wanted some. He toiled away until it was finally finished, then sneaked in here to lick it and see. But it was far hotter than he'd expected...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 261,
   "jp": "「私たちがカレー屋巡りをしてる間\nヒゲのアリバイって、ある？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Does Whiskers have an alibi for the time we were out on the curry crawl?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 327,
   "jp": "「いや、そー言われると、まぁ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uh, well, when you put it that way...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 366,
   "jp": "「愛理ちゃん……実は探偵じゃないの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eri-chan... Are you secretly a detective?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -146,8 +146,8 @@
   "offset": 416,
   "jp": "「でも播磨君って、食べる方はともかく\n料理するのかしら？\nスパイスの調合だって専門知識は必要よ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But eating aside, does Harima-kun even cook? Blending spices takes expert knowledge, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   "offset": 515,
   "jp": "「うん……そーだよな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah... You're right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,8 +170,8 @@
   "offset": 542,
   "jp": "「根気があるようにも見えないし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nor does he seem to have the patience.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "offset": 579,
   "jp": "「そうね……じゃあ違うのかしら」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "True... Then perhaps not.",
+  "status": "done",
   "notes": ""
  }
 ]

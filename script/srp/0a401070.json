@@ -28,8 +28,8 @@
   "offset": 9,
   "jp": "「よ～し！\n犯人の目的もハッキリしたことだし、さっさと犯人を\nとっ捕まえるぞ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okaaay! Now that we know what the culprit's after, let's hurry up and catch them!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,8 +53,8 @@
   "offset": 103,
   "jp": "「烏丸君、絶対に助けてあげるからね！　そして……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun, I'm going to save you, I promise! And then...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,8 +78,8 @@
   "offset": 167,
   "jp": "「危ないところをありがとう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you for saving me from danger.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,8 +90,8 @@
   "offset": 200,
   "jp": "「ううん、いいの。\nあなたのためなら、たとえ火の中、水の中！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, it was nothing. For you, I'd go through fire and water!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,8 +102,8 @@
   "offset": 266,
   "jp": "「塚本さん、どうしてそこまで……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto-san, why would you go so far...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -114,8 +114,8 @@
   "offset": 305,
   "jp": "「だってわたし、あなたのことがす……す……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Because I... I lo... I lo...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "offset": 354,
   "jp": "「よし！！　これっきゃない！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes!! That's the only way to go!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,8 +154,8 @@
   "offset": 400,
   "jp": "「なにか余計なこと考えたわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She's just thought of something unnecessary.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -166,8 +166,8 @@
   "offset": 435,
   "jp": "「ねぇ、誰かカレー職人で心当たりはない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, does anybody know any curry chefs who might've done it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -191,8 +191,8 @@
   "offset": 489,
   "jp": "「ない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "offset": 502,
   "jp": "「あっさり言ったわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That was quick...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "offset": 529,
   "jp": "「だいたい心当たりも何も、推理するには材料が少なす\nぎるわよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Never mind who might've done it. We have far too little to go on to deduce anything.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -227,8 +227,8 @@
   "offset": 597,
   "jp": "「そんなことないよ。烏丸君がカレーのスパイス漬けに\nなってただけでもう充分！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's not true! Karasuma-kun was pickled in curry spice. That's plenty!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -239,8 +239,8 @@
   "offset": 679,
   "jp": "「いつの間に彼はスパイス漬けになったんだろね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I wonder when he got pickled in spice.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -263,8 +263,8 @@
   "offset": 739,
   "jp": "「でもカレー職人ったって、腐るほどいるじゃねぇか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But there's gotta be a zillion curry chefs out there.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -275,8 +275,8 @@
   "offset": 794,
   "jp": "「まずは近所にしぼって捜査しようよ！\n手がかりはきっとあるはずだよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's start by narrowing the search down to our neighborhood! I'm sure there are clues out there!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,8 +301,8 @@
   "offset": 877,
   "jp": "「賛成」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I agree.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -313,8 +313,8 @@
   "offset": 890,
   "jp": "「ええ！？　八雲、本気？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!? Yakumo, are you serious?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -325,8 +325,8 @@
   "offset": 921,
   "jp": "「八雲、ありがとーーー！！\nやっぱり持つべきものは妹だねっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo, thank youuuu!! There's nothing like having a little sister!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -337,8 +337,8 @@
   "offset": 987,
   "jp": "「その気持ちに応えて、お姉ちゃんはがんばるぞ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Your big sister's going to do her very best to live up to your feelings!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -349,8 +349,8 @@
   "offset": 1040,
   "jp": "「その辺うろつけば、烏丸さんいると思う」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If we wander around out there, I think we'll run into Karasuma-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -361,8 +361,8 @@
   "offset": 1085,
   "jp": "「な～るほど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ohhh, I see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -373,8 +373,8 @@
   "offset": 1104,
   "jp": "「どうやって分けるの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How do we split up?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "offset": 1133,
   "jp": "「そうねぇ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let me see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -397,8 +397,8 @@
   "offset": 1154,
   "jp": "わたしが決める\nそれぞれ好きな所に行く{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "I'll decide\\nEveryone goes wherever they like",
+  "status": "done",
   "notes": ""
  }
 ]

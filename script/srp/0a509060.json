@@ -28,8 +28,8 @@
   "offset": 9,
   "jp": "「チャネリングだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Channeling!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   "offset": 43,
   "jp": "「チャネリング？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Channeling?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -81,8 +81,8 @@
   "offset": 75,
   "jp": "「ハハッ！　チャネリングって宇宙人呼ぶやつだろ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Haha! Channeling's that thing where you call aliens, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 130,
   "jp": "「そうそう！\n輪になってみんなで変な言葉唱えるの！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, yeah! Everybody gets in a circle and chants weird words!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -118,8 +118,8 @@
   "offset": 193,
   "jp": "{T:C2808080}「正確には、宇宙存在や別次元との媒介者を通しての\n交信のことよ」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:C2808080}Strictly speaking, it is communication with cosmic beings or other dimensions through a medium.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -144,8 +144,8 @@
   "offset": 278,
   "jp": "「でも、宇宙人呼んでどーすんのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But what good will calling aliens do us!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,8 +156,8 @@
   "offset": 319,
   "jp": "「だって花井君は、もしかしたら……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, you see, Hanai-kun might have been...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -168,8 +168,8 @@
   "offset": 360,
   "jp": "「もしかしたら？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Might've been what?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -180,8 +180,8 @@
   "offset": 383,
   "jp": "{T:C3808080}「カレー星人に誘拐されたかもしれないじゃない！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:C3808080}He might have been kidnapped by the Curry Aliens!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -192,8 +192,8 @@
   "offset": 444,
   "jp": "「あー……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, dear...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "offset": 461,
   "jp": "「とにかくっ！\n何が起こるかわからないんだから\nやってみようよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Anyway! You never know what might happen, so let's give it a try!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "offset": 530,
   "jp": "「はい、みんな手をつないで輪になって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, everybody, hold hands and make a circle...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -228,8 +228,8 @@
   "offset": 577,
   "jp": "「やだなぁ、こんなお遊戯みたいなの……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aw, man, this is like kindergarten...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -240,8 +240,8 @@
   "offset": 622,
   "jp": "「黙って！\nみんなで心を１つにして精神を集中させるのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Quiet! Everybody, join your hearts as one and concentrate!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -252,8 +252,8 @@
   "offset": 684,
   "jp": "{T:C4808080}「はじめ！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:C4808080}Begin!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -280,8 +280,8 @@
   "offset": 722,
   "jp": "「……だ、誰か、何か感じる？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I-Is anybody feeling anything?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,8 +292,8 @@
   "offset": 757,
   "jp": "「……何も」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Nothing.",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -7,8 +7,8 @@
   "offset": 0,
   "jp": "天満からの電話",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "A Call from Tenma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 24,
   "jp": "「……ううっ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Urgh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 58,
   "jp": "「ヨロヨロしちゃって\nでも、自業自得よ……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He can barely stand. But he brought it on himself...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 108,
   "jp": "「あっ。天満だわ、きっと」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh. That must be Tenma.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -118,8 +118,8 @@
   "offset": 148,
   "jp": "「もしもーし、愛理ちゃん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hellooo, Eri-chan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 190,
   "jp": "「あっ、天満……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, Tenma...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 213,
   "jp": "{T:DC818080}「おおっ……ムグムグ……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:DC818080}Ooh... Mmph, mmmph...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,8 +184,8 @@
   "offset": 252,
   "jp": "「あれ、どーしたの？　元気ないよ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? What's wrong? You don't sound very cheerful.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -196,8 +196,8 @@
   "offset": 293,
   "jp": "{T:DD818080}「あ、ううん。何でも……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:DD818080}Oh, no. It's nothing...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -208,8 +208,8 @@
   "offset": 332,
   "jp": "「そう？　えっと、何か見つけられた？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Really? Um, did you find anything?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -220,8 +220,8 @@
   "offset": 375,
   "jp": "「あー、ごめんね。\n烏丸君もだけど……\n手掛かり一つ見つかってないのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, I'm sorry. I haven't found Karasuma-kun... or even a single clue.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -232,8 +232,8 @@
   "offset": 450,
   "jp": "「そう……こっちもなんだ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see... Same here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -244,8 +244,8 @@
   "offset": 483,
   "jp": "「力になれなかったみたいね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm afraid I wasn't much help.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -256,8 +256,8 @@
   "offset": 516,
   "jp": "「……ヒゲったら……\n何をソワソワしてるのかしら？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Whiskers... What is he so fidgety about?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "offset": 572,
   "jp": "「あっ、気にしないで。\nムリ言って手伝ってもらってホントにありがと！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, don't worry about it! I asked a lot of you, and you helped me anyway. Thank you so much!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -280,8 +280,8 @@
   "offset": 646,
   "jp": "「いいのよ、別に」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's fine, really.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,8 +292,8 @@
   "offset": 669,
   "jp": "「それでね、一度みんな集合してほしいの！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So, listen, I want everybody to meet up again!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -304,8 +304,8 @@
   "offset": 716,
   "jp": "「ああ、そうなの。どこに？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, I see. Where?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -316,8 +316,8 @@
   "offset": 749,
   "jp": "「駅前で待ってるわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll be waiting in front of the station!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -328,8 +328,8 @@
   "offset": 776,
   "jp": "「分かったわ。すぐ行く」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right. I'll be right there.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -340,8 +340,8 @@
   "offset": 805,
   "jp": "「じゃ、あとでねー！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, see you sooon!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -352,8 +352,8 @@
   "offset": 832,
   "jp": "{T:DE818080}「……落ち着きのない人ねー」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:DE818080}...Can't you keep still for one minute?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -364,8 +364,8 @@
   "offset": 873,
   "jp": "「う、うっせーな。\nそーゆータチなんだよ！\nそれより今の電話、塚本からだろ？\n集まるのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sh-Shut up. It's just how I am! Never mind that, that call was from Tsukamoto, right? You guys meetin' up?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -376,8 +376,8 @@
   "offset": 967,
   "jp": "「そうよ？　天満に用事でもあるの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, why? Do you have some business with Tenma?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -388,8 +388,8 @@
   "offset": 1008,
   "jp": "「用事っつーか……。\n俺、塚本と一緒に烏丸の行方を追ってたんだ。\n途中ではぐれちまったけどな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Not business, exactly... Me and Tsukamoto were tryin' to track down Karasuma together. We got split up along the way, though.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -400,8 +400,8 @@
   "offset": 1105,
   "jp": "「へー……そうだったの。\nってことは……あんたも補習だったのね？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... Is that so? Which means... you were in remedial class too, weren't you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -412,8 +412,8 @@
   "offset": 1175,
   "jp": "「ま、まぁな……。それで烏丸のヤローが\nぶっ倒れてたもんだからよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah, pretty much... And then we found that damn Karasuma flat on the floor, so...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "offset": 1249,
   "jp": "「天満はあんたのこと、\n一言も言ってなかったけど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma never said one word about you, though.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -448,8 +448,8 @@
   "offset": 1320,
   "jp": "「ん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -460,8 +460,8 @@
   "offset": 1333,
   "jp": "「ちょっと？\nどーしたの、急に固まって？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Excuse me? Why did you freeze up all of a sudden?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -472,8 +472,8 @@
   "offset": 1379,
   "jp": "{T:DF818080}「……おっ？\nああ、なんでもねえ……。\nちょっと立ち眩みがしてな」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:DF818080}...Huh? Oh, it's nothin'... Just got a little dizzy there.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -484,8 +484,8 @@
   "offset": 1456,
   "jp": "「はあ？\nちゃんと栄養のある食事とってるの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What? Are you eating proper, nutritious meals?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -496,8 +496,8 @@
   "offset": 1506,
   "jp": "「う……うーん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uh... Ummm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -508,8 +508,8 @@
   "offset": 1531,
   "jp": "「はあっ……。\nとにかく私、天満のとこ行くから。\nこれで失礼するわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Haah... Anyway, I'm going to meet Tenma. If you'll excuse me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -520,8 +520,8 @@
   "offset": 1602,
   "jp": "「ちょ、ちょっと待て！\nあ、いや、待ってくれ。俺も行く」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-Hold on a sec! Uh, I mean, please wait. I'm comin' too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -532,8 +532,8 @@
   "offset": 1662,
   "jp": "「あんたが来ると……\nろくなことにならないよーな気がするけど？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I have a feeling that nothing good will come of it if you do.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -544,8 +544,8 @@
   "offset": 1730,
   "jp": "「うぐっ……。\nそ、そー言われると返す言葉もねぇ……。\nしかしだ、俺も烏丸のことが心配なんだ。\nここで降りるワケにはいかねぇ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urgh... Wh-When you put it like that, I got no comeback... But look, I'm worried about Karasuma, too. I can't just drop out here!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -556,8 +556,8 @@
   "offset": 1860,
   "jp": "「……なによ、いきなり本気になって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...What's this? He's serious all of a sudden...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -568,8 +568,8 @@
   "offset": 1905,
   "jp": "「一緒に行きたくねぇって言うんなら、\n塚本がどこにいるのか、教えてくれる\nだけでもいい。なっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If you don't wanna go with me, then just tell me where Tsukamoto is, and that'll do. C'mon!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -580,8 +580,8 @@
   "offset": 2006,
   "jp": "「よく分からない奴だけど……\nクラスメートのために何かしてあげよう\nっていう気持ちは……本物みたいね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I don't understand him at all... but wanting to do something for a classmate... That much seems genuine.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -592,8 +592,8 @@
   "offset": 2111,
   "jp": "「仕方ない人ね……。\nじゃあ、一緒に行きましょうか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, you're hopeless... Then I suppose we can go together.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -604,8 +604,8 @@
   "offset": 2167,
   "jp": "「お……おう！　恩にきるぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y... Yeah! I owe ya one.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -616,8 +616,8 @@
   "offset": 2200,
   "jp": "「それにしても……あんた\nそんなに烏丸君と仲良かったかしら？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Even so... were you really such good friends with Karasuma-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -628,8 +628,8 @@
   "offset": 2266,
   "jp": "「お嬢……言っておくがな。\n{T:E0818080}俺の行動はすべて、烏丸の身を案じてのことだ。\n実に純粋な動機によるものなのだ！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Princess... Let me make one thing clear. {T:E0818080}Everything I do, I do outta concern for Karasuma. My motives are one hundred percent pure!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -640,8 +640,8 @@
   "offset": 2385,
   "jp": "「……そう……。\nそんなに強調することないじゃない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I see... There's no need to be so emphatic about it, is there?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -652,8 +652,8 @@
   "offset": 2443,
   "jp": "「ん？　……ま、まーそうだな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? ...Y-Yeah, guess not...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -664,8 +664,8 @@
   "offset": 2482,
   "jp": "「……やっぱりワケ分かんない奴ね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I really don't understand him at all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -676,8 +676,8 @@
   "offset": 2521,
   "jp": "「もういいわ。早く行きましょ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, never mind. Let's hurry up and go.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -688,8 +688,8 @@
   "offset": 2556,
   "jp": "「お……おう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y... Yeah...",
+  "status": "done",
   "notes": ""
  }
 ]

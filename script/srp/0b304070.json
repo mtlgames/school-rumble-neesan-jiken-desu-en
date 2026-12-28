@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「防御は俺に任せろ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Leave the defense to me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 47,
   "jp": "「花井の攻撃は強烈だ。\nそれを余裕で拾い、お嬢に繋ぎ、\n見事得点って筋書きだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai's spikes are brutal. So I dig it out like it's nothin', set up Princess, and bam, we score! That's how this story goes!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 139,
   "jp": "「ッ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tch!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -81,8 +81,8 @@
   "offset": 152,
   "jp": "「グゥッ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Guh!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 169,
   "jp": "「よしっ、繋いだぜ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right, I kept it alive!",
+  "status": "done",
   "notes": ""
  }
 ]

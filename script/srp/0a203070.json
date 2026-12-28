@@ -24,8 +24,8 @@
   "offset": 9,
   "jp": "「いつの間にか行方不明になっちゃって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, before I knew it, he'd gone missing...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,8 +52,8 @@
   "offset": 63,
   "jp": "「まあ、播磨君のことだから心配ないでしょう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This is Harima-kun. There's no need to worry.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -64,8 +64,8 @@
   "offset": 112,
   "jp": "「大丈夫かな。犯人に襲われたりしてないかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I hope he's okay. What if the culprit attacked him?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,8 +76,8 @@
   "offset": 163,
   "jp": "「播磨君なら相手を返り討ちにしてくれるから、事件が\n早く解決して助かるよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun would only beat them at their own game. The case would be solved sooner. How convenient.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -88,8 +88,8 @@
   "offset": 241,
   "jp": "「でも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 258,
   "jp": "「播磨君のことで呼んだんじゃないでしょ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You didn't call me here about Harima-kun, did you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 305,
   "jp": "「あ、そうだ。\n烏丸君の亡骸なんだけど……。\n実は……教室から消えてしまったの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, that's right! About Karasuma-kun's remains... The thing is... they've vanished from the classroom...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 388,
   "jp": "「消えた？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Vanished.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 405,
   "jp": "「それで残された血痕を辿ったら、ここに来たの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So I followed the bloodstains that were left behind, and ended up here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 456,
   "jp": "「なるほど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 473,
   "jp": "「これってどういうことなのかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What do you think it means?",
+  "status": "done",
   "notes": ""
  }
 ]

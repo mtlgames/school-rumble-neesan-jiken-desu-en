@@ -24,8 +24,8 @@
   "offset": 11,
   "jp": "「つーか……考えてみりゃ、\n俺はなんで眠ってるんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hold on... Come to think of it, why am I asleep?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -36,8 +36,8 @@
   "offset": 69,
   "jp": "「あぁ……そうだ。\nたしか、天満ちゃんの部屋で不意を突かれて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... That's right. I was in Tenma-chan's room, and somebody got the drop on me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 139,
   "jp": "「……って、のんびり寝てる場合じゃねーだろ！\n天満ちゃんの身に危険が……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Hey, this ain't no time to be snoozin'! Tenma-chan's in danger...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 228,
   "jp": "「……っ！　ぃてて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Ngh! Owww...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "offset": 266,
   "jp": "「あ……播磨さん！\n気が付かれたんですね……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah... Harima-san! You're awake...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 318,
   "jp": "「怪我の具合はどうですか？\nずいぶんヒドくやられたみたいですけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How are your injuries? You look like you were hurt very badly...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 392,
   "jp": "「これくらい、たいしたことねーって。\nかすり傷みたいなもんだ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This? It's nothin'. Just a scratch...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -146,8 +146,8 @@
   "offset": 462,
   "jp": "「ホントはマジ痛てぇけどな……。\nヤロー……ピンポイントで急所を狙いやがった！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Truth is, it hurts like hell... That bastard hit me right where it counts!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   "offset": 546,
   "jp": "「それより、塚本たちはどうしてる？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Never mind that. What are Tsukamoto and the others up to?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,8 +170,8 @@
   "offset": 587,
   "jp": "「それが……\n私たち以外全員で、犯人を捜しに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well... Everyone except us went out to look for the culprit...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "offset": 641,
   "jp": "「なに……っ！？\nってことは、犯人の目星はついたのかよ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What...!? So they know who did it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -194,8 +194,8 @@
   "offset": 703,
   "jp": "「いえ……それを話せば長くなるんですけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No... It's sort of a long story...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -206,8 +206,8 @@
   "offset": 754,
   "jp": "「塚本がまた、推理を披露したんだな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto showed off her deductions again, huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,8 +218,8 @@
   "offset": 797,
   "jp": "「はい……。\nそれで結局、花井先輩をおとりにして、\n犯人をおびき寄せるって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes... And in the end, they decided to use Hanai-senpai as a decoy to lure out the culprit...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -230,8 +230,8 @@
   "offset": 880,
   "jp": "「私は反対したんですけど……\nああなった姉さんは止められなくて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I was against it, but... there's no stopping Nee-san once she gets like that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "offset": 948,
   "jp": "「なるほど……だいたいの事情は分かった。\n烏丸、今鳥、俺ときて、最後は花井か……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see... I get the picture. Karasuma, Imadori, me, and last of all, Hanai...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -254,8 +254,8 @@
   "offset": 1034,
   "jp": "「つまり、塚本たちの周囲にいる\n男を狙った犯行って読んだワケだな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So she figured the culprit's goin' after the guys around Tsukamoto and her friends?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,8 +266,8 @@
   "offset": 1106,
   "jp": "「こうしちゃいられねぇ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then I can't just lie here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -278,8 +278,8 @@
   "offset": 1139,
   "jp": "「播磨さん……無理をしないでください。\nもう少し安静にしていないと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-san... Please don't push yourself. You need to rest a little longer...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -290,8 +290,8 @@
   "offset": 1215,
   "jp": "「いや、俺には行かなきゃいけねぇ理由があるんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, I've got a reason I gotta go.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -302,8 +302,8 @@
   "offset": 1268,
   "jp": "天満ちゃんが危ない\nスパイスを台無しにされた\n仲間外れはイヤだ{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma-chan's in danger\\nMy spice got ruined\\nI don't wanna be left out",
+  "status": "done",
   "notes": ""
  }
 ]

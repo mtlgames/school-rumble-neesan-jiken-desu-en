@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "播磨君と海で遊ぶ",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Seaside Fun with Harima-kun",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "offset": 26,
   "jp": "「さてと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now then...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
   "offset": 56,
   "jp": "「夏の海をどーやって満喫しちゃおうかな～～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How should I go about enjoying the summer sea...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,8 +92,8 @@
   "offset": 114,
   "jp": "「塚本……あのよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto... Listen...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,8 +104,8 @@
   "offset": 141,
   "jp": "「ん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "offset": 154,
   "jp": "「なにして遊ぶ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What d'ya wanna do for fun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,8 +128,8 @@
   "offset": 177,
   "jp": "「よくぞ聞いてくれました！\n実はね、たくさんあるんだけど、どれがいいかな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm so glad you asked! You see, I've got a whole bunch of ideas. Which one should we do?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,8 +140,8 @@
   "offset": 257,
   "jp": "「たくさんあるのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A whole bunch?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 284,
   "jp": "「播磨君、覚悟してよ～～\n引っ張り回しちゃうからね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Prepare yourself, Harima-kun! I'm going to drag you aaall over the place!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 342,
   "jp": "「お、おう！　なんでも来いや！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah! Bring it on!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "offset": 379,
   "jp": "「えっと、スキューバダイビングでしょ、\nパラセイリングでしょ、クルージングもしたいし、\nサーフィン、ジェットスキー、\nホエールウォッチング……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's see, there's scuba diving, and parasailing, and I want to go on a cruise, and then surfing, jet skiing, whale watching...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,8 +188,8 @@
   "offset": 525,
   "jp": "「おいおい…」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa, whoa...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "offset": 544,
   "jp": "「……っていうのは、高望みしすぎだよね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...But that would be aiming too high, wouldn't it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,8 +212,8 @@
   "offset": 591,
   "jp": "「そ、そうだな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah, I guess...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,8 +224,8 @@
   "offset": 616,
   "jp": "「そーゆーわけで！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And so!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,8 +236,8 @@
   "offset": 641,
   "jp": "やっぱりダイビング\nみんなでまったり海遊び\nカッコよくボディボード{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Diving, of course!\\nLazy sea fun with everyone\\nLooking cool on a bodyboard",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -19,8 +19,8 @@
   "offset": 11,
   "jp": "「しゃあねーな、誰かに慰めてもらうか……。\nえーと、そうだっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, for crying out loud. Guess I'll get somebody to go cheer her up... Let's see... I know!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 86,
   "jp": "「なあ、烏丸……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Karasuma...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 118,
   "jp": "「分かってる。僕が行くよ、周防さん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I know. I'll go, Suou-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -81,8 +81,8 @@
   "offset": 159,
   "jp": "「え……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 176,
   "jp": "「僕が塚本さんと話してくる……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll go and talk to Tsukamoto-san...",
+  "status": "done",
   "notes": ""
  }
 ]

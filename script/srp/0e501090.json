@@ -19,8 +19,8 @@
   "offset": 11,
   "jp": "「播磨さんを落ち着かせないと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I have to calm Harima-san down...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 59,
   "jp": "「ぬぐぐ……むぎぎ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nrrrgh... Mrrrgh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,8 +74,8 @@
   "offset": 97,
   "jp": "「お、落ち着いてください、播磨さん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "P-Please calm down, Harima-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "offset": 138,
   "jp": "「ぐるるるる……がるるるる……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Grrrrrr... Garrrrrr...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 175,
   "jp": "「姉さんのこと心配してくださるのは\nうれしいですけれど、ここはもう少し\n様子を見ましょう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm glad that you're worried about Nee-san, but let's wait and see for a little longer.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "offset": 268,
   "jp": "「げるるるる……ごるるるる……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gerrrrrr... Gorrrrrr...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 305,
   "jp": "「お願いします、播磨さん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Please, Harima-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 336,
   "jp": "「う……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ugh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -146,8 +146,8 @@
   "offset": 351,
   "jp": "「きっと姉さんのことですから、\n何事もなかったかのように\nケロッとして起きますよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Knowing Nee-san, I'm sure she'll wake up perfectly fine, as if nothing ever happened.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   "offset": 436,
   "jp": "「そ、そうだな……ここで俺が\nじたばたしても始まらねぇものな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah, you're right... Me flailin' around ain't gonna help any.",
+  "status": "done",
   "notes": ""
  }
 ]

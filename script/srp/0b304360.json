@@ -19,8 +19,8 @@
   "offset": 11,
   "jp": "「軽く様子見しておこう。\nなんたって相手は天満ちゃんだからな。\n行くぞっ……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll feel 'em out nice and easy. This is Tenma-chan we're talkin' about, after all. Here goes...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "offset": 103,
   "jp": "「ええーいっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hiyaaah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 133,
   "jp": "「あっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 148,
   "jp": "「まさか天満がヒゲのボールを拾うなんて……。\n私としたことが……油断したわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I never thought Tenma, of all people, would return Whiskers's ball... How unlike me... I let my guard down.",
+  "status": "done",
   "notes": ""
  }
 ]

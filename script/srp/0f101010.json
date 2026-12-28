@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "私の夏休み",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "My Summer Vacation",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "offset": 22,
   "jp": "{T:DF828080}「はぁ…いい天気。夏休みって感じね！\nこんなに暑い毎日でも元気良くやっていけるのは、\n規則正しい生活と茶道部のおかげね！\n今日も元気に楽しくいこう！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:DF828080}Ahh, lovely weather! It really feels like summer vacation! If I'm full of energy in this heat, it's thanks to regular habits and the Tea Club! Let's have another cheerful, fun day!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 182,
   "jp": "{T:E0828080}「ふう……お掃除終了！　次は、お茶の準備ね……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:E0828080}Whew... The cleaning's all done! Next, I'll get the tea ready...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 252,
   "jp": "「……おはよう、サラ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Good morning, Sarah.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 288,
   "jp": "{T:E1828080}「おはよう、八雲。\nちょうど良かった、今からお茶の支度をするトコよ」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:E1828080}Good morning, Yakumo! Perfect timing. I was just about to get the tea ready.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 368,
   "jp": "「またサラに\n一番とられちゃった……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You beat me here again, Sarah...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 410,
   "jp": "「今日もお姉さん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Was it your sister again today?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 435,
   "jp": "「うん……なんかカレーの夢を見ていて、\nなかなか起きてくれなくて……\n家を出るのが遅くなっちゃった」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes... She was dreaming about curry or something, and she just wouldn't wake up... so I was late leaving the house.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 538,
   "jp": "「なんか塚本先輩らしいね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That sounds just like Tsukamoto-senpai.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 569,
   "jp": "「ゴメンね、お掃除手伝えなくて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sorry I couldn't help with the cleaning.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 606,
   "jp": "「そんなこと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, that's...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,8 +184,8 @@
   "offset": 629,
   "jp": "ちゃんと注意しようかな\n気にしてないからＯＫ\nたまにはお笑いで返そう{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe I should tell her off properly\\nI don't mind at all, so it's OK\\nI'll answer with a joke for once",
+  "status": "done",
   "notes": ""
  }
 ]

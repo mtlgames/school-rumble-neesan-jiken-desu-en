@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「だあ～、だめだめ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gaaah, no good, no good!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "offset": 36,
   "jp": "「こんな特殊能力使った方法があたしたちに\nできるわけねーだろ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's no way we can do stuff that needs superpowers!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 113,
   "jp": "「とゆーより、捜査の目的忘れちゃってない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "More to the point, haven't we forgotten what we're investigating?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 173,
   "jp": "「ハッ！　そうよ！\n早く花井君を見つけ出さないと！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh! That's right! We have to hurry up and find Hanai-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -114,8 +114,8 @@
   "offset": 238,
   "jp": "「花井君、大丈夫かな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I hope Hanai-kun's okay...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "offset": 269,
   "jp": "「何かあってるとしたら、もー手遅れよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If something has happened to him, it's already too late.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "offset": 314,
   "jp": "「やだ、そんなの！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, don't say that!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,8 +150,8 @@
   "offset": 339,
   "jp": "「たとえまだ無事だったとしても、こうしている間に\n事件が起こっちゃうかもしれないんだよね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Even if he's still safe, there could be another incident while we're standing around here!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "offset": 435,
   "jp": "「早く、捜さなきゃ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We have to find him, fast!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,8 +186,8 @@
   "offset": 471,
   "jp": "「だからさー、ふつーに捜せばいいんじゃん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's what I'm sayin'. Why don't we just look for him the normal way?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -198,8 +198,8 @@
   "offset": 520,
   "jp": "「そうだな。とりあえずこの辺の路地を\n片っ端からのぞいてみるとか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah. For starters, we could check every alley around here, one after another...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -210,8 +210,8 @@
   "offset": 594,
   "jp": "「そっか！　それいいね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh! That's a great idea!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -222,8 +222,8 @@
   "offset": 625,
   "jp": "「そうよ、ここは住宅地だもん！\n隠れる路地ならいくらでもあるんだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Of course! This place is nothing but houses! There are tons of alleys to hide in!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,8 +234,8 @@
   "offset": 697,
   "jp": "「よし！　じゃあ、路地裏捜査始めよう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right! Let the back alley investigation begin!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -246,8 +246,8 @@
   "offset": 742,
   "jp": "「まずは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "First, we'll take...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -258,8 +258,8 @@
   "offset": 761,
   "jp": "右の路地裏\n左の路地裏{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "The back alley on the right\\nThe back alley on the left",
+  "status": "done",
   "notes": ""
  }
 ]

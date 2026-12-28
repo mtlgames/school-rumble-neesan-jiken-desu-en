@@ -25,8 +25,8 @@
   "offset": 9,
   "jp": "「塚本、この絵を見ろ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto, take a look at this painting!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -54,8 +54,8 @@
   "offset": 47,
   "jp": "「……？\nこれって、笹倉先生の……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...? Isn't this one Sasakura-sensei's...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,8 +66,8 @@
   "offset": 87,
   "jp": "「俺に絵の善し悪しは分からねーが、\nこの絵がすげェってことだけは分かるぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I can't tell good art from bad, but even I can see this painting's somethin' else.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,8 +78,8 @@
   "offset": 165,
   "jp": "「これを完成させるには、\n何度も失敗を繰り返しただろうってこともな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And that she must've failed over and over before she finished it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "offset": 248,
   "jp": "「ああ、俺には分かるぜ。\n描いては破り、破いてはまた描くを繰り返し……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, I know how it is. Draw it, tear it up, tear it up, draw it all over again...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "offset": 324,
   "jp": "「それでも、漫画を描くことはやめられねぇ！\nこの胸に湧き上がる衝動があるかぎりな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But I still can't quit drawin' manga! Not as long as I've got this urge wellin' up in my chest!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "offset": 412,
   "jp": "「だから塚本も、一度や二度の失敗で……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So you too, Tsukamoto. Just 'cause you failed once or twice...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "offset": 457,
   "jp": "「あっ、思い出した！\nこの絵ってたしか、\n笹倉先生がササッと描いたやつだよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, I remember now! This is the painting Sasakura-sensei just sort of dashed off!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "offset": 538,
   "jp": "「あれはすごかったよ～！\n美術の授業中に描き上げちゃうんだもん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It was amaaazing! She finished the whole thing during art class!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "offset": 606,
   "jp": "「播磨君にも見せたかった……\nって、どうしたの、急に暗い顔して？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I wish you could've seen it, Harima-kun... Um, what's wrong? Why the gloomy face all of a sudden?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "offset": 676,
   "jp": "「いや……なんでもねぇ。\n軽く実力差を思い知らされただけだ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's... It's nothin'. Just got a little reminder of how far outta my league she is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "offset": 744,
   "jp": "「ところで塚本、さっきのハナシだけどよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Anyway, Tsukamoto, about what I was sayin'...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "offset": 793,
   "jp": "「ありがとう……播磨君」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you... Harima-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "offset": 822,
   "jp": "「えっ……？　ありがとうって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...? Thank you for what...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "offset": 861,
   "jp": "「わたし、もう大丈夫だよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm all better now!",
+  "status": "done",
   "notes": ""
  }
 ]

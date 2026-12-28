@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「これを辿れば犯人のところへ行き着くはず」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If we follow these, they should lead us straight to the culprit!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 65,
   "jp": "「やっと捜査に光が差してきたぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Finally, a ray of light in this investigation!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 102,
   "jp": "「急ごう！\n犯人はまだそんなに遠くまで行ってないはず！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's hurry! The culprit can't have gotten very far yet!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 162,
   "jp": "「よっしゃあ、追跡開始だ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All riiight! The chase is on!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 195,
   "jp": "「レッツ・ゴー！！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's gooo!!!",
+  "status": "done",
   "notes": ""
  }
 ]

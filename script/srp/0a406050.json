@@ -24,8 +24,8 @@
   "offset": 11,
   "jp": "「もしかして……みんなで一緒にカレー巡りしたほうが\n良かったんじゃないの？\n１皿のカレーをみんなで味見すれば、１人５口くらい\nずつで平らげちゃうし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait... Would it have been better if we'd all done the curry crawl together? If everybody shared one plate, it'd be gone in about five bites each...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -36,8 +36,8 @@
   "offset": 165,
   "jp": "「スパイスの点検だって、やっぱり違うねってみんなで\n確認し合ったほうが心強いし……あ、でもみんなでぞろ\nぞろお店入って、カレー１皿しか頼まないってのも悪い\nかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And checking the spice would've felt safer with everybody there to agree it's the wrong one... Oh, but it'd be rude to troop in all together and only order one plate...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 333,
   "jp": "「うん、きっと怒られちゃうよ。\n１人１品必ず頼んでくださいって、ファミレスでも書い\nてあったりするもんね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, they'd get mad at us for sure. Even family restaurants have signs saying every customer has to order something.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 442,
   "jp": "「てことは、お金のない家族が１杯のおそばを食べたり\nすんのも怒られるのかな……って、そんなことは今は\nいいのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So do poor families get yelled at, too, when they all share one bowl of soba...? Wait, that's not the point right now!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 559,
   "jp": "「みんなでお店に入るのがマズいとなると……交互に入\nればいいんじゃない？\nまずは２人で入って、味見したら１人出て交代で別の人\nが入ってまた味見して……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If it's bad for us all to go in at once... why not take turns? First two people go in and have a taste, then one leaves and somebody else comes in and tastes it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 713,
   "jp": "「……ん～、あんまりいい案じゃないみたい……\nでも、みんなが一緒のほうが、気分的につらくない気\nがするよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Hmm, I guess that's not such a great plan... But I think I'd feel a lot less miserable if everybody was with me...",
+  "status": "done",
   "notes": ""
  }
 ]

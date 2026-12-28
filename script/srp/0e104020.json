@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「うん……意外とおいしい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes... It's surprisingly tasty.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,8 +33,8 @@
   "offset": 42,
   "jp": "「香りがちょっとエスニックでクセがあるけれど、舌の\n上にほのかに残る苦味がおいしい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The aroma is a little exotic and peculiar, but I like the faint bitterness it leaves on the tongue...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 143,
   "jp": "「……先輩、私はちょっとこの味、苦手です……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Senpai, I'm not very good with this taste...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 201,
   "jp": "「そうか……八雲、キミはどうかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see... What about you, Yakumo?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 251,
   "jp": "「はい、キライじゃない、です……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, I don't dislike it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 290,
   "jp": "「ふむ。人それぞれ、好みは色々ということだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm. To each their own, then.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -131,8 +131,8 @@
   "offset": 341,
   "jp": "「すごいね～八雲。オトナだね～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wow, Yakumo! You're so grown-up!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -143,8 +143,8 @@
   "offset": 378,
   "jp": "「そ、そうなのかな……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A-Am I...?",
+  "status": "done",
   "notes": ""
  }
 ]

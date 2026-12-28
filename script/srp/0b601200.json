@@ -48,8 +48,8 @@
   "offset": 9,
   "jp": "「エヘンッ！\nとにかく、そういうわけで、播磨君を倒した犯人は\n花井君なのです！\nここまではいいわね？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ahem! Anyway, that's how it is. The culprit who took down Harima-kun is Hanai-kun! Are we all clear so far?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -88,8 +88,8 @@
   "offset": 141,
   "jp": "「……最後に起こった、第四の事件だけど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Now, as for the last one, the fourth case...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 186,
   "jp": "「これはもうね、事件でもなんでもないの。\n人騒がせにもほどがあるわよ、花井君」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That one wasn't a case or anything at all. Honestly, Hanai-kun, you gave us all such a scare over nothing!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,8 +128,8 @@
   "offset": 277,
   "jp": "「……え？　どういうこと？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Huh? What do you mean?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,8 +140,8 @@
   "offset": 310,
   "jp": "「だってね、どう考えても、\nこの事件の犯人は彼しかいないのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Because no matter how you look at it, there's only one person who could be the culprit in this case.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 376,
   "jp": "「花井君！　あなたよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai-kun! It was you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -180,8 +180,8 @@
   "offset": 414,
   "jp": "「花井君がなぜ倒れていたか？\n{T:B4818080}それは、播磨君があなたの友達だからよ」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why was Hanai-kun lying there? {T:B4818080}It's because Harima-kun is your friend.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -192,8 +192,8 @@
   "offset": 494,
   "jp": "「播磨君に手をかけたあなたは、すぐに我に返ったの。\n大事な友達をこの手で殺めてしまった。\nその現実に耐えられなくて……自殺を図ったのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "After you laid hands on Harima-kun, you came right to your senses. You had killed your dear friend with your own two hands. You couldn't bear it... so you tried to end your own life.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "offset": 633,
   "jp": "「コホン！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ahem!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "offset": 650,
   "jp": "「これまでわたしは、次から次へと起こる事件、\n目まぐるしく変わっていく状況に、\nすっかり惑わされていたわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Case after case, everything changing at a dizzying pace... Up until now, I was completely led astray by it all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -228,8 +228,8 @@
   "offset": 759,
   "jp": "「でも……冷静になって考え直してみると、\nすぐに全体像が見えてきたの。\n真犯人は一人じゃないって。\nううん、そもそも真犯人なんていないのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But... when I calmed down and thought it over again, I saw the whole picture right away. There isn't just one true culprit. No, there never was a true culprit at all!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -240,8 +240,8 @@
   "offset": 901,
   "jp": "「偶然、事件が立て続けに起こっただけ。\n犯行の手口がみんな同じように見えたのも、\n連続事件だって思い込んでいたから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The cases just happened to come one after another. They all looked like they were done the same way because we were convinced it was a serial case.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -252,8 +252,8 @@
   "offset": 1020,
   "jp": "「証拠品も全部、たまたまそこに\nあったものばかり。\n証拠なんかじゃなかった。\nただそれだけなのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And all the evidence was just stuff that happened to be lying there. It wasn't evidence at all. That's all there was to it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -264,8 +264,8 @@
   "offset": 1120,
   "jp": "「――以上が、塚本天満探偵が解く、\n{T:B3818080}事件の真相でした！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "--And that, as solved by Detective Tenma Tsukamoto, {T:B3818080}was the truth of the case!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,8 +314,8 @@
   "offset": 1208,
   "jp": "「天満ちゃん……！\nすげえ、やっぱりすげえよ！\n数々の迷推理っぷり……見事だぜ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma-chan...! Amazin'! You really are amazin'! All those brilliant misdeductions... Bravo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -326,8 +326,8 @@
   "offset": 1293,
   "jp": "「だが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -338,8 +338,8 @@
   "offset": 1310,
   "jp": "「……ま、待ってくれたまえ、塚本君。\n僕の言い分を聞いてくれ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...P-Please wait, Tsukamoto-kun. Allow me to speak in my own defense.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -350,8 +350,8 @@
   "offset": 1376,
   "jp": "「うん、なに？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sure, what is it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -362,8 +362,8 @@
   "offset": 1397,
   "jp": "「僕は自殺じゃない。\nいや、ある意味では、そうなのかもしれないが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I did not attempt suicide. No, in a certain sense, perhaps I did, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -386,8 +386,8 @@
   "offset": 1482,
   "jp": "「俺も今鳥は殺してねぇ。\n俺を殺ったヤツも、おそらくは花井じゃねぇ。\nある意味、自殺に近いかな……。\nそんなつもりじゃなかったが」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I didn't kill Imadori, either. And the one who got me probably ain't Hanai. In a way, it's kinda close to suicide... Not that I meant it like that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -425,8 +425,8 @@
   "offset": 1638,
   "jp": "「あれ？　ひょっとして、播磨も花井も同じ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Yo, don't tell me it was the same for you and Hanai, Harima?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "offset": 1687,
   "jp": "「チッ……てめーもか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tch... You too, huh...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -462,8 +462,8 @@
   "offset": 1727,
   "jp": "「なに？　何の話よ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What? What are you talking about?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -474,8 +474,8 @@
   "offset": 1754,
   "jp": "「全然話が見えてこないんだけど。ハッキリ言いなよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm not following this at all. Spit it out already.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -486,8 +486,8 @@
   "offset": 1809,
   "jp": "「……仕方ねぇな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Guess I got no choice.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -510,8 +510,8 @@
   "offset": 1845,
   "jp": "「天満ちゃん……すまねぇ。\nせっかくの{T:B5818080}天満ちゃんの迷推理、\n台なしにするつもりはねぇが、\n真相を解明しねぇと目覚めが悪ぃからな……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma-chan... I'm sorry. You went to all that trouble. {T:B5818080}I don't wanna ruin your brilliant misdeduction, but I won't sleep right till the truth comes out...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -522,8 +522,8 @@
   "offset": 1987,
   "jp": "「塚本の言う通り、犯人はこの中にいる。\nだが、それは俺たちじゃねぇ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's like Tsukamoto says, the culprit's in this room. But it ain't any of us.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -534,8 +534,8 @@
   "offset": 2059,
   "jp": "「えっ、どういうこと？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? What do you mean?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -546,8 +546,8 @@
   "offset": 2088,
   "jp": "「犯人は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The culprit is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -558,8 +558,8 @@
   "offset": 2107,
   "jp": "「烏丸、お前だ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma. It's you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -603,8 +603,8 @@
   "offset": 2154,
   "jp": "「か…烏丸君っ！！　え？　えっえ～～っ？\n烏丸君、いつからいたの！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "K-Karasuma-kun!! Huh? Wha-Whaaat!? How long have you been here, Karasuma-kun!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -615,8 +615,8 @@
   "offset": 2228,
   "jp": "「花井のヤツがブッ倒れたときから\nずっと一緒だったぜ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He's been with us ever since Hanai keeled over...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -627,8 +627,8 @@
   "offset": 2290,
   "jp": "「え？　え？　烏丸君……が……え？\nちょっとなにを言ってるの、播磨君？\n烏丸君は最初の事件の被害者なのよ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? What? Karasuma-kun... is... Huh? Wait, what are you saying, Harima-kun? Karasuma-kun was the victim of the first case, remember?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -639,8 +639,8 @@
   "offset": 2401,
   "jp": "「烏丸君が犯人のわけないじゃない。\nだって、そんなことをする理由なんて\nどこにもないし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun can't be the culprit. I mean, he doesn't have a single reason to do something like that...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -651,8 +651,8 @@
   "offset": 2496,
   "jp": "「ねぇ、烏丸君も何か言ってよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come on, Karasuma-kun, you say something too!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -663,8 +663,8 @@
   "offset": 2531,
   "jp": "{T:B6818080}「その通りだよ」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:B6818080}He's right.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -675,8 +675,8 @@
   "offset": 2560,
   "jp": "「烏丸君が犯人！？\nなんでぇ～～～～～～っ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun's the culprit!? But whyyyyyyy!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -687,8 +687,8 @@
   "offset": 2612,
   "jp": "「ちょっと待って、どういうこと？\nねぇ、これ、どういうこと？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait a minute, what's going on? Hey, what is going on here?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -699,8 +699,8 @@
   "offset": 2678,
   "jp": "「……スパイス」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Spice.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -711,8 +711,8 @@
   "offset": 2699,
   "jp": "「え？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -723,8 +723,8 @@
   "offset": 2712,
   "jp": "「……カレーのスパイスを作っていたんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I was making a curry spice.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -735,8 +735,8 @@
   "offset": 2757,
   "jp": "「色んなスパイスを調合して、\n試作品が出来上がるたびに試食……\nずっとそれを繰り返していたんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I blended different spices, and each time I finished a sample, I tasted it... I kept repeating that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -747,8 +747,8 @@
   "offset": 2856,
   "jp": "「でも、自分一人の舌で判断するだけでは、\n独りよがりな味になってしまう。\nだから、播磨君や花井君、今鳥君に\n味見をしてもらって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But if I judge by my tongue alone, the flavor becomes self-centered. So I had Harima-kun, Hanai-kun and Imadori-kun taste it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -759,8 +759,8 @@
   "offset": 2990,
   "jp": "{T:B7818080}「究極のカレースパイスを作るための\n協力をしてもらっていたんだ」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:B7818080}They were helping me make the ultimate curry spice.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -771,8 +771,8 @@
   "offset": 3066,
   "jp": "「ん～～、味見してたっていうのが本当だとしても、\n全員で血を吐いて倒れてたじゃない、あれは一体……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm, okay, say you really were tasting it. You were all lying there coughing up blood! What the heck was that...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -783,8 +783,8 @@
   "offset": 3170,
   "jp": "「美コちん、あれは血じゃないって。カレー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Miko-chin, that wasn't blood. It was curry.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -795,8 +795,8 @@
   "offset": 3217,
   "jp": "「カレー！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Curry!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -807,8 +807,8 @@
   "offset": 3236,
   "jp": "「そそ。それが、すんげー美味いカレーでさ、\n１口食べたら、ショックでついバッタリと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yep, yep. And it was, like, crazy good curry! I took one bite, and the shock totally laid me out...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -819,8 +819,8 @@
   "offset": 3328,
   "jp": "「美味くてバッタリ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It was so good you passed out!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -831,8 +831,8 @@
   "offset": 3357,
   "jp": "「ああ。僕にとっても未体験ゾーンへの入口だった。\n世界最高峰の職人が長年の研究の末、\nついに辿り着いた究極のカレーとでも言おうか……\nうかつにも気を失ってしまうほどの美味さだった」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. It was my gateway to an uncharted zone, too. The ultimate curry, attained by the world's finest chef after years of study... So delicious that I carelessly lost consciousness.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -843,8 +843,8 @@
   "offset": 3539,
   "jp": "「そうそう。\nあんな美味いカレー、俺も食べたことねぇな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, yeah. I've never had curry that good, either.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -867,8 +867,8 @@
   "offset": 3612,
   "jp": "「それで、みんな揃って気絶しちゃったってワケ？\nどんなカレーなのかしら……ちょっと気になるわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And so every last one of you fainted? What sort of curry could it be...? I am a little curious.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -879,8 +879,8 @@
   "offset": 3710,
   "jp": "「気絶するほどの味、か……。\nということは、スパイスは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A flavor that makes you faint... So then, the spice is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -891,8 +891,8 @@
   "offset": 3774,
   "jp": "「うん。お陰で無事に完成したよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. Thanks to everyone, it's finished.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -903,8 +903,8 @@
   "offset": 3811,
   "jp": "「そう……それはよかった」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see... That's good to hear.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -915,8 +915,8 @@
   "offset": 3842,
   "jp": "「なんで？\nねぇ、なんでみんなそのこと\n黙ってたのよぉ～～！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why? Tell me, why did you all keep quiet about iiit!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -927,8 +927,8 @@
   "offset": 3909,
   "jp": "「わたしが事件の謎を解くために\nあちこち走り回ってたことは、\n全部なにもかも無駄だったってことでしょ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So all that running around I did to solve the mystery of this case was totally, completely, one hundred percent pointless!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -951,8 +951,8 @@
   "offset": 4027,
   "jp": "「姉さん、落ち着いて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san, please calm down...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -963,8 +963,8 @@
   "offset": 4058,
   "jp": "「そりゃあ……言えねぇよ、塚本。\nスパイスごときで倒れたなんて……\n最高にカッコ悪ィじゃねぇか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, yeah... We couldn't tell you, Tsukamoto. Collapsin' over a little spice... That's as uncool as it gets.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -975,8 +975,8 @@
   "offset": 4157,
   "jp": "「わかってくれとは言わねぇぜ、天満ちゃん……！\n恋する男の恥じらいってやつさ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I ain't askin' you to understand, Tenma-chan...! It's the bashfulness of a man in love...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -987,8 +987,8 @@
   "offset": 4243,
   "jp": "「それに、言う時間もなかったしな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Besides, there was never any time to tell you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -999,8 +999,8 @@
   "offset": 4282,
   "jp": "{T:B8818080}「ていうかさ、事件って何？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:B8818080}Like, what case are we even talkin' about?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1023,8 +1023,8 @@
   "offset": 4346,
   "jp": "「みんな……みんな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're all... You're all...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1035,8 +1035,8 @@
   "offset": 4375,
   "jp": "「ヒド～～～～～～～～～～～～～～イ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're all HORRIBLLLLLLLE!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1047,8 +1047,8 @@
   "offset": 4422,
   "jp": "「おい、塚本！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Tsukamoto!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1059,8 +1059,8 @@
   "offset": 4445,
   "jp": "「……塚本さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Tsukamoto-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1071,8 +1071,8 @@
   "offset": 4470,
   "jp": "「塚本！\n待てよ、オイ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto! Wait up! Hey!!",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -33,8 +33,8 @@
   "offset": 9,
   "jp": "「あぅあ～、\nこのままじゃ迷宮入りになっちゃうよ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Awawaaa, at this rate it's going to end up a cold case!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
   "offset": 74,
   "jp": "「あ～もう、しょーがねぇな。\n今鳥もまたナンパしてやがるし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aw, jeez, what a mess. And Imadori's off hitting on girls again...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 151,
   "jp": "「結局、誰も手掛かりを見つけてないの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So in the end, nobody's found a single clue?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "offset": 203,
   "jp": "「それなんだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "About that...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "offset": 230,
   "jp": "「え？　なになに？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? What was that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,8 +150,8 @@
   "offset": 255,
   "jp": "「実はこんな遺留品が……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The truth is, I have this. It was left behind.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "offset": 286,
   "jp": "「えっ……遺留品！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What...? Left behind!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 324,
   "jp": "「晶が持ってるのは……チケットかしら」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What Akira's holding... are those tickets?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   "offset": 367,
   "jp": "「あ～っ、海の家のサービスチケット！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aaah! Service tickets for the beach house!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,8 +217,8 @@
   "offset": 410,
   "jp": "「……随分たくさんあるわね、それ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...You certainly have a lot of them.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "offset": 449,
   "jp": "「きっかり８枚。\nそれ以上でもそれ以下でもないわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Exactly eight. No more, no less.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -241,8 +241,8 @@
   "offset": 503,
   "jp": "「ど、どこで見つけたの！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-Where did you find them!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -253,8 +253,8 @@
   "offset": 536,
   "jp": "「事件現場にて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "At the scene of the crime.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,8 +265,8 @@
   "offset": 557,
   "jp": "「えーっ！？\nわたし、気付かなかった！　播磨君は？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat!? I didn't notice them at all! Did you, Harima-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,8 +293,8 @@
   "offset": 622,
   "jp": "「えっ？　あ、ああ。俺もだ。\n見落としてたんかな……わりぃ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Uh, nah. Me neither. Guess I missed 'em... My bad.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,8 +305,8 @@
   "offset": 686,
   "jp": "「でも……遺留品って言ったって、\n誰の持ち物か分からないでしょ？\nクラスの誰かの忘れ物かも知れないし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But... even if they were left there, we can't know whose they are, can we? Someone in class may simply have forgotten them...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,8 +317,8 @@
   "offset": 795,
   "jp": "「いいえ、これは烏丸君のよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No. These are Karasuma-kun's.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,8 +329,8 @@
   "offset": 828,
   "jp": "「どーしてそー言えるんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How can ya be so sure?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,8 +341,8 @@
   "offset": 861,
   "jp": "「チケット８枚、通し番号順にきちんと揃える。\nそして少しずつ、ずらす。すると……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Take the eight tickets and line them up in order of serial number. Then shift each one, little by little. And...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,8 +353,8 @@
   "offset": 947,
   "jp": "「あっ！！　『からすま』って書いてあるっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah!! It spells \"Karasuma\"!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -365,8 +365,8 @@
   "offset": 996,
   "jp": "「本当……私も子どもの頃よくやった遊びだわ。\nなるほど、烏丸君なら今でもやりそうね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It really does... I used to play that game all the time as a child. I see. Karasuma-kun probably still does.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,8 +377,8 @@
   "offset": 1084,
   "jp": "「これで真相に一歩近付けた気がするわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I feel like this brings us one step closer to the truth!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -405,8 +405,8 @@
   "offset": 1138,
   "jp": "「良かったわね、姉さん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's wonderful, Nee-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -433,8 +433,8 @@
   "offset": 1176,
   "jp": "「なになに～？\nおっ！！　それ海の家のチケットじゃん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's up, what's up? Whoa!! Aren't those beach house tickets?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -445,8 +445,8 @@
   "offset": 1236,
   "jp": "「こーゆーことにはアンテナ働くんだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Your antenna sure picks up on stuff like this, huh.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -457,8 +457,8 @@
   "offset": 1279,
   "jp": "「へへへ～。\n今から泳ぎに行こうって話？\nならノッたー！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heheheh. So we're all goin' swimming right now? Then I'm innn!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -469,8 +469,8 @@
   "offset": 1340,
   "jp": "「はあ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Excuse me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -481,8 +481,8 @@
   "offset": 1355,
   "jp": "「え～、違うのー？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aww, we're nooot?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -493,8 +493,8 @@
   "offset": 1380,
   "jp": "「ああっ！　それ、それよ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aaah! That's it! That's it!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -505,8 +505,8 @@
   "offset": 1415,
   "jp": "「ま、また真相に近付いたのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "D-Did we just get closer to the truth again?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -517,8 +517,8 @@
   "offset": 1452,
   "jp": "「このチケットをよ～く見て！\nほらね……８枚あるよ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Take a gooood look at these tickets! See...? There are eight of them!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -529,8 +529,8 @@
   "offset": 1512,
   "jp": "「……うん……確かにね。で？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Yes... I can see that. And?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
   "offset": 1547,
   "jp": "「やだなあ、わたしたち８人いるじゃない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, come on! There are eight of us, silly!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -553,8 +553,8 @@
   "offset": 1594,
   "jp": "「花井君と八雲を入れて確かに８人。\nそれ以上でも、それ以下でもない……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Counting Hanai-kun and Yakumo, there are indeed eight. No more, no less...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -565,8 +565,8 @@
   "offset": 1670,
   "jp": "「そう！\nこのチケットはきっと\n烏丸君からのプレゼントに違いないわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Right! These tickets have just got to be a present from Karasuma-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -577,8 +577,8 @@
   "offset": 1743,
   "jp": "「……いや。偶然だろ、偶然」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Nah. That's a coincidence. Total coincidence.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -589,8 +589,8 @@
   "offset": 1776,
   "jp": "「だよな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -601,8 +601,8 @@
   "offset": 1791,
   "jp": "「なんでもいーから海行こーよ、海～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Who cares, let's just go to the beach! The beeeach!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -613,8 +613,8 @@
   "offset": 1832,
   "jp": "「海ね……悪くないかも」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The beach, hm... That might not be so bad.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -643,8 +643,8 @@
   "offset": 1870,
   "jp": "「なんだ？　海がどーしたって？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What is this? What about the beach?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -655,8 +655,8 @@
   "offset": 1907,
   "jp": "{T:E1818080}「……姉さん、今度は何を……？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:E1818080}...Nee-san, what are you up to this time...?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -667,8 +667,8 @@
   "offset": 1952,
   "jp": "「あっ、八雲に花井君。海に行くよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, Yakumo, Hanai-kun! We're going to the beach!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -679,8 +679,8 @@
   "offset": 1993,
   "jp": "「海……いつ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The beach... When?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -691,8 +691,8 @@
   "offset": 2014,
   "jp": "「今から！\nなんて言い出さないでくれよ。\nはっはっは」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Please do not tell me you mean right now! Ha ha ha.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -703,8 +703,8 @@
   "offset": 2071,
   "jp": "「今から！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Right now!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -715,8 +715,8 @@
   "offset": 2088,
   "jp": "「な、なにぃ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -727,8 +727,8 @@
   "offset": 2109,
   "jp": "「えっ、ほんとに今から行くの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait, we're honestly going right this minute?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -739,8 +739,8 @@
   "offset": 2146,
   "jp": "{T:E2818080}「仕方ねぇ……俺が付き添うぜ」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:E2818080}Guess I got no choice... I'll come along and look after ya.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -751,8 +751,8 @@
   "offset": 2189,
   "jp": "「まーいーか、それも。\n今日は暑いからなー！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eh, why not? It's a scorcher today, anyway!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -763,8 +763,8 @@
   "offset": 2239,
   "jp": "「そうね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "True.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -775,8 +775,8 @@
   "offset": 2254,
   "jp": "「みなさんが行かれるのなら……私も」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If everyone else is going... then I will, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -787,8 +787,8 @@
   "offset": 2295,
   "jp": "{T:E3818080}「おおっ！　もちろん僕も同行する！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:E3818080}Ohh! Then I, of course, shall accompany you!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -799,8 +799,8 @@
   "offset": 2344,
   "jp": "「みんな行く気になったみたいね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It seems everyone's in the mood to go...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -811,8 +811,8 @@
   "offset": 2385,
   "jp": "「愛理ちゃんも行くでしょ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're coming too, right, Eri-chan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -823,8 +823,8 @@
   "offset": 2418,
   "jp": "「ええ、もちろん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, of course.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -835,8 +835,8 @@
   "offset": 2441,
   "jp": "「めでたく意見が一致したな。\nではさっそく出発するとしよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Splendid, we are all of one mind. Then let us set out at once!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -847,8 +847,8 @@
   "offset": 2505,
   "jp": "「ちょい待ち。\n誰も水着の用意なんかしてねーぞ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hold up. Nobody's got a swimsuit with them, y'know?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -859,8 +859,8 @@
   "offset": 2559,
   "jp": "「ん……？\nそー言えばそーか。\nでは各自仕度を整えて、改めて集合だ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm...? Now that you mention it, that is true. Then let us each go and prepare, and assemble again afterwards.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -871,8 +871,8 @@
   "offset": 2630,
   "jp": "「……ん？\nヒゲの様子が……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Hm? Is something the matter with Whiskers...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -883,8 +883,8 @@
   "offset": 2666,
   "jp": "「うしっ……うしっ……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes... Yesss...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -895,8 +895,8 @@
   "offset": 2697,
   "jp": "「な……なに張り切ってるの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What is he so fired up about?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -907,8 +907,8 @@
   "offset": 2732,
   "jp": "「どの水着にすっかなー？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Which swimsuit should I wear, I wonder?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -919,8 +919,8 @@
   "offset": 2763,
   "jp": "「迷うわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Decisions, decisions.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -931,8 +931,8 @@
   "offset": 2780,
   "jp": "{T:E4818080}「まさかヒゲは……水着が目当て……！？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:E4818080}Don't tell me Whiskers is... in it for the swimsuits...!?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -943,8 +943,8 @@
   "offset": 2833,
   "jp": "「八雲～、電車代貸してー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumooo, lend me the train faaare!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -955,8 +955,8 @@
   "offset": 2864,
   "jp": "「また使い込んだの……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You spent all your money again...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -967,8 +967,8 @@
   "offset": 2895,
   "jp": "「海だ～、水着だ～、火遊びだ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The beach! Swimsuits! And some playin' with fire!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -979,8 +979,8 @@
   "offset": 2932,
   "jp": "「こらこら。\n花火の映える時間には帰宅の予定だぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now, now. We plan to be home before it is dark enough for fireworks.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -991,8 +991,8 @@
   "offset": 2986,
   "jp": "「なんとなく気がゆるんでたけど\nうかつだったわ。そう……。\nヒゲに油断してはいけないのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'd relaxed without meaning to. How careless of me. That's right... One must never let down one's guard around Whiskers!",
+  "status": "done",
   "notes": ""
  }
 ]

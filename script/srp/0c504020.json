@@ -29,8 +29,8 @@
   "offset": 11,
   "jp": "「いた……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There he is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -41,8 +41,8 @@
   "offset": 28,
   "jp": "「ど……どーしよう？\nあっちは私に気付いてない\nみたいだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh... What do I do? He doesn't seem to have noticed me, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,8 +53,8 @@
   "offset": 97,
   "jp": "「って、なんで私がビクビク\nしなきゃいけないの！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait, why should I be the one who's nervous!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,8 +65,8 @@
   "offset": 151,
   "jp": "「にしても……ヒゲの奴……\nタンスの前で何やってるのよ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Even so... What is that Whiskers doing in front of the dresser?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,8 +77,8 @@
   "offset": 213,
   "jp": "「……タンスの前！？\n天満のタンスとゆーコトは……\nえーっと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...The dresser!? And if it's Tenma's dresser, then that means... let me see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "offset": 291,
   "jp": "「うひょひょひょ～！\nお宝、お宝、ザックザク～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hyohyohyohyo! Treasure, treasure, heaps and heaps of treasure!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "offset": 345,
   "jp": "{T:ED818080}「すべて、すべて私物化じゃあああ～！！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:ED818080}It's all mine! Every last bit of it's miiine!!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "offset": 398,
   "jp": "{T:EE818080}「はあああああ～っ！\nいやっ！！\nこれ以上、想像したくない！！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:EE818080}Aaaaaaaah! No!! I don't want to imagine any more than that!!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "offset": 473,
   "jp": "「ヒゲ……あんた……\nそこまで落ちぶれてたワケ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whiskers... You... You've really sunk that low!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "offset": 529,
   "jp": "「なら……問答無用ね……！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In that case... there's nothing to discuss...!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -179,8 +179,8 @@
   "offset": 573,
   "jp": "「ふっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -191,8 +191,8 @@
   "offset": 588,
   "jp": "「がはーーーーーーっ！！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "GWAAAAAAAGH!!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "offset": 621,
   "jp": "{T:EF818080}「……とーぜんの報いよ！！\nあんたみたいな……女の子の敵には！！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:EF818080}...It's exactly what you deserve!! You... You enemy of all womankind!!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "offset": 699,
   "jp": "「……ふぅ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Phew...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -227,8 +227,8 @@
   "offset": 720,
   "jp": "「……あっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Oh!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -239,8 +239,8 @@
   "offset": 741,
   "jp": "「どうして……こんなに血が溢れるの！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why... Why is there so much blood pouring out!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -251,8 +251,8 @@
   "offset": 786,
   "jp": "「……ちょっ……ヒゲ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Hey... Whiskers...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -263,8 +263,8 @@
   "offset": 817,
   "jp": "「……動かない……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...He isn't moving...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -275,8 +275,8 @@
   "offset": 844,
   "jp": "「……ウソでしょ……。\nこんなの……ウソよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...This can't be real... It can't... It just can't!",
+  "status": "done",
   "notes": ""
  }
 ]

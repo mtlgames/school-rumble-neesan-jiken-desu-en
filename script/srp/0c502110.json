@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「美琴の意見から聞かせてくれる？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mikoto, would you tell us your opinion first?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 57,
   "jp": "「あたしぃ？　弱ったな……\n考えが整理できてねーんだけど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Meee? Aw, man... I haven't really got my thoughts straight yet.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 128,
   "jp": "「かえって斬新な意見とも言えるわ。\n遠慮なく言ってみて！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That just means it might be a fresh new angle. Don't be shy, let's hear it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 190,
   "jp": "「えぇーっ、プレッシャーかけんなよ……。\nえっと……例えば現場の写真とかさ、\nそーゆーのが不足してるんじゃねーかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heyyy, don't put pressure on me... Uh... Like, photos of the scene, say. Isn't that the kind of thing we're short on?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 311,
   "jp": "「あっ、するどい！\nほんとだよねー。どーしてないの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ooh, that's sharp! You're so right. How come we don't have any?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 369,
   "jp": "「いや、そう訊かれても……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, don't look at me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 402,
   "jp": "「こーしてる間にも大切な手掛かりが\nなくなってる可能性もあるかなーって、な……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Even while we're sitting here, we could be losing important clues, y'know...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 486,
   "jp": "「うん。そう思うわ、私も」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. I think so, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 517,
   "jp": "「訊いて良かったぁ～。これは大きな前進よ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm so glad I asked! This is a huge step forward!",
+  "status": "done",
   "notes": ""
  }
 ]

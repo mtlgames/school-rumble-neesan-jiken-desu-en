@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「お嬢、ここは任せたぜ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Princess, this one's all yours!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 49,
   "jp": "「そーれっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heeere goes!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 79,
   "jp": "「とはいうものの、俺はどうすればいい？\n勝利を捧げるとはいうものの、\n俺が勝っちまっていいのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So, uh, what am I supposed to do? I said I'd hand her the victory, but is it okay if I end up winnin'?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 189,
   "jp": "「はいっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "offset": 206,
   "jp": "「ボールがあがった！\n俺はどうすればいい？\nアタックするべきか？　それとも、それとも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The ball's up! What do I do? Do I spike it? Or do I, uh, do I...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 299,
   "jp": "「ちょ、ちょっとヒゲ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-Hey, Whiskers!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 330,
   "jp": "「え？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -146,8 +146,8 @@
   "offset": 343,
   "jp": "「っ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ngh!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   "offset": 356,
   "jp": "「なにボーッとしてんのよ！\nしっかりしなさいよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What are you daydreaming for!? Get a grip!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,8 +170,8 @@
   "offset": 410,
   "jp": "「は、はい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yes, ma'am...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -194,8 +194,8 @@
   "offset": 440,
   "jp": "「塚本君・高野君ペアにラッキーな１点が入った！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto-kun and Takano-kun pick up a lucky point!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -206,8 +206,8 @@
   "offset": 493,
   "jp": "「これで……よし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That'll do... Perfect.",
+  "status": "done",
   "notes": ""
  }
 ]

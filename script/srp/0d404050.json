@@ -25,8 +25,8 @@
   "offset": 9,
   "jp": "「今度はこっちから行くぞっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "My turn to come at you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,8 +53,8 @@
   "offset": 51,
   "jp": "「どうぞ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Please do!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,8 +65,8 @@
   "offset": 68,
   "jp": "「はあぁぁぁぁぁぁっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Haaaaaaah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "offset": 108,
   "jp": "「き、消えた！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sh-She vanished!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "offset": 131,
   "jp": "「どこを狙ってるんですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Where are you aiming?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "offset": 164,
   "jp": "「くっそ～！　いつの間にあんなところに！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Dammit! When did she get all the way over there!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "offset": 213,
   "jp": "「たあぁぁぁぁぁぁっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Take thiiiiis!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "offset": 242,
   "jp": "「ま、またっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A-Again!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "offset": 265,
   "jp": "「遅い、遅いっ！　遅すぎます！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Slow, slow! You're much too slow!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "offset": 304,
   "jp": "「私に捕らえさせないとは、やりますね……。\nでも、いつまでもかわしていられるものじゃないですよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You won't let me catch you. You're good... But you can't keep dodging me forever.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "offset": 404,
   "jp": "「う、うるさい……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sh-Shut up...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "offset": 431,
   "jp": "「今度は逃がしませんっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You won't get away this time!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "offset": 464,
   "jp": "「させるかぁぁぁぁ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Like I'd let youuuu!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "offset": 491,
   "jp": "難なくかわす\n何とかかわす\nかわしきれない{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Dodge with ease\\nBarely dodge\\nFail to dodge",
+  "status": "done",
   "notes": ""
  }
 ]

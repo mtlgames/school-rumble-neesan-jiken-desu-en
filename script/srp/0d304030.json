@@ -29,8 +29,8 @@
   "offset": 9,
   "jp": "「やけに準備がいいけど……何か企んでるのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're awfully well prepared... Are you up to something?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 67,
   "jp": "「別に何も」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Not really.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 84,
   "jp": "「本当に？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "For real?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 101,
   "jp": "「本当…………多分」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "For real... Probably.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 126,
   "jp": "「多分って何だ、多分って！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What do you mean, probably!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 161,
   "jp": "「ちなみに、男子にはもう引いてもらったから、\n残り５本。他に質問は？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "For the record, the boys have already drawn, so there are five left. Any other questions?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -118,8 +118,8 @@
   "offset": 235,
   "jp": "「そんな目で見るなよ。\nわかった、わかった。疑ったりして悪かったよ。\n引けばいいんだろ、引けば」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't look at me like that. Okay, okay. Sorry I doubted you. I just gotta draw one, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   "offset": 334,
   "jp": "「はい、どうぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. Go ahead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -159,8 +159,8 @@
   "offset": 366,
   "jp": "「棒の先に、文字か何かが書いてあるんだろうな。\n同じ文字を引いたヤツ同士が組まされるのか……\nあのヤローとだけは、絶対イヤだぞ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's probably a letter or something on the end of the stick. So you get stuck with whoever draws the same letter... Anybody but that jerk! I am not getting paired up with him!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "offset": 501,
   "jp": "「ええと…………\nじゃあ……これだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uhhh... ... Okay... this one!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -183,8 +183,8 @@
   "offset": 543,
   "jp": "「……Ｄ、ね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...D, I see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -195,8 +195,8 @@
   "offset": 562,
   "jp": "「あ、ああ、Ｄだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah, it's a D.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -227,8 +227,8 @@
   "offset": 594,
   "jp": "「Ｄぃ～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Deee!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -239,8 +239,8 @@
   "offset": 611,
   "jp": "「……こ、この声は……まさかっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Th-That voice... It can't be...!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -251,8 +251,8 @@
   "offset": 652,
   "jp": "「美コちんもＤ？　なら、オレと一緒だねっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're a D too, Miko-chin? Then you're with me!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -263,8 +263,8 @@
   "offset": 703,
   "jp": "「げっ、マジ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ack, seriously!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -275,8 +275,8 @@
   "offset": 726,
   "jp": "「マジ、マジ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Seriously, seriously!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -287,8 +287,8 @@
   "offset": 747,
   "jp": "「くそ～っ、\nよりによって、いちばん組みたくないヤツと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Damn it! Of all the people, I get the one guy I didn't want...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -299,8 +299,8 @@
   "offset": 811,
   "jp": "「美コちーんっ、Ｄ組カップルのＤカップパワーで\n勝利を掴もうぜ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Miko-chiiin, let's grab that win with the D-cup power of Couple D!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -311,8 +311,8 @@
   "offset": 881,
   "jp": "「クネクネするなっ、気色悪い！\nだいたい誰がＤカップだ、誰が！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Quit squirming around, you're creeping me out! And just who are you calling a D-cup, huh!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -323,8 +323,8 @@
   "offset": 949,
   "jp": "「美コちんに決まってるじゃんっ。この辺りが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You, Miko-chin, duh! Like, right around here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -335,8 +335,8 @@
   "offset": 1002,
   "jp": "「触るな！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hands off!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -347,8 +347,8 @@
   "offset": 1021,
   "jp": "「ぢょっどぐらび、びびぢゃんがぁ！！\n（訳：ちょっとくらい、いいじゃんかぁ！！）」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aw, jush a liddle won' hurd!! (Translation: Aw, just a little won't hurt!!)",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "offset": 1107,
   "jp": "「よくないっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, it will!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -371,8 +371,8 @@
   "offset": 1130,
   "jp": "「ぐむぶふふ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gmmbfhfh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -383,8 +383,8 @@
   "offset": 1153,
   "jp": "「た、た、高野ぉ！　やっぱ仕組んだのか！？\n残りのクジも全部Ｄだとか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "T-T-Takanooo! You did rig this, didn't you!? Like, all the lots left are D's, too...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -395,8 +395,8 @@
   "offset": 1231,
   "jp": "「さあ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Who knows...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -407,8 +407,8 @@
   "offset": 1248,
   "jp": "「い、陰謀だ……絶対、陰謀だ……！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-It's a conspiracy... It's gotta be a conspiracy...!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -419,8 +419,8 @@
   "offset": 1291,
   "jp": "「冗談はさておき……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All joking aside...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -431,8 +431,8 @@
   "offset": 1318,
   "jp": "「あ、復活しやがった……。\nってゆーか冗談で触ろうとしてたのか、こいつ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, he's back from the dead... Hold on, he was trying to grab me as a joke...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -443,8 +443,8 @@
   "offset": 1400,
   "jp": "「やるからには絶対に勝とうぜ、美コちん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If we're gonna do this, let's totally win it, Miko-chin!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,8 +455,8 @@
   "offset": 1447,
   "jp": "「今鳥のくせに、妙にまともなこと言うじゃねぇか。\nやっぱ、勝負事には負けたくないのが男なのか！？\nこんな今鳥の姿を見られるのも、\n高野のインチキくじのおかげかもしれねぇな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's weirdly sensible, coming from Imadori. Guess no guy likes losing a contest, huh!? Maybe I've got Takano's phony lots to thank for getting to see him like this...",
+  "status": "done",
   "notes": ""
  }
 ]

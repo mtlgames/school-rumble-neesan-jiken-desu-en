@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「よし、ここは何かいいアイディアをくれそうな\n晶ちゃんに聞いてみよう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay! Akira-chan looks like she'd have a good idea, so I'll ask her!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -54,8 +54,8 @@
   "offset": 96,
   "jp": "「ねえ、晶ちゃん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Say, Akira-chan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 128,
   "jp": "「なに？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 143,
   "jp": "「晶ちゃんはどう思う？　今回の花井君の事件」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What do you think, Akira-chan? About Hanai-kun's case.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 192,
   "jp": "「これまでと同じ状況よね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The circumstances are the same as before.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 223,
   "jp": "「うん、そーだね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, they are...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 250,
   "jp": "「ショックを受けて気絶してるだけだから、\nほっとけば目を覚ますと思うけど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He's only unconscious from the shock. Leave him alone and he should wake up.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 328,
   "jp": "「そっか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, okay...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 347,
   "jp": "「あんまり深刻に考えてないみたい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She doesn't seem to be taking this very seriously...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 390,
   "jp": "「スパイスは？　これは何なんだと思う？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What about the spice? What do you think it is?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -181,8 +181,8 @@
   "offset": 435,
   "jp": "「スパイスに何か秘密があるのよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There is some secret to the spice.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 474,
   "jp": "「うん、絶対そうだよ！　……なんだろ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, there has to be! ...I wonder what it is...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,8 +217,8 @@
   "offset": 536,
   "jp": "「ん～～～、ン？\nもしかして晶ちゃん、何か知ってるんじゃない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmmmm... Hm? Akira-chan, do you by any chance know something?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "offset": 604,
   "jp": "「え、何を？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Know what?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -241,8 +241,8 @@
   "offset": 623,
   "jp": "「スパイスの秘密よ！\nなんだか……なんだか分かんないけど、怪しい！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The secret of the spice! There's something... I don't know what it is, but there's something suspicious about you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -253,8 +253,8 @@
   "offset": 695,
   "jp": "「そう？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is there?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,8 +265,8 @@
   "offset": 710,
   "jp": "「それよ！　その落ち着き方！\n友達がスパイスまみれで気絶してるのに\nどうしてそんなに平然としてるの！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's it! That calmness! How can you be so cool when our friend's passed out and covered in spice!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -277,8 +277,8 @@
   "offset": 817,
   "jp": "「大したことないってことは、今鳥君が元気なのを\n見ればわかるでしょ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Imadori-kun is perfectly healthy. That tells you it's nothing serious.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -289,8 +289,8 @@
   "offset": 889,
   "jp": "「でも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,8 +301,8 @@
   "offset": 906,
   "jp": "「なんか怪しいよ……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's something fishy here...!",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -25,8 +25,8 @@
   "offset": 9,
   "jp": "「レシピだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...his recipe!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 37,
   "jp": "「おっ、塚本にしちゃ、まともな結論じゃねーか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa, that's a pretty decent conclusion, coming from Tsukamoto.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,8 +74,8 @@
   "offset": 95,
   "jp": "「途中うっとりしてたところで何考えてたのかが気にな\nるけどね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I do wonder what she was thinking about when she went all dreamy halfway through, though.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "offset": 161,
   "jp": "「この事件、カレー職人が犯人なら、動機はやっぱりカ\nレーがらみだと思うのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If the culprit in this case is a curry chef, then I think the motive has to be about curry, too!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "offset": 252,
   "jp": "「すごい……今の姉さん、とっても論理的」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wow... Nee-san is being so logical right now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,8 +137,8 @@
   "offset": 306,
   "jp": "「いつまで続くかしらね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I wonder how long it will last.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 335,
   "jp": "「わたしが最初に烏丸君を発見したときは、犯人は烏丸\n君のオリジナルスパイスを盗んだだけだったのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "When I first found Karasuma-kun, all the culprit had done was steal his original spice!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "offset": 439,
   "jp": "「でもそのスパイス、味見してみたら恐ろしく\n美味しかった！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But when they tasted that spice, it was frighteningly delicious!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 503,
   "jp": "「それで？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 520,
   "jp": "「職人なら当然、レシピを知りたくなる！\nそこは職人の性よ、分からなくもない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Any chef worth their salt would want the recipe! That's just a chef's nature. I can sort of understand it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,8 +197,8 @@
   "offset": 600,
   "jp": "「塚本は職人じゃないけどな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're not a chef, though, Tsukamoto...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,8 +209,8 @@
   "offset": 637,
   "jp": "「問題はやり方よ！\n烏丸君を誘拐して無理やりレシピを聞き出そうだなんて\nやることが悪党なのよ、悪党！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The problem is how they went about it! Kidnapping Karasuma-kun to force the recipe out of him is what a villain does! A villain!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,8 +221,8 @@
   "offset": 742,
   "jp": "「悪党……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A villain...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,8 +233,8 @@
   "offset": 759,
   "jp": "「職人なら正々堂々と腕で勝負しなさいっての！\n烏丸君は逃げも隠れもしないんだから！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If you're a real chef, fight fair and square with your cooking! Karasuma-kun won't run, and he won't hide!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,8 +245,8 @@
   "offset": 847,
   "jp": "「勝手に宣戦布告してるわ、このコ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She's gone and declared war all on her own.",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -27,8 +27,8 @@
   "offset": 9,
   "jp": "「あの、矢神坂の方に行ってみませんか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, why don't we try going toward Yagamizaka?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -54,8 +54,8 @@
   "offset": 63,
   "jp": "「おう、つまりあれか。学校の方に向かうわけだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, I get it. So we're headin' in the direction of the school.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,8 +66,8 @@
   "offset": 116,
   "jp": "「はい、そうなりますね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, I suppose so.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,8 +78,8 @@
   "offset": 145,
   "jp": "「よぉし、じゃあ出発だ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right, let's move out.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 185,
   "jp": "「……姉さんたち、どこに行ったんだろう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I wonder where Nee-san and the others went.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 230,
   "jp": "「待っててくれよ、塚本………」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait for me, Tsukamoto.........",
+  "status": "done",
   "notes": ""
  },
  {
@@ -131,8 +131,8 @@
   "offset": 265,
   "jp": "「……ふぅ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Phew.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -143,8 +143,8 @@
   "offset": 282,
   "jp": "「播磨さん、やっぱり歩くのが早いな……\n気をつけないと、どんどん先に行ってしまう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-san really does walk fast... If I'm not careful, he'll leave me far behind.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -155,8 +155,8 @@
   "offset": 368,
   "jp": "「……む？　あれは──」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Hm? Is that--?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -167,8 +167,8 @@
   "offset": 397,
   "jp": "「あっ……播磨、さん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... Harima... san?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -191,8 +191,8 @@
   "offset": 437,
   "jp": "「おや……八雲君じゃないか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "My, my... If it isn't Yakumo-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "offset": 470,
   "jp": "「あっ……刑部先生。こんにちは」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... Osakabe-sensei. Hello.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -231,8 +231,8 @@
   "offset": 516,
   "jp": "「あのあと部室を覗いたら誰もいなかったんだが……\n何かあったのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I looked in on the clubroom after that, and there was nobody there... Did something happen?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -243,8 +243,8 @@
   "offset": 588,
   "jp": "「そ、それが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "W-Well...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "offset": 611,
   "jp": "「困ったな。先生に事情を説明しようにも、私自身\nまだよくわかっていないから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh dear. I'd like to explain it to her, but I still don't really understand it myself...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -267,8 +267,8 @@
   "offset": 695,
   "jp": "「その顔から察するところ、また花井君あたりが\n押しかけてきたのかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Judging by that look on your face, I take it Hanai-kun came barging in again?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -279,8 +279,8 @@
   "offset": 769,
   "jp": "「そうなんですが……そのあと、いろいろありまして」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, he did, but... a lot of things happened after that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -291,8 +291,8 @@
   "offset": 824,
   "jp": "「ふむ……そうか。まぁ、部活に関しては\nきみたちに任せてあるから、\n私は口出しはしないが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm... I see. Well, I leave the club's affairs up to you girls, so I won't meddle, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -303,8 +303,8 @@
   "offset": 921,
   "jp": "「あまりに眼に余るようだったら、私か高野君に\n相談しなさい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If he ever gets too far out of hand, come and talk to me or Takano-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -315,8 +315,8 @@
   "offset": 985,
   "jp": "「わかりました……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I understand...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -327,8 +327,8 @@
   "offset": 1010,
   "jp": "「じゃあ、また学校で」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well then, see you at school.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -339,8 +339,8 @@
   "offset": 1037,
   "jp": "「はい。さようなら」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. Goodbye.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -351,8 +351,8 @@
   "offset": 1062,
   "jp": "「播磨さんは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-san is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -363,8 +363,8 @@
   "offset": 1085,
   "jp": "「……いない。見失ってしまったみたい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...He's not here. It looks like I lost sight of him.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -375,8 +375,8 @@
   "offset": 1128,
   "jp": "「姉さんたちも見つからない……播磨さんとも\nはぐれてしまうなんて……困ったな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I can't find Nee-san and the others... and now I've been separated from Harima-san, too... What should I do?",
+  "status": "done",
   "notes": ""
  }
 ]

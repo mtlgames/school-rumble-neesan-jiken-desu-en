@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「播磨さんあんなに落ち込んで……なんだかちょっと\nかわいそうだな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-san looks so depressed... I feel a little sorry for him...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 94,
   "jp": "「うう………」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uuu.........",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 113,
   "jp": "「でも、こういうときは\n下手に言葉をかけると\nかえって余計落ち込ませてしまうものだよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But at times like this, saying the wrong thing only makes a person more depressed.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 219,
   "jp": "「播磨さんだって一人になりたいときは\nあるんだろうから、声をかけないで\nそっとしておこう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sure even Harima-san wants to be alone sometimes. I'll leave him be and not say anything...",
+  "status": "done",
   "notes": ""
  }
 ]

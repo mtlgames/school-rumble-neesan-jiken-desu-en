@@ -24,8 +24,8 @@
   "offset": 11,
   "jp": "「とりあえず、本棚でも見てみるか……。\nこれくらいなら、罪にならんだろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Guess I'll check out her bookshelf... That much can't be a crime, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -36,8 +36,8 @@
   "offset": 87,
   "jp": "「ほうほう……\nイメージ通り、漫画が多いな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, well... Lots of manga, just like I pictured.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 135,
   "jp": "「……ん？　これは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Hm? This is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 173,
   "jp": "「天満ちゃんの日記帳じゃねーか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma-chan's diary!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 214,
   "jp": "「こ、ここに……天満ちゃんの秘密が……。\n見たい！　ぜひとも見てみたい！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-In here... are all of Tenma-chan's secrets... I wanna look! I wanna look so bad!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 292,
   "jp": "「だが……その瞬間、俺はアウトだ。\nやっぱルールは守らねーとな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But... the second I do, I'm out. A man's gotta play by the rules.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 360,
   "jp": "「ここは我慢するか……。\n後ろ髪はメチャメチャ引かれるけどよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll just have to hold back... even if it's killin' me to walk away...",
+  "status": "done",
   "notes": ""
  }
 ]

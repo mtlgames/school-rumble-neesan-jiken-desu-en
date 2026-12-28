@@ -28,8 +28,8 @@
   "offset": 11,
   "jp": "「さすがに、この辺はカップルだらけね。\n私たちも一応、そのひと組だけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Of course, this area is crawling with couples. I suppose we count as one of them, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -40,8 +40,8 @@
   "offset": 91,
   "jp": "「……みんな楽しそう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Everyone looks like they're having fun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -64,8 +64,8 @@
   "offset": 127,
   "jp": "「あら……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,8 +76,8 @@
   "offset": 146,
   "jp": "「今のは……烏丸君じゃない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wasn't that... Karasuma-kun just now?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -88,8 +88,8 @@
   "offset": 181,
   "jp": "「見間違い……じゃないわ。\n確かに烏丸君よ。\n夏休みなのに制服着て……\n学校に行くところ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm not seeing things... That's definitely Karasuma-kun. In his uniform, during summer vacation... Is he on his way to school?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 275,
   "jp": "「ひとりぼっちで、何だか寂しげね。\nお友だちはいないのかしら」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He's all by himself. He looks a little lonely. Doesn't he have any friends?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 341,
   "jp": "「って、天満はどーしたのよ、天満は！\n思う存分デートできるじゃない！\n今がチャンスよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait, what is Tenma doing!? She could be on a date with him to her heart's content! Now's her chance!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 432,
   "jp": "「あっ……待って……。\nもしかしたら、天満と約束してるのかも。\n今ちょーど、待ち合わせ場所に行くところ\nだったりして……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah... Wait... Perhaps he has plans with Tenma. He could be on his way to meet her right this moment...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 556,
   "jp": "「うーん……。\n結局、何をしてるのかしら？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm... What is he doing, in the end?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 604,
   "jp": "登校中かな\n天満とデート中かな\n天満に電話して訊く{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Is he on his way to school?\\nIs he on a date with Tenma?\\nCall Tenma and ask",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -19,11 +19,12 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 ## Characters
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| 塚本天満 / 塚本 天満 | Tenma Tsukamoto | | | Tsukamoto Tenma |
+| 塚本天満 | Tenma Tsukamoto | | | Tsukamoto Tenma |
+| 塚本 天満 | Tenma Tsukamoto / Tenma | | captions only (32 characters): "Tenma" alone when the full name can't fit | |
 | 天満 | Tenma | | heroine, 2-C | Temma |
 | 塚本八雲 / 塚本 八雲 | Yakumo Tsukamoto | | | |
 | 八雲 | Yakumo | | Tenma's younger sister, 1st year | |
-| 塚本 | Tsukamoto | | Tenma to most classmates | |
+| 塚本 | Tsukamoto / Tenma | | "Tsukamoto" in all dialogue; "Tenma" only in 32-character captions | |
 | 播磨拳児 / 播磨 拳児 | Kenji Harima | | | |
 | 播磨 | Harima | | | |
 | 拳児 | Kenji | | | |
@@ -41,7 +42,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 今鳥恭介 / 今鳥 恭介 | Kyousuke Imadori | | | Kyosuke |
 | 今鳥 | Imadori | | | |
 | 一条かれん / 一条 かれん | Karen Ichijo | | | Ichijou |
-| 一条 | Ichijo | | | Ichijou |
+| 一条 | Ichijo / ray of light | | "ray of light" only for 一条の光 | Ichijou |
 | カレリン | Karelin | | Karen's nickname, after wrestler Aleksandr Karelin; she dislikes it | |
 | 烏丸大路 / 烏丸 大路 | Oji Karasuma | | | Ooji |
 | 烏丸 | Karasuma | | | |
@@ -64,7 +65,16 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
 | ヒゲ | Whiskers / whiskers / mustache / beard | | Eri's name for Harima is always "Whiskers"; literal facial hair may be the others | |
-| お嬢 | Princess | | Harima to Eri | Ojou |
+| お嬢 | Princess / young lady / Her Highness | | Harima to Eri: Princess. The other two only for the rows below | Ojou |
+| お嬢さん | young lady | | polite address from anyone but Harima | |
+| お嬢様 | Her Highness / Princess / young lady | | sarcastic, Harima about Eri | |
+| 探偵助手さん / 助手さん | detective's assistant / assistant | | | |
+| 金髪 | Blondie / blond | | Blondie: Harima about Eri | |
+| 播磨八雲 | Yakumo Harima | | joint pen name | |
+| カレー星人 | Curry Alien / Curry Aliens / Planet Curry | | Tenma's costume duo at the beach stand | |
+| おとり作戦 | Operation Decoy | | | |
+| ラブビーム | Love Beam | | | |
+| 飛び込み禁止デー | No Jumpin' Day / No Jumping Day | | Harima drops the g | |
 | 妹さん | Little Sis / little sister | | Harima to Yakumo: "Little Sis"; plain "your little sister" when literal | |
 | メガネ | Four-Eyes / glasses / Glasses | | Harima to Hanai: "Four-Eyes" | |
 | アホ鳥 | Birdbrain | | Harima to Imadori (dori = bird) | |
@@ -136,6 +146,21 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 時代劇 | period drama / samurai drama | | | |
 | 不良 | delinquent / punk / thug | | | |
 | 青春 | youth / young | | | |
+
+| 怨恨 | grudge / vendetta | | "vendetta" where Tenma mistakes it for a foreign word | |
+| フランボワーズのパイ | raspberry pie | | | |
+| 甘い誘惑 | sweet temptation | | | |
+| 続　三匹が斬られる | Three Get Slashed: The Sequel | | | |
+| ラジオ体操 | radio calisthenics | | | |
+| ハナ眼鏡 | Groucho glasses | | | |
+| 入部試験 | entrance test | | Tea Club | |
+| 聞き茶 | blind tasting | | | |
+| 幻の茶葉 | phantom tea leaves | | | |
+| ヤクモン | Yakumon | | Hanai's drunken pet name for Yakumo | |
+| 大吉 | Great Luck | | fortune; 中吉 Middling Luck, 吉 Luck | |
+| 食いだおれ | eat till you drop | | | |
+| 烏丸スパイス事件 | Karasuma Spice Case | | | |
+| 天満アタック | Tenma Attack | | | |
 
 ## Menus
 | JP | EN | max | notes | Avoid |

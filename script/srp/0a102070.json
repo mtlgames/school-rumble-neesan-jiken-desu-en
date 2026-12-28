@@ -23,8 +23,8 @@
   "offset": 7,
   "jp": "「捕まえるといっても、犯人が分からないことには、\nどうしようもないわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We can't catch anyone until we know who the culprit is.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 90,
   "jp": "「目撃者でもいれば話が早いんだけどな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Things'd go a lot quicker if we had a witness.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 133,
   "jp": "「なら、聞き込みするしかないわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then we'll have to go and question people.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 181,
   "jp": "「聞き込み？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Question people?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 200,
   "jp": "「ええ、捜査の基本よ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. It's the foundation of any investigation.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 227,
   "jp": "「やるしかないわね、聞き込み……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then there's no other way. We canvass the area...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 277,
   "jp": "「でも、わたし一人じゃ相手からうまく話を聞き出せな\nいかも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But I might not be very good at getting people to talk all by myself...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 345,
   "jp": "「晶ちゃんか播磨君が手伝ってくれると\nいいんだけどな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It'd be great if Akira-chan or Harima-kun would help me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 407,
   "jp": "助手に晶ちゃんを任命\n助手に播磨君を任命\n一人で聞き込みをする{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Appoint Akira-chan as assistant\\nAppoint Harima-kun as assistant\\nQuestion people alone",
+  "status": "done",
   "notes": ""
  }
 ]

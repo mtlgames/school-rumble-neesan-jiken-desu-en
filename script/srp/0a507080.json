@@ -27,8 +27,8 @@
   "offset": 9,
   "jp": "「わたしが貸してあげるよ！\n小銭ならいっぱいあるんだ、ほら……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll lend it to you! I've got lots and lots of change. See...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "offset": 77,
   "jp": "「あっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "offset": 92,
   "jp": "「ああっ！　お金が！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aaah! My money!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,8 +76,8 @@
   "offset": 130,
   "jp": "「ちょっと！　何してんのよ、天満！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey! What are you doing, Tenma!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -88,8 +88,8 @@
   "offset": 171,
   "jp": "「あ～ん、小銭入れが壊れちゃったぁ～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Waaah, my coin purse broke!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 223,
   "jp": "「坂道だから大変よ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This is a hill. That could be a problem.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "offset": 257,
   "jp": "「ともかく、急いで拾わないと！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Never mind that, we gotta pick it all up, quick!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,8 +150,8 @@
   "offset": 294,
   "jp": "「んも～、天満ったらドジなんだから～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Honestly, Tenma, you're such a klutz!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "offset": 337,
   "jp": "「ちがうよ～、今のはお財布が悪いんだよぉ～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Am not! That was my purse's fault!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,8 +174,8 @@
   "offset": 388,
   "jp": "「あっ！　５００円玉が溝に！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah! A 500-yen coin's headed for the gutter!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,8 +186,8 @@
   "offset": 425,
   "jp": "「あ～ん！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nooo!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -214,8 +214,8 @@
   "offset": 453,
   "jp": "「スライディング！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sliiide!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "offset": 480,
   "jp": "「今鳥君！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Imadori-kun!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -238,8 +238,8 @@
   "offset": 499,
   "jp": "「取ったぜ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Got it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,8 +250,8 @@
   "offset": 518,
   "jp": "「きゃ～！　ありがとー今鳥君！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yay! Thank you, Imadori-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -262,8 +262,8 @@
   "offset": 555,
   "jp": "「まかせて、まかせてっ！\nこれで美コちんも、オレに惚れて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No sweat, no sweat! Now Miko-chin's bound to fall for me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -274,8 +274,8 @@
   "offset": 621,
   "jp": "「ない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nope.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -286,8 +286,8 @@
   "offset": 634,
   "jp": "「う……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urk...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -298,8 +298,8 @@
   "offset": 649,
   "jp": "「だいじょーぶ、だいじょーぶ！\n今鳥君、かっこよかったよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's okay, it's okay! You were really cool, Imadori-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -310,8 +310,8 @@
   "offset": 713,
   "jp": "「サンキュー\n天満ちゃんは優しいねえ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thanks... You're so sweet, Tenma-chan...",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -23,8 +23,8 @@
   "offset": 11,
   "jp": "「実は恋人同士だったりして……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe they're secretly lovers...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -35,8 +35,8 @@
   "offset": 48,
   "jp": "「でも、年の差があり過ぎるかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But isn't the age gap too big...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 89,
   "jp": "「ううん、愛があれば年の差なんて関係ないよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, age doesn't matter as long as there's love!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 138,
   "jp": "「同じ学校の生徒と保健医……。\n二人の関係は周囲には秘密なんだわ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A student and the nurse at the same school... They have to keep it a secret from everyone around them...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 212,
   "jp": "「正に禁断の恋ね。燃える、燃えるわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's the very definition of forbidden love! Oh, it's hot! It's so hot!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 262,
   "jp": "「どうした塚本？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's wrong, Tsukamoto?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 294,
   "jp": "「な、なんでもないよ。\nちょっと事件のことを考えてただけ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-Nothing! I was just thinking about the case a little.",
+  "status": "done",
   "notes": ""
  }
 ]

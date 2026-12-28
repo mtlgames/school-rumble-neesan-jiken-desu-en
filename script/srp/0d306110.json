@@ -20,8 +20,8 @@
   "offset": 11,
   "jp": "「いや、一応、声だけはかけておこう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nah, I should at least say something to him...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 65,
   "jp": "「おい、今鳥……今鳥？　大丈夫……なわけないよな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Imadori... Imadori? Are you okay...? Yeah, dumb question.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 120,
   "jp": "「しかし……見れば見るほど悲惨な倒れっぷりだなぁ。\nホントに生きてるのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Man... The more I look at him, the worse it gets. Is he seriously alive?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 200,
   "jp": "「今鳥、悪いけど先に帰るぞ……。\n風邪、ひくなよな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Imadori, sorry, but I'm heading home... Don't catch cold, okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 265,
   "jp": "「美琴～っ、何やってんの？　置いてくわよ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mikotooo, what are you doing? We're leaving without you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 314,
   "jp": "「おう！　待ってくれ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Right! Wait up!",
+  "status": "done",
   "notes": ""
  }
 ]

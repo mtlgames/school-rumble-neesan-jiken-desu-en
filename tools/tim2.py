@@ -6,6 +6,7 @@ import struct
 import sys
 from pathlib import Path
 
+import numpy as np
 from PIL import Image, ImageDraw
 
 sys.path.append(str(Path(__file__).parent))
@@ -51,6 +52,51 @@ def decode(d):
         for v in img[y * stride:y * stride + w]:
             out += pal[v]
     return Image.frombytes("RGBA", (w, h), bytes(out))
+
+
+def swizzle(img, stride, h):
+    """Inverse of unswizzle; rows past h are zero."""
+    img = img.ljust(stride * (h + -h % 8), b"\0")
+    out = bytearray()
+    for ty in range(0, h, 8):
+        for tx in range(0, stride, 16):
+            for y in range(ty, ty + 8):
+                out += img[y * stride + tx:y * stride + tx + 16]
+    return bytes(out)
+
+
+def encode(d, png):
+    """The TIM2 file d with its picture replaced by png (same size). Indexed pictures keep their palette: each
+    pixel takes the nearest entry, compared with colour weighted by alpha."""
+    at = 16 if d[5] == 0 else 128
+    _, clut_size, img_size, hdr, colors, _, _, _, img_type, w, h = struct.unpack_from("<IIIHHBBBBHH", d, at)
+    im = Image.open(png).convert("RGBA")
+    if im.size != (w, h):
+        raise ValueError(f"{png}: {im.size}, expected {(w, h)}")
+    start = at + hdr
+    bpp = {3: 32, 4: 4, 5: 8}[img_type]
+    stride = max((w * bpp + 7) // 8 + 15 & ~15, img_size // h & ~15)
+    rows = img_size // stride
+    linear = bytearray(unswizzle(d[start:start + img_size], stride, rows))
+    if img_type == 3:
+        data, line = im.tobytes(), w * 4
+    else:
+        clut = np.frombuffer(d, np.uint8, colors * 4, start + img_size).reshape(-1, 4).astype(np.int32)
+
+        def weigh(c):
+            return np.concatenate([c[..., :3] * c[..., 3:] // 255, c[..., 3:] * 2], axis=-1)
+        px, back = np.unique(np.asarray(im).reshape(-1, 4), axis=0, return_inverse=True)
+        near = ((weigh(px.astype(np.int32))[:, None] - weigh(clut)[None]) ** 2).sum(-1).argmin(1)
+        idx = near[back.reshape(-1)].astype(np.uint8).reshape(h, w)
+        line = w
+        if img_type == 4:
+            idx = np.pad(idx, ((0, 0), (0, w % 2)))
+            idx = idx[:, ::2] | idx[:, 1::2] << 4
+            line = idx.shape[1]
+        data = idx.astype(np.uint8).tobytes()
+    for y in range(h):
+        linear[y * stride:y * stride + line] = data[y * line:(y + 1) * line]
+    return d[:start] + swizzle(bytes(linear), stride, rows)[:img_size] + d[start + img_size:]
 
 
 def pictures():

@@ -8,8 +8,8 @@
   "offset": 0,
   "jp": "職員室にて",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "In the Staff Room",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "offset": 20,
   "jp": "「失礼しま～す」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Excuse meee!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,8 +66,8 @@
   "offset": 50,
   "jp": "「邪魔するぜぇ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Comin' in.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,8 +78,8 @@
   "offset": 71,
   "jp": "「誰かいないかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is anybody here...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 107,
   "jp": "「おや、塚本君じゃないか、どうした？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, if it isn't Tsukamoto-kun. What's the matter?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 150,
   "jp": "「あ、刑部先生」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, Osakabe-sensei!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -131,8 +131,8 @@
   "offset": 171,
   "jp": "「げっ、絃子……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urk, Itoko...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -143,8 +143,8 @@
   "offset": 194,
   "jp": "「播磨君もいたのか、二人して職員室に何の用かな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun's here as well, I see. And what brings the pair of you to the staff room?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -155,8 +155,8 @@
   "offset": 247,
   "jp": "「あの、先生にお聞きしたいことがあるんですが？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, there's something we'd like to ask you, Sensei...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -167,8 +167,8 @@
   "offset": 300,
   "jp": "「ん？　物理のことかな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? Something about physics?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -179,8 +179,8 @@
   "offset": 329,
   "jp": "「いえ、勉強のことじゃなくて……事件のことなんです\nけど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, it's not about schoolwork... It's about the case.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -191,8 +191,8 @@
   "offset": 391,
   "jp": "「事件？　何の話だ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The case? What are you talking about?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "offset": 416,
   "jp": "「実は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The truth is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "offset": 433,
   "jp": "「ちょっと待った。\nキミ達、今日は補習じゃなかったか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hold on. Don't you two have remedial classes today?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -227,8 +227,8 @@
   "offset": 493,
   "jp": "「いや、あの……それどころじゃないんです」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, um... This is no time for that!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -239,8 +239,8 @@
   "offset": 540,
   "jp": "「事件が起こったんだよ、事件が……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's been an incident, I'm tellin' ya! An incident!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -251,8 +251,8 @@
   "offset": 581,
   "jp": "「烏丸君が何者かに襲われたんです」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Somebody attacked Karasuma-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -263,8 +263,8 @@
   "offset": 620,
   "jp": "「なるほど……。\n突拍子もない理由をつけて、補習をサボろうって魂胆だ\nな。良くないな、そういう考えは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see... So you've dreamed up a wild excuse to skip your remedial classes. That's not a very admirable way of thinking...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -275,8 +275,8 @@
   "offset": 729,
   "jp": "「まったく信じてねえな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She don't believe a word of it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -299,8 +299,8 @@
   "offset": 769,
   "jp": "「う～ん、どうしたら、信じてもらえるんだろう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm, how can I make her believe us...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -311,8 +311,8 @@
   "offset": 824,
   "jp": "自ら事情を説明する\n播磨君に説明してもらう{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Explain the situation myself\\nHave Harima-kun explain it",
+  "status": "done",
   "notes": ""
  }
 ]

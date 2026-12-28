@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「最初は刑部先生に話を聞いてみよっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's talk to Osakabe-sensei first!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 61,
   "jp": "「げっ、絃子かよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urk, Itoko!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 86,
   "jp": "「どうしたの？　播磨君」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's wrong, Harima-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 115,
   "jp": "「い、いや、なんでもねえ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-No, it's nothin'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 153,
   "jp": "「刑部先生ならたぶん職員室にいるはず」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Osakabe-sensei should be in the staff room.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 196,
   "jp": "「そっか、じゃあ聞き込みに行ってみよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay! Then let's go and question her!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 241,
   "jp": "「あいつは何にも知らねえーと思うぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I don't think she knows a damn thing.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 282,
   "jp": "「聞いてみないと分からないよ。\nもしかしたら、極秘情報を隠してるかもしれないし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We won't know until we ask! She might be hiding some top-secret information.",
+  "status": "done",
   "notes": ""
  }
 ]

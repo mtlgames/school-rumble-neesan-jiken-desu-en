@@ -10,8 +10,8 @@
   "max": 183,
   "jp": "メモリースティック™が見つかりません。このゲームのデータをセーブするには800KB以上必要です。\nこのままゲームを開始しますか？",
   "box": "save_os",
-  "en": "",
-  "status": "todo",
+  "en": "No Memory Stick found.\\nSaving this game's data needs\\n800KB or more.\\nStart the game anyway?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -25,8 +25,8 @@
   "max": 195,
   "jp": "メモリースティック™の空き容量が不足しています。このゲームのデータをセーブするには800KB以上必要です。\nこのままゲームを開始しますか？",
   "box": "save_os",
-  "en": "",
-  "status": "todo",
+  "en": "Not enough free Memory Stick space.\\nSaving this game's data needs\\n800KB or more.\\nStart the game anyway?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -40,8 +40,8 @@
   "max": 195,
   "jp": "メモリースティック™の空き容量が不足しています。このゲームのデータをセーブするには800KB以上必要です。\n不要なデータを削除しますか？",
   "box": "save_os",
-  "en": "",
-  "status": "todo",
+  "en": "Not enough free Memory Stick space.\\nSaving this game's data needs\\n800KB or more.\\nDelete unneeded data?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   "max": 75,
   "jp": "ロードに失敗しました。セーブデータが壊れています。",
   "box": "save_os",
-  "en": "",
-  "status": "todo",
+  "en": "Load failed.\\nThe save data is corrupted.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "max": 35,
   "jp": "セーブに失敗しました。",
   "box": "save_os",
-  "en": "",
-  "status": "todo",
+  "en": "Save failed.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "max": 35,
   "jp": "ロードに失敗しました。",
   "box": "save_os",
-  "en": "",
-  "status": "todo",
+  "en": "Load failed.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "max": 75,
   "jp": "メモリースティック™へのアクセスに失敗しました。",
   "box": "save_os",
-  "en": "",
-  "status": "todo",
+  "en": "Could not access the Memory Stick.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "max": 55,
   "jp": "スクールランブル ～姉さん事件です！～",
   "box": "save_os",
-  "en": "",
-  "status": "todo",
+  "en": "School Rumble: Sis, We've Got a Case!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "max": 19,
   "jp": "セーブデータ",
   "box": "save_os",
-  "en": "",
-  "status": "todo",
+  "en": "Save Data",
+  "status": "done",
   "notes": ""
  }
 ]

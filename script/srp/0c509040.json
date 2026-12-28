@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「美琴が持ってるメモ帳……何だか気になるわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That memo pad you've got, Mikoto... Something about it bothers me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 67,
   "jp": "「うん……委員長用ってのがな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah... It does say \"For Class Rep Use\" on it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -62,8 +62,8 @@
   "offset": 102,
   "jp": "「それを見つけた所を中心に捜せば、\nまた別の遺留品が見つかるかも知れないわ。\nみんな、行ってみましょうよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If we search around the spot where you found it, we might turn up something else he left behind. Come on, everyone, let's go and look.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 220,
   "jp": "「はーい！　賛成賛成～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okaaay! I'm for it! I'm totally for it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 260,
   "jp": "「オレもいーよー。\n美コちんの努力にカンドーしたからねー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm in, too. Miko-chin's hard work, like, totally moved me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 322,
   "jp": "「あっそ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uh-huh. Great.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 337,
   "jp": "「美琴、案内して」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mikoto, lead the way.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 360,
   "jp": "「オッケー。あっちだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You got it. It's over there.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 387,
   "jp": "「ここで見つけたんだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This is where I found it, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 422,
   "jp": "「細い路地がいっぱいだね～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There are so many skinny little alleys!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,8 +184,8 @@
   "offset": 457,
   "jp": "「一つずつ見て行くしかなさそうね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I suppose we'll just have to check them one at a time.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -196,8 +196,8 @@
   "offset": 496,
   "jp": "「美コちん。\nあの比較的キレーな路地はオレに任せれ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Miko-chin, leave that kinda-sorta clean alley to me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -208,8 +208,8 @@
   "offset": 552,
   "jp": "「あーあー。好きにしてくれ、もー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, yeah. Knock yourself out already.",
+  "status": "done",
   "notes": ""
  }
 ]

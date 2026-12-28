@@ -29,8 +29,8 @@
   "offset": 9,
   "jp": "「右の路地裏から入ろう！\n何かが居そうな気配がする！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's go into the alley on the right! I can sense something in there!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,8 +56,8 @@
   "offset": 76,
   "jp": "「よし！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Perfect!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 113,
   "jp": "「……何もいないわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...There's nothing here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 140,
   "jp": "「ここは違うみたいだな、次行くぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Guess it's not this one. Let's try the next.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 179,
   "jp": "「待って！　もうちょっと先まで進んでみようよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait! Let's go in just a little farther!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 241,
   "jp": "「あれ？　今なんか音したんじゃね？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Didn't something just make a noise?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 282,
   "jp": "「えっ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 297,
   "jp": "「しないみたい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I don't hear anything...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -181,8 +181,8 @@
   "offset": 322,
   "jp": "「変だな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's weird...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 341,
   "jp": "「どんな音だったの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What kind of noise was it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   "offset": 368,
   "jp": "「なんか、ガサガサッて……\nあ！　ほら！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Like a rustle, rustle... Ah! There!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,8 +217,8 @@
   "offset": 414,
   "jp": "「ほんとだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're right!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "offset": 433,
   "jp": "「こっちのほうから音がする……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's coming from over here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -241,8 +241,8 @@
   "offset": 470,
   "jp": "「天満、気をつけて！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma, be careful!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -253,8 +253,8 @@
   "offset": 497,
   "jp": "「きゃっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eek!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,8 +265,8 @@
   "offset": 516,
   "jp": "「きゃああっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eeeeek!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -277,8 +277,8 @@
   "offset": 537,
   "jp": "「塚本！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -289,8 +289,8 @@
   "offset": 554,
   "jp": "「……猫……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...A cat...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,8 +301,8 @@
   "offset": 575,
   "jp": "「なんだ……びっくりした……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, is that all...? That scared me...",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -22,8 +22,8 @@
   "offset": 11,
   "jp": "「うーん……どう考えても私が悪いわ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm... Any way I look at it, I'm the one to blame...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "offset": 56,
   "jp": "「ヒゲが何をしてるのか確かめもしないで\n後ろから不意打ちなんて……恥だわ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Attacking Whiskers from behind without even checking what he was doing... I'm ashamed of myself...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 147,
   "jp": "「播磨さん……頭、まだ痛みます……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-san... does your head still hurt...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 199,
   "jp": "「い、いや……それほどでもねェ。\n安心してくれていいぜ。妹さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-Nah... It ain't that bad. You can quit worryin', Little Sis...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 271,
   "jp": "「ごめんね、八雲……。\nあなたが心配することじゃないのに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sorry, Yakumo... You shouldn't have to be the one worrying about this...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "offset": 346,
   "jp": "「播磨……何の話かな……。\n誰が八雲君との密談を許した……え？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima... What might you be discussing...? Who gave you permission to speak in private with Yakumo-kun... hm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 414,
   "jp": "「るせー！\n病み上がりはスッ込んでろ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Shaddap! You just got back on your feet, so butt out!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 458,
   "jp": "「お前もそーだろーが～～～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The very same goes for yooou!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -159,8 +159,8 @@
   "offset": 493,
   "jp": "「俺が誰と何を話そーとオメーの知ったことか！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Who I talk to and what about is none of your damn business!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "offset": 544,
   "jp": "「ぬーっ！\n今の暴言、聞き捨てならーん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Grrr! I cannot let such abusive language pass!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -183,8 +183,8 @@
   "offset": 590,
   "jp": "「……また始まったわ……。\nでも……これも私のせいね。\n花井君、ごめんなさい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...There they go again... But... this is my fault, too. I'm sorry, Hanai-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -195,8 +195,8 @@
   "offset": 671,
   "jp": "「あの……お二人とも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... Both of you, please...",
+  "status": "done",
   "notes": ""
  }
 ]

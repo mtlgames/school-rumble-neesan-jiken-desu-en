@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「教室に出入りするには、必ず二つあるうちのどちらか\nのドアを通るはず」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Anyone going in or out of the classroom has to use one of the two doors.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,8 +52,8 @@
   "offset": 92,
   "jp": "「てことは、ドア付近に何か手掛かりになるようなもの\nがあるかもしれねえな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Meanin' there could be some kinda clue around the doors.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -64,8 +64,8 @@
   "offset": 170,
   "jp": "「わたしはこっちのドアを調べるから、播磨君は向こう\n側のドアを調べてきて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll check this door, so you go check the one over there, Harima-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,8 +76,8 @@
   "offset": 248,
   "jp": "「よしきた！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You got it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,8 +101,8 @@
   "offset": 278,
   "jp": "「見たところ何の変哲もない普通のドアね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It looks like a perfectly ordinary door to me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,8 +113,8 @@
   "offset": 327,
   "jp": "「特に異常は…………ないな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nothing unusual... here... Nope.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "offset": 364,
   "jp": "「おい、塚本！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Tsukamoto!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,8 +137,8 @@
   "offset": 385,
   "jp": "「どうしたの、播磨君」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What is it, Harima-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 412,
   "jp": "「手掛かりを見つけたぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I found us a clue.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "offset": 441,
   "jp": "「ほ、本当？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "R-Really?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 460,
   "jp": "「これを見ろよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Take a look at this.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 481,
   "jp": "「これは……血痕？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is this... a bloodstain?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,8 +197,8 @@
   "offset": 506,
   "jp": "「廊下の方に点々と続いてるぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's a trail of 'em, leadin' out into the hallway.",
+  "status": "done",
   "notes": ""
  }
 ]

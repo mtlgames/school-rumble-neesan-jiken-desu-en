@@ -1,0 +1,187 @@
+# where	y	x	English	note	Japanese
+# where: roll = the five 192x512 staff sheets read as one 192x2560 column, else a peta.ptd offset. y, x: top left of the Japanese. note ?: reading not sourced.
+roll	0	7	Original		原作
+roll	0	47	Jin Kobayashi		小林 尽
+roll	15	7	Serial		連載
+roll	15	47	Weekly Shonen Magazine		週刊少年マガジン
+roll	30	49	(Published by Kodansha)		（講談社刊）
+roll	59	7	Cast		キャスト
+roll	73	23	Tenma Tsukamoto		塚本 天満
+roll	73	108	Ami Koshimizu		小清水 亜美
+roll	88	23	Eri Sawachika		沢近 愛理
+roll	88	108	Yui Horie		堀江 由衣
+roll	102	23	Mikoto Suou		周防 美琴
+roll	102	108	Hitomi Nabatame		生天目 仁美
+roll	116	23	Akira Takano		高野 晶
+roll	116	108	Kaori Shimizu		清水 香里
+roll	131	23	Yakumo Tsukamoto		塚本 八雲
+roll	131	108	Mamiko Noto		能登 麻美子
+roll	146	23	Karen Ichijo		一条かれん
+roll	146	108	Yuka Nanri		南里 侑香
+roll	160	23	Kenji Harima		播磨 拳児
+roll	160	108	Hiroki Takahashi		高橋 広樹
+roll	175	23	Oji Karasuma		烏丸 大路
+roll	175	108	Daiki Konishi	?	小西 大樹
+roll	189	23	Haruki Hanai		花井 春樹
+roll	189	108	Shinji Kawada		川田 紳司
+roll	204	23	Kyousuke Imadori		今鳥 恭介
+roll	204	108	Daisuke Kishio		岸尾 大輔
+roll	218	23	Sarah Adiemus		サラ・アディエマス
+roll	218	108	Yukari Fukui		福井 裕佳梨
+roll	232	23	Itoko Osakabe		刑部 絃子
+roll	232	108	Yu Asakawa		浅川 悠
+roll	247	23	Tae Anegasaki		姉ヶ崎 妙
+roll	247	108	Sayaka Ohara		大原 さやか
+roll	276	23	Masaaki Mitsui	?	三井雅顕
+roll	276	108	Yuki Tai		泰 勇気
+roll	305	107	Saki Umesato	?	梅里 紗希
+roll	320	107	Mitsuhiro Ichiki		市来 光弘
+roll	349	107	Jin Kobayashi		小林 尽
+roll	377	7	Planning		企画
+roll	377	79	Yoshitaka Goto	?	後藤 能孝
+roll	392	80	Tsuneharu Kametani	?	亀谷 恒治
+roll	406	79	Takashi Makino	?	牧野 高師
+roll	435	7	Scenario		脚本
+roll	435	48	Plaza Noppo	?	ぷらざあのっぽ
+roll	464	47	Yoshimichi Hosoi	?	細井 能道
+roll	479	47	Akiko Horii		堀井 明子
+roll	493	47	Tatsuya Suzuki		鈴木 達也
+roll	508	47	Keiichiro Ochi		大知 慶一郎
+roll	522	47	Katsunori Fukuda	?	福田 勝紀
+roll	537	47	Naoki Totsuka		戸塚 直樹
+roll	551	47	Emi Nagasawa		長澤 絵美
+roll	566	47	Emi Nakazawa		中沢 江美
+roll	595	7	Art Production		作画プロデュース
+roll	595	111	Studio Hibari		スタジオ雲雀
+roll	624	7	Animation Director		作画監督
+roll	624	111	Yusuke Kamata	?	鎌田 祐輔
+roll	653	7	Key Animation		原画
+roll	653	111	Yusuke Kamata	?	鎌田 祐輔
+roll	682	7	Tracing / In-betweens		原画トレス・動画
+roll	682	112	Jungle Gym		じゃんぐるじむ
+roll	711	112	Kazuharu Saito	?	妻藤 一治
+roll	725	112	Miyuki Nishimura	?	西村 美幸
+roll	740	112	Akiyo Kadota	?	門田 明与
+roll	754	112	Tomihiro Konishi	?	小西 富洋
+roll	769	112	Kyoko Niimura	?	新村 杏子
+roll	783	112	Ayano Yagi		八木 綾乃
+roll	798	113	Mayumi Nakamura		中村 真由美
+roll	812	112	Koji Matsuda	?	松田 晃司
+roll	827	113	Naoto Nakamura		中村 直人
+roll	841	112	Haruko Higashida	?	東田 晴子
+roll	856	112	Tamayo Onishi	?	大西 珠与
+roll	870	112	Kanako Araki		荒木 香菜子
+roll	885	112	Takamichi Kaneko	?	兼子 貴道
+roll	899	112	Shinya Takeuchi	?	竹内 真哉
+roll	914	112	Katsuhiro Nagamine	?	長嶺 勝啓
+roll	928	112	Haejin Kim	?	金 海珍
+roll	957	8	Color Design		色指定
+roll	957	88	Sakiko Soga		曽我 早紀子
+roll	986	8	Finishing		仕上げ
+roll	986	88	Studio Hibari		スタジオ雲雀
+roll	1015	87	Narumi Sakai	?	境 成美
+roll	1030	87	Daisuke Kudo	?	工藤 大祐
+roll	1044	87	Yoriko Matsuura		松浦 頼子
+roll	1059	88	Kazuhisa Yamabe	?	山部 一久
+roll	1073	87	Kentaro Inoue		井上 健太郎
+roll	1088	88	Yoshika Yamaguchi	?	山口 喜加
+roll	1102	87	Wataru Tsuno		津野 渉
+roll	1117	88	Takaya Yamada	?	山田 貴也
+roll	1131	87	Keiko Enomoto		榎本 圭子
+roll	1146	87	Takae Miyagawa	?	宮川 貴江
+roll	1160	87	Gocho Suzuki	?	鈴木 伍長
+roll	1189	8	Backgrounds		背景
+roll	1189	88	Studio Uni		スタジオ・ユニ
+roll	1218	87	Shinji Kawai	?	河合 伸治
+roll	1233	87	Maki Morio		森尾 麻紀
+roll	1247	87	Yoshikatsu Matsumoto	?	松本 吉勝
+roll	1262	87	Ryoko Murakami	?	村上 良子
+roll	1276	87	Takimi Echizen	?	越前 滝美
+roll	1305	7	Production Manager		制作担当
+roll	1305	111	Kazuhiko Suko	?	須甲 和彦
+roll	1334	7	Art Direction		アートディレクション
+roll	1334	112	Shugo Inaba	?	稲葉 修吾
+roll	1363	8	Graphic Design		グラフィックデザイン
+roll	1363	112	Maiko Yamazaki		山崎 麻衣子
+roll	1392	8	Theme Song		主題歌
+roll	1392	89	"Scramble"		「スクランブル」
+roll	1407	20	Words/Music		作詞・作曲
+roll	1407	81	Takayuki Suzuki	?	スズーキタカユキ
+roll	1421	19	Arranged by		編曲
+roll	1421	79	UNSCANDAL		UNSCANDAL
+roll	1436	20	Vocals		歌
+roll	1436	79	Yui Horie		堀江由衣
+roll	1451	83	with UNSCANDAL		with UNSCANDAL
+roll	1465	76	(Starchild Records)		（スターチャイルドレコード）
+roll	1494	7	Music		音楽
+roll	1494	79	Aika Watanabe	?	渡部 愛夏
+roll	1523	7	Sound Effects		効果音
+roll	1523	80	Akira Tanabe	?	田那辺 輝
+roll	1552	7	Sound Director		音響監督
+roll	1552	79	Kazuya Tanaka		たなか かずや
+roll	1566	79	Yukio Matsumoto		松本 ゆきを
+roll	1595	7	Recording		録音
+roll	1595	79	Hideyuki Arima		有馬 英之
+roll	1610	80	Fumiki Yamamoto	?	山本 史樹
+roll	1624	79	Ryosuke Maekawa		前川 亮介
+roll	1653	7	Editing		編集
+roll	1653	79	Otokiri Samurai	?	音斬侍
+roll	1682	7	Sound Production		音響制作
+roll	1682	79	Dax Production		ダックスプロダクション
+roll	1711	79	Tetsu Hirata	?	平田 哲
+roll	1726	79	Masakatsu Omuro	?	大室 正勝
+roll	1740	79	Natsuki Fukuda	?	福田 夏紀
+roll	1769	8	Studio		収録スタジオ
+roll	1769	78	Powerhouse Studio		パワーハウススタジオ
+roll	1798	8	Main Programmer		メインプログラム
+roll	1798	111	Yoichi Kagamiya	?	鏡谷 陽一
+roll	1827	8	Programming		プログラム
+roll	1827	111	Yasuyuki Murata		村田 康幸
+roll	1856	8	Scripting		スクリプト
+roll	1856	111	Toshihiko Yabumoto		薮本 利彦
+roll	1885	7	Quality Control		品質管理
+roll	1885	112	Motoharu Nakajima	?	中嶋 基晴
+roll	1914	7	Debugging		デバッグ
+roll	1914	111	Shinji Matsumoto		松本 慎二
+roll	1929	111	Koji Goto	?	後藤 浩二
+roll	1943	111	Yusuke Matsumoto	?	松本 裕介
+roll	1958	111	Yuta Toyama	?	遠山 優太
+roll	1972	111	Shigekuni Wakayama	?	若山 茂邦
+roll	2001	8	Sales & Publicity		営業・パブリシティ
+roll	2001	111	Mami Furuta	?	古田 真美
+roll	2016	111	Rio Nakata	?	中田 理生
+roll	2030	111	Ryoko Seki	?	関 良子
+roll	2045	111	Maki Hoshiai	?	星合 真樹
+roll	2059	112	Hideyuki Yamazaki		山崎 秀之
+roll	2074	111	Asuka Shimizu		清水 明日香
+roll	2103	8	Cooperation		協力
+roll	2103	80	Sotsu Agency Co., Ltd.		（株）創通エージェンシー
+roll	2132	112	Shinya Tagashira	?	田頭 伸哉
+roll	2161	80	Boom Co., Ltd.		（株）ブーム
+roll	2190	80	Bottle Cube Co., Ltd.		（株）ボトルキューブ
+roll	2219	8	Special Thanks		スペシャルサンクス
+roll	2219	111	Toshihiro Miura		三浦 敏宏
+roll	2233	111	Ikuno Iida	?	飯田 郁乃
+roll	2248	111	Kazuhisa Horikawa	?	堀川 和寿
+roll	2262	111	Toshiyuki Shimomori	?	下森 利幸
+roll	2291	8	AD		AD
+roll	2291	111	Tatsuya Kawaguchi		川口 達也
+roll	2320	7	Direction		ディレクション
+roll	2320	111	Takuya Nishimura		西村 卓也
+roll	2335	111	Takashi Yano	?	矢野 隆司
+roll	2349	111	Takashi Amano	?	天野 隆
+roll	2364	111	Hajime Haryu	?	針生 一
+roll	2393	7	Production Desk		制作事務
+roll	2393	111	Kei Hirono	?	広野 啓
+roll	2422	8	Producers		プロデューサー
+roll	2422	111	Yoshitaka Goto	?	後藤 能孝
+roll	2436	111	Tsuneharu Kametani	?	亀谷 恒治
+roll	2465	7	Chief Producer		チーフプロデューサー
+roll	2465	130	Yoshiyasu Horiuchi	?	堀内 美康
+roll	2494	8	General Producer		ゼネラルプロデューサー
+roll	2494	130	Takashi Shoji	?	東海林 隆
+roll	2523	7	Executive Producer		エグゼクティブプロデューサー
+roll	2523	131	Shin Unozawa		鵜之澤 伸
+66a1000	7	7	Production		制作
+66a1000	94	7	Produced by		製作
+4e04000	2	3	©Jin Kobayashi / Kodansha・Marvelous Entertainment・Sotsu Agency・TV Tokyo   ©BANDAI 2005		©小林尽／講談社・マーベラスエンターテイメント・創通エージェンシー・テレビ東京 ©BANDAI 2005

@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「そうね……\nメルカドの方から捜してみよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's see... I'll try searching from over by Mercado.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,8 +33,8 @@
   "offset": 59,
   "jp": "「さすがにＹＡＧＡＭＩ銀座ほど\n人は多くないわね。\nそれだけに捜しやすいような気がするわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It isn't as crowded here as in the heart of Yagami Ginza. I feel that makes it all the easier to search.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 152,
   "jp": "「メルカドか……。\n烏丸君、案外ここにいたりして……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mercado, hm...? For all I know, Karasuma-kun could be in here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 219,
   "jp": "「うーん……あり得るわね。\nちょっと覗いてみようっと」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm... It's possible. I'll take a little peek inside.",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -19,8 +19,8 @@
   "offset": 11,
   "jp": "「でも……こんなことしている場合じゃなかった。\nカレー屋巡りをしなきゃいけねーんだった」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But... this is no time for that. I've still got a curry crawl to do.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 112,
   "jp": "「今度会ったら、ちゃんと相手してやるから、今日のと\nころは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll take you on for real next time we meet, so for today, let's just...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 189,
   "jp": "「逃がしません！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're not getting away!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 212,
   "jp": "「なっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 229,
   "jp": "「さすが、周防さん。そう簡単には捕まえられませんね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's Suou-san for you. You won't be caught that easily.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 286,
   "jp": "「どうあっても、やる気なんだな！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're gonna do this no matter what, huh!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 327,
   "jp": "「はいっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 342,
   "jp": "「よし、分かった！\nそんなに言うなら相手になってやる！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right, you got it! If you want it that bad, I'll take you on!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 404,
   "jp": "「それでこそ、周防さん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's the Suou-san I know!",
+  "status": "done",
   "notes": ""
  }
 ]

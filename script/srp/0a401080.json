@@ -28,8 +28,8 @@
   "offset": 9,
   "jp": "「では、この捜査の責任者であるわたくしが、それぞれ\nの捜査地区を決めさせていただきます！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now then, as the head of this investigation, I shall decide who searches which area!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,8 +56,8 @@
   "offset": 112,
   "jp": "「私、自分のうちの近くがいいわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'd like the area near my house.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 149,
   "jp": "「うん、いーよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, suuure!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 172,
   "jp": "「ありがとー、天満！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank yooou, Tenma!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 208,
   "jp": "「そんなこと言って、沢近は家で休んでる気だろ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You say that, but you're just planning to laze around at home, aren't you, Sawachika?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 261,
   "jp": "「そ、そーゆーつもりじゃないわよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-I'm planning no such thing!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 302,
   "jp": "「家で休んでるくらいなら外歩いたほうがましよ。\nいい人に誘われるかもしれないしね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'd sooner walk around outside than laze around at home. Someone nice might ask me out, after all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -144,8 +144,8 @@
   "offset": 388,
   "jp": "「ったく、相変わらずだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sheesh, you never change.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,8 +156,8 @@
   "offset": 419,
   "jp": "「美コちゃんは？　どの辺がいい？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What about you, Miko-chan? Which area do you want?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -168,8 +168,8 @@
   "offset": 458,
   "jp": "「あたしはどこでもいいよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Anywhere's fine by me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -180,8 +180,8 @@
   "offset": 489,
   "jp": "「晶ちゃんは？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Akira-chan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   "offset": 517,
   "jp": "「私もどこでもいいけど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Anywhere is fine with me, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,8 +217,8 @@
   "offset": 546,
   "jp": "「そっか。じゃあ八雲はどうする？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay. Then what about you, Yakumo?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -243,8 +243,8 @@
   "offset": 594,
   "jp": "「私は、姉さんと一緒に行こうかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe I'll go with you, Nee-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "offset": 637,
   "jp": "「な～に、八雲～？\nさては、一人じゃ心細いんだな～？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's this, Yakumooo? You're scared to go all by yourself, aren't youuu?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -267,8 +267,8 @@
   "offset": 695,
   "jp": "「そうじゃなくて……\n姉さん危なっかしいし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's not that... It's just that you're a bit of a danger to yourself, Nee-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -279,8 +279,8 @@
   "offset": 747,
   "jp": "「あははっ、八雲ったら心配性だなー！\n大丈夫だよー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ahaha, you're such a worrywart, Yakumo! I'll be fiiine!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -291,8 +291,8 @@
   "offset": 803,
   "jp": "「じゃー、それぞれ自分ちの周辺ってことでいーんじゃ\nねーか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then why don't we each just take the area around our own place?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -303,8 +303,8 @@
   "offset": 869,
   "jp": "「そだね！\nそれじゃあ……オホン！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good idea! All right, then... Ahem!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -315,8 +315,8 @@
   "offset": 909,
   "jp": "「みんな今鳥君が食べたカレーを参考に\nそれぞれ自分の担当地域の捜査を\n開始してくれたまえ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Everyone! With the curry that Imadori-kun ate as your guide, you shall each begin investigating your assigned areas!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -327,8 +327,8 @@
   "offset": 1004,
   "jp": "「りょーかーい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Rogerrr.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -339,8 +339,8 @@
   "offset": 1025,
   "jp": "「がんばってね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good luck.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -351,8 +351,8 @@
   "offset": 1046,
   "jp": "「じゃ－またな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, see ya!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -363,8 +363,8 @@
   "offset": 1069,
   "jp": "「それじゃ、うちの周りは八雲の担当ね！\nわたしはＹＡＧＡＭＩ銀座のほうに行くから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo, you're in charge of the area around our house! I'm heading over to Yagami Ginza.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -375,8 +375,8 @@
   "offset": 1155,
   "jp": "「うん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -399,8 +399,8 @@
   "offset": 1183,
   "jp": "「よ～し！　街中のカレーショップを全部調べて\n必ず烏丸君を見つけ出してみせる！\n待っててね、烏丸君！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okaaay! I'll check every single curry shop in town, and I'll find Karasuma-kun, no matter what! Wait for me, Karasuma-kun!",
+  "status": "done",
   "notes": ""
  }
 ]

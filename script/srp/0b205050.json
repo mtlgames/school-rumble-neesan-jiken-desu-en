@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "{T:EE808080}「逃げ出したりして、ごめんなさい……。\nわたし、急に怖くなっちゃって……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:EE808080}I'm sorry I ran away like that... I got scared all of a sudden...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 104,
   "jp": "「なにも言わなくていい、塚本……。\nこんなに震えちまって……よく頑張ったぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You don't have to say a thing, Tsukamoto... Look at ya, tremblin' like this... You did great.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -62,8 +62,8 @@
   "offset": 184,
   "jp": "「だが、もう無理はするな。\n俺がお前のこと、いつでも支えてやるからよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But don't push yourself anymore. I'll always be here to hold ya up.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,8 +74,8 @@
   "offset": 258,
   "jp": "{T:F0808080}「播磨君の胸の中、あったかいね……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:F0808080}It's so warm in your arms, Harima-kun...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "offset": 307,
   "jp": "「それに、こうやって播磨君の腕に包まれてると……\n守られてるって安心できるよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And when you hold me like this, Harima-kun... I feel safe, like you're protecting me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 393,
   "jp": "「ああ、守ってやるぜ。\nこれまでケンカにしか使ったことのねぇ\nこの腕で……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, I'll protect ya. These arms never did anythin' but fight before...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "offset": 472,
   "jp": "{T:EF808080}「これからは、お前を抱き締めてやる。\nもう二度と、傷つかせはしないぞ……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:EF808080}From now on, they'll be holdin' you tight. I won't let anybody hurt ya ever again...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 558,
   "jp": "「ありがとう、播磨君……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you, Harima-kun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 589,
   "jp": "{T:F1808080}「やっぱりキミのことが……好き……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:F1808080}I really do... love you...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   "offset": 649,
   "jp": "{T:F2808080}「うおぉーーーっ！！\n最高！　マジ最高！！　これだよ、これ！！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:F2808080}Uoooooh!! That's the best! The absolute best!! That's the stuff, that's the stuff!!{t}",
+  "status": "done",
   "notes": ""
  }
 ]

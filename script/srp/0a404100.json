@@ -22,8 +22,8 @@
   "offset": 11,
   "jp": "「ふぅ……お腹苦しい……\nあれ？　いつの間にか晴れてる」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Phew... My tummy hurts... Huh? When did it clear up?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "offset": 71,
   "jp": "「よかったぁ……\nけんかで頭いっぱいで、雨降ってたこと、すっかり忘れ\nてたよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank goodness... My head was so full of our fight, I forgot all about the rain.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 152,
   "jp": "「……愛理ちゃんが出て行った時も、もうやんでたのか\nな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I wonder if it had already stopped when Eri-chan left...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 216,
   "jp": "「愛理ちゃん、濡れてなきゃいいけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I hope she didn't get wet, poor Eri-chan...",
+  "status": "done",
   "notes": ""
  }
 ]

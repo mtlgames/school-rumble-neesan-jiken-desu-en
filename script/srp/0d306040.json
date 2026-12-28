@@ -19,8 +19,8 @@
   "offset": 9,
   "jp": "「とにかく、よく調べてくれよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Look, just check things out properly, will you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 53,
   "jp": "「調べるって……何を？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Check... what?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 91,
   "jp": "「そりゃ、死体でしょう。今鳥君の……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The corpse, obviously. Imadori-kun's...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -81,8 +81,8 @@
   "offset": 134,
   "jp": "「ひえ～っ、し、死体ぃ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eeeek! C-C-Corpse!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 176,
   "jp": "「落ち着け、落ち着くんだ、塚本！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Calm down. Just calm down, Tsukamoto!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -118,8 +118,8 @@
   "offset": 215,
   "jp": "「死体だって～っ、怖いよー、八雲ぉ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A corpse! I'm scared, Yakumooo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   "offset": 258,
   "jp": "「ダメなのか、俺じゃダメなのか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Not me, huh... Ain't I good enough for ya...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,8 +154,8 @@
   "offset": 308,
   "jp": "「まぁ、まて、みんな。\nそもそも、そこに倒れている今鳥が\n死体であるということでさえ、\nまだ確認されていないじゃないか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now, now, everyone, wait. To begin with, it has not even been confirmed yet that Imadori, lying there, is a corpse.",
+  "status": "done",
   "notes": ""
  }
 ]

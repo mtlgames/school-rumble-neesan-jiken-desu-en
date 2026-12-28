@@ -23,8 +23,8 @@
   "offset": 11,
   "jp": "「そういえば……伊織の姿が見えない……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come to think of it... I haven't seen Iori anywhere...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -35,8 +35,8 @@
   "offset": 56,
   "jp": "「そろそろご飯の時間だから、捜そう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's almost time for his meal, so I'll go look for him.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 97,
   "jp": "「伊織……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Iori...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 114,
   "jp": "「いない……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He's not here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 133,
   "jp": "「大勢お客様が来たから、どこか静かな場所に\nお散歩にでもでかけたのかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There are so many guests here. Maybe he went for a walk to find somewhere quiet?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 222,
   "jp": "「……ぐはああっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Gwahaaah!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 258,
   "jp": "「……？　こ、この声は……まさか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...? Th-That voice... It can't be...",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -28,8 +28,8 @@
   "offset": 9,
   "jp": "「はあ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, yes...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,8 +56,8 @@
   "offset": 37,
   "jp": "「相変わらず姉さんは起きそうもない……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san still doesn't look like she'll wake up...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 82,
   "jp": "「どうしたらいいかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What should I do...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 122,
   "jp": "「よお」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "offset": 135,
   "jp": "「播磨さん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 152,
   "jp": "「お姉さんのことは俺が見ていてやるから、\n茶でもいれて来てくれねぇか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll keep an eye on your sister, so could ya go make us some tea?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 228,
   "jp": "「あっ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -146,8 +146,8 @@
   "offset": 245,
   "jp": "「俺は一向に構わねぇんだが、連中がうるさくてよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I don't mind goin' without, but that bunch won't shut up.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,8 +170,8 @@
   "offset": 307,
   "jp": "「こう暑いとやってられないわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's simply unbearable in this heat.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -194,8 +194,8 @@
   "offset": 353,
   "jp": "「八雲ちゃ～ん、ノド渇いた～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo-chaaan, I'm thirstyyy!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,8 +218,8 @@
   "offset": 397,
   "jp": "「よさんか今鳥！　みっともないぞ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Stop that, Imadori! You are a disgrace!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -230,8 +230,8 @@
   "offset": 438,
   "jp": "「……ってなワケだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...So there ya have it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "offset": 463,
   "jp": "「ご、ごめんなさい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-I'm sorry.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -254,8 +254,8 @@
   "offset": 488,
   "jp": "「あ、いや、アンタが悪いってワケじゃねぇんだ。\nただ、こいつらをさっさと追い返すには、\n茶の一杯でも飲ませりゃあいいと思ってよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, no, I ain't sayin' it's your fault. I just figure the fastest way to get rid of 'em is to pour some tea down their throats.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,8 +266,8 @@
   "offset": 619,
   "jp": "「ホントはそっちも手伝いたいんだが、\n俺ぁそういうことはまるでダメだからよ。頼むわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'd give ya a hand if I could, but I'm hopeless at that kinda thing. So I'm countin' on you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -278,8 +278,8 @@
   "offset": 707,
   "jp": "「わかりました。\nそれじゃあ姉さんのこと、お願いします」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I understand. In that case, please look after Nee-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -290,8 +290,8 @@
   "offset": 767,
   "jp": "「おう。任せておけ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah. Leave it to me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -302,8 +302,8 @@
   "offset": 792,
   "jp": "「ふぅ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Phew...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,8 +314,8 @@
   "offset": 809,
   "jp": "「台所に来てみたけど……どれから手をつけよう？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm here in the kitchen now, but... where should I start?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -326,8 +326,8 @@
   "offset": 862,
   "jp": "「麦茶を出したいけど……あの人数じゃ\nとてもじゃないけど足りない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'd like to serve barley tea, but we don't have nearly enough for that many people.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -338,8 +338,8 @@
   "offset": 932,
   "jp": "「それに、気になることもあるし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And there's something else on my mind...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -350,8 +350,8 @@
   "offset": 973,
   "jp": "お茶碗のこと\nお茶菓子のこと\n姉さんのこと{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "The teacups\\nThe tea snacks\\nNee-san",
+  "status": "done",
   "notes": ""
  }
 ]

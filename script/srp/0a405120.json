@@ -25,8 +25,8 @@
   "offset": 11,
   "jp": "「ふぅ……食べられるだけ食べたけど……\nも……もう限界……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Phew... I ate as much as I could, but... I'm... I'm at my limit...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -37,8 +37,8 @@
   "offset": 75,
   "jp": "「そろそろダウンかも……食べられてあと１皿……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I think I'm about to go down... I've got room for one more plate, tops...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 128,
   "jp": "「どうしよう……\nまだ疑惑のスパイスは見つかっていないのに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What do I do...? I still haven't found the suspicious spice...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 196,
   "jp": "「ああっ！\nいくら食べても破裂しない強靭な胃袋がほしい！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oooh! If only I had a stomach of steel that never burst, no matter how much I ate!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 260,
   "jp": "「烏丸君……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 279,
   "jp": "「烏丸君待っててね、\nぜったいわたしが助けてあげるから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait for me, Karasuma-kun. I'm going to save you, no matter what...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 343,
   "jp": "「よおし……\nじゃあ残りの力をふりしぼってあと１軒回るぞ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okaaay... I'll use the last of my strength and visit one more shop!",
+  "status": "done",
   "notes": ""
  }
 ]

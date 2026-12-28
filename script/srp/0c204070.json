@@ -22,8 +22,8 @@
   "offset": 11,
   "jp": "「わざわざ遠くから始めることはないわ。\nここから捜してみよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's no need to go all the way to the far end to start. I'll search from right here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "offset": 77,
   "jp": "「って言っても、この辺は\nナンパ男がうるさいのよね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That said, the pick-up artists around here are such a nuisance...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 137,
   "jp": "「あ……ナンパ男を集めて\n烏丸君捜索チームを組めないかしら？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... Perhaps I could round up those pick-up artists and form a Karasuma-kun search team?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 203,
   "jp": "「……でも……お礼にデート！\nなんて言うだろうし、ちょっと\n面倒ね。……却下却下！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...But... they'd only say, \"Thank me with a date!\" and that would be a bit of a bother. ...Rejected, rejected!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 299,
   "jp": "「さすがに表通りは大変ね。\n疲れちゃったわ……。\nメルカドで休憩しようっと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The main street really is hard work. I'm worn out... I'll go and take a rest at Mercado...",
+  "status": "done",
   "notes": ""
  }
 ]

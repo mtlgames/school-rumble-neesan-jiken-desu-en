@@ -19,8 +19,8 @@
   "offset": 9,
   "jp": "「廊下か？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The hallway?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "offset": 35,
   "jp": "「え、ここ？\nざっと見たかぎり、何も手掛かりはなさそうよ。\n目撃者もいないみたいだし……。\nまずはお隣の教室から行こうよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Here? From what I can see, it doesn't look like there are any clues. No witnesses, either... Let's start with the classroom next door!",
+  "status": "done",
   "notes": ""
  }
 ]

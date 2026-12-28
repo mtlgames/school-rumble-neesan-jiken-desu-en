@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「知らねーよ。何だか解らないけど、一条の方から突っ\nかかってきたんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Beats me. I don't know what it was about, but Ichijo's the one who picked the fight.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 92,
   "jp": "「本当か……？\n周防、まさかお前、気がつかないところで恨みを買って\nいるんじゃないだろうな！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is that true...? Suou, you have not gone and earned someone's grudge without realizing it, have you!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 191,
   "jp": "「そんな……人に恨まれるような憶えはないぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "C'mon... I don't remember doing anything to make somebody hate me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 240,
   "jp": "「いや、自覚がないのが一番怖いのだ。\n少し気をつけた方がいい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, it is most frightening of all when one is not aware of it. You had better be a little careful.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 306,
   "jp": "「そ……そうかなぁ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-You think so...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 331,
   "jp": "「何でもいいが、あまり心配かけるなよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whatever the case may be, do not make me worry so much.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 374,
   "jp": "「お……おう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah...",
+  "status": "done",
   "notes": ""
  }
 ]

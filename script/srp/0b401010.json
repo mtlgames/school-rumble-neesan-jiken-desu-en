@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "漫画にぶつけろ！",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Take It Out on the Manga!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "offset": 28,
   "jp": "「この街に戻ってきたところで、\n俺には何も残されていないけどな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So I'm back in town. Not that I've got a damn thing left here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   "offset": 100,
   "jp": "「天満ちゃんは、始めから俺なんかのコト……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "From the very start, Tenma-chan never even saw me as...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,8 +67,8 @@
   "offset": 149,
   "jp": "「はぁ……考えても虚しいだけだ。\nとりあえず、家に帰るとすっか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Haah... Thinkin' about it just makes me feel empty. Guess I'll head home for now...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 230,
   "jp": "「すごい気迫だね……拳児君。\n何か思うトコロでもあったのかい？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Such intensity... Kenji-kun. Did something get to you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -129,8 +129,8 @@
   "offset": 328,
   "jp": "「一心不乱、か。\nなるほど……原稿以外、目に入っていないんだね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Utterly absorbed, hm? I see... You have eyes for nothing but your pages.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -141,8 +141,8 @@
   "offset": 396,
   "jp": "{T:83818080}「まあ、あまり根を詰めないことだ。\n今のキミは、張りつめすぎていて……\n心がポッキリ折れそうだよ」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:83818080}Well, don't push yourself too hard. You're strung so tight right now... your heart looks ready to snap clean in two.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -153,8 +153,8 @@
   "offset": 505,
   "jp": "「……ん？\nいま、絃子が話しかけてきたような……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Hm? Did Itoko just say somethin' to me...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -165,8 +165,8 @@
   "offset": 559,
   "jp": "「まあ、いいか……。\n俺にとって最も優先されるべきは、\nこの漫画を完成させることだ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eh, whatever... The one thing that matters most to me now is finishin' this manga...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "offset": 650,
   "jp": "{T:84818080}「俺と天満ちゃんの、\nひと夏の思い出（つーか一日だが）をモデルにした、\n美しくも悲しい物語をな！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:84818080}A beautiful yet tragic tale, based on Tenma-chan's and my memories of one summer (okay, one day)!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,8 +189,8 @@
   "offset": 759,
   "jp": "「よし……クライマックスに突入だ。\n主人公（つまり俺）が、ヒロイン（天満ちゃん♪）の\n行動に不審を抱く場面だな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good... Here comes the climax. It's the scene where the hero (that's me) starts to wonder about the way the heroine (Tenma-chan♪) is actin'...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -201,8 +201,8 @@
   "offset": 878,
   "jp": "「場所は……やっぱ屋上だろ。\n夏休みの間、思い出を積み重ねた二人。\n心の距離は、確実に縮まっていたが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The setting is... the school roof, what else? All summer long, the two of 'em piled up memories. Their hearts were definitely gettin' closer, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -213,8 +213,8 @@
   "offset": 987,
   "jp": "「ある日、別の男のために必死になる\nヒロインの姿を見てしまった主人公は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then one day, the hero sees the heroine fightin' desperately for another man, and...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -239,8 +239,8 @@
   "offset": 1078,
   "jp": "{T:85818080}「お前……どうしてアイツのために、\nそこまで必死になれるんだ……？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:85818080}Hey... Why do you go to such lengths for that guy...?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -251,8 +251,8 @@
   "offset": 1158,
   "jp": "「まさか……アイツのことが！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't tell me... you're in love with him!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -276,8 +276,8 @@
   "offset": 1208,
   "jp": "「自分でも分からないよ……。\nキミのことは、たしかに好きだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I don't know myself... I do like you, I really do, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -288,8 +288,8 @@
   "offset": 1280,
   "jp": "「でも、あの人だけは特別なの！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But he's the only one who's special to me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -300,8 +300,8 @@
   "offset": 1317,
   "jp": "「そこまで、アイツのことを……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So you care about him that much...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -312,8 +312,8 @@
   "offset": 1354,
   "jp": "「さて……ここまでは、事実に多少の脚色を加えた話だ。\n問題は、ここから先だな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay... So far, it's the truth with a few little touch-ups. The trouble is where to go from here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -324,8 +324,8 @@
   "offset": 1440,
   "jp": "「ある意味、俺がこれから取るべき行動ともいえる……。\nさあ、どうする？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In a way, it's what I oughta do from here on, too... So, what'll it be?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -336,8 +336,8 @@
   "offset": 1516,
   "jp": "屋上から飛び降りてやる！\n号泣させる\nカッコ良く身を引かせる{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Jump off the roof!\\nHave him bawl his eyes out\\nHave him bow out like a man",
+  "status": "done",
   "notes": ""
  }
 ]

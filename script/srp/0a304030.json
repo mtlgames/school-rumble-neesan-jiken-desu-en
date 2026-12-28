@@ -19,8 +19,8 @@
   "offset": 9,
   "jp": "「八雲、花井君を狙ってサーブよ！\n日頃の恨みをここで晴らすのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo, serve it at Hanai-kun! It's time to settle all your grudges against him!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "offset": 88,
   "jp": "「うん……でも、恨みなんてないよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay... But I don't have any grudges...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 136,
   "jp": "「き、きたっ！　八雲君のサーブがこの僕に！\nこれは受けないといけない！\nレシーブすることこそ男の礼儀だ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-Here it comes! Yakumo-kun's serve, to none other than me! I must receive it! To receive is a gentleman's duty!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 245,
   "jp": "「だーーーっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Haaaah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "offset": 275,
   "jp": "「返した！　いいサーブだったのに！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He got it back! And it was such a good serve, too!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   "offset": 323,
   "jp": "「でも、弱いわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's weak, though.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -155,8 +155,8 @@
   "offset": 353,
   "jp": "「塚本・八雲ペア、ポイント！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Point to Tsukamoto and Yakumo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -167,8 +167,8 @@
   "offset": 388,
   "jp": "「いつもの花井なら返せるはずなのに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The usual Hanai would've returned that no problem...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -179,8 +179,8 @@
   "offset": 433,
   "jp": "「心の隙をついたわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She struck at the gap in his heart.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -191,8 +191,8 @@
   "offset": 460,
   "jp": "「運が良かったってコト？　天満、救われたわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You mean it was just luck? You had a narrow escape, Tenma.",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -29,8 +29,8 @@
   "offset": 9,
   "jp": "「とりあえず聞き込みだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll start by askin' around!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -41,8 +41,8 @@
   "offset": 40,
   "jp": "「えーと、誰かいねぇかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Lessee, is there anybody here...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,8 +53,8 @@
   "offset": 75,
   "jp": "「んーと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,8 +65,8 @@
   "offset": 94,
   "jp": "「でやっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gah!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 122,
   "jp": "「きゃっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eek!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 139,
   "jp": "「ご、ごめんなさい、播磨さん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-I'm so sorry, Harima-san!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 176,
   "jp": "「は～、なんだ、一条かよ、何やってんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Haah, it's just you, Ichijo. What're ya up to?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -131,8 +131,8 @@
   "offset": 223,
   "jp": "「走り込みです！\nこれで３周目なんですけど、\nちょっとよそ見しちゃって……。\n本当にごめんなさい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm doing my running! This is my third lap, but I took my eyes off the road for a second... I'm really very sorry.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -143,8 +143,8 @@
   "offset": 323,
   "jp": "「いや、別に怒ってねーよ。\nそれより……、３周目っつったな。\n同じルートをずっと走ってたってことか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nah, I ain't mad or nothin'. More important... You said third lap, right? So you've been runnin' the same route this whole time?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -155,8 +155,8 @@
   "offset": 428,
   "jp": "「は、はい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yes.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -167,8 +167,8 @@
   "offset": 445,
   "jp": "「じゃあ、塚本見てねぇか？\nここら辺までは来てると思うんだが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then have ya seen Tsukamoto? I figure she made it at least this far...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -179,8 +179,8 @@
   "offset": 515,
   "jp": "「塚本さんですか？\nごめんなさい、見てないです」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto-san? I'm sorry, I haven't seen her.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -191,8 +191,8 @@
   "offset": 567,
   "jp": "「そうか……、じゃ、もし見かけたら、\n俺が捜してたって伝えてくれるか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see... Well, if ya do run into her, can ya tell her I was lookin' for her?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "offset": 643,
   "jp": "「わかりました。\nそれじゃ……あの……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I will. Then, um... I'll be...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "offset": 687,
   "jp": "「おう、じゃあな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, see ya.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -227,8 +227,8 @@
   "offset": 710,
   "jp": "「はい！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -252,8 +252,8 @@
   "offset": 736,
   "jp": "「ダメモトだが、\nこれで一条が天満ちゃんを見つけてくれれば……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's a long shot, but if Ichijo finds Tenma-chan for me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -264,8 +264,8 @@
   "offset": 804,
   "jp": "「あ～～っ！　しまったぁぁ！　『捜してた』って\nだけじゃ、合流できねーじゃねーか！　おい、一条！\n伝言に追加だ！　待ってくれ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aaagh! Oh, craaap! Just tellin' her \"I was lookin' for her\" ain't gonna get us back together! Hey, Ichijo! Add somethin' to that message! Wait up!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -276,8 +276,8 @@
   "offset": 935,
   "jp": "「って……もう姿見えねー……。\nは～……大失敗だぜ、ったく……。\nまぁ、俺が捜してたことだけは伝わるか。\nあんま役には立たなそうだが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aw, she's outta sight already... Haah... Man, I really blew it... Well, at least she'll know I was lookin'. Not that it'll do much good...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -288,8 +288,8 @@
   "offset": 1075,
   "jp": "「しかし、これからどーすりゃいーんだ？\n天満ちゃんの手掛かり、\nひとつもねぇじゃねえか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But what the hell do I do now? I ain't got a single lead on Tenma-chan...",
+  "status": "done",
   "notes": ""
  }
 ]

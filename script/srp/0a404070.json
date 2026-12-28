@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "{T:B7808080}「あれ？　あそこにいるのって愛理ちゃん……？\nなんでなんで？　愛理ちゃんがここに居るのおかしい\nよ！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:B7808080}Huh? Is that Eri-chan over there...? Why, why, why? Eri-chan's not supposed to be here!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,8 +33,8 @@
   "offset": 124,
   "jp": "「人違いかな……でも……あの髪型、あの髪の色、あ\nの年格好……同じ条件の人なんてそうは居ないよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe it's someone else... But... that hairstyle, that hair color, that height, that age... There can't be many people who match all that!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 226,
   "jp": "「うん、あれは絶対に愛理ちゃんよ！\nどうしてここにいるのか聞かなくちゃ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yep, that's Eri-chan, no doubt about it! I've got to ask her what she's doing here!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -81,8 +81,8 @@
   "offset": 313,
   "jp": "「愛理ちゃん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eri-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 343,
   "jp": "「え？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 356,
   "jp": "「やっぱり愛理ちゃんだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It IS you, Eri-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -144,8 +144,8 @@
   "offset": 387,
   "jp": "{T:B8808080}「て、天満！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:B8808080}T-Tenma!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,8 +156,8 @@
   "offset": 414,
   "jp": "「愛理ちゃん、何でこんなトコにいるの？\n愛理ちゃんの担当、こっちじゃないよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eri-chan, what are you doing here? This isn't the area you're in charge of, is it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -168,8 +168,8 @@
   "offset": 496,
   "jp": "「な……アンタこそ、なんでここに居るのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wha... What are YOU doing here!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -180,8 +180,8 @@
   "offset": 545,
   "jp": "「だってここはわたしの調査担当地区だもん！\nだからカレー食べてたんだよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This is my area to investigate, that's what! So I was eating curry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -192,8 +192,8 @@
   "offset": 621,
   "jp": "「なんでわざわざカレー食べてんのよ！\nメルカドのカレーなんて何度も食べてるじゃない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why would you go out of your way to eat curry here!? You've had Mercado's curry a hundred times!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "offset": 709,
   "jp": "「だってスパイスの味まで覚えてなかったから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But I didn't remember exactly how the spices tasted...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "offset": 762,
   "jp": "「それより愛理ちゃんはなんでここに居るの？\nちゃんとカレー屋さん巡りしてくれてるの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Never mind that, why are you here, Eri-chan? Are you going around the curry shops like you're supposed to?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -228,8 +228,8 @@
   "offset": 852,
   "jp": "「そ、それは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "W-Well, I...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -240,8 +240,8 @@
   "offset": 875,
   "jp": "「そんなの……してないわよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No... I'm not.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -252,8 +252,8 @@
   "offset": 908,
   "jp": "「ええっ！？\n愛理ちゃん、どうして！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat!? Eri-chan, why not!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -264,8 +264,8 @@
   "offset": 950,
   "jp": "{T:B9808080}「当たり前でしょ！\nそんなことやってられると思う！？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:B9808080}Why do you think!? Did you honestly expect me to do something like that!?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -276,8 +276,8 @@
   "offset": 1016,
   "jp": "「え……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -288,8 +288,8 @@
   "offset": 1033,
   "jp": "「せっかくの夏休みなのに、なんで人捜しなんか\nしなきゃなんないのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's summer vacation! Why should I have to spend it looking for some missing person!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -300,8 +300,8 @@
   "offset": 1107,
   "jp": "「だって烏丸君が……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But Karasuma-kun is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -312,8 +312,8 @@
   "offset": 1134,
   "jp": "「烏丸君がなんだって言うのよ！\n私にはカンケーないじゃない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What about Karasuma-kun!? He has nothing to do with me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -324,8 +324,8 @@
   "offset": 1198,
   "jp": "「そんなに心配なら、天満が自分で捜せばいいでしょ！\nどーせその辺で遊んでるわよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If you're so worried, Tenma, go and look for him yourself! He's probably off having fun somewhere!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -336,8 +336,8 @@
   "offset": 1284,
   "jp": "「あーあ、海から帰ってこなきゃよかったわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Honestly! I should never have come back from the beach!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -348,8 +348,8 @@
   "offset": 1333,
   "jp": "{T:BA808080}「愛理ちゃん……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:BA808080}Eri-chan...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -360,8 +360,8 @@
   "offset": 1364,
   "jp": "「……ともかく！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...In any case!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "offset": 1387,
   "jp": "「みんなはどーだか知らないけど、私はご免よ！\nこんなバカバカしい人捜しは！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I don't know about the others, but I want no part of this! It's a perfectly ridiculous manhunt!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -384,8 +384,8 @@
   "offset": 1467,
   "jp": "「……愛理ちゃん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Eri-chan...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -396,8 +396,8 @@
   "offset": 1494,
   "jp": "「悪いけどお先に！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sorry, but I'm leaving!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -408,8 +408,8 @@
   "offset": 1519,
   "jp": "「ちょっと待ってよ！\nもう少し話を……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait a minute! Let's talk about this...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -420,8 +420,8 @@
   "offset": 1563,
   "jp": "「話なんかないわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's nothing to talk about!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -432,8 +432,8 @@
   "offset": 1588,
   "jp": "「ばいば～い」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Bye-bye!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -444,8 +444,8 @@
   "offset": 1607,
   "jp": "「ちょっ……な、なによ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey... Wh-What was that all about...?",
+  "status": "done",
   "notes": ""
  }
 ]

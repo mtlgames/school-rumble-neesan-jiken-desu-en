@@ -24,8 +24,8 @@
   "offset": 11,
   "jp": "「全然、気にしてないんだけど……\n八雲は気にしているのかも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I don't mind it one bit, but... maybe it's bothering Yakumo...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,8 +66,8 @@
   "offset": 88,
   "jp": "「私、お掃除好きだし、一番乗りって\nちょっといいかなぁって、思ってるの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I like cleaning, and I think it's kind of nice to be the first one here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,8 +78,8 @@
   "offset": 164,
   "jp": "「私が茶道部に入部したときからの伝統だし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's been a tradition ever since I joined the Tea Club...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -114,8 +114,8 @@
   "offset": 224,
   "jp": "「サラ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sarah...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "offset": 241,
   "jp": "「まだ一年も経ってないのに、伝統はないか！\nうふふ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Not that you can call it a tradition when it hasn't even been a year! Heehee...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "offset": 301,
   "jp": "「高野先輩は、塚本先輩の補習をするので\n遅くなるって言ってたから、\nまずは二人でお茶にしましょ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Takano-senpai said she'd be late, because she's giving Tsukamoto-senpai her remedial class. So let's have some tea first, just the two of us.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,8 +150,8 @@
   "offset": 400,
   "jp": "「うん。私、紅茶をいれるね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay. I'll make the tea.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "offset": 433,
   "jp": "「ありがと」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thanks!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,8 +174,8 @@
   "offset": 450,
   "jp": "「八雲のいれた紅茶って美味しいんだよね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The tea Yakumo makes is so delicious...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,8 +186,8 @@
   "offset": 499,
   "jp": "「おまたせ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you for waiting...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -198,8 +198,8 @@
   "offset": 520,
   "jp": "「いい香り……いただきます……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It smells wonderful... Thank you, I'll have some...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -210,8 +210,8 @@
   "offset": 557,
   "jp": "「……うん、やっぱり美味しい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Mm, it's delicious, just as I thought.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -222,8 +222,8 @@
   "offset": 592,
   "jp": "「やっぱり？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Just as you thought?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,8 +234,8 @@
   "offset": 611,
   "jp": "「うん、八雲のいれてくれた紅茶は\nやっぱり美味しいなって」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. I was thinking that the tea you make really is delicious, Yakumo.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -246,8 +246,8 @@
   "offset": 673,
   "jp": "「サラのいれてくれた紅茶の方が美味しいよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The tea you make is more delicious, Sarah.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -258,8 +258,8 @@
   "offset": 720,
   "jp": "「う～む……ようするに、お互いに\nいれてもらった紅茶が\n美味しいってことね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm... So basically, tea is delicious when the other one makes it for you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,8 +270,8 @@
   "offset": 799,
   "jp": "「そうかな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You think so?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,8 +282,8 @@
   "offset": 816,
   "jp": "「うん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I do!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "offset": 829,
   "jp": "「はぁ……八雲とこうしてお茶を飲んでいるときが\n一番安らぐ感じ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ahh... I feel most at peace when I'm drinking tea with Yakumo like this...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -306,8 +306,8 @@
   "offset": 901,
   "jp": "「高野先輩が補習を終わらせる時間まで、\n部活を始める時間をずらそうとも思ったけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I did think of starting the club later, once Takano-senpai is done with the remedial class, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -318,8 +318,8 @@
   "offset": 991,
   "jp": "「八雲とこうしてゆったりするのが\n私の元気の素なんだね、きっと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Taking it easy with Yakumo like this must be where I get all my energy...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,8 +330,8 @@
   "offset": 1063,
   "jp": "「八雲、夏休みの計画は？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo, do you have any plans for summer vacation?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -342,8 +342,8 @@
   "offset": 1094,
   "jp": "「茶道部だけかな、今のところは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Only the Tea Club, I think. So far...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -354,8 +354,8 @@
   "offset": 1135,
   "jp": "「今度さ、一緒に宿題やらない？\n高野先輩と塚本先輩が補習している間にここで」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Say, why don't we do our homework together sometime? Right here, while Takano-senpai and Tsukamoto-senpai are in remedial class.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -366,8 +366,8 @@
   "offset": 1215,
   "jp": "「うん。そうしよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. Let's do that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -378,8 +378,8 @@
   "offset": 1240,
   "jp": "「それで……ちょっと、\n教えてもらいたいトコがあるんだ……\n古典とか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And, um... there are some things I'd like you to teach me... Classical Japanese, for one...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -390,8 +390,8 @@
   "offset": 1317,
   "jp": "「うん。いいよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sure. I don't mind.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -402,8 +402,8 @@
   "offset": 1338,
   "jp": "「やった！　じゃあ、今度、\n新しくできたカフェに行かない？\nお礼にごちそうするわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hooray! Then why don't we go to that new cafe sometime? My treat, to say thank you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -414,8 +414,8 @@
   "offset": 1423,
   "jp": "「そんな……いいよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... You don't have to do that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -426,8 +426,8 @@
   "offset": 1448,
   "jp": "「遠慮しないの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now, don't be shy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -438,8 +438,8 @@
   "offset": 1469,
   "jp": "「私も……英語、教えて欲しいし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'd like you... to teach me English, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   "offset": 1510,
   "jp": "「そっか！　じゃ、お互い教えっこして、その後\nカフェね、決まり！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see! Then we'll teach each other, and it's off to the cafe afterward. It's settled!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -462,8 +462,8 @@
   "offset": 1580,
   "jp": "「うん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -487,8 +487,8 @@
   "offset": 1614,
   "jp": "「八雲……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -499,8 +499,8 @@
   "offset": 1633,
   "jp": "「八雲っ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -511,8 +511,8 @@
   "offset": 1650,
   "jp": "「……眠っちゃった……ちょうどいいわ、\n紅茶も飲み終わったし、片づけよう……\n静かにね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...She fell asleep... Well, that's fine. We've finished our tea, so I'll clear up... Nice and quietly...",
+  "status": "done",
   "notes": ""
  }
 ]

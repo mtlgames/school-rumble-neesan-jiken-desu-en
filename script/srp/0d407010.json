@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "播磨たちと合流",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Meeting Up with Harima and Co.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -41,8 +41,8 @@
   "offset": 24,
   "jp": "「担当とか捜査とか……お前たち、いったい何をやって\nいるのだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Shops you are in charge of, investigations... What in the world have you two been up to?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 101,
   "jp": "「あ、ああ……実はな、カレー屋を……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, yeah... See, we've been going around to curry shops...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 144,
   "jp": "「すまん、ちょっと待て！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Forgive me, one moment!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 175,
   "jp": "「あ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 199,
   "jp": "「んだよ、人がせっかく説明してやろうと思って……。\nって、急にかしこまって、どうしたんだ、\n花井のヤツ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What the heck, I go to all the trouble of explaining, and... Wait, why's Hanai suddenly standing up all straight and proper!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 310,
   "jp": "「や、やあ！！　そこに見えるのは、塚本八雲君ではな\nいか！！　ぐーぜんだなー！！　はっはっはっ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "W-Well, well!! Could that be Yakumo Tsukamoto-kun I see over there!? What a coooincidence!! Hahaha...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 414,
   "jp": "「八雲ちゃんを見つけたわけか……現金なヤツだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So he spotted Yakumo-chan... Subtle as a brick, this guy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 476,
   "jp": "「花井先輩……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai-senpai...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,8 +184,8 @@
   "offset": 497,
   "jp": "「どうしたんだね、八雲君？\n少し元気がないように見受けられるが……。\n悩みがあるなら話したまえ。この花井春樹が聞いてあげ\nよう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What is the matter, Yakumo-kun? You seem a little low in spirits... If something troubles you, do tell me. I, Haruki Hanai, shall hear you out!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -196,8 +196,8 @@
   "offset": 629,
   "jp": "「実は……姉さんが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Actually... it's my sister...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -208,8 +208,8 @@
   "offset": 658,
   "jp": "「塚本君が、どうかしたのか？\nそもそも、塚本君は今どこに！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Has something happened to Tsukamoto-kun? Where is Tsukamoto-kun now, anyway!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "offset": 733,
   "jp": "「ここだぁ～～～っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Right heeeeere!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,8 +247,8 @@
   "offset": 762,
   "jp": "「は、播磨！　いつの間に！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-Harima! When did you get here!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "offset": 797,
   "jp": "「さっきから、ここにいるじゃねーか！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I've been standin' here the whole time!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -271,8 +271,8 @@
   "offset": 842,
   "jp": "「花井。アンタの目には八雲ちゃんしか映っていな\nかったんだろうけど、播磨は八雲ちゃんと一緒に歩\nいてきたんだぜ。で、塚本は播磨の背中の上に……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai, I know you only had eyes for Yakumo-chan, but Harima came walking up right along with her. And Tsukamoto's on Harima's back...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -283,8 +283,8 @@
   "offset": 989,
   "jp": "「なんと！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good heavens!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -295,8 +295,8 @@
   "offset": 1006,
   "jp": "「播磨、貴様ぁ、僕の八雲君に何をしたぁ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima, you cur, what have you done to my Yakumo-kun!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "offset": 1055,
   "jp": "「何もしてねーわ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I ain't done nothin'!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -319,8 +319,8 @@
   "offset": 1082,
   "jp": "「ああ、鬱陶しい！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Argh, you two are driving me nuts!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -331,8 +331,8 @@
   "offset": 1109,
   "jp": "「八雲ちゃん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo-chan...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,8 +343,8 @@
   "offset": 1132,
   "jp": "「あ……はい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... Yes...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -355,8 +355,8 @@
   "offset": 1155,
   "jp": "「よかったら話してくれねーか？\nその……何で塚本が播磨の背中にいるのか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Would you mind telling me what happened? Like... why Tsukamoto's on Harima's back...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -367,8 +367,8 @@
   "offset": 1235,
   "jp": "「おおっ！　そんなところにいたのか、塚本君！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ohh! So that is where you were, Tsukamoto-kun!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -379,8 +379,8 @@
   "offset": 1288,
   "jp": "「今頃、何を言ってやがる！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're only noticin' that now!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -391,8 +391,8 @@
   "offset": 1321,
   "jp": "「アンタら、鬱陶しいって言ってんだろ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I said you two are driving me nuts!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -403,8 +403,8 @@
   "offset": 1366,
   "jp": "「姉さんがカレーショップで倒れてしまって……。\n播磨さんが、姉さんを背負ってきてくれたんです」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san collapsed in a curry shop... Harima-san carried her here on his back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -415,8 +415,8 @@
   "offset": 1464,
   "jp": "「何だって！　塚本も！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!? Tsukamoto too!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,8 +427,8 @@
   "offset": 1495,
   "jp": "とうとう塚本も犠牲に！？\nカレーの食い過ぎか！？\n万石を見て失神したか！？{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "So they got Tsukamoto too!?\\nDid she eat too much curry!?\\nFainted at the sight of Mangoku!?",
+  "status": "done",
   "notes": ""
  }
 ]

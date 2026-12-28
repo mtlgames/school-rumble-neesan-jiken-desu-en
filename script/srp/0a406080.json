@@ -22,8 +22,8 @@
   "offset": 11,
   "jp": "「ここは正面だったテキハツよりも、こっそり犯人に近\nづいて様子を見たほうがいいかもしれない……そのほう\nが犯人の逆上を防げるかもしれないし……運がよければ\n証拠となる何かを目撃できるかもしれない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Instead of a head-on crackdown, I should sneak up and watch... The culprit might not fly into a rage, and with luck, I might even spot some evidence!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "offset": 211,
   "jp": "「よし、厨房をのぞいてみよう！\nん～……あそこかな……？\nちょっと近くに行ってみよう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, I'll peek into the kitchen! Hmm... Is it over there...? Let's get a little closer...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 304,
   "jp": "「いよいよこの時が来たのね……\n烏丸君、いま助けてあげるからね……\nあなたにこれ以上つらい思いはさせない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The moment has finally come... I'm going to save you now, Karasuma-kun... I won't let you suffer any more!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 415,
   "jp": "「さあ犯人、覚悟しなさい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right, culprit, prepare yourself...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 463,
   "jp": "「お客さん、厨房に勝手に入らないでください……\n僕の大事な仕事場ですから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Please don't walk into the kitchen, miss... It's my precious workplace.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 550,
   "jp": "「え……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...?",
+  "status": "done",
   "notes": ""
  }
 ]

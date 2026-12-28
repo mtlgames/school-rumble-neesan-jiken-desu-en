@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「声をかけたら、かえってかわいそう。\n天満がみじめになるだけよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If I speak to her, I'll only make it worse. It would just leave Tenma feeling miserable...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,8 +33,8 @@
   "offset": 83,
   "jp": "「みんなもそう思ってるのかしら……\nだったら私たちが出て行ってあげれば……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I wonder if everyone else is thinking the same thing... In that case, if we were to leave the room...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 172,
   "jp": "「みんな……天満を一人にしてあげましょう？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Everyone... let's give Tenma some time alone, shall we?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 230,
   "jp": "「……沢近……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Sawachika...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 260,
   "jp": "「……う……塚本の親友たるお嬢、オメーが\nそう言うんなら……それがいいのかもな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Urk... You're Tsukamoto's best friend, Princess. If you say so... then maybe that's for the best...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 357,
   "jp": "「むう……同意する。\nみんな、委員長の僕に免じて席を外してくれ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm... I concur. Everyone, as a favor to me, your class rep, please step outside...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -144,8 +144,8 @@
   "offset": 429,
   "jp": "「……良かった」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Oh, good.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 459,
   "jp": "「待って……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -181,8 +181,8 @@
   "offset": 478,
   "jp": "「え？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 491,
   "jp": "「うっ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urk...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   "offset": 510,
   "jp": "「みんなの教室じゃない。\nどうして出て行くの……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This is everybody's classroom. Why are you leaving...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,8 +217,8 @@
   "offset": 566,
   "jp": "「でも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But...",
+  "status": "done",
   "notes": ""
  }
 ]

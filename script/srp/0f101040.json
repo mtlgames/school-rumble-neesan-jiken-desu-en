@@ -22,8 +22,8 @@
   "offset": 11,
   "jp": "「はっ！　心なしか八雲が沈んでいるように見える！\nきっと私よりも遅かったことを気にしているのね！\n大したことじゃないのに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh! Is it just me, or does Yakumo look a little down!? She must feel bad about getting here after me! It's no big deal, though...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "offset": 140,
   "jp": "「なんか、面白いことを言って\n八雲を笑わせてみようかな……よし、やってみよう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe I'll say something funny and make Yakumo laugh... Okay, let's give it a try!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 233,
   "jp": "「……そんな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...There's...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 256,
   "jp": "「そんな気にすることナイアガラ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's Niagara thing to worry about!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "offset": 321,
   "jp": "「……やっぱり無茶だったかしら……\n私のキャラじゃないわよね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I guess that was a bit reckless of me... It's really not my style, is it...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "offset": 391,
   "jp": "「……サラ、ありがとう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Thank you, Sarah...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 424,
   "jp": "「う、うん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-You're welcome...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 445,
   "jp": "「日本の言葉、分不相応って意味を\n初めて体感した気がする……ま、いっか。\n八雲の気持ちが少しは晴れたみたいだから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I think I just learned for the first time how it feels to be what the Japanese call \"out of one's league\"... Oh, well. It seems to have cheered Yakumo up a little.",
+  "status": "done",
   "notes": ""
  }
 ]

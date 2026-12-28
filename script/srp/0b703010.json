@@ -7,8 +7,8 @@
   "offset": 0,
   "jp": "カレーな二人",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "A Couple in a Curry",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 22,
   "jp": "「行っちまったな、塚本……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She's gone. Tsukamoto...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,8 +89,8 @@
   "offset": 64,
   "jp": "「みなさん、すいませんでした。\n姉がご迷惑をお掛けして……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm so sorry, everyone. My sister has caused you all so much trouble...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -118,8 +118,8 @@
   "offset": 137,
   "jp": "「ま、あれだ……。\n塚本のことだから、明日になれば\nケロッとしてると思うけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, y'know... This is Tsukamoto we're talking about. She'll be over it by tomorrow like nothing happened...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   "offset": 222,
   "jp": "「あとのフォローはアンタに任せたよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll leave it to you to look after her.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -142,8 +142,8 @@
   "offset": 263,
   "jp": "「はい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -168,8 +168,8 @@
   "offset": 289,
   "jp": "「それでは、八雲君が家に帰るまでのボディガードは、\n僕が責任を持って務めよう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then I shall take full responsibility for serving as Yakumo-kun's bodyguard until she reaches home!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -180,8 +180,8 @@
   "offset": 373,
   "jp": "「花井は医者に行くのが先だろーが！\nやせ我慢もいい加減にしろって！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're seeing a doctor first, Hanai! Quit acting tough already!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -192,8 +192,8 @@
   "offset": 445,
   "jp": "「クッ……！\nやはり周防の目は誤魔化せんか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Kh...! So I cannot deceive your eyes after all, Suou...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "offset": 497,
   "jp": "「む、無念なり……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-How mortifying...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "offset": 522,
   "jp": "{T:C3818080}「ったく、無理しやがって……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:C3818080}Sheesh, pushing yourself like that...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -228,8 +228,8 @@
   "offset": 565,
   "jp": "「じゃ、あたしはコイツを連れて帰るから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, I'm taking this guy home.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -253,8 +253,8 @@
   "offset": 619,
   "jp": "「あ～、だったらオレも美コちんを手伝うよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ohh, then I'll help you out, Miko-chin.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,8 +265,8 @@
   "offset": 666,
   "jp": "「ンなもんいらねーから、ついてくんな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I don't need your help, so don't follow me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -277,8 +277,8 @@
   "offset": 711,
   "jp": "{T:C4818080}「え～、いいじゃん。オレも花井に肩を貸すからさ～」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:C4818080}Whaaat? C'mooon, I'll lend Hanai a shoulder, too.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,8 +301,8 @@
   "offset": 781,
   "jp": "「それじゃ、八雲……\n一緒に天満が行きそうなところを回ろうか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then, Yakumo... shall we go around the places Tenma might be?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -313,8 +313,8 @@
   "offset": 849,
   "jp": "「はい、そうですね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, let's...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -325,8 +325,8 @@
   "offset": 878,
   "jp": "「播磨さん、私たちはここで……。\n今日はいろいろとすいませんでした」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-san, we'll be going now... I'm sorry about everything today.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -337,8 +337,8 @@
   "offset": 950,
   "jp": "「気にすんなって、妹さん。\nそれより、塚本には悪かったって伝えといてくれ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't worry about it, Little Sis. Just tell Tsukamoto I'm sorry, will ya?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -349,8 +349,8 @@
   "offset": 1028,
   "jp": "{T:C5818080}「はい……。\n姉は姉なりに、反省していると思いますけど……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:C5818080}I will... I think Nee-san is sorry too, in her own way...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -374,8 +374,8 @@
   "offset": 1109,
   "jp": "「じゃあ、僕も帰ろうかな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then I'll go home too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -386,8 +386,8 @@
   "offset": 1140,
   "jp": "「お前、まだいたのかよ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You were still here...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "offset": 1175,
   "jp": "「播磨君……また店に来てね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun... Come to the shop again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -426,8 +426,8 @@
   "offset": 1219,
   "jp": "「アイツのことは、最後まで\nよく分からなかったな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I never did figure that guy out, right up to the end...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -438,8 +438,8 @@
   "offset": 1277,
   "jp": "「はぁ……なんだか一気に疲れちまったぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Haah... Man, I'm beat all of a sudden.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   "offset": 1322,
   "jp": "「俺も帰るとすっかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Guess I'll head home, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -462,8 +462,8 @@
   "offset": 1353,
   "jp": "「……っ！　ぃててて……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...! Ow, ow, ow...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -474,8 +474,8 @@
   "offset": 1386,
   "jp": "「孤独な身に、傷がしみるぜ……。\n結局、天満ちゃんとの距離も縮められなかったしな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "When you're all alone, your wounds sting even worse... In the end, I didn't get one step closer to Tenma-chan, either.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -486,8 +486,8 @@
   "offset": 1472,
   "jp": "「俺を襲ってきたヤツの正体も分からず仕舞いだし、\n踏んだり蹴ったりだぜ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And I never even found out who attacked me. Talk about addin' insult to injury...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -539,8 +539,8 @@
   "offset": 1561,
   "jp": "{T:C6818080}「ヒゲ……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:C6818080}Whiskers...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -551,8 +551,8 @@
   "offset": 1586,
   "jp": "「よお、お嬢。アイツらなら、先帰ったぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yo, Princess. If you're lookin' for the others, they already left.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -563,8 +563,8 @@
   "offset": 1631,
   "jp": "「アンタが来るのを待ってたのよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I was waiting for you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -575,8 +575,8 @@
   "offset": 1672,
   "jp": "「は……？　俺に何か用でもあんのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...? You want somethin' from me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -587,8 +587,8 @@
   "offset": 1715,
   "jp": "「用がなきゃ、こんなところで待ってないわよ。\nアンタには、話さなきゃいけないコトがあるの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I wouldn't be waiting in a place like this if I didn't. There's something I have to tell you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -599,8 +599,8 @@
   "offset": 1809,
   "jp": "「その怪我のことなんだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's about that injury of yours...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -611,8 +611,8 @@
   "offset": 1846,
   "jp": "「この怪我が、どうしたってんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What about it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -623,8 +623,8 @@
   "offset": 1885,
   "jp": "「まさかオメー、犯人を知ってるとか\n言うんじゃないだろうな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't tell me you know who the culprit is.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -635,8 +635,8 @@
   "offset": 1951,
   "jp": "「知ってるわよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I do...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -647,8 +647,8 @@
   "offset": 1976,
   "jp": "「なにぃ！？　それは、どこのどいつなんだよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat!? Who the hell is it!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -659,8 +659,8 @@
   "offset": 2027,
   "jp": "「そいつだけは許しちゃおけねェ……！\n借りはキッチリ返さねーとな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's one bastard I ain't ever forgivin'...! I'm gonna pay 'em back in full!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -671,8 +671,8 @@
   "offset": 2099,
   "jp": "「お嬢、教えてくれ！\nそいつはいま、どこにいやがるんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tell me, Princess! Where is this creep now?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -683,8 +683,8 @@
   "offset": 2161,
   "jp": "「……ここにいるわよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Right here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -695,8 +695,8 @@
   "offset": 2188,
   "jp": "「……はぁ！？\nつまんねぇ冗談はいいから、ホントのコトを……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Huh!? Enough with the lame jokes, just tell me the truth...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -707,8 +707,8 @@
   "offset": 2254,
   "jp": "「だから、私がやったって言ってるでしょ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm telling you, I'm the one who did it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -719,8 +719,8 @@
   "offset": 2301,
   "jp": "「天満の部屋にいるアンタを見て、\n妙なコトをしてると思ったから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I saw you in Tenma's room, and I thought you were up to something funny...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -731,8 +731,8 @@
   "offset": 2373,
   "jp": "{T:C7818080}「とっさに出ちゃったのよ、技がっ！！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:C7818080}It just came out! My finishing move!!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -757,8 +757,8 @@
   "offset": 2445,
   "jp": "「そーゆーことかよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So that's what it was...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -769,8 +769,8 @@
   "offset": 2474,
   "jp": "「怒らないの……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're not angry...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -781,8 +781,8 @@
   "offset": 2499,
   "jp": "「もういいよ……ンなことは。\nそれより、さっさと帰って休みてぇんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Forget it... I don't care about that anymore. I just wanna get home and rest.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -793,8 +793,8 @@
   "offset": 2571,
   "jp": "「オメーはどうするよ？\n途中までなら送ってやるぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What're you gonna do? I'll walk ya partway, if you want.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -805,8 +805,8 @@
   "offset": 2625,
   "jp": "「ええ……お願いするわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes... Please do.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -817,8 +817,8 @@
   "offset": 2654,
   "jp": "「ねえ……やっぱり気持ち悪いんだけど。\nアンタらしくないっていうか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You know... this really is giving me the creeps. It's just not like you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -829,8 +829,8 @@
   "offset": 2730,
   "jp": "「ま、お互い様ってトコだろ？\nこれで貸し借りなしだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, same goes for you, right? We're even now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -841,8 +841,8 @@
   "offset": 2786,
   "jp": "「でも、アンタには\nかなりヒドい怪我させちゃったみたいだし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But I seem to have hurt you rather badly...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -853,8 +853,8 @@
   "offset": 2854,
   "jp": "「そっか……そこまで言うなら、\n何かしてもらおーかな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah...? Well, if you're gonna put it like that, maybe I'll have ya do somethin' for me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -865,8 +865,8 @@
   "offset": 2912,
   "jp": "「いいわよ……。\n私にできることなら、何でも聞くから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Fine... If it's something I can do, I'll do anything you ask.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -877,8 +877,8 @@
   "offset": 2970,
   "jp": "「それじゃ、カレーおごれ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then buy me some curry.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -889,8 +889,8 @@
   "offset": 3001,
   "jp": "「カレー……？\n本当にそんなことでいいの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Curry...? Are you really all right with just that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -901,8 +901,8 @@
   "offset": 3049,
   "jp": "「ああ、それがいいんだよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah. That's exactly what I want.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -913,8 +913,8 @@
   "offset": 3080,
   "jp": "「そう……分かったわ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see... Very well, then...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -925,8 +925,8 @@
   "offset": 3111,
   "jp": "「ちょっと、ヒゲ！\nせっかく付き合ってあげてるんだから、\nもっと嬉しそうにしなさいよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Excuse me, Whiskers! I'm going to the trouble of keeping you company, so do try to look happier about it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -937,8 +937,8 @@
   "offset": 3202,
   "jp": "「この状況のどこに、どう喜べばいいんだよ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What part of this am I supposed to be happy about, and how?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -949,8 +949,8 @@
   "offset": 3251,
   "jp": "「ま、おごられることに関しちゃ、小指の先ほどは\n嬉しいけどな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, as far as gettin' treated goes, I'm about a pinkie tip's worth of happy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -961,8 +961,8 @@
   "offset": 3317,
   "jp": "「まったく……。アンタみたいな男は初めてよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Honestly... I've never met a man like you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -973,8 +973,8 @@
   "offset": 3370,
   "jp": "「ほう……。他のヤツらはどうだってんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh yeah...? So what're the other guys like?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -985,8 +985,8 @@
   "offset": 3417,
   "jp": "「それはもう、私と\nご一緒できるってだけで\n小躍りしてくれるわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why, they dance for joy at the mere thought of my company.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -997,8 +997,8 @@
   "offset": 3484,
   "jp": "「アンタと違って、いろいろ話してくれるしね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And unlike you, they talk to me about all sorts of things.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1009,8 +1009,8 @@
   "offset": 3533,
   "jp": "「どんなコトを話してるんだよ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What kinda things do they talk about?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1021,8 +1021,8 @@
   "offset": 3570,
   "jp": "「それは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1033,8 +1033,8 @@
   "offset": 3589,
   "jp": "「……あまり憶えてない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I don't really remember.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1045,8 +1045,8 @@
   "offset": 3618,
   "jp": "「なんだよ……。それじゃ、俺も話すコトはねーな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "C'mon... Then I got nothin' to talk about, either.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1057,8 +1057,8 @@
   "offset": 3671,
   "jp": "「忘れちゃったのは、アンタのせいなんだからね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's your fault that I forgot, you know!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1069,8 +1069,8 @@
   "offset": 3724,
   "jp": "「は……？　なに言い出すんだか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...? Now what are you on about...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1081,8 +1081,8 @@
   "offset": 3765,
   "jp": "「だって……アンタの行動って、\nインパクトがありすぎなのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I mean... the things you do leave far too much of an impact!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1093,8 +1093,8 @@
   "offset": 3831,
   "jp": "「だいたい、あんなコトでもなければ、\nこんな状況はゼッタイなかったんだから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Besides, if that hadn't happened, we would never, ever have ended up like this.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1105,8 +1105,8 @@
   "offset": 3911,
   "jp": "「あんなコトか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "\"That,\" huh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1117,8 +1117,8 @@
   "offset": 3936,
   "jp": "「そういやオメー、最後まで\nごめんなさいって言わねーのな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Speakin' of which, you never did say you're sorry, did ya?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1129,8 +1129,8 @@
   "offset": 4000,
   "jp": "「それこそ、お互い様でしょ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, the same goes for you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1141,8 +1141,8 @@
   "offset": 4033,
   "jp": "「そりゃそうだ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, true enough...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1153,8 +1153,8 @@
   "offset": 4058,
   "jp": "「やけに素直じゃない……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're being awfully agreeable...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1165,8 +1165,8 @@
   "offset": 4089,
   "jp": "「ま、たまにはな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eh, once in a while...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1177,8 +1177,8 @@
   "offset": 4116,
   "jp": "「……ホント、アンタみたいな男は初めてよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I really have never met a man like you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1189,8 +1189,8 @@
   "offset": 4163,
   "jp": "「さあ、食べましょ。今日だけは特別だからね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come, let's eat. This is a special treat, just for today.",
+  "status": "done",
   "notes": ""
  }
 ]

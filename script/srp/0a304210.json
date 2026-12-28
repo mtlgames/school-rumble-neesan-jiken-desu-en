@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「あたしがやる！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I got it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "offset": 32,
   "jp": "「はっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 47,
   "jp": "「やられた……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "They got us...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 77,
   "jp": "「天満・八雲ペア、ポイント！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Point to Tenma and Yakumo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 121,
   "jp": "「ナイス八雲！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nice one, Yakumo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 151,
   "jp": "「うんっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 175,
   "jp": "「やるわね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "They're good...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 203,
   "jp": "「そうね…」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let me see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 220,
   "jp": "「退屈そうね晶。負けちゃったら興味なし？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You look bored, Akira. Not interested now that we've lost?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,8 +197,8 @@
   "offset": 267,
   "jp": "「そんな風に見える？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is that how I look?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,8 +209,8 @@
   "offset": 294,
   "jp": "「…そんな風に見えたから、言ってみただけよ…」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I only said it because that's how you looked...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,8 +221,8 @@
   "offset": 345,
   "jp": "「どっちも良く戦っているわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Both sides are fighting well.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,8 +233,8 @@
   "offset": 378,
   "jp": "「そうだけど……その言い方\nもうちょっと何とかならないの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "They are, but... couldn't you say it with a bit more feeling?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,8 +245,8 @@
   "offset": 440,
   "jp": "「くっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ngh!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,8 +257,8 @@
   "offset": 455,
   "jp": "「ボールがネット際に……これってチャンス！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The ball's by the net... Is this our chance!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,8 +269,8 @@
   "offset": 506,
   "jp": "スパイクで決める\n確実にトスを上げる{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Finish it with a spike\\nPlay it safe and set the ball",
+  "status": "done",
   "notes": ""
  }
 ]

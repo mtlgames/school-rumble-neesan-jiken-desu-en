@@ -7,8 +7,8 @@
   "offset": 0,
   "jp": "花井君散る",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "The Fall of Hanai-kun",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,8 +33,8 @@
   "offset": 20,
   "jp": "「ああっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aah!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 48,
   "jp": "「うっ……まさか、こんな！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urk... No way. Not this!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 92,
   "jp": "「は、花井君が……花井君が～っ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-Hanai-kun... Hanai-kun's been...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 129,
   "jp": "「はっ……犯人は！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-Where's the culprit!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 167,
   "jp": "「怪しい人影はないわね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I don't see anyone suspicious...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 200,
   "jp": "「せっかく\nおとりになってもらったってのに、\nははっ……シャレにもならねぇ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And after he went and played decoy for us, too. Haha... This isn't even funny.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 286,
   "jp": "「……これは？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...What happened here?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 307,
   "jp": "「晶！　ごめん、間に合わなかったわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Akira! I'm sorry, we didn't make it in time.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -181,8 +181,8 @@
   "offset": 348,
   "jp": "「それは私も同じよ。\nそれより……まず花井君の容態を確認しないと」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Neither did I. More importantly... we should check on Hanai-kun's condition first.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 418,
   "jp": "「こここここは落ち着いて現場検証よ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-N-N-Now is the time to stay calm and examine the crime scene!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   "offset": 461,
   "jp": "「……どうしようかしら？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...What should I do?",
+  "status": "done",
   "notes": ""
  }
 ]

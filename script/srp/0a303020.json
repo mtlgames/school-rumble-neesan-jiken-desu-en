@@ -45,8 +45,8 @@
   "offset": 9,
   "jp": "「ほら、ココだよココ！\nわたし、ダイビングって初めてなんだ……\nドキドキする！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Look, it's here, right here! I've never been diving before... My heart's pounding!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,8 +92,8 @@
   "offset": 101,
   "jp": "{T:A7808080}「おいおいおいおい！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:A7808080}Whoa, whoa, whoa, whoa!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,8 +104,8 @@
   "offset": 136,
   "jp": "「はぁ……それにしてもいい眺めね～～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ahhh... What a lovely view...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "offset": 179,
   "jp": "{T:A8808080}「そうだな……じゃなくて、マジこっから\n飛び込むのか！？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:A8808080}Yeah, it sure is... Wait, no! You're seriously gonna jump offa here!?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,8 +128,8 @@
   "offset": 249,
   "jp": "「一度、チャレンジしてみたかったんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I've always wanted to take on the challenge!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,8 +140,8 @@
   "offset": 292,
   "jp": "{T:A9808080}「違うだろ、これはチャレンジって言わないだろ！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:A9808080}No way! You don't call this a challenge!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 353,
   "jp": "「大丈夫、大丈夫！\nちょっとは泳げるようになったんだから！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's fine, it's fine! I can swim a little bit now!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 417,
   "jp": "「ちょっとじゃダメだろダイビングは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A little bit ain't enough for divin'...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "offset": 462,
   "jp": "「もう、さっきから……\n播磨君はわたしのなんなの！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, you've been going on and on... What are you to me, Harima-kun!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,8 +188,8 @@
   "offset": 520,
   "jp": "「えっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "offset": 537,
   "jp": "「わたしの何なのかって聞いてるの！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm asking you, what exactly are you to me!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,8 +212,8 @@
   "offset": 580,
   "jp": "「そ、それってまさか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-You don't mean...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,8 +224,8 @@
   "offset": 611,
   "jp": "「そこのトコ、はっきりしてくれなきゃ困るよ…」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You have to make that part clear, or I don't know what to do...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,8 +236,8 @@
   "offset": 662,
   "jp": "{T:AA808080}「ハッキリか……そうだよな、ハッキリしなきゃ……\nこういうコトはハッキリしておかなきゃ\nならねーんだよな！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:AA808080}Make it clear, huh... Yeah, I gotta make it clear... A guy's gotta make this kinda thing crystal clear!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,8 +248,8 @@
   "offset": 781,
   "jp": "「３、２、１、ブー！　時間切れ～～っ！\nボディガードでしょ、忘れないでよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "3, 2, 1, bzzzt! Time's uuup! You're my bodyguard! Don't you forget it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -260,8 +260,8 @@
   "offset": 861,
   "jp": "「……そーだった……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Oh, yeah... I was...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,8 +272,8 @@
   "offset": 888,
   "jp": "「と、いうわけで……わたしが先に飛び込むね！\nそれでは……れでぃ～～ごぉーーーっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And sooo... I'm going to jump in first! Here we go... Ready, set, gooo!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,8 +284,8 @@
   "offset": 978,
   "jp": "「え、おいっ！　せめて慎重に……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, wait! At least be careful...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -296,8 +296,8 @@
   "offset": 1017,
   "jp": "{T:AB808080}「わたしの辞書に慎重の文字はない！\nたぁ～～～～～～～～～～～～っ！！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:AB808080}The word \"careful\" is not in my dictionary! Hi-yaaaaaaaaah!!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -337,8 +337,8 @@
   "offset": 1112,
   "jp": "「はぁ……いい気持ち……\nなんだか本当に飛んでる感じ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ahhh... This feels so nice... It's like I'm really flying...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -349,8 +349,8 @@
   "offset": 1174,
   "jp": "「ん……あれ？　ちょっと……落ちる速さが……\nひっ、ひっ、ひゃ～～～～～～～～～～～～っ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm... Huh? Wait a... I'm falling kind of... f-f-fast! Eeeeeeeeeeek!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -361,8 +361,8 @@
   "offset": 1270,
   "jp": "「つ、塚本ぉ～～～～～～～～～～～～～～っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ts-Tsukamotooooooooo!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -373,8 +373,8 @@
   "offset": 1323,
   "jp": "「がぼがぼごがぼごぼごぼぼこぼこがぼっ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Blub blub glub blub glub glub blub glub blub blub...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "offset": 1372,
   "jp": "「なになになになに……痛い、苦しい、動けない！\n手は？　足は？　顔は？　体は？\n見えない……もう飲めましぇ～～ん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What, what, what, what...? It hurts, I can't breathe, I can't move! My hands? My feet? My face? My body? I can't see... I can't dwink any mooore!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -397,8 +397,8 @@
   "offset": 1489,
   "jp": "「がぼがぼがぼ……がぼっ…………」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Blub blub blub... Blub......",
+  "status": "done",
   "notes": ""
  },
  {
@@ -422,8 +422,8 @@
   "offset": 1581,
   "jp": "「も…もう……なんにも考えられない……\nみんな…………消えて……ゆ…く…………」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I... I can't... think anymore... Everything... is... fading... away......",
+  "status": "done",
   "notes": ""
  },
  {
@@ -434,8 +434,8 @@
   "offset": 1665,
   "jp": "「………………はれ？　なんらほれ………………」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "......Huh? Whuh ith thith......?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -446,8 +446,8 @@
   "offset": 1716,
   "jp": "「……あ……明るい……わたし……わた……し？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Oh... It's bright... Am I... Am... I?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,8 +458,8 @@
   "offset": 1767,
   "jp": "「……あれ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Huh...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -470,8 +470,8 @@
   "offset": 1790,
   "jp": "「……わたし……いったい……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...What... happened to me...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -482,8 +482,8 @@
   "offset": 1827,
   "jp": "「あっ……なにか、見える……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah... I can see something...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -494,8 +494,8 @@
   "offset": 1862,
   "jp": "「天満ちゃん……今、助けるからな……う～～む！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma-chan... I'm gonna save ya right now... Mmmmmm!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -506,8 +506,8 @@
   "offset": 1915,
   "jp": "「えっ、えっ、えっ……これは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Huh? Huh...? Is this...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -518,8 +518,8 @@
   "offset": 1954,
   "jp": "「危険、危険、危険、危険、\n危険、危険、危険、危険、\n危険、危険、危険、危険、\n危険、危険、危険、危険！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Danger, danger, danger, danger, danger, danger, danger, danger, danger, danger, danger, danger, danger, danger, danger, danger!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -530,8 +530,8 @@
   "offset": 2062,
   "jp": "「きゃ～～～～～～～～～～～～～～～～～～っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eeeeeeeeeeeeeeeeeeek!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -542,8 +542,8 @@
   "offset": 2117,
   "jp": "「ぐぼっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gwuh!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
   "offset": 2136,
   "jp": "「えっ、えっ、なに、なに……うっ……\nギモヂワルイ～～～～飲み過ぎだ～～～～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Huh? What, what...? Urk... I feel thiiick... I dwank too muuuch...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -566,8 +566,8 @@
   "offset": 2218,
   "jp": "「あ、そうか……わたし、ダイビングして……\nあれ？　ここドコ？　あれ？　あれれ？　……はっ！\nそーいえば、なんか殴ったような……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, right... I went diving, and... Huh? Where am I? Huh? Huhhh? ...Ah! Come to think of it, I feel like I punched something...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -578,8 +578,8 @@
   "offset": 2351,
   "jp": "「は、播磨君！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-Harima-kun!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -590,8 +590,8 @@
   "offset": 2374,
   "jp": "「塚本……大丈夫か……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto... You okay...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -602,8 +602,8 @@
   "offset": 2403,
   "jp": "「……うん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Yeah...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -614,8 +614,8 @@
   "offset": 2424,
   "jp": "「あれ？　もしかしてわたし……\n播磨君殴っちゃった！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Could it be that I... punched Harima-kun!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -626,8 +626,8 @@
   "offset": 2484,
   "jp": "「播磨君っ！　ごめんなさいっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun! I'm so sorry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -638,8 +638,8 @@
   "offset": 2521,
   "jp": "「わたし、溺れたんだ！\nそれで播磨君が助けてくれたんだ！\nそれなのに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I drowned! And Harima-kun rescued me! And then I went and...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -650,8 +650,8 @@
   "offset": 2598,
   "jp": "「ホントにごめんなさい！\nなにがなんだかわからなくて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm really, really sorry! I didn't know what was going on...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -662,8 +662,8 @@
   "offset": 2660,
   "jp": "「いいってことよ……無事で何よりだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't worry about it... I'm just glad you're safe.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -674,8 +674,8 @@
   "offset": 2701,
   "jp": "「……痛かったよね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...That must have hurt...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -686,8 +686,8 @@
   "offset": 2730,
   "jp": "「え？　……た、たいしたことねーよ！\n俺、頑丈だからな、はっはっはっはっ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? ...I-It was nothin'! I'm built tough, see? Hahahaha!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -698,8 +698,8 @@
   "offset": 2812,
   "jp": "「ありがとう、播磨君…助けてくれて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you, Harima-kun... For rescuing me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,8 +710,8 @@
   "offset": 2853,
   "jp": "「と、当然のことをしたまでよ……\n俺はボディガードだからな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-I only did what anybody'd do... I'm your bodyguard, after all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -722,8 +722,8 @@
   "offset": 2917,
   "jp": "「うん、頼りになるボディガードね…」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, and a bodyguard I can count on...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -734,8 +734,8 @@
   "offset": 2958,
   "jp": "「つ、塚本……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ts-Tsukamoto...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -746,8 +746,8 @@
   "offset": 2981,
   "jp": "「塚本……こんな時になんだが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto... This might not be the best time, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -758,8 +758,8 @@
   "offset": 3020,
   "jp": "「あ、そうだ！　みんなどーしてるかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, right! I wonder what everybody's doing?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -770,8 +770,8 @@
   "offset": 3065,
   "jp": "「どうしても言いてぇコトが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's somethin' I just gotta tell ya...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -782,8 +782,8 @@
   "offset": 3102,
   "jp": "「迷子になってるって思われるのイヤだし…」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I don't want them to think I'm lost again...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -794,8 +794,8 @@
   "offset": 3149,
   "jp": "「お、俺…前から……ずっと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-I've always... for a long time now, I've...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -806,8 +806,8 @@
   "offset": 3186,
   "jp": "「実はちょっとだけ気にもなってたし……\nせっかくみんなで海に来て\n単独行動ばっかっていうのもよくないよね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "To tell the truth, it's been on my mind a little... We all came to the sea together, so it's not nice to keep going off on my own...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -818,8 +818,8 @@
   "offset": 3299,
   "jp": "「……塚本……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Tsukamoto...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -830,8 +830,8 @@
   "offset": 3320,
   "jp": "「うん、わたしもずっと気になってたんだ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, it's been on my mind the whole time, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -842,8 +842,8 @@
   "offset": 3369,
   "jp": "「そ、そうか！　俺と同じ気持ちだったのか！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "R-Really!? So you felt the same way I did!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -854,8 +854,8 @@
   "offset": 3418,
   "jp": "「よかった、さすがわたしのボディガードね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, good! That's my bodyguard for you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -866,8 +866,8 @@
   "offset": 3467,
   "jp": "「え？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -878,8 +878,8 @@
   "offset": 3480,
   "jp": "「わたしもみんなが\nどうしているか気になってたのよ。\nダイビングも満喫したし、戻ろうか\nみんなのトコに」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I've been wondering what everybody's up to, too. I've had my fill of diving, so shall we go back to the others?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -890,8 +890,8 @@
   "offset": 3586,
   "jp": "「オ、オウ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -902,8 +902,8 @@
   "offset": 3607,
   "jp": "「なんかよく分からなくなっちゃったけど\nわたしにしては上出来なダイビングだったよね！\nうんうん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I kind of lost track of what was going on, but for me, that was a pretty great dive! Mm-hm!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -914,8 +914,8 @@
   "offset": 3708,
   "jp": "「みんな、どうしてるかな…」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I wonder what everybody's doing...",
+  "status": "done",
   "notes": ""
  }
 ]

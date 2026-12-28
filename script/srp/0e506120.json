@@ -19,8 +19,8 @@
   "offset": 11,
   "jp": "「姉さんからのお願い……やっぱり断りきれないな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san is asking me for a favor... I just can't say no.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 73,
   "jp": "「ね？　ね？　八雲ぉ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Please? Please? Yakumooo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,8 +74,8 @@
   "offset": 109,
   "jp": "「……わかった、姉さん。私からもお願いしてみるね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...All right, Nee-san. I'll try asking him, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "offset": 164,
   "jp": "「ありがとう、八雲！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you, Yakumo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 191,
   "jp": "「あ、あの……花井先輩」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Um... Hanai-senpai.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "offset": 229,
   "jp": "「やあ、なんだね八雲君？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why, hello! What is it, Yakumo-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "offset": 260,
   "jp": "「その……姉さんの計画に、\n協力してもらえないでしょうか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... Could I ask you to go along with Nee-san's plan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "offset": 324,
   "jp": "「うっ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urk...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "offset": 341,
   "jp": "「大変失礼なお願いだとはわかっています。でも、今\n頼れるのは花井先輩しかいなくて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I know that it's a terribly rude thing to ask. But right now, you're the only one we can rely on, Hanai-senpai...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "offset": 431,
   "jp": "「ぼ、僕だけしか頼れない……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-I am the only one you can rely on...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "offset": 468,
   "jp": "「あの、お力を貸していただけませんか……先輩」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, would you please lend us your help... Senpai?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "offset": 519,
   "jp": "「……わかった。その役、僕が引き受けよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Very well. I shall take on the role.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "offset": 566,
   "jp": "「それじゃあ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then you'll...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "offset": 589,
   "jp": "「ああ、僕が喜んでおとりになろう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, I shall gladly be your decoy!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "offset": 628,
   "jp": "「あ、ありがとうございます、先輩！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Th-Thank you so much, Senpai!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,8 +247,8 @@
   "offset": 669,
   "jp": "「なぁに、他ならぬ八雲君からのお願いだからな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Think nothing of it! It is a request from you, Yakumo-kun, of all people!",
+  "status": "done",
   "notes": ""
  }
 ]

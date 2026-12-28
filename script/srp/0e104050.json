@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「それにしても高野先輩、こんなお茶の葉をどこで手に\n入れたんですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "By the way, Takano-senpai, where did you ever get hold of tea leaves like these?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 90,
   "jp": "「……聞きたい？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Do you want to know?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 113,
   "jp": "「え、ええ、まぁ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "W-Well, yes, sort of...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 140,
   "jp": "「どうしても、聞きたい？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Do you really want to know?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 171,
   "jp": "「そ、そう言われてしまうと余計に……ねぇ、八雲？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-Now that you put it like that, I want to know even more... Right, Yakumo?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 235,
   "jp": "「えっ？　そ、それは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? W-Well...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -131,8 +131,8 @@
   "offset": 277,
   "jp": "「高野先輩のことだから、本当のことは話してくれない\nような気もするんだけれど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Knowing Takano-senpai, I have a feeling she won't tell us the truth anyway...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -143,8 +143,8 @@
   "offset": 363,
   "jp": "聞いてみる\n聞かない{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Ask her\\nDon't ask her",
+  "status": "done",
   "notes": ""
  }
 ]

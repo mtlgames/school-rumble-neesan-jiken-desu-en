@@ -8,8 +8,8 @@
   "offset": 0,
   "jp": "保健室にて",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "At the Nurse's Office",
+  "status": "done",
   "notes": ""
  },
  {
@@ -38,8 +38,8 @@
   "offset": 22,
   "jp": "「ハリオ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hario!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,8 +66,8 @@
   "offset": 48,
   "jp": "「わ、バカ。その呼び方やめろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wah! Don't call me that, dummy!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,8 +78,8 @@
   "offset": 83,
   "jp": "「おっと、そうでした。\nどうしたの播磨くん……と塚本さん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oops, that's right. What brings you here, Harima-kun... and Tsukamoto-san?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "offset": 154,
   "jp": "「姉ヶ崎先生、わたしたち聞き込みをしてるんです」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Anegasaki-sensei, we're canvassing the school!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "offset": 207,
   "jp": "「聞き込み？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Canvassing?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "offset": 226,
   "jp": "「そうなんだよ。ちょっと厄介な事件が発生してな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, that's right. We got a bit of a nasty case on our hands.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "offset": 279,
   "jp": "「ふ～ん。\nまあ、廊下で立ち話もなんだし、保健室に行きましょ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm. Well, let's not stand around chatting in the hall. Come on into the nurse's office.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "offset": 345,
   "jp": "「ところでハリオ……じゃなかった播磨くん、あっちの\n方はどうしてる？　まだちゃんと続けてるの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "By the way, Hario... I mean, Harima-kun, how's that thing of yours going? Are you still keeping it up like a good boy?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "offset": 445,
   "jp": "「何の話だ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What're you talkin' about?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "offset": 464,
   "jp": "「漫画よ、ま・ん・が」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Your manga, silly. Your man-ga.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "offset": 491,
   "jp": "「えっ、漫画がどうしたの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? What about manga?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "offset": 524,
   "jp": "「なんでもない、なんでもない……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's nothin', it's nothin'...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "offset": 563,
   "jp": "「あれ？　ナイショだったの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh my. Was it a secret?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "offset": 598,
   "jp": "「何の話だか分からないな～、ははははっ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I got no idea what you're talkin' about! Ahahaha...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,8 +248,8 @@
   "offset": 658,
   "jp": "「なんだか播磨君と姉ヶ崎先生の雰囲気がオカシイ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's something funny going on between Harima-kun and Anegasaki-sensei...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -260,8 +260,8 @@
   "offset": 711,
   "jp": "「もしかして、この二人って……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Could it be that these two are...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,8 +272,8 @@
   "offset": 748,
   "jp": "生き別れの姉弟！？\n恋人同士！？{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Long-lost brother and sister!?\\nLovers!?",
+  "status": "done",
   "notes": ""
  }
 ]

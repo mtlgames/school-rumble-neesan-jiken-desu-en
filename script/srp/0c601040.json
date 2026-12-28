@@ -24,8 +24,8 @@
   "offset": 11,
   "jp": "「……そもそも最初っからヒゲが悪いのよ。\nキリンを使ったり抱きついたりして……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Whiskers has been in the wrong from the very start. Using that giraffe, throwing his arms around me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -36,8 +36,8 @@
   "offset": 95,
   "jp": "「天満の部屋のコトは私の勘違いもあるけど……\nそれまでの成り行きを考えたら仕方ないじゃない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I may have gotten the wrong idea in Tenma's room... but considering everything that led up to it, who could blame me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 200,
   "jp": "「播磨さん……まだ頭痛が？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-san... do you still have a headache...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 242,
   "jp": "「な、なに大丈夫……どうってコトねェよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-Nah, I'm okay... It's nothin'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "offset": 287,
   "jp": "「うん……やっぱり私は悪くないわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes... I'm not to blame after all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "offset": 326,
   "jp": "「しかし……思い出せねぇ……。\n引っ掛かるんだよな……。\n意識が飛ぶ寸前に、なんか見えたんだが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Still... I can't remember. It's buggin' me... Right before I blacked out, I'm pretty sure I saw somethin'...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "offset": 429,
   "jp": "「わわっ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eek...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 448,
   "jp": "「……そうですか……つらいでしょうね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I see... That must be hard on you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 495,
   "jp": "「ん……いや。\nたいしたこっちゃねぇから忘れてくれ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mm... Nah. It's no big deal, so forget I said anythin'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -159,8 +159,8 @@
   "offset": 551,
   "jp": "「ふん……なにカッコ付けてんのよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmph... Look at him, acting so cool...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,8 +184,8 @@
   "offset": 603,
   "jp": "「沢近……さっきからスゲー形相だぞ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sawachika... You've had one heck of a scary look on your face for a while now...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -208,8 +208,8 @@
   "offset": 657,
   "jp": "「えっ！？　や、やだなー。\nそんなことないでしょー？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!? O-Oh, come now. I have not, have I?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -220,8 +220,8 @@
   "offset": 715,
   "jp": "「あん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -232,8 +232,8 @@
   "offset": 730,
   "jp": "「……んもー、全部ヒゲのせいよ～……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Ooh, this is all Whiskers' fault...",
+  "status": "done",
   "notes": ""
  }
 ]

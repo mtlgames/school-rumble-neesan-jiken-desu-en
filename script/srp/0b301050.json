@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「もういいわ！\n私はあっちで泳いでるから、\n天満にはよろしく言っといて！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's quite enough! I'll be swimming over there, so give Tenma my regards!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 95,
   "jp": "「ああ、ヨロシク伝えとくぜ。\nもう忘れたけどな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sure, I'll give her your regards. Already forgot 'em, though.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -81,8 +81,8 @@
   "offset": 158,
   "jp": "「よっしゃ！\n結果的に、天満ちゃんと二人っきりコースに\nまた一歩近づいたぜ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Awright! Looks like I'm one step closer to the just-me-and-Tenma-chan course!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 239,
   "jp": "「さーて、こうしちゃいられねぇ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, no time to stand around...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "offset": 280,
   "jp": "「塚本、待たせたな。問題は片づいたぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sorry for the wait, Tsukamoto. Problem solved.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 332,
   "jp": "「でも、愛理ちゃん……どうしたんだろ？\n急にあっちへ行っちゃったけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But what's the matter with Eri-chan...? She went off that way all of a sudden...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 410,
   "jp": "{T:FD808080}「さあな……。\nシーモンキーでも捕まえに行ったんじゃねーか？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:FD808080}Who knows...? Maybe she went to catch some sea monkeys?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 484,
   "jp": "「う～ん……。\nでも、これで愛理ちゃんまで別行動かぁ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm... But that means even Eri-chan's off doing her own thing now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 542,
   "jp": "「美コちゃんと今鳥君は\nしばらく動けないみたいだし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It looks like Miko-chan and Imadori-kun won't be able to move for a while...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,8 +184,8 @@
   "offset": 602,
   "jp": "「花井君は、\n二人のためにホットコーヒー買いに行ってるし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And Hanai-kun went to buy hot coffee for the two of them.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -196,8 +196,8 @@
   "offset": 664,
   "jp": "「ってことは、いまここにいるのって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So that means, right here, right now, there's only...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -208,8 +208,8 @@
   "offset": 709,
   "jp": "「うん、わたしと播磨君……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yup, you and me, Harima-kun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -220,8 +220,8 @@
   "offset": 742,
   "jp": "「……の二人きり！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Alone together!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -232,8 +232,8 @@
   "offset": 767,
   "jp": "「……と、八雲だけなの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...and Yakumo, that's all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,8 +257,8 @@
   "offset": 805,
   "jp": "{T:FE808080}「ど、どうも……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:FE808080}H-Hello...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,8 +269,8 @@
   "offset": 836,
   "jp": "「やあ、いもうとさんではないですか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why, if it is not Little Sis.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "offset": 877,
   "jp": "「おいおい……どこまで続くよ、マイロード。\n俺にゴールさせないつもりかい……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, come on... How much longer does this road of mine go on? Ain't ya ever gonna let me reach the goal...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,8 +293,8 @@
   "offset": 961,
   "jp": "「姉さん……私は向こうで見てるから、\n播磨さんと二人で遊びに行っていいよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san... I'll be watching from over there, so you can go and play with Harima-san, just the two of you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,8 +305,8 @@
   "offset": 1043,
   "jp": "「えっ……？　それってつまり……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...? Wait, that means...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,8 +317,8 @@
   "offset": 1082,
   "jp": "「播磨選手、栄光のゴーーール！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima shoots, and... GOOOAL! What a moment of glory!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,8 +329,8 @@
   "offset": 1121,
   "jp": "「ナイスアシスト、妹さん！\nお姉さんのことは俺に任せて、\n浜辺で優雅に過ごしていてくれ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nice assist, Little Sis! Leave your big sister to me, and have yourself an elegant time on the beach.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,8 +341,8 @@
   "offset": 1212,
   "jp": "「八雲ったら、まだそんなこと言って～。\n若いんだから、たまには弾けてみなよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, Yakumo, you're still saying things like that? You're young! You should cut loose once in a while!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,8 +353,8 @@
   "offset": 1292,
   "jp": "{T:FF808080}「ね、播磨君もそう思うでしょ？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:FF808080}Right? You think so too, don't you, Harima-kun?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -365,8 +365,8 @@
   "offset": 1337,
   "jp": "「ぐはっ！！\n天満ちゃん、そこで俺に振るか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gwah!! Tenma-chan, you're passin' that one to me!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,8 +377,8 @@
   "offset": 1389,
   "jp": "「だが、これが二人きりになる最後の関門だ……。\nどう答えるべきか……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But this is the last hurdle before we're alone together... What's the right answer here...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -389,8 +389,8 @@
   "offset": 1465,
   "jp": "引っ張り回さない方が……\n弾けるばかりが能じゃない\n二人きりじゃダメか？{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Better not to drag her around...\\nCuttin' loose ain't everythin'\\nCan't it be just the two of us?",
+  "status": "done",
   "notes": ""
  }
 ]

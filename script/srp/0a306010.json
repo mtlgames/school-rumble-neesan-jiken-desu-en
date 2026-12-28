@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "血まみれ今鳥君",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Bloody Imadori-kun",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "offset": 24,
   "jp": "「美コちゃん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Miko-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "offset": 45,
   "jp": "「みんな……一体何があったの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Everyone... What on earth happened?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,8 +76,8 @@
   "offset": 91,
   "jp": "「今鳥のヤツが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's Imadori, he's...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -88,8 +88,8 @@
   "offset": 116,
   "jp": "「今鳥君？　…………ええっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Imadori-kun? ......Whaaat!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 153,
   "jp": "「なにこれ！？　どうしちゃったの！　今鳥君？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What is this!? What happened to you, Imadori-kun!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 213,
   "jp": "「天満、落ち着いてよく見て」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma, calm down and take a good look.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 246,
   "jp": "「あ……カレー！！\n今鳥君カレーを食べて倒れたの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... Curry!! Did Imadori-kun eat curry and collapse?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 302,
   "jp": "「ん……ま、まぁ…そーなるかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mm... W-Well... I guess that's about the size of it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 343,
   "jp": "「これって、烏丸君が倒れていたときと似てる……\nううん、同じよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This is a lot like when Karasuma-kun was lying there... No, it's exactly the same!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,8 +184,8 @@
   "offset": 424,
   "jp": "「……って、あれ？　あれ？　あれれれ！？\nわたしってば、重大なことを忘れていたわ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Wait, huh? Huh? Huuuh!? I forgot about something super important!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -208,8 +208,8 @@
   "offset": 523,
   "jp": "「姉さん……どうしたの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san... What's wrong?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -220,8 +220,8 @@
   "offset": 554,
   "jp": "「わたし……思い出したわ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I just... remembered!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -232,8 +232,8 @@
   "offset": 589,
   "jp": "チケットのコトを！\nカレーのコトを！\nジュースのコトを！{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "About the tickets!\\nAbout the curry!\\nAbout the juice!",
+  "status": "done",
   "notes": ""
  }
 ]

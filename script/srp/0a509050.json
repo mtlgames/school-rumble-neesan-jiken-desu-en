@@ -29,8 +29,8 @@
   "offset": 9,
   "jp": "「ダウジングだよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's dowsing!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 43,
   "jp": "「ダウジング？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Dowsing?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 73,
   "jp": "「何だ？　それ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "offset": 101,
   "jp": "「占い棒を使って、水脈や鉱脈をさぐり当てることよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Using a divining rod to locate water or veins of ore underground.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "offset": 156,
   "jp": "「いま水脈や鉱脈見つけてどーすんだよ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What good is finding water or ore gonna do us now?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "offset": 201,
   "jp": "「最近では超能力のある人が\n探し物をするのに使うみたいよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "These days, people with psychic powers seem to use it to look for things.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "offset": 263,
   "jp": "「へえ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh, really?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "offset": 287,
   "jp": "「あ～それ知ってるかも！　テレビで観た」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, I think I know that one! I saw it on TV.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,8 +189,8 @@
   "offset": 332,
   "jp": "「もしかして、失踪した人捜したりしてるやつ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is that the thing where they search for missing people?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -201,8 +201,8 @@
   "offset": 383,
   "jp": "「そうそう！\n何十年も前の事件現場を捜し当てたりするんだよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, yeah! They can find the scene of a crime from decades ago!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -213,8 +213,8 @@
   "offset": 449,
   "jp": "「ほんとすごいんだから、ダウジング！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's really amazing, dowsing is!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -225,8 +225,8 @@
   "offset": 492,
   "jp": "「……で？　それを塚本がするのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...And? You're gonna do that, Tsukamoto?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "offset": 533,
   "jp": "{T:BF808080}「う……うん」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:BF808080}Y... Yeah.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -262,8 +262,8 @@
   "offset": 571,
   "jp": "「そういえば自分が超能力者じゃないこと\n忘れてた……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come to think of it, I forgot I'm not a psychic...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -274,8 +274,8 @@
   "offset": 629,
   "jp": "「けど、こうなったらやるしかない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But I've come too far to back out now!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -286,8 +286,8 @@
   "offset": 670,
   "jp": "「晶のほうができそうな気がするけど……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I get the feeling you'd be better at it, Akira...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -298,8 +298,8 @@
   "offset": 717,
   "jp": "「いーよ、私は」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll pass.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -310,8 +310,8 @@
   "offset": 738,
   "jp": "「いーよ、って……できるんだ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You'll pass...? So you can do it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -322,8 +322,8 @@
   "offset": 777,
   "jp": "「…………できないよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "............No, I can't.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -334,8 +334,8 @@
   "offset": 804,
   "jp": "「気になる間、ね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That was a very worrying pause.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "offset": 827,
   "jp": "「塚本、ほんとにできんのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto, can you really do this?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -358,8 +358,8 @@
   "offset": 862,
   "jp": "「だいじょーぶ、だいじょーぶ！\n天満ちゃん、ちょい変わってるからできそうじゃん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No sweat, no sweat! Tenma-chan's a little out there, so I bet she can.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -370,8 +370,8 @@
   "offset": 946,
   "jp": "{T:C0808080}「やっぱりそう思う？　今鳥君ありがとー！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:C0808080}You really think so? Thank you, Imadori-kun!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -382,8 +382,8 @@
   "offset": 1001,
   "jp": "「今のは褒め言葉なのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Was that supposed to be a compliment?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -394,8 +394,8 @@
   "offset": 1032,
   "jp": "「本人喜んでるんだから気にしないの！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She's happy, so don't sweat it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -406,8 +406,8 @@
   "offset": 1075,
   "jp": "「それで、天満の占い棒は？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So, where is Tenma's divining rod?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -418,8 +418,8 @@
   "offset": 1108,
   "jp": "「え？　えっと……\nあ、あの木の枝でいいかな……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Um... M-Maybe that tree branch will do...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -430,8 +430,8 @@
   "offset": 1164,
   "jp": "「うん、これでいいみたい！\nでは、始めるよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yep, this looks just right! Okay, here we go!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -466,8 +466,8 @@
   "offset": 1248,
   "jp": "「うーん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -478,8 +478,8 @@
   "offset": 1267,
   "jp": "「何かわかるか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You getting anything!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,8 +490,8 @@
   "offset": 1292,
   "jp": "「なんにもわかんない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Not a thing.",
+  "status": "done",
   "notes": ""
  }
 ]

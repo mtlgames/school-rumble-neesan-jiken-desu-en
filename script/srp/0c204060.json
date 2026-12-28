@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「さっきは表通りで烏丸君を見たけど\nだからって、いつまでも同じ所に\nいないわよね。\nよし、裏通りから行ってみよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I saw Karasuma-kun on the main street earlier, but he won't have stayed in the same place all this time. All right, I'll start with the back streets.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 136,
   "jp": "「うーん……怪しげな雰囲気。\n見るからに何かありそう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm... What a shady atmosphere. It certainly looks as if something's going on here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 198,
   "jp": "「さすがに人通りはまばらね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's hardly anyone around, as you'd expect...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 235,
   "jp": "「あら……何か落ちてる？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh...? Is that something on the ground?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 266,
   "jp": "「これは……漫画だわ。\nえっと……『元禄自衛隊』？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This is... a manga. Let's see... \"Genroku Self-Defense Force\"?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 322,
   "jp": "「どうしてこんな物が落ちてるのかしら。\nま……いいわ。\n烏丸君には関係なさそう。\nそのうち、落した人が拾いに来るでしょう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why would something like this be lying here? Well... never mind. It has nothing to do with Karasuma-kun, I'm sure. Whoever dropped it will come back for it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 446,
   "jp": "「……しっかし広いわね～……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...This place really is huge...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 481,
   "jp": "「ふう、だいぶ歩いたわ……。\nちょっとメルカドに行って休憩しよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Phew, I've walked quite a lot... I'll stop by Mercado for a little rest.",
+  "status": "done",
   "notes": ""
  }
 ]

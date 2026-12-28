@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "天満ちゃんと校内の聞き込み",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Asking Around with Tenma-chan",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "offset": 36,
   "jp": "「それで……まずはどこへ行く？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So... where do we go first?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 82,
   "jp": "「もちろん、現場周辺の聞き込みよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We ask around in the area near the scene, of course!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 123,
   "jp": "「周辺っていうと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And by \"near,\" you mean...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 150,
   "jp": "２－Ａか？\n２－Ｂか？\n廊下か？{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Class 2-A?\\nClass 2-B?\\nThe hallway?",
+  "status": "done",
   "notes": ""
  }
 ]

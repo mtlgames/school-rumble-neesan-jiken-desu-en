@@ -24,8 +24,8 @@
   "offset": 9,
   "jp": "「うん！\nこうなったら播磨君が目覚めるまで徹底推理よ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yep! It's nonstop deduction until Harima-kun wakes up!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "offset": 80,
   "jp": "「とりあえず、今の段階で播磨君の事件を\n一番知っている人は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's see. Right now, the person who knows the most about Harima-kun's case is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
   "offset": 148,
   "jp": "「そうよ！　１人しかいない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's it! There's only one person it could be!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 183,
   "jp": "「愛理ちゃん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eri-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "offset": 213,
   "jp": "「なっ、なによ急に！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What? Don't startle me like that!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "offset": 240,
   "jp": "「播磨君の事件現場にいた愛理ちゃん！\nあなたしか手がかりはないのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eri-chan, you were at the scene of Harima-kun's case! You're the only lead we've got!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,8 +140,8 @@
   "offset": 323,
   "jp": "「そーだよなー。\nどうも怪しいんだよね、沢近が」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's true. There's something fishy about you, Sawachika.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -165,8 +165,8 @@
   "offset": 382,
   "jp": "「愛理には動機もあるしね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eri has a motive, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "offset": 413,
   "jp": "「え？　な、なによそれ？\n動機って何よ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Wh-What's that supposed to mean? What motive!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,8 +189,8 @@
   "offset": 461,
   "jp": "「だってよく播磨君のこと怒ってるじゃない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're always angry at Harima-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -201,8 +201,8 @@
   "offset": 508,
   "jp": "「そーそー、何かと目の敵にしてるよな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, you've got it in for him over every little thing.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -213,8 +213,8 @@
   "offset": 551,
   "jp": "「愛理ちゃん、まさか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eri-chan, you didn't...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -225,8 +225,8 @@
   "offset": 582,
   "jp": "「な、何言ってるのよ！\nヒゲのことなんか別にどーでもいいわよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What are you talking about!? I couldn't care less about Whiskers!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "offset": 650,
   "jp": "「だいたい、犯人ならスパイスを持ってるはずでしょ！\n私はそんなの持ってないわよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Besides, the culprit would be carrying spice, wouldn't they!? I don't have anything of the sort!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -249,8 +249,8 @@
   "offset": 736,
   "jp": "「ん～、確かに状況からして愛理ちゃんは\n怪しいんだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm, Eri-chan sure does look suspicious, given the circumstances...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -261,8 +261,8 @@
   "offset": 800,
   "jp": "「でもスパイスがないからには犯行には及べないよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But without any spice, she couldn't have committed the crime.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -273,8 +273,8 @@
   "offset": 855,
   "jp": "「ねぇ、それなら愛理ちゃん、\n何か目撃はしなかった？\n犯人らしい影とかなにかさ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then did you see anything, Eri-chan? Like a shadow that could've been the culprit, or something...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -285,8 +285,8 @@
   "offset": 944,
   "jp": "「べ、別になにも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-No, nothing in particular...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -297,8 +297,8 @@
   "offset": 971,
   "jp": "「そっかぁ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, okay...",
+  "status": "done",
   "notes": ""
  }
 ]

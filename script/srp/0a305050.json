@@ -26,8 +26,8 @@
   "offset": 9,
   "jp": "「なんだかんだ言っても、アンタと晶って\nいいコンビよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Say what you like, you and Akira make a good duo.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,8 +53,8 @@
   "offset": 78,
   "jp": "「愛理ちゃんとだっていいコンビじゃない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You and I make a good duo, too, Eri-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,8 +65,8 @@
   "offset": 123,
   "jp": "「えっ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,8 +77,8 @@
   "offset": 140,
   "jp": "「美コちゃんとだって、みんないいコンビ！\nあ、四人だから……ダブルコンビ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And Miko-chan and me, too. We're all a good duo! Oh, but there are four of us, so... a double duo?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,8 +89,8 @@
   "offset": 220,
   "jp": "「天満……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "offset": 246,
   "jp": "「塚本～ジュース持ってきたぞ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamotooo, I brought ya some juiiice!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,8 +128,8 @@
   "offset": 283,
   "jp": "「あ、播磨君、ありがと！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, Harima-kun, thank you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,8 +140,8 @@
   "offset": 314,
   "jp": "「このヒゲ……空気も読まずに入り込んできて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ugh, Whiskers... Barging right in without even reading the mood...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 367,
   "jp": "「ん、なんのことだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? What're you talkin' about?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 394,
   "jp": "「天満、こいつはどうなのよ？\n天満にとってコイツはイイの？　悪いの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma, what about this one? As far as you're concerned, is he good? Or bad?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "offset": 468,
   "jp": "「ななな、なにを急に言い出すんだオメーは！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-Wh-What the hell're you sayin' all of a sudden!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,8 +188,8 @@
   "offset": 517,
   "jp": "「で、どーなのよ天満」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So, which is it, Tenma?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "offset": 544,
   "jp": "「……つ、塚本……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Ts-Tsukamoto...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,8 +212,8 @@
   "offset": 569,
   "jp": "「うーんとね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let me think...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,8 +224,8 @@
   "offset": 592,
   "jp": "不思議\nおちゃめ\nラブビーム{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "A man of mystery\\nA lovable goofball\\nLove Beam",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -30,8 +30,8 @@
   "offset": 9,
   "jp": "「これ以上、ここにいてもしょうがないよね。\nどっか捜しに行かなくちゃ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's no point in standing around here any longer. I've got to go look for him somewhere!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -42,8 +42,8 @@
   "offset": 85,
   "jp": "「さて、播磨君はどこに居る……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now then, where could Harima-kun be...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -54,8 +54,8 @@
   "offset": 124,
   "jp": "「おそらく、わたしたちが動き出したことを察して\n身を隠しているはず……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He's probably realized that we're on the move, and gone into hiding...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,8 +66,8 @@
   "offset": 200,
   "jp": "「甘いね播磨君！\nなんといってもここはわたしの家！\n見つかるのは時間の問題よ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're too naive, Harima-kun! This is MY house! It's only a matter of time before I find you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,8 +78,8 @@
   "offset": 283,
   "jp": "「楽勝、楽勝！\nさて、どこから始めよ～かな～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Easy-peasy! Now, where should I staaart?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,8 +90,8 @@
   "offset": 333,
   "jp": "「こういう場合、単純に隠れる場所が\n多そうなところを捜すべきよね。\nなんたって播磨君は\nこの家に来るの初めてなんだし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "At a time like this, I should search the places with lots of spots to hide. After all, it's Harima-kun's first time in this house.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,8 +102,8 @@
   "offset": 453,
   "jp": "「てことは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Which means...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -114,8 +114,8 @@
   "offset": 474,
   "jp": "「やっぱ、ここかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's got to be here, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "offset": 501,
   "jp": "「ここなら播磨君が隠れられる場所もあるし、\n何か証拠品を隠すのにも適してるもんね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's room for Harima-kun to hide in here, and it's perfect for hiding evidence, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "offset": 591,
   "jp": "「播磨君、覚悟！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun, prepare yourself!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,8 +150,8 @@
   "offset": 616,
   "jp": "洗濯機を見る\n洗面台を見る\nタオルを見る{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Check the washing machine\\nCheck the sink\\nCheck the towels",
+  "status": "done",
   "notes": ""
  }
 ]

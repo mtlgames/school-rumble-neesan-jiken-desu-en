@@ -37,8 +37,8 @@
   "offset": 11,
   "jp": "「１軒目はダメだったな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The first place was a bust...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 44,
   "jp": "「さあ、気を取り直してさっそく次の店よ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, chin up, and straight on to the next shop!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 91,
   "jp": "「次は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Next is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 108,
   "jp": "「ン？　あそこ、人が集まってる……\nなんだろ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? There's a crowd over there... I wonder what's going on?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 160,
   "jp": "「すごい人！　このお店って……え？　カレー屋さん？\nこんなとこにカレー屋さんあったっけ？\n新しくできたのかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So many people! This shop is... Huh? A curry shop? Was there a curry shop here before? Maybe it just opened...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 277,
   "jp": "「でもおかしいな……みんなお店に入るために\n集まってるんじゃないみたい……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's strange, though... It doesn't look like they're here to go inside...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 359,
   "jp": "「あれ？　あそこに居るのって……カレリンかな？\n声かけてみよっと」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Is that... Karelin over there? I'll go say hi!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -141,8 +141,8 @@
   "offset": 438,
   "jp": "「カーレリーン！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Kaaareliiin! Hey, Karelin!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,8 +170,8 @@
   "offset": 470,
   "jp": "「え？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "offset": 483,
   "jp": "「あ、やっぱりカレリンだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, it is you, Karelin!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -194,8 +194,8 @@
   "offset": 516,
   "jp": "「あ、塚本さん！\nこんなに人がいるところでその呼び方は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, Tsukamoto-san! Please don't call me that with this many people around...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -206,8 +206,8 @@
   "offset": 580,
   "jp": "「え～？　かわいーのに」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Awww, but it's so cute!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,8 +218,8 @@
   "offset": 609,
   "jp": "「それより、カレリンもこの人だかり見にきたの？\nカレー屋さんに集まってるんだよね？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Anyway, did you come to see what the crowd's about, too, Karelin? They're all gathered around the curry shop, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -230,8 +230,8 @@
   "offset": 697,
   "jp": "「怖いんです、このお店……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's scary, this shop...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "offset": 730,
   "jp": "「ン？　どうして……きゃっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? Why is... Eek!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -254,8 +254,8 @@
   "offset": 767,
   "jp": "「え……？　……タ、タンカ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...? ...A-A stretcher!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,8 +266,8 @@
   "offset": 804,
   "jp": "「またです……もうこれで３人目……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Another one... That's the third person already...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -278,8 +278,8 @@
   "offset": 845,
   "jp": "「ええっ！？　どういうこと！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!? What do you mean!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -290,8 +290,8 @@
   "offset": 882,
   "jp": "「このお店のカレー、美味しいって評判だけど\nなぜか倒れる人が続出してるんです……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The curry here has a reputation for being delicious, but for some reason, people keep collapsing...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -302,8 +302,8 @@
   "offset": 968,
   "jp": "「なんですってぇ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What did you say!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,8 +314,8 @@
   "offset": 995,
   "jp": "「これは大変なことを聞いてしまったわ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I've just heard something incredible...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -326,8 +326,8 @@
   "offset": 1042,
   "jp": "「このカレー屋さん、美味しいと評判なのに人が\n倒れて運ばれてもいる……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This curry shop has a reputation for being delicious, and yet people are collapsing and getting carried out...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -338,8 +338,8 @@
   "offset": 1120,
   "jp": "「臭う……臭うわ！　事件の臭いがするわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Something smells... I can smell it! It smells like a case!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -350,8 +350,8 @@
   "offset": 1167,
   "jp": "「この店のカレー職人が、いま限りなく疑惑に近い！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The curry chef at this shop is now as suspicious as suspicious can be!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -362,8 +362,8 @@
   "offset": 1224,
   "jp": "「ちょっと怖いけど……見つけてしまったからには\nもう後には引けないのよ天満……行くわよ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm a little scared... But now that you've found it, there's no turning back, Tenma... Let's go!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -374,8 +374,8 @@
   "offset": 1320,
   "jp": "「カレリン、いい情報をありがとう！\nわたし、行ってくる！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karelin, thanks for the great tip! I'm going in!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -386,8 +386,8 @@
   "offset": 1382,
   "jp": "「え？　あ……あの……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Um... Excuse me...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "offset": 1413,
   "jp": "「……こ、これね、問題のカレーライスは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...S-So this is the curry rice in question...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,8 +410,8 @@
   "offset": 1462,
   "jp": "「落ち着くのよ……\n烏丸君を助け出すためじゃない！　がんばらなきゃ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Calm down... It's to save Karasuma-kun! I've got to do this!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -422,8 +422,8 @@
   "offset": 1536,
   "jp": "「いただきま……ン？　なんだろ、この入れ物……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's ea-- Hm? What's this little jar...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -434,8 +434,8 @@
   "offset": 1589,
   "jp": "「当店特製オリジナルスパイス……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "\"Our shop's special original spice\"...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -446,8 +446,8 @@
   "offset": 1630,
   "jp": "「で！　出たあっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Th-There it iiis!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,8 +458,8 @@
   "offset": 1657,
   "jp": "「これよ！　これこそが疑惑のスパイスに違いない！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This is it! This has got to be the suspicious spice!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -470,8 +470,8 @@
   "offset": 1714,
   "jp": "特製スパイスをかける\n特製スパイスをかけない{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Put the special spice on it\\nDon't put the special spice on it",
+  "status": "done",
   "notes": ""
  }
 ]

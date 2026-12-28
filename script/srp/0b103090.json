@@ -22,8 +22,8 @@
   "offset": 13,
   "jp": "「何か用？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Can I help you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,8 +52,8 @@
   "offset": 39,
   "jp": "「先ほど、２－Ｃで殺人事件が発生したんですが、\n何か気づいたことはありませんか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A murder took place in 2-C a little while ago. Did you notice anything unusual?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -64,8 +64,8 @@
   "offset": 125,
   "jp": "「ええ？　事件！？　……そう言えば、さっき大声が\n聞こえたけど、あれって２－Ｃだったのかなぁ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat? A murder!? ...Now that you mention it, I did hear somebody shouting earlier. Was that coming from 2-C...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,8 +76,8 @@
   "offset": 229,
   "jp": "「大声！？\n本当ですか！？\nどんなことを言ってました！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting!? Really!? What were they saying!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -88,8 +88,8 @@
   "offset": 290,
   "jp": "「えーとね、『死んじゃイヤー！』とかなんとかって」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Umm, I think it was \"Don't die! Nooo!\" or something like that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "offset": 367,
   "jp": "「まあ……確かにあれは大声だったな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, well... that sure was loud, all right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "offset": 408,
   "jp": "「その前はどう？\nなにか変わったこととかは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What about before that? Was anything out of the ordinary...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,8 +150,8 @@
   "offset": 460,
   "jp": "「別に何も……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, not really...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "offset": 481,
   "jp": "「そうですか……。\nどうもありがとう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see... Well, thank you very much...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,8 +174,8 @@
   "offset": 527,
   "jp": "「２年の教室は一通り見て回ったけど……、\n特に有力な情報はなかったわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's all the second-year classrooms... and we didn't get a single solid lead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,8 +186,8 @@
   "offset": 603,
   "jp": "「そのようだな……。\nで、これからどうする？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sure looks that way... So, what do we do now?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -198,8 +198,8 @@
   "offset": 653,
   "jp": "「もっと手を広げて聞き込みしましょ！\n校内にはまだたくさんの人がいるはずだもん。\nもちろん付き合ってくれるわよね、\n播磨君！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We widen the net and ask around some more! There must be lots of people still at school. You'll come with me, won't you, Harima-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -210,8 +210,8 @@
   "offset": 781,
   "jp": "「あ、ああ。当たり前だろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah. Goes without sayin'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "offset": 823,
   "jp": "「天満ちゃん……生き生きしてるな。\nその瞳……いつもの３倍は輝いて見えるぜ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma-chan... You're so full of life. Those eyes of yours are sparklin' three times brighter than usual...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,8 +247,8 @@
   "offset": 907,
   "jp": "「俺はそんな天満ちゃんと一緒にいられるんだ。\n烏丸に少しは感謝しねぇとな。……少しだけだぜ。\n０．０００１ミリくらいな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And I'm the one who gets to be by Tenma-chan's side. Guess I oughta thank Karasuma a little. ...Just a little, got it? About 0.0001 millimeters' worth.",
+  "status": "done",
   "notes": ""
  }
 ]

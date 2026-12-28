@@ -24,8 +24,8 @@
   "offset": 9,
   "jp": "「んっ？　花井の奴、走って来るぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? Hanai's running over here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 57,
   "jp": "「ほんと……どうしたのかしらね？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So he is... I wonder what's the matter.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,8 +78,8 @@
   "offset": 105,
   "jp": "「作戦を練り直した方がいーんじゃないか？\n全然、手応えがないぞ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Should we not rethink this strategy? I have not had a single bite!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "offset": 182,
   "jp": "「最初はそういうもの。大切なのは粘り強さよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's always like this at first. What matters is perseverance.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,8 +128,8 @@
   "offset": 240,
   "jp": "「そーよォ！\n{T:F7818080}一週間でも二週間でも張り込み続ける刑事だって、\nたくさんいるのよ！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah! {T:F7818080}There are lots of detectives who stay on a stakeout for a week, or even two!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,8 +140,8 @@
   "offset": 333,
   "jp": "「おい、そんなに\nおとり役を続けなければならんのか、僕は！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait, must I go on playing the decoy for that long!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -165,8 +165,8 @@
   "offset": 410,
   "jp": "「うーん……イヤよね、フツー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm... Anyone would hate that, really.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "offset": 445,
   "jp": "「まー二学期にはならねーだろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eh, I doubt it'll drag on till second term.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,8 +189,8 @@
   "offset": 480,
   "jp": "{T:F8818080}「当たり前だ！！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:F8818080}I should certainly hope not!!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -201,8 +201,8 @@
   "offset": 511,
   "jp": "「二学期になっても解決してなかったら\nそれこそ大変ね。\nみんなが安心して学校に行けるようにするのも\n委員長の役目よ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If it isn't solved by second term, that would be a real problem. Making sure everyone can come to school with peace of mind is the class rep's duty, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -213,8 +213,8 @@
   "offset": 629,
   "jp": "「ううっ、委員長の役目と来たか！\nその言葉には弱いと知ってて。ぬう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ngh, the duty of the class rep, you say! You know full well that I am weak to those words. Nrgh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -238,8 +238,8 @@
   "offset": 714,
   "jp": "{T:F9818080}「おー、いたいた。そろそろ帰ろーぜー」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:F9818080}Yo, there you are. Let's head home already!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,8 +250,8 @@
   "offset": 765,
   "jp": "「オメー、どこほっつき歩いてんだよ！\nちったぁ協力しろよな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Where the heck have you been wandering off to!? Cooperate a little, will ya!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -262,8 +262,8 @@
   "offset": 831,
   "jp": "「協力～？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Cooperaaate?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -274,8 +274,8 @@
   "offset": 848,
   "jp": "「……しょーがないわね、今鳥君は。\nでも確かに……\n早く終わらせるに越したことはないわね。\nそうだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Honestly, that Imadori-kun is hopeless. But it's true... the sooner we get this over with, the better. I know!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -286,8 +286,8 @@
   "offset": 952,
   "jp": "「私、花井君が不安なのも分かるわ。\nこの際だから、何かハッキリ\n犯人にアピールできる手を考えてみたら？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I understand why you're uneasy, Hanai-kun. Why don't we take this chance to think of some way to really catch the culprit's eye?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -298,8 +298,8 @@
   "offset": 1059,
   "jp": "「おお、沢近君！\n嬉しいフォローをありがとう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ohh, Sawachika-kun! I thank you for your most welcome support!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -310,8 +310,8 @@
   "offset": 1111,
   "jp": "「そっかー。でも急に言われてもなぁ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, I seee. But I can't think of anything right off the bat...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -322,8 +322,8 @@
   "offset": 1154,
   "jp": "「沢近、いーアイディアでもあんのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Got any good ideas, Sawachika?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -334,8 +334,8 @@
   "offset": 1197,
   "jp": "「んー、そうね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm, let me see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "offset": 1222,
   "jp": "私とデートしてみる\n美琴とデートしてみる\n今鳥君と遊ばせる{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Try going on a date with me\\nTry going on a date with Mikoto\\nHave him hang out with Imadori-kun",
+  "status": "done",
   "notes": ""
  }
 ]

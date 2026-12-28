@@ -24,8 +24,8 @@
   "offset": 9,
   "jp": "「いいですか、皆さん。\n最初の事件は……この教室で起こりました」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now listen closely, everyone. The first case took place... in this very classroom.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -36,8 +36,8 @@
   "offset": 77,
   "jp": "「教室内で、血まみれで倒れている烏丸君……\n第一発見者は、わたしと晶ちゃん、\nそして播磨君でした」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun, lying on the classroom floor, covered in blood... Akira-chan, Harima-kun and I were the first to find him.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 189,
   "jp": "「そうだったな……。\n今となっちゃ、遠い思い出だが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh yeah, that's right... It's a distant memory by now, though...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 249,
   "jp": "「烏丸君をあんな目に遭わせた極悪非道な犯人……\nそれは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The heinous, wicked culprit who did such a thing to Karasuma-kun... is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 322,
   "jp": "「それは……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That was...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 343,
   "jp": "「今鳥君！　あなたよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Imadori-kun! It was you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 381,
   "jp": "「へっ？　オレ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 404,
   "jp": "「えっ……今鳥が！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What...!? Imadori!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 431,
   "jp": "天満ちゃん…\n今鳥は関係ないだろ\nそ、そうだったのか！？{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma-chan...\\nImadori's got nothin' to do with it\\nS-So that's what happened!?",
+  "status": "done",
   "notes": ""
  }
 ]

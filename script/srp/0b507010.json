@@ -7,8 +7,8 @@
   "offset": 0,
   "jp": "俺を呼ぶ声",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "The Voice Calling Me",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,8 +33,8 @@
   "offset": 22,
   "jp": "「ここはどこだ……？\n暗くて何も見えやしねぇ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Where am I...? It's so dark, I can't see a thing...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 87,
   "jp": "「こんなに顔を腫らして……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "His poor face is so swollen...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 120,
   "jp": "「大丈夫かな……？\nやっぱり、お医者さんに看てもらうべきかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I wonder if he's okay...? Maybe he should see a doctor after all...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 188,
   "jp": "「遠くから聞こえるこの声……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That voice, comin' from far away...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 223,
   "jp": "「聞き覚えがあるんだが……誰なんだ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I've heard it before... Whose is it...?",
+  "status": "done",
   "notes": ""
  }
 ]

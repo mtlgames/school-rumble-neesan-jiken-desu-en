@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「うん……がんばってみるね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay... I'll try my best.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 51,
   "jp": "「なんか、頼りないな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You don't sound very sure of yourself...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 82,
   "jp": "「そうだ！\nカレリンに恋を手助けしてくれるマル秘アイテムを貸し\nてあげる！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I know! I'll lend you a top-secret item to help your love along, Karelin!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 161,
   "jp": "「えっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 187,
   "jp": "「そんなモンがあんのか！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You got somethin' like that!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 218,
   "jp": "「確かポケットに入れておいたと思ったんだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sure I put it in my pocket...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 273,
   "jp": "覆面を探す\nハナ眼鏡を探す{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Look for the mask\\nLook for the Groucho glasses",
+  "status": "done",
   "notes": ""
  }
 ]

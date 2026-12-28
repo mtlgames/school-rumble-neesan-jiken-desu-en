@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「オメーを見つけたからだよ！\n塚本は、必死になって捜してたんだぞ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's 'cause she found you! Do you know how desperately Tsukamoto's been searchin' for you!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,8 +33,8 @@
   "offset": 83,
   "jp": "「ただでさえ、食い過ぎで苦しい状態なんだ！\nそれが、こんなトコでオメーを見つけたら……\nショックがキツ過ぎるぜ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She was already hurtin' from eatin' too much! Then she goes and finds you in a place like this... That's way too much of a shock!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 209,
   "jp": "「それは塚本さんに悪いことしちゃったな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then I did something bad to Tsukamoto-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 258,
   "jp": "「ああ……\nあとでオメーには、たっぷり謝ってもらうぞ！\nそれより今は、塚本の回復が先だ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Damn right... You're gonna give her one hell of an apology later! But first, we gotta get Tsukamoto back on her feet...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 362,
   "jp": "「播磨さん……\n姉さんのために、そこまで……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-san... You'd go that far for Nee-san...",
+  "status": "done",
   "notes": ""
  }
 ]

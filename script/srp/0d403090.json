@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「そうと決まったら、場所を変えましょう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now that it's settled, let's go somewhere else.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 63,
   "jp": "「どこに行くつもりなんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Where are you planning to go?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 96,
   "jp": "「矢神高校。\n夏休み中の今なら、邪魔が入る心配がないから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yagami High. It's summer vacation, so we don't have to worry about anyone interrupting us.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 158,
   "jp": "「いいだろう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Fine by me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 192,
   "jp": "「カレー屋巡りが中断しちまうけど、仕方ねーだろう。\n一条が何で突っかかってくるのか、理由を訊かねーこと\nには落ち着かねーからな。\nここは、こいつの言うとおりにしておこう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This puts the curry crawl on hold, but oh well. I won't be able to relax till I find out why Ichijo's picking a fight with me. For now, I'll do what she says.",
+  "status": "done",
   "notes": ""
  }
 ]

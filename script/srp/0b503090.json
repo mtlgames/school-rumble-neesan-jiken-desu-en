@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「塚本、目を覚ませ！　学校に行く時間だぞ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wake up, Tsukamoto! It's time to go to school!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 67,
   "jp": "「う～～～ん……\nあと五分……いや、十五分……むしろ三十分……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mmmmh... Five more minutes... No, fifteen... Better make it thirty...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 144,
   "jp": "「播磨さん……。\n姉さんに、それは通じないと思います」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-san... I don't think that's going to work on Nee-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 202,
   "jp": "「そうだな……。\n妹さんの苦労が、なんとなく分かったぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Guess not... I think I'm startin' to see what you go through, Little Sis.",
+  "status": "done",
   "notes": ""
  }
 ]

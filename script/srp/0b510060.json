@@ -22,8 +22,8 @@
   "offset": 11,
   "jp": "「ったく、ワケ分かんねぇ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sheesh, I don't get her at all...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "offset": 46,
   "jp": "「……ん？　今度はメールか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Hm? Now I've got mail...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 83,
   "jp": "「絃子か……それとも妹さんか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is it Itoko...? Or maybe Little Sis?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 135,
   "jp": "「もう許してあげるって言ったのよ！\n以上、終わりっ！\nＢＹ　アンタの天敵」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I said I forgive you! That's all, the end! From, your natural enemy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 221,
   "jp": "「俺の天敵って……まさか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "My natural enemy...? Don't tell me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 265,
   "jp": "「アドレスも晶に教えてもらったの！\n余計な誤解は絶対しないで」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Akira gave me your address, too! Don't you dare get the wrong idea!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 331,
   "jp": "「あと……アンタからのメールは禁止！\nなにか文句ある……！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And... you are forbidden to mail me! Do you have a problem with that...!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 397,
   "jp": "「別に文句はねーけどよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nah, no problem here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 430,
   "jp": "「だったら、天満のトコロに行くわよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then let's go and join Tenma.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 471,
   "jp": "「やっぱ、ワケ分かんねー女だよな。\nま、厄介事が片づいたのはよかったけどよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yep, I just don't get that woman. Well, at least that's one headache out of the way.",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -29,8 +29,8 @@
   "offset": 11,
   "jp": "「と、とりあえず……\n何か甘いものでも頼んで気分を落ち着けよう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Okay... I'll order something sweet and calm myself down...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,8 +53,8 @@
   "offset": 92,
   "jp": "「すみませーん。チーズケーキくださーい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Excuse me! One cheesecake, please!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,8 +65,8 @@
   "offset": 137,
   "jp": "「なによ、愛理ちゃんてば急に怒り出してさ……！\nあんなに怒るんだったら、始めからわたしに付き合わな\nきゃいいのに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's Eri-chan's problem, blowing up at me out of nowhere...!? If it makes her that mad, she didn't have to come along with me in the first place...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,8 +77,8 @@
   "offset": 258,
   "jp": "「なのに、わたしばっかり一方的に怒鳴られるなんて変\nだよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But no, I'm the only one who gets yelled at. It's just not fair.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,8 +89,8 @@
   "offset": 320,
   "jp": "「あ、ケーキきた。いただきまーす」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, here's my cake. Let's eat!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,8 +101,8 @@
   "offset": 359,
   "jp": "「ん、おいしい！　このケーキ……だいたい、愛理ちゃ\nんはここで何やってたの？　ただの休憩？\nわたしが必死にカレー食べてる間、何やってたのよ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mm, it's yummy! This cake... Anyway, what was Eri-chan doing here? Just taking a break? What was she up to while I was stuffing myself with curry?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,8 +113,8 @@
   "offset": 504,
   "jp": "「わっ！　チーズケーキの中からイチゴが出てきた！\nきゃ～、なんか得した気分～っ！\nカレーでもう苦しいはずなんだけどケーキなら入るん\nだよねぇ。やっぱりこーゆうのは別バラなんだね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa! There was a strawberry inside my cheesecake! Eee, I feel so lucky! I was full to bursting with curry, but cake still fits. I guess there really is a second stomach for dessert!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "offset": 686,
   "jp": "「でも……愛理ちゃん、なんであそこまで怒ってたん\nだろ……なんかあったのかな……カレー屋さん巡りが\nすごーくイヤだっただけなのかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But... why was Eri-chan THAT angry...? Did something happen to her...? Or did she just really, really hate going around the curry shops...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,8 +137,8 @@
   "offset": 825,
   "jp": "「あ、このケーキの底のとこ、すごいサクサクしてる！\nイチゴが出てきたりサクサクしてたり、変わったチーズ\nケーキだけど……おいしい！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, the bottom of this cake is super crunchy! Strawberries popping out, crunchy bits... It's a funny sort of cheesecake, but it's so good!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 960,
   "jp": "「やっぱり甘いものはいいね～！　気分が安らぐよ。\nな～んだか、怒ってるのバカバカしくなってきちゃっ\nた」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sweet things really are the best! They're so soothing. Being angry is starting to feel silly.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "offset": 1067,
   "jp": "「きっと愛理ちゃんも今ごろ、なんで怒鳴ったりしたん\nだろ～って考えてるよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I bet Eri-chan's sitting somewhere right now wondering why she yelled at me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 1147,
   "jp": "「もういいや」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, who cares!",
+  "status": "done",
   "notes": ""
  }
 ]

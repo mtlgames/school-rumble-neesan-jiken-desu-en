@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「なあ、塚本。\n２－Ｃっていえば、うちのクラス思い出さねーか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Tsukamoto. When you hear 2-C, doesn't it make you think of our class?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 86,
   "jp": "「念のため言っとくけど、２年Ｃ組って意味よ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Just to be clear, that means second year, Class C.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 144,
   "jp": "{T:C8808080}「ああっ！　ほんとだー！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:C8808080}Aaah! You're right!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,8 +92,8 @@
   "offset": 183,
   "jp": "「いま気づいたわよ、このコ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She's only just realized it, this girl.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,8 +104,8 @@
   "offset": 216,
   "jp": "「みんなすぐ分かったの！？　すご～い！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You all knew right away!? Wow, that's amazing!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "offset": 261,
   "jp": "「分からなかった天満がすごいのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's amazing is that you didn't, Tenma.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 309,
   "jp": "{T:C9808080}「塚本！！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:C9808080}Tsukamoto!!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 334,
   "jp": "「ン？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 347,
   "jp": "「あ、播磨君！　よかった～、合流できて！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, Harima-kun! I'm so glad we found each other!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -181,8 +181,8 @@
   "offset": 394,
   "jp": "「播磨君、もう大丈夫なの？　クラクラしたりしない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun, are you all right now? You're not dizzy or anything?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 451,
   "jp": "「大丈夫だ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm fine.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   "offset": 468,
   "jp": "「良かった～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank goodness!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,8 +217,8 @@
   "offset": 489,
   "jp": "{T:CA808080}「……♪」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:CA808080}...♪{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "offset": 512,
   "jp": "{T:CC808080}「そうだ、播磨君！\nついに第４の犯行が起きたのよ！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:CC808080}Oh, right! Harima-kun! The fourth crime has finally happened!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -241,8 +241,8 @@
   "offset": 576,
   "jp": "「……な、なに！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Wh-What!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -253,8 +253,8 @@
   "offset": 601,
   "jp": "{T:CB808080}「今回は貴重なダイニングメッセージ付きよ！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:CB808080}And this time it comes with a precious dining message!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,8 +265,8 @@
   "offset": 658,
   "jp": "「だから勝手に殺すなって」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I told you, quit killing him off.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -277,8 +277,8 @@
   "offset": 689,
   "jp": "「これを見て！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Look at this!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -289,8 +289,8 @@
   "offset": 710,
   "jp": "「２－Ｃのビン……うちのクラスか……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A bottle marked 2-C... That our class...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,8 +301,8 @@
   "offset": 755,
   "jp": "「あっ！　播磨君すご～い！\n一発でうちのクラスだってわかったね～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ooh! Harima-kun, that's amazing! You knew it was our class on the very first try!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -313,8 +313,8 @@
   "offset": 827,
   "jp": "「……お、おう……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Y-Yeah...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -337,8 +337,8 @@
   "offset": 865,
   "jp": "「２－Ｃのビン……\nなんの意味があるんだろ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A bottle marked 2-C... What could it mean...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -349,8 +349,8 @@
   "offset": 917,
   "jp": "意見を聞く\n意見を聞かない{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Ask for his opinion\\nDon't ask for his opinion",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -27,8 +27,8 @@
   "offset": 9,
   "jp": "「さあ、八雲君……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come, Yakumo-kun...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 45,
   "jp": "「あ、あの……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Um...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 77,
   "jp": "「やっぱり花井先輩を連れてゆくと、話がさらにやや\nこしくなりそうだ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If I take Hanai-senpai with me, it really will make things even messier...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "offset": 153,
   "jp": "「ここは申し訳ないけれど、やっぱり……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I feel bad about this, but I think I'd better...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "offset": 198,
   "jp": "「さあ！　さあ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come! Come!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "offset": 221,
   "jp": "「あの……すみません、先輩」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... I'm sorry, Senpai.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 254,
   "jp": "「お気遣いはありがたいのですが、やっぱり私一人で\n行きます……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I appreciate the thought, but I think I'll go by myself...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 322,
   "jp": "「いっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urk!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -159,8 +159,8 @@
   "offset": 339,
   "jp": "「それでは、お先に失礼します」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well then, please excuse me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "offset": 374,
   "jp": "「あっ、や、八雲君！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, Y-Yakumo-kun!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -183,8 +183,8 @@
   "offset": 403,
   "jp": "「ふぅ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Phew...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -195,8 +195,8 @@
   "offset": 420,
   "jp": "「いきなり呼び出すなんて……いったい何があったん\nだろう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Calling me out all of a sudden like that... I wonder what happened...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -219,8 +219,8 @@
   "offset": 497,
   "jp": "「おーい、八雲君～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heeeeey, Yakumo-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -231,8 +231,8 @@
   "offset": 524,
   "jp": "「この声は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That voice...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -243,8 +243,8 @@
   "offset": 545,
   "jp": "「ま、待ってくれたまえ、八雲君！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "P-Please wait, Yakumo-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "offset": 584,
   "jp": "「花井先輩……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai-senpai...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -267,8 +267,8 @@
   "offset": 605,
   "jp": "「これから僕も帰宅する。あくまで帰宅するのだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I, too, am now going home. I am going home and nothing more.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -279,8 +279,8 @@
   "offset": 656,
   "jp": "「は、はあ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Oh, I see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -291,8 +291,8 @@
   "offset": 677,
   "jp": "「僕の帰宅ルートはいくつかあってね。たまたま八雲\n君と同じルートであっても、それはあくまでも偶然な\nのだよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I have several routes home, you see. Should I happen to take the same one as you, Yakumo-kun, it is purely a coincidence.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -303,8 +303,8 @@
   "offset": 788,
   "jp": "「そ、そうですか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Oh, I see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -315,8 +315,8 @@
   "offset": 815,
   "jp": "「というわけで、八雲君。途中までいっしょに帰ろう\nじゃないか！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And so, Yakumo-kun, let us walk home together, part of the way!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -327,8 +327,8 @@
   "offset": 883,
   "jp": "「わ、わかりました……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A-All right...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -339,8 +339,8 @@
   "offset": 912,
   "jp": "「いや、そうか！　じゃあ、帰ろうかいっしょに！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, wonderful! Then let us go home! Together!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -351,8 +351,8 @@
   "offset": 965,
   "jp": "「はあ……結局こうなってしまうのか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "*sigh*... So it ends up like this after all...",
+  "status": "done",
   "notes": ""
  }
 ]

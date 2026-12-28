@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「もう！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, come on!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 37,
   "jp": "「また逃げてごまかすんですか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Are you going to run away and dodge the issue again!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 85,
   "jp": "「だから、戦いたくねーんだって！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I keep telling you, I don't want to fight!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 126,
   "jp": "「まだ、そんなことを……！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're still saying that...!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 161,
   "jp": "「くそ～っ、本気でやるしかねーのか！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Dammit, do I really have to get serious here!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 206,
   "jp": "「かかって来ないのなら、こっちから攻めつづける\nだけです！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If you won't come at me, then I'll just keep on attacking!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 270,
   "jp": "「仕方ねー……こっちからも行くぞっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Guess I've got no choice... Here I come!!",
+  "status": "done",
   "notes": ""
  }
 ]

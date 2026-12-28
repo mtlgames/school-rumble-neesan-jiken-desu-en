@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「……はぁ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...*Sigh*.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 35,
   "jp": "「なんか……慌ただしかったね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That was... kind of hectic, wasn't it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 79,
   "jp": "「そうだな。やっとゆっくりお茶が……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It was. At last I can sit back with a cup of...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 122,
   "jp": "「ん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 148,
   "jp": "「刑部先生、刑部先生。お電話です。至急、職員室に\nお戻りください。繰り返します……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Osakabe-sensei, Osakabe-sensei. You have a telephone call. Please return to the staff room at once. I repeat...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 236,
   "jp": "「やれやれ……ゆっくりお茶を飲む時間もないのか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good grief... Can't I have even one cup of tea in peace?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 289,
   "jp": "「しかたないな。ちょっと行ってくる」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It can't be helped. I'll be off, then.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 330,
   "jp": "「いってらっしゃい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "See you later!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 355,
   "jp": "「いってらっしゃい、先生」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "See you later, Sensei.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 386,
   "jp": "「あとはよろしく」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I leave the rest to you.",
+  "status": "done",
   "notes": ""
  }
 ]

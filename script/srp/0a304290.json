@@ -19,8 +19,8 @@
   "offset": 9,
   "jp": "「八雲、ブロックして！\nフォローはわたしがするから！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo, block it! I'll cover you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 76,
   "jp": "「わかった」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 102,
   "jp": "「勝負だ、はっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's you and me now! Hah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -81,8 +81,8 @@
   "offset": 125,
   "jp": "「はっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 140,
   "jp": "「行くぞ……はぁっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Here I go... Haaah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -117,8 +117,8 @@
   "offset": 178,
   "jp": "「ライン際……外れて！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's right on the line... Go out!",
+  "status": "done",
   "notes": ""
  }
 ]

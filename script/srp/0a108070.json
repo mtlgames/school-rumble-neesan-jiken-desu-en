@@ -25,8 +25,8 @@
   "offset": 9,
   "jp": "「これは偶然の犯行ね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This was an accidental crime!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -54,8 +54,8 @@
   "offset": 45,
   "jp": "「偶然の犯行？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "An accidental crime?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,8 +66,8 @@
   "offset": 66,
   "jp": "「そう。偶然、うちの教室の前を通りかかった犯人が、\n偶然持っていた毒を使って烏丸君を襲ったのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes! The culprit just happened to be passing our classroom, and attacked Karasuma-kun with some poison they just happened to be carrying!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,8 +78,8 @@
   "offset": 166,
   "jp": "「めちゃくちゃだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That makes no damn sense.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,8 +90,8 @@
   "offset": 191,
   "jp": "「本当、めちゃくちゃな世の中だわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I know. This world we live in makes no sense at all...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,8 +102,8 @@
   "offset": 230,
   "jp": "「いや、そうじゃなくて、推理が」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, not the world. Your deduction.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -114,8 +114,8 @@
   "offset": 267,
   "jp": "「わたしの推理に何か問題でも？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is there some problem with my deduction?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "offset": 304,
   "jp": "「問題だらけだろ。偶然毒を持ってるようなヤツって、\nどんなヤツだよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's nothin' but problems! What kinda person just happens to be carryin' poison?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "offset": 376,
   "jp": "「それが分かれば事件解決なんだけどね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If we knew that, the case would be solved...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,8 +150,8 @@
   "offset": 423,
   "jp": "「そんなヤツいねえって。大体、偶然通りかかったヤツ\nが犯人だったら、さっき言ってた２－Ｃの関係者が怪し\nいって推理がどうでもよくなっちまうだろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There ain't nobody like that. And if the culprit just happened to be passin' by, then what about your deduction that it's somebody connected to 2-C? That goes right out the window.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "offset": 570,
   "jp": "「あ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,8 +174,8 @@
   "offset": 581,
   "jp": "「これは最初から烏丸を狙った計画的犯行なんじゃねえ\nか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wasn't this a premeditated crime, aimed at Karasuma from the start?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,8 +186,8 @@
   "offset": 643,
   "jp": "「そうね。そうよ。これは計画的犯行よ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're right. That's it! This was a premeditated crime!",
+  "status": "done",
   "notes": ""
  }
 ]

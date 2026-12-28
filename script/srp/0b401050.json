@@ -24,8 +24,8 @@
   "offset": 9,
   "jp": "「やっぱここは、潔く身を引かせるべきだな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, he's gotta bow out like a man here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,8 +52,8 @@
   "offset": 69,
   "jp": "「ふむ……。\nその前に、男同士の修羅場が欲しいトコロだね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm... Before that, I'd like to see a showdown between the two men.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -64,8 +64,8 @@
   "offset": 131,
   "jp": "「そっか……その手もあったな。\nどうせフィクションだし、いっそのこと烏丸を……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh yeah... that could work. It's fiction anyway, so why don't I just take Karasuma and...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,8 +76,8 @@
   "offset": 215,
   "jp": "「……って、おい！？\n部屋から出てったんじゃなかったのかよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Wait, what the!? I thought you left the room!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -88,8 +88,8 @@
   "offset": 281,
   "jp": "「と思って油断していたから、\nキミの力作、じっくり読ませてもらったよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You thought so and let your guard down, so I had a good, long read of your masterpiece.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,8 +113,8 @@
   "offset": 366,
   "jp": "「コイツに見られちまった～～～っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Of all people, she had to see iiiit!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "offset": 409,
   "jp": "「それにしても、虚しい内容だね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Still, what a hollow little story...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,8 +137,8 @@
   "offset": 450,
   "jp": "「全編に渡って、ヒロインとの距離を縮めようとする\n主人公の姿がイタすぎるな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "From start to finish, the hero keeps trying to close the distance to the heroine. It's painful to watch...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 534,
   "jp": "「で、最後は別の男が登場して、\n物語は主人公の完全な独り相撲でした……かい？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then another man turns up at the end, and it turns out the hero was only ever wrestling with himself... is that it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "offset": 616,
   "jp": "「ひ、独り相撲……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "W-Wrestlin' with himself...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 641,
   "jp": "「これまでのことは全部、\n俺の独り相撲だったって言うのか……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is she sayin' this whole time, I've just been wrestlin' with myself...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 709,
   "jp": "事実を認める\n頑なに認めない\nだったらどうすればいい？{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Admit the truth\\nStubbornly deny it\\nSo what am I supposed to do?",
+  "status": "done",
   "notes": ""
  }
 ]

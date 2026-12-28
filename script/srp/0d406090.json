@@ -19,8 +19,8 @@
   "offset": 11,
   "jp": "「一条の相手で精一杯で、沢近に愚痴られたことなんか\n今の今まで忘れていたよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I had my hands so full with Ichijo, I'd forgotten Sawachika even griped at me until just now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 100,
   "jp": "「やっぱり……許してもらえないかしら……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I suppose... you won't forgive me after all...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 156,
   "jp": "「別に気にしてねーよ。\nってゆーか、ほとんど忘れてたし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm not mad or anything. Actually, I pretty much forgot about it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 220,
   "jp": "「な、何、それ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What's that supposed to mean!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 245,
   "jp": "「あ、いや……とにかく、あれだ。\n愚痴を聞くっていうのも、友達の特権ってヤツさ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uh, no... Anyway, y'know. Listening to each other's griping is one of the perks of being friends.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 329,
   "jp": "「調子いいのね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How very smooth of you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 350,
   "jp": "「まぁな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You bet.",
+  "status": "done",
   "notes": ""
  }
 ]

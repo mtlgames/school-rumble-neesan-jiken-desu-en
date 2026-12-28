@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「きっとここで播磨さんを止めてもムダだろうな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sure it would be no use trying to stop Harima-san now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 71,
   "jp": "「ってことで、俺は行くぜ……じゃあな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So I'm outta here... See ya!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 116,
   "jp": "「でも……やっぱり心配だな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But... I really am worried about him.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 149,
   "jp": "「私もついていった方がいいかも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe I should go along with him, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 190,
   "jp": "「待ってろよ、塚本──！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait for me, Tsukamotooo!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 232,
   "jp": "「ま、待ってください播磨さん……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "P-Please wait, Harima-san...!",
+  "status": "done",
   "notes": ""
  }
 ]

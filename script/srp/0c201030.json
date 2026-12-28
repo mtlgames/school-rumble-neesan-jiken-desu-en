@@ -23,8 +23,8 @@
   "offset": 11,
   "jp": "「制服着てデートなんてあり得ないわ。\nとすると……やっぱり学校ね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nobody would go on a date in a school uniform. In that case... it has to be school.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -35,8 +35,8 @@
   "offset": 81,
   "jp": "「でも……烏丸君って部活してるの？\n少なくとも体育会系じゃなさそうね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But... is Karasuma-kun even in a club? He certainly doesn't seem like the athletic type.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 155,
   "jp": "「うーん……分かんない。\n部活じゃないとすると、何？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm... I have no idea. If it's not a club, then what?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 213,
   "jp": "「……あっ。\n今日は天満、補習を受けに行ってるはずよね。\nじゃ……もしかして烏丸君も……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Oh. Tenma should be at her remedial class today. Then... could Karasuma-kun be, too...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 308,
   "jp": "「彼、成績はどうなのかしら。\n考えたこともなかったけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I wonder what his grades are like. I've never even thought about it...",
+  "status": "done",
   "notes": ""
  }
 ]

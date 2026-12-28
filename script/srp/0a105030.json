@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「烏丸さん、部活はやってないよね？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-san isn't in any clubs, is he?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 59,
   "jp": "「やってない。だから朝練とかじゃないよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nope. So it can't have been morning practice.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 104,
   "jp": "「それじゃあ……趣味でウォーキングとか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then... maybe he goes walking as a hobby...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 149,
   "jp": "「なるほど、ウォーキングかぁ。\n長い休みでついつい運動不足になりがちだもんね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see, walking! It's so easy to get out of shape over a long vacation.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 240,
   "jp": "「でもよ……。\nウォーキングするのに制服姿っておかしくねえか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But hey... who the hell goes walkin' in his school uniform?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 313,
   "jp": "「それに事件の現場は教室だしね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And the scene of the incident was a classroom.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 350,
   "jp": "「あ、そっか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, right...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 373,
   "jp": "「ごめんね、姉さん、役に立てなくて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sorry, Nee-san. I wasn't any help...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 414,
   "jp": "「気にしないで八雲。\n大丈夫、事件はお姉ちゃんが解決してみせるから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't worry about it, Yakumo! It's okay. Your big sister's going to solve this case, just you wait!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 486,
   "jp": "「その意気よ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's the spirit.",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -29,8 +29,8 @@
   "offset": 11,
   "jp": "「……結局、天満は自信タップリなのね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...So Tenma's brimming with confidence after all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,8 +56,8 @@
   "offset": 63,
   "jp": "「ん～、っつーかさぁ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mmm, it's just, like...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "offset": 101,
   "jp": "「む……どう言えばいいのやら……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm... How ought I to put this...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -118,8 +118,8 @@
   "offset": 149,
   "jp": "「ちと言いにくいんだけどよ……。\nま、こいつばかりは仕方ねェ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This ain't easy to say... But there's no gettin' around it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -146,8 +146,8 @@
   "offset": 224,
   "jp": "「な……何なの、いったい？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh... What is it? What's going on?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   "offset": 257,
   "jp": "「塚本君言うところの『真犯人』だが\nもちろん僕たちの誰でもない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This \"real culprit\" of yours, Tsukamoto-kun, is of course not one of us.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,8 +170,8 @@
   "offset": 325,
   "jp": "「てか真犯人っつー感じじゃねーけどさ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I mean, \"real culprit\" doesn't really, like, fit, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "offset": 370,
   "jp": "「塚本……それにみんな。真犯人はな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto... Everybody... The real culprit is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -220,8 +220,8 @@
   "offset": 441,
   "jp": "「烏丸君？　いつの間に……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun? When did he get here...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -232,8 +232,8 @@
   "offset": 476,
   "jp": "「そう……烏丸、てめーが真犯人だ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's right... Karasuma, you're the real culprit!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -244,8 +244,8 @@
   "offset": 519,
   "jp": "「真犯人って……どういう意味なのよ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The real culprit...? What is that supposed to mean?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -256,8 +256,8 @@
   "offset": 562,
   "jp": "{T:84828080}「……か……烏丸君……？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:84828080}...K... Karasuma-kun...?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "offset": 601,
   "jp": "「烏丸君が……真犯人……？\nな……なんでぇ～～～～っ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun is... the real culprit...? Wh... Whyyyyy!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,8 +293,8 @@
   "offset": 672,
   "jp": "「ちょっとアンタたち。\nどういうことか説明してほしいわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now look here, you three. I want an explanation!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,8 +305,8 @@
   "offset": 734,
   "jp": "「うむ。一言で言えば……『味見』だな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Indeed. To sum it up in one word... \"tasting.\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -332,8 +332,8 @@
   "offset": 786,
   "jp": "「ナンだァ？　味見だって？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Say what? Tasting?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -344,8 +344,8 @@
   "offset": 819,
   "jp": "「いかにも。\n烏丸に声を掛けられてな、新作のスパイスを使った\n特製カレーを食べてみてくれと言われて\n一口食した所、辛いの何の」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Precisely. Karasuma called out to me and asked me to try a special curry made with his newest spice. I took one bite, and the heat was beyond words!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,8 +356,8 @@
   "offset": 947,
   "jp": "「男・花井、恥ずかしながら卒倒してしまった」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I am ashamed to say that I, Hanai, man that I am, fainted dead away.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -368,8 +368,8 @@
   "offset": 996,
   "jp": "「そーそー。オレもそんな感じだったなー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, yeah. That's pretty much how it went for me, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,8 +380,8 @@
   "offset": 1041,
   "jp": "「俺の場合は……そのスパイスだけを烏丸がくれてよ。\n嫌いじゃねーから貰っといたんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In my case... Karasuma just gave me the spice by itself. I don't mind the stuff, so I took it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -392,8 +392,8 @@
   "offset": 1129,
   "jp": "「ちとワケありで、塚本の家で少し味見したんだが\nその辺の記憶は完っ全にブッ飛んじまった。\nただ……頭にガーンと来たよーな気がする。\nまるでプロの脚蹴りを喰らったみてーにな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "For certain reasons, I had a little taste at Tsukamoto's place, but I don't remember a damn thing. Just... somethin' slammin' into my head. Like a kick from a pro fighter...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -404,8 +404,8 @@
   "offset": 1307,
   "jp": "「違うのよ……それは私が……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, you're wrong... That was me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -416,8 +416,8 @@
   "offset": 1342,
   "jp": "「塚本の妹さんには世話になった……。\nちゃんと礼を言ってなかったっけな。\nありがとうよ、恩にきる」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto's little sister took good care of me... I never thanked ya properly, did I? Thanks. I owe you one.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -440,8 +440,8 @@
   "offset": 1452,
   "jp": "「いえ……あの、それより……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Not at all... Um, more importantly...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -452,8 +452,8 @@
   "offset": 1487,
   "jp": "「おいおいおい！　{T:85828080}あんたら、\nどーしてそれを早く言わねーんだよ！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, hey, hey! {T:85828080}Why the heck didn't you guys say so sooner!?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -464,8 +464,8 @@
   "offset": 1565,
   "jp": "「うっ……さっき言おうと思ったんだけどよ。\nスパイス一口なめたぐれーでノビちまったなんて\n言い出せなくて、な」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urk... I was gonna say somethin' earlier. But I couldn't just come out and admit that one lick of spice laid me out flat, y'know?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "offset": 1678,
   "jp": "「なーんも知らんかったし、オレ。\nナンでみんなで探偵ごっこしてんだ？\nって感じでー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I, like, had no clue about anything. I was all, \"Why's everybody playing detective?\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -488,8 +488,8 @@
   "offset": 1765,
   "jp": "「ナンパばっかしてっからだ！\nで……花井はどーなんだ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's 'cause you're always off picking up girls! So... what about you, Hanai!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -500,8 +500,8 @@
   "offset": 1827,
   "jp": "「……言うヒマがなかった……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I had no chance to speak...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,8 +512,8 @@
   "offset": 1862,
   "jp": "「んあ～？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -524,8 +524,8 @@
   "offset": 1879,
   "jp": "「しかしまぁ……真犯人っつー\n物騒なもんじゃねぇよな。\n烏丸は言わば職人……。\n味を追求してのことなんだからよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Still... \"real culprit\" sounds way too nasty for this. Karasuma's a craftsman, you could say... He was just chasin' the perfect flavor.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -536,8 +536,8 @@
   "offset": 1993,
   "jp": "{T:86828080}「……ああ……そんなオチだったの……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:86828080}...Oh... So that's all it was...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -548,8 +548,8 @@
   "offset": 2044,
   "jp": "「……何だか迷惑かけたみたいでごめんなさい……。\nいつかみんなに新しいカレーをご馳走させてもらうよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...It seems I caused you trouble. I'm sorry... Someday I'll treat everyone to a new curry.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -560,8 +560,8 @@
   "offset": 2148,
   "jp": "「……烏丸君が悪いワケじゃないのね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...So it isn't really Karasuma-kun's fault...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -572,8 +572,8 @@
   "offset": 2193,
   "jp": "「それとな、だいたい察しは付いてるが\n今朝ここで、オメーがブッ倒れてた理由を\n言っといた方が、良いだろうぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "One more thing. I've got a pretty good idea already, but you oughta tell 'em why you were laid out on this floor this morning.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -584,8 +584,8 @@
   "offset": 2304,
   "jp": "「あれは、スパイスを味見した僕自身が\n気絶しちゃって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I tasted the spice myself, and I passed out...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -596,8 +596,8 @@
   "offset": 2366,
   "jp": "「……何よそれ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Oh, for heaven's sake...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -608,8 +608,8 @@
   "offset": 2391,
   "jp": "「うんうん。聞いたか、みんな。\n烏丸本人に悪気はなかったワケだ。\nそもそも事件など起きてなかったのだよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, yes. Did you hear that, everyone? Karasuma himself meant no harm. There was never any case to begin with.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -620,8 +620,8 @@
   "offset": 2498,
   "jp": "「うっ……うっ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hic... Hic...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,8 +632,8 @@
   "offset": 2523,
   "jp": "{T:87828080}「え……？　……天満？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:87828080}Huh...? ...Tenma?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -644,8 +644,8 @@
   "offset": 2560,
   "jp": "「そっか……せっかくガンバったのに……\n悔しいのね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see... After she tried so hard... She must be so frustrated...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -656,8 +656,8 @@
   "offset": 2620,
   "jp": "{T:88828080}「……くっ……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:88828080}...Ngh...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -668,8 +668,8 @@
   "offset": 2649,
   "jp": "「……声を掛けてあげた方がいいかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Should I say something to her?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -680,8 +680,8 @@
   "offset": 2692,
   "jp": "優しく慰める\n旅行に誘う\n一人にしてあげる{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Comfort her gently\\nInvite her on a trip\\nLeave her by herself",
+  "status": "done",
   "notes": ""
  }
 ]

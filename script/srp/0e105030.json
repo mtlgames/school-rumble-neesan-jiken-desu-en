@@ -20,8 +20,8 @@
   "offset": 11,
   "jp": "「姉さんがそういうのなら、本当なんだろう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If Nee-san says so, it must be true...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 71,
   "jp": "「わかった。姉さんを信じるね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right. I believe you, Nee-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 115,
   "jp": "「八雲ぉ～！　やっぱり八雲はお姉ちゃんのかわいい\n妹だよ～っ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumooo! You really are your big sister's adorable little sister!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -81,8 +81,8 @@
   "offset": 183,
   "jp": "「ね、姉さんってば……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-Nee-san, please...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "offset": 221,
   "jp": "「美しき姉妹愛ですねぇ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, the beauty of sisterly love!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -129,8 +129,8 @@
   "offset": 257,
   "jp": "「仲良きことは美しきかな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How lovely it is to get along.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -141,8 +141,8 @@
   "offset": 288,
   "jp": "「はあ、どうして私って姉さんにはとことん甘いんだろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "*Sigh*... Why am I so hopelessly soft on Nee-san?",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -30,8 +30,8 @@
   "offset": 9,
   "jp": "「あ～ん、いろいろ起こってわけわかんなくなって\nきちゃったよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Waaah, so much has happened, I don't know what's what any more!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   "offset": 86,
   "jp": "「姉さん、問題を振り出しに戻したらどう？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san, why don't you go back to where it all started?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,8 +67,8 @@
   "offset": 133,
   "jp": "「振り出し？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Where it started?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "offset": 152,
   "jp": "「最初の事件から考え直すの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Think it through again, from the very first case.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "offset": 185,
   "jp": "「そうね……八雲の言う通りかも！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah... You might be right, Yakumo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "offset": 233,
   "jp": "「うん。さすがだ、八雲君！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Indeed. Brilliant as ever, Yakumo-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "offset": 266,
   "jp": "「事件はそもそも２－Ｃの教室から始まったのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This whole case began in classroom 2-C!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "offset": 319,
   "jp": "「わたしが補習を受けに教室に行くと、\nすでに烏丸君が倒れていた……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "When I went to the classroom for my remedial class, Karasuma-kun had already collapsed...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "offset": 391,
   "jp": "「あの時一緒にいたのは、\n補習をしてくれる晶ちゃんと\n同じく補習を受ける播磨君……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "With me at the time were Akira-chan, who was giving the class, and Harima-kun, who was taking remedial classes just like me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "offset": 478,
   "jp": "「わたしたちは３人で教室に向かったの……\nつまり、３人にはアリバイがあるのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The three of us headed for the classroom together... In other words, all three of us have an alibi!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "offset": 562,
   "jp": "「注目すべき点は、事件は教室で起きたってことね。\nしかも、夏休みの教室よ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The key point is that this case happened in a classroom! And during summer vacation, too!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "offset": 642,
   "jp": "「夏休みに学校に来る理由といえば、\n部活、補習、忘れ物、それくらいよ。\nこのうち、烏丸君に当てはまるのは……忘れ物のみ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why would you go to school in summer? Clubs, remedial classes, or because you forgot something. And the only one that fits Karasuma-kun is... he forgot something!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "offset": 767,
   "jp": "「犯人はそれを分かっていた人物よ。\nだから教室で待ち伏せしていた……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The culprit was someone who knew that, and lay in wait for him in the classroom...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "offset": 841,
   "jp": "「とすれば、犯人は、烏丸君の教室が\n２－Ｃだってことを知っていたことになる！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Which means the culprit knew that Karasuma-kun's class was 2-C!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "offset": 923,
   "jp": "「それに加え、補習の生徒が来るかもしれない\n夏休みの教室に堂々と入れたってことは、\n２－Ｃの教室に怪しまれずに入れる人物！\nつまり……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's more, they walked right into a classroom where remedial students might turn up. So it's someone who can enter 2-C without looking suspicious! In other words...",
+  "status": "done",
   "notes": ""
  }
 ]

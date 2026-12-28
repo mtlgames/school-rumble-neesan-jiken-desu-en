@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「もちろん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Of course!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -35,8 +35,8 @@
   "offset": 28,
   "jp": "「待っててね、烏丸君！\n絶対に犯人を見つけ出すからっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait for me, Karasuma-kun! I promise I'll find the culprit!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 88,
   "jp": "「さぁ、播磨君！\n捜査を始めようっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now, Harima-kun! Let's begin the investigation!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 141,
   "jp": "「はっ！　そ、そうか……！\n二人で捜査、それすなわち、二人でデート！\nこのチャンス……絶対モノにしてみせる！\nそしてあわよくば告白を……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hah! O-Of course...! The two of us investigatin' means the two of us on a date! This chance... I'm gonna make it mine! And if all goes well, I'll tell her I love her...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 283,
   "jp": "「播磨君？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 309,
   "jp": "「おう！\n行くぜ、塚本！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah! Let's go, Tsukamoto!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 339,
   "jp": "「うん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 354,
   "jp": "「こうして、俺たちの初デートが始まった！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And so began our very first date!",
+  "status": "done",
   "notes": ""
  }
 ]

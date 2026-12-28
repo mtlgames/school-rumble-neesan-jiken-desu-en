@@ -25,8 +25,8 @@
   "offset": 11,
   "jp": "「何か変わったことは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is anything out of the ordinary...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -37,8 +37,8 @@
   "offset": 42,
   "jp": "「姉さんの机の上は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The top of Nee-san's desk is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 71,
   "jp": "「……特に変わったところはないよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...No different from usual.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 112,
   "jp": "「播磨さんは、どうして姉さんの部屋なんかに\n入ったのかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why would Harima-san go into Nee-san's room?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 176,
   "jp": "「あれ？　何か落ちてる……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Something is lying here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 209,
   "jp": "「……なんだろう、これ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I wonder what this is.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 238,
   "jp": "「それにこの匂い……香辛料のような……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And this smell... It's like some kind of spice...",
+  "status": "done",
   "notes": ""
  }
 ]

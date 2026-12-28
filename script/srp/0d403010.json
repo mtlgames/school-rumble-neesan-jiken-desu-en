@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "一条と遭遇",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Running into Ichijo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "offset": 22,
   "jp": "「こうして食べ比べてみると、カレーの味ってホントに\n違うものなんだなぁ。\nさて、次の店は……ああ、ここだここだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "When you compare 'em one after another like this, curry really does taste different from shop to shop. Now then, next up is... Oh, here we are.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -62,8 +62,8 @@
   "offset": 146,
   "jp": "「周防さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Suou-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,8 +89,8 @@
   "offset": 176,
   "jp": "「ん？　何だ、一条じゃねーか。\nトレーニング中か？　相変わらず熱心だな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? Oh, it's you, Ichijo. In the middle of training? You're as dedicated as ever.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,8 +101,8 @@
   "offset": 252,
   "jp": "「あの……折り入ってお願いがあるんだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... I have a special favor to ask you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,8 +113,8 @@
   "offset": 303,
   "jp": "「え？　まぁ、あたしにできることだったら……。\nあ、でも、カレーをおごるのだけはカンベンな。\nいろいろあって、今月、ピンチなんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Well, if it's something I can do... Oh, but don't ask me to treat you to curry. Stuff came up, and I'm pretty broke this month.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "offset": 436,
   "jp": "「そんなことじゃないです。\n実は……私と……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's nothing like that. Actually... I'd like you to...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,8 +137,8 @@
   "offset": 486,
   "jp": "「え？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 499,
   "jp": "「スパーリングしてほしいんです！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'd like you to spar with me!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "offset": 540,
   "jp": "「す、すぱー……？　な、何で？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "S-Spar...? Wh-Why?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 577,
   "jp": "「ぜひっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Please!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 594,
   "jp": "「いつもの一条とは違うぞ…。\n何だ、殺気にも似た、このオーラは……！？\nしかし、カレー屋巡りもしなきゃならねーし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This isn't the usual Ichijo... What is this aura? It's practically bloodlust...! But I've got a curry crawl to finish...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,8 +197,8 @@
   "offset": 715,
   "jp": "忙しいから断る\n怖いから断る\n理由を訊く{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Say no, I'm busy\\nSay no, she's scary\\nAsk her why",
+  "status": "done",
   "notes": ""
  }
 ]

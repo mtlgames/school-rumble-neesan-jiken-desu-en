@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "雨に濡れる播磨",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Harima in the Rain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -37,8 +37,8 @@
   "offset": 26,
   "jp": "「俺はこんなにモロかったのか……？\n誰にも縛られねぇことを誇りにしてた、この俺が……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Was I always this fragile...? Me, the guy who took pride in never bein' tied down by anybody...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 116,
   "jp": "「俺にとって天満ちゃんの存在は、\nそこまで大きなモノだったってことなのか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So that's how huge Tenma-chan was to me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 198,
   "jp": "「まだ、失ったと決まったワケでもねぇのに……\n失うかもしれないと思っただけで、\nこんなに心が乱れるなんてよォ……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It ain't even certain I've lost her yet... Just thinkin' that I might is enough to tear my heart up like this...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 326,
   "jp": "「はぁ……雨がやけに冷たいぜ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Haah... This rain feels awful cold...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,8 +113,8 @@
   "offset": 374,
   "jp": "「播磨さん……。\nすいません、遅くなってしまって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-san... I'm sorry I took so long...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "offset": 432,
   "jp": "「妹さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Little Sis...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,8 +137,8 @@
   "offset": 451,
   "jp": "「私のせいで、その……\n雨に濡れてしまったみたいで……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's my fault that you... um... got wet in the rain...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 511,
   "jp": "「すぐに気遣いの言葉が出るとは……。\nさすが天満ちゃん……妹の教育もなってるぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Right away she's worryin' about me... Tenma-chan sure raised her little sister right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "offset": 595,
   "jp": "「……って、やっぱすぐに天満ちゃんのコトが\n頭に浮かんじまう……。\nすっかり身にしみちまってるな、こりゃ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...And there I go, thinkin' of Tenma-chan again... Man, I've got it bad. She's soaked right into my bones...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 708,
   "jp": "「これは妹さんのせいじゃねーって。\nまあ、いろいろあってよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This ain't your fault, Little Sis. It's just, y'know, a lot of stuff happened.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 772,
   "jp": "「いろいろ……ですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A lot of... stuff?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,8 +197,8 @@
   "offset": 801,
   "jp": "嫌なヤツとあってな\nＵＦＯを目撃してな\nアイデアが浮かんでな{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Ran into somebody I can't stand\\nSaw a UFO\\nCame up with an idea",
+  "status": "done",
   "notes": ""
  }
 ]

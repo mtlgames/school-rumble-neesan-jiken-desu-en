@@ -26,8 +26,8 @@
   "offset": 9,
   "jp": "「この絵の中に事件のヒントが隠されているに\n違いないわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There must be a clue to the case hidden in these drawings!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,8 +56,8 @@
   "offset": 80,
   "jp": "「よし、じゃあ、手分けして怪しげな絵をピックアップ\nしていこうぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right, let's split 'em up and pick out anythin' that looks fishy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 150,
   "jp": "「おっと、早速見つけたわよ。\n播磨君、この絵なんかどう？　とっても邪悪な感じがし\nない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ooh, I've found one already! Harima-kun, how about this drawing? Doesn't it feel really, really evil?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 243,
   "jp": "「どれどれ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Lemme see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,8 +92,8 @@
   "offset": 264,
   "jp": "「石膏像の頭に角が二本も生えてるし、お尻からは尻尾\nまで……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There are two horns growing out of the statue's head, and it's even got a tail coming out of its bottom...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,8 +104,8 @@
   "offset": 330,
   "jp": "「これは邪悪っていうより、ふざけてるって感じだな。\n描いたのは……高野か」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's less evil and more just goofin' around. Whoever drew it is... Takano, huh.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "offset": 408,
   "jp": "「これは？\n首だけしか描いてないの。生首を連想させない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What about this one? They only drew the head! Doesn't it make you think of a severed head?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,8 +128,8 @@
   "offset": 470,
   "jp": "「それは単に頭を描き終えたところで時間切れになった\nだけじゃねえか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Didn't they just run out of time after they finished drawin' the head?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,8 +140,8 @@
   "offset": 542,
   "jp": "「あっ、これは……怪しい。怪しすぎるわ。\n何か尋常じゃない怪しいオーラが漂ってる気がするわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, this one's... suspicious. It's way too suspicious! I can feel some kind of extraordinarily suspicious aura coming off it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 638,
   "jp": "「確かにデッサンも崩れまくってるし、ここまで酷い絵\nにはなかなかお目にかかれないな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The proportions're shot to hell, all right. You don't see a drawin' this awful every day...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 730,
   "jp": "「この絵の作者は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And the artist of this picture is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "offset": 757,
   "jp": "「誰だ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Who is it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,8 +188,8 @@
   "offset": 772,
   "jp": "「わ、わたしだぁ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-It's meee!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "offset": 797,
   "jp": "「あー、その、なんだ……。\nいくら絵を分析しても事件のヒントにはならねえな。\nあははははっ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uhhh, I mean, y'know... I guess no amount of analyzin' pictures is gonna give us a clue to the case. Ahahahaha...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,8 +212,8 @@
   "offset": 896,
   "jp": "「そ、そうだよね。あはははっ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah, you're right! Ahahaha...",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「それが美琴らしいって言えば美琴らしいんだけどね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then again, I suppose that's just like you, Mikoto.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 73,
   "jp": "「……褒めてんのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Is that a compliment?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 100,
   "jp": "「もちろん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Of course.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "offset": 126,
   "jp": "「詳細は分からないが、和解できたようだな。\nまさに、{T:A4828080}雨降って地固まる、だ！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I do not know the details, but it seems you two have made up. Truly, {T:A4828080}after the rain, the ground grows firm!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 214,
   "jp": "「……ダサッ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Lame.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "offset": 233,
   "jp": "「花井……アンタ、今、自分がすっごくカッコイイこと\n言った気分になっているだろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai... You think you just said something super cool, don't you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 317,
   "jp": "「うむ！　花井春樹、{T:A5828080}会心の台詞だ！！\nこの場に八雲君がいないことが惜しまれる！！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Indeed! Haruki Hanai, {T:A5828080}at his most eloquent!! If only Yakumo-kun were here to hear it!!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -146,8 +146,8 @@
   "offset": 422,
   "jp": "「八雲ちゃん、いなくてよかったよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good thing Yakumo-chan's not here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   "offset": 465,
   "jp": "「じゃあ、私、担当のお店に戻るわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well then, I'll head back to the shops I'm in charge of.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,8 +170,8 @@
   "offset": 506,
   "jp": "「おう、頼むよ。\n辛い捜査だが、沢近ならきっとできるさ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, we're counting on you. It's one spicy investigation, but I know you can take the heat, Sawachika.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "offset": 566,
   "jp": "「励まされても全然嬉しくないけど、{T:A6828080}頑張るわっ」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Your encouragement doesn't please me in the least, but {T:A6828080}I'll do my best!{t}",
+  "status": "done",
   "notes": ""
  }
 ]

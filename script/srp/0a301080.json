@@ -20,8 +20,8 @@
   "offset": 11,
   "jp": "「よく見たら、トレーニングウェアだし、\n海まで走ってきたっていうし、遊びに誘うのは\nかえって失礼だよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now that I look, she's in her training gear, and she said she ran all the way to the sea. It'd be rude to ask her to hang out.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 127,
   "jp": "「……塚本さん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Tsukamoto-san?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 159,
   "jp": "「……え？　ああ、ゴメン、ちょっと考え事を……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Huh? Oh, sorry, I was just thinking about something...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 212,
   "jp": "「……じゃあ、私はこれで……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Well, I should be going...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 247,
   "jp": "「うん、トレーニングがんばってね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, good luck with your training!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 286,
   "jp": "「ありがとう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 305,
   "jp": "「ま、しかたないよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, it can't be helped.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 332,
   "jp": "「遊びに来ているヒトばかりじゃないよね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Not everyone's here to have fun, I guess...",
+  "status": "done",
   "notes": ""
  }
 ]

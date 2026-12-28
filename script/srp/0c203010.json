@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "矢神坂に集う",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Gathering at Yagamizaka",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 22,
   "jp": "「……この辺かしら？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Would it be around here?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 60,
   "jp": "「あっ、天満だわ。それに美琴と晶も」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, there's Tenma. And Mikoto and Akira, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 110,
   "jp": "「愛理ちゃーん！　こっちこっち！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eri-chaaan! Over here, over here!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 149,
   "jp": "「はあ～い。お待たせー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeees! Sorry to keep you waiting!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -153,8 +153,8 @@
   "offset": 187,
   "jp": "「よっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "offset": 209,
   "jp": "「揃ったわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Everyone's here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -194,8 +194,8 @@
   "offset": 228,
   "jp": "「あなた達も呼ばれたの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She called you two as well?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -206,8 +206,8 @@
   "offset": 259,
   "jp": "「まーな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yep!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,8 +218,8 @@
   "offset": 276,
   "jp": "「みんな来てくれてアリガト！\nこれで百人力よ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you all for coming! Now I've got the strength of a hundred!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -230,8 +230,8 @@
   "offset": 328,
   "jp": "「せっかくの夏休みなのに、\n女どうし集まって何するんだか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's our precious summer vacation, and here we are, nothing but girls. What are we even going to do...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "offset": 394,
   "jp": "「そう言う愛理は何してたの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And what were you doing, Eri?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -254,8 +254,8 @@
   "offset": 429,
   "jp": "「それがねー、\nまぁたナンパされちゃって。\nちょっとデートしてたのよねー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, you see, someone tried to pick me up yet again. So I was on a little date.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,8 +266,8 @@
   "offset": 506,
   "jp": "「えっ、デートォ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh!? A daaate!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -278,8 +278,8 @@
   "offset": 533,
   "jp": "「なんだ塚本、邪魔しちゃダメだろー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Tsukamoto, you can't go butting in on that!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -290,8 +290,8 @@
   "offset": 574,
   "jp": "「あうう～。ごめんなさ～い」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Awww... I'm sorryyy...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -302,8 +302,8 @@
   "offset": 607,
   "jp": "「い、いいのよ。\nあんまり楽しくないデートだったから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-It's fine. It wasn't a very enjoyable date anyway.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,8 +314,8 @@
   "offset": 665,
   "jp": "「え……ほんと？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh... Really?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -326,8 +326,8 @@
   "offset": 688,
   "jp": "「ええ。未練もぜんぜんないわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. I don't have a single regret.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -338,8 +338,8 @@
   "offset": 723,
   "jp": "「おー、さっすが沢近。よゆーだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ooh, that's Sawachika for you. Cool as a cucumber.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -350,8 +350,8 @@
   "offset": 762,
   "jp": "「どんな人だったの？　カッコ良かった？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What was he like? Was he handsome?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -362,8 +362,8 @@
   "offset": 807,
   "jp": "「そーねぇ……。\n甘く見れば水準以上ってとこかしら」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let me see... Above average, I suppose, if I'm being generous.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -374,8 +374,8 @@
   "offset": 863,
   "jp": "「甘く見れば……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If you're being generous...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -386,8 +386,8 @@
   "offset": 886,
   "jp": "「ま、沢近の尺度と\nあたしらの尺度は全然違うからな。はははっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, Sawachika's standards are nothing like ours. Hahaha!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "offset": 952,
   "jp": "「それより天満。\n愛理には説明してないんでしょ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "More importantly, Tenma. You haven't explained things to Eri, have you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,8 +410,8 @@
   "offset": 1006,
   "jp": "「あっ……そうそう、それよ！\n天満が誰と結婚したいって？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah... Yes, yes, that's right! Tenma, who is it that's getting married?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -422,8 +422,8 @@
   "offset": 1068,
   "jp": "「ええーっ！？　結婚！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat!? Married!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -434,8 +434,8 @@
   "offset": 1099,
   "jp": "「おい塚本。\n沢近になんて話したんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Tsukamoto. What exactly did you tell Sawachika?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -446,8 +446,8 @@
   "offset": 1143,
   "jp": "「えー？　えっと～……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Ummm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,8 +458,8 @@
   "offset": 1172,
   "jp": "「言ってたじゃない。『したいの、結婚が～』って」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You said it yourself. \"There's somebody's bridal train!\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -470,8 +470,8 @@
   "offset": 1225,
   "jp": "「……したいの……結婚？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Somebody's... bridal train?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -482,8 +482,8 @@
   "offset": 1256,
   "jp": "「何のこっちゃ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What the heck is that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -494,8 +494,8 @@
   "offset": 1279,
   "jp": "「……なるほど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -506,8 +506,8 @@
   "offset": 1300,
   "jp": "「え？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -518,8 +518,8 @@
   "offset": 1313,
   "jp": "「天満が言ったのは『死体の血痕』。\n{T:D2818080}それが愛理には『したいの結婚』と\n聞こえた……と」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What Tenma said was \"some body's bloodstain.\" {T:D2818080}To Eri, it sounded like \"somebody's bridal train.\"{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -530,8 +530,8 @@
   "offset": 1410,
   "jp": "「お～っ、なーるほど！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ohhh, now I get it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -542,8 +542,8 @@
   "offset": 1439,
   "jp": "「……なっ、何？\n勝手に聞き間違えた私が悪いってゆーの！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Wh-What? Are you saying it's my fault for mishearing her!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
   "offset": 1503,
   "jp": "「はははっ。悪いなんて言ってないだろー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hahaha! Nobody said it was your fault.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -566,8 +566,8 @@
   "offset": 1548,
   "jp": "{T:D3818080}「うんうん、よくあること。\n気にしない気にしない！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:D3818080}Yeah, yeah, it happens all the time. Don't worry about it!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -578,8 +578,8 @@
   "offset": 1612,
   "jp": "「あんたが言うか～？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're one to talk!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -590,8 +590,8 @@
   "offset": 1639,
   "jp": "「……で、その死体の血痕って何のこと？\n穏やかじゃないわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...So, what is this about some body's bloodstain? That doesn't sound pleasant.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -602,8 +602,8 @@
   "offset": 1703,
   "jp": "「そっ、それなのよー！\n実はかくかくしかじかかくかくしかじか\nかくかくしかじかかくかくしかじか\nかくかくしかじかかくかくしかじか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Th-That's just iiit! You see, it's like this, and then that, and blah blah blah, and like this, and then that, and blah blah blah, and like this, and then that, and blah blah blah...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -614,8 +614,8 @@
   "offset": 1839,
   "jp": "{T:D4818080}「かくかくしかじかかくかくしかじか\nかくかくしかじかかくかくしかじかー！\nという訳なの。分かってくれた？\nはぁ、はぁ……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:D4818080}And blah blah blah, and blah blah blah, and blah blah blah, and so on and so forth! And that's the story. Did you get all that? Haah, haah...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -626,8 +626,8 @@
   "offset": 1971,
   "jp": "「分かったような……分からないような……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I think I understand... and yet I don't...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -638,8 +638,8 @@
   "offset": 2018,
   "jp": "{T:D5818080}「要するに、消えた烏丸の死体を\n探してくれってことで\nあたしたちが駆り出されたワケだ」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:D5818080}Basically, we got dragged out here to help look for Karasuma's missing body.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -650,8 +650,8 @@
   "offset": 2115,
   "jp": "「あうぅ……烏丸くぅん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Awww... Karasuma-kuuun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -662,8 +662,8 @@
   "offset": 2148,
   "jp": "「変ね……烏丸君なら、さっき……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's odd... Karasuma-kun was just...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -674,8 +674,8 @@
   "offset": 2187,
   "jp": "正直に話す\nもう少し天満の話を聞く\n話さない{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Tell them the truth\\nListen to Tenma a little longer\\nDon't tell them",
+  "status": "done",
   "notes": ""
  }
 ]

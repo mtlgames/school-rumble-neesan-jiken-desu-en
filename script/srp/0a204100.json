@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「愛理ちゃんは何か食べたいものある？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is there anything you'd like to eat, Eri-chan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 61,
   "jp": "「そうね……じゃあ、アイスは？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let me see... Then how about ice cream?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 98,
   "jp": "「アイスね。分かった」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ice cream. Got it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 125,
   "jp": "「ただし、ちゃんとカップに入ってるやつよ。\n棒アイスは却下だからね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But it must be the kind that comes in a proper cup. Ice cream on a stick is out of the question.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 204,
   "jp": "「細かい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So picky.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 228,
   "jp": "「アイスなんて、どれも同じだろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ice cream's ice cream. It's all the same.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 265,
   "jp": "「何と言われようとも、こればっかりは譲れないわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Say whatever you like, but on this one point I refuse to compromise.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -146,8 +146,8 @@
   "offset": 318,
   "jp": "「家に帰ればいくらでも高級なヤツが食べられるだろう\nに」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You could go home and eat all the fancy ice cream you want, though.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   "offset": 378,
   "jp": "「人にご馳走してもらうところに意味があるのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The whole point is having someone else treat me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,8 +170,8 @@
   "offset": 429,
   "jp": "「じゃあ、烏丸君を見つけてくれた人には、好きなアイ\nスをご馳走してあげる」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, whoever finds Karasuma-kun gets a treat: any ice cream they like!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "offset": 507,
   "jp": "「オーケー、これで少しだけやる気が出てきたわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Very well. Now I feel ever so slightly motivated.",
+  "status": "done",
   "notes": ""
  }
 ]

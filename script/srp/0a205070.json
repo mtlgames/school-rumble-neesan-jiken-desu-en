@@ -29,8 +29,8 @@
   "offset": 9,
   "jp": "「塚本、先生に烏丸のことは聞いたのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto, did you ask Sensei about Karasuma?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 63,
   "jp": "「あ、聞きそびれた～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah! I totally forgot to ask!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 90,
   "jp": "「しっかりしろよ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "C'mon, get it together!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -81,8 +81,8 @@
   "offset": 115,
   "jp": "「だって、美コちゃんと今鳥君が\n盛り上がってるから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But you and Imadori-kun were getting all fired up, so...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 184,
   "jp": "「そうそう、恋が燃え上がっちゃって」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, yeah, our love just burst into flames.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -118,8 +118,8 @@
   "offset": 225,
   "jp": "「燃えてないよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nothing's in flames!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,8 +150,8 @@
   "offset": 257,
   "jp": "「何が燃えてるんですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, what's in flames?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "offset": 288,
   "jp": "「おわっ、い、一条！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa! I-Ichijo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,8 +174,8 @@
   "offset": 315,
   "jp": "「び、びっくりした……いきなり現れるなよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-You scared me... Don't just pop up like that!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,8 +186,8 @@
   "offset": 362,
   "jp": "「あ、ごめんなさい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, I'm sorry...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -198,8 +198,8 @@
   "offset": 387,
   "jp": "「カレリン。今日の練習は終わったの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karelin! Are you done with practice for today?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -210,8 +210,8 @@
   "offset": 430,
   "jp": "「いいえ、今はランニングの途中なんです」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, I'm in the middle of my run right now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -222,8 +222,8 @@
   "offset": 475,
   "jp": "「大変そうだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sounds tough.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,8 +234,8 @@
   "offset": 496,
   "jp": "「試合が近いから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I have a match coming up soon...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -246,8 +246,8 @@
   "offset": 523,
   "jp": "「あれ？　今鳥さんは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh? Where is Imadori-san...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -258,8 +258,8 @@
   "offset": 554,
   "jp": "「あれ、さっきまでそこにいたのに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? He was right there a second ago...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,8 +270,8 @@
   "offset": 597,
   "jp": "「……逃げたな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...He ran for it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,8 +282,8 @@
   "offset": 618,
   "jp": "「きっと、またナンパしにどこかへ行ったんじゃないか\nな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He probably went off somewhere to pick up girls again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "offset": 678,
   "jp": "「はあ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -306,8 +306,8 @@
   "offset": 695,
   "jp": "「メーワクなヤツだろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He's a real pain, isn't he?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -318,8 +318,8 @@
   "offset": 722,
   "jp": "「そんなことないです」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That isn't true at all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,8 +330,8 @@
   "offset": 749,
   "jp": "「えっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -342,8 +342,8 @@
   "offset": 762,
   "jp": "「意外にいい人なんですよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He's a surprisingly nice person.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -354,8 +354,8 @@
   "offset": 793,
   "jp": "「へえ～、そうなんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ohhh? Is that so?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -366,8 +366,8 @@
   "offset": 820,
   "jp": "「な、なんです？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What is it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -378,8 +378,8 @@
   "offset": 843,
   "jp": "「なんでもないよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, nothing.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -403,8 +403,8 @@
   "offset": 877,
   "jp": "「なんだか二人の様子がヘンだな……微妙な空気が流れ\nてる感じがする」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Something's funny between those two... I'm sensing a kind of awkward tension in the air.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -415,8 +415,8 @@
   "offset": 949,
   "jp": "「もしかして、原因は今鳥君？　でも、どうして……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Could Imadori-kun be the cause? But why would...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,8 +427,8 @@
   "offset": 1004,
   "jp": "まさか、美コちゃん\nまさか、カレリン{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Could it be that Miko-chan...?\\nCould it be that Karelin...?",
+  "status": "done",
   "notes": ""
  }
 ]

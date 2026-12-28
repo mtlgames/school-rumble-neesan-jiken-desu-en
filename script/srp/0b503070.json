@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「塚本、目を覚ませ！\n美味しいカレーができたぞ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wake up, Tsukamoto! Your delicious curry's ready!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 72,
   "jp": "「う～～～ん……\nカレーはもうやめてぇ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mmmmh... No more curryyy...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 129,
   "jp": "「播磨さん……！\n今の姉さんに、カレーは禁句です」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-san...! You mustn't say \"curry\" to Nee-san right now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 183,
   "jp": "「悪ィ……妹さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sorry... Little Sis...",
+  "status": "done",
   "notes": ""
  }
 ]

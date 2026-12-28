@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「う～～ん、それはちょっと問題じゃない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm, isn't that a bit of a problem?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 65,
   "jp": "「問題？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A problem?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 80,
   "jp": "「そう、八雲に問題があるのか、それとも\nお姉さんにあるのか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. The question is whether the problem is with you, Yakumo, or with your sister...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 148,
   "jp": "「そんな……姉さんは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But... Nee-san is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 179,
   "jp": "「たとえ八雲が部活に遅れたり、欠席したりしても\n大したことじゃないけど……このままでいいの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's no big deal if you're late for the club or miss a day, Yakumo, but... are you happy to let things go on like this?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 277,
   "jp": "「塚本先輩には\nもう少しちゃんとしてもらっても\nイイと思うなぁ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I do think Tsukamoto-senpai could stand to pull herself together a little more.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,8 +137,8 @@
   "offset": 372,
   "jp": "「それから……八雲はずっと黙ったままだった……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "After that... Yakumo never said another word...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 425,
   "jp": "「部活中も部活が終わった後の帰り道もずっと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Not during the club, and not on the way home afterward, either...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "offset": 478,
   "jp": "「次の日、八雲は\nいつもどおりに戻っていたけど、私は\nなんか違っていた……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The next day, Yakumo was back to her usual self, but something had changed in me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 557,
   "jp": "「私たちの間で\n塚本先輩のコトが話題に挙がる数も、\nぐんと減ってしまった……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And we hardly ever talked about Tsukamoto-senpai anymore...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 638,
   "jp": "「私、ちょっと言い過ぎちゃったかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe I went a little too far...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,8 +197,8 @@
   "offset": 683,
   "jp": "「……ごめん、八雲……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I'm sorry, Yakumo...",
+  "status": "done",
   "notes": ""
  }
 ]

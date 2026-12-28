@@ -25,8 +25,8 @@
   "offset": 9,
   "jp": "「播磨君はどう思う？　この事件の動機について」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What do you think, Harima-kun? About the motive in this case.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   "offset": 69,
   "jp": "「そうだな……。\n計画的な犯行ってことは、烏丸はよっぽど相手に恨まれ\nていたってことだよな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's see... If it was premeditated, somebody must've had one hell of a grudge against Karasuma.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,8 +67,8 @@
   "offset": 164,
   "jp": "「でも、殺意が生まれるほど恨まれるようなことを烏丸\n君がしたなんて信じられないよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But I can't believe Karasuma-kun would ever do anything to make somebody hate him enough to want to kill him...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "offset": 254,
   "jp": "「ああ、おかしな野郎だったが、悪いヤツじゃなかった\nからな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, he was a strange guy, but he wasn't a bad one...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "offset": 322,
   "jp": "「意外と犯人の動機は些細なことがキッカケなのかもし\nれない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe the culprit's motive was something surprisingly small.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "offset": 386,
   "jp": "「例えば？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Like what?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "offset": 403,
   "jp": "「えーっと、足を踏んだとか、肩がぶつかったとか…」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ummm, like he stepped on their foot, or bumped into their shoulder...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "offset": 458,
   "jp": "「それぐらいじゃ、殺人計画なんて立てないだろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nobody plots a murder over somethin' like that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "offset": 509,
   "jp": "「やっぱり……そうだよね。\nう～ん、もう少し材料がないと推理のしようがないよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I guess not... Hmmm, I can't deduce anything without a little more to go on.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "offset": 591,
   "jp": "「何か手掛かりがあればな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If only we had some kinda clue...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "offset": 626,
   "jp": "「手掛かりか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A clue...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "offset": 649,
   "jp": "「どうする？　また聞き込みするか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So what do we do? Go question more people?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "offset": 690,
   "jp": "「……２－Ｃの教室に戻ろう。\n行き詰った時は原点に帰る。捜査の基本は現場百辺よ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Let's go back to classroom 2-C. When you hit a wall, go back to where it all began. A good detective must visit the scene a hundred times!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "offset": 774,
   "jp": "「そうだな。もう一度現場で何か手掛かり探そうぜ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, good idea. Let's go look for clues at the scene one more time!",
+  "status": "done",
   "notes": ""
  }
 ]

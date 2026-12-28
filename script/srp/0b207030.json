@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「俺があんなことしたのは、お前が初めてだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're my first. I never did that to anybody before.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 65,
   "jp": "「えっ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 84,
   "jp": "「俺がのべつまくなしに、\nあんなことしてるなんて思うんじゃねぇぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So don't go thinkin' I do that kinda thing left and right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 165,
   "jp": "「とりあえずクギ刺しておかねーと、\nコイツは天満ちゃんに告げ口しそうだからな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If I don't nip this in the bud, she'll go blabbin' to Tenma-chan for sure.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 247,
   "jp": "「初めてなのは……\nアンタだけじゃないんだからね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're not... the only one it was a first for, you know...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 305,
   "jp": "「あーあ、天満ちゃんだと思って期待した分、\n余計にガッカリだぜ……。\nだいたい、この女とは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Haah, I got my hopes up thinkin' it was Tenma-chan, so it's an even bigger letdown... I mean, with this woman, of all people...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 404,
   "jp": "「……ん？\nいま、なにか言ったか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Hm? Did ya say somethin' just now?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 444,
   "jp": "「な、なんでもないわよ！\nまったく……なんでこんな男なんかに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-Nothing at all! Honestly... Why did it have to be a man like this...?",
+  "status": "done",
   "notes": ""
  }
 ]

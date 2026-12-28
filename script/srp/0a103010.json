@@ -8,8 +8,8 @@
   "offset": 0,
   "jp": "校内を聞き込み",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Asking Around School",
+  "status": "done",
   "notes": ""
  },
  {
@@ -40,8 +40,8 @@
   "offset": 24,
   "jp": "「どこに行こうか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Where should we go?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 56,
   "jp": "「とりあえず端から教室のぞいて行こうぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's start at the end of the hall and check every classroom.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 101,
   "jp": "「オッケー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 118,
   "jp": "「すいませ～ん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Excuse meee!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 139,
   "jp": "「誰もいねえな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nobody here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 164,
   "jp": "「次、行ってみよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "On to the next one!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 189,
   "jp": "「おう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sure thing.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -144,8 +144,8 @@
   "offset": 202,
   "jp": "「今度はこの教室ね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This classroom's next!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,8 +156,8 @@
   "offset": 227,
   "jp": "「こんにちは～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hellooo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -168,8 +168,8 @@
   "offset": 248,
   "jp": "「ここも無人か……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This one's empty, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -180,8 +180,8 @@
   "offset": 273,
   "jp": "「意気込んで飛び出したのはいいけど、\nどこの教室も人がいないね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We charged out here all fired up, but there's nobody in any of the classrooms...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -192,8 +192,8 @@
   "offset": 345,
   "jp": "「仕方ねぇよ、夏休みだからな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Can't be helped. It's summer vacation...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "offset": 384,
   "jp": "「そっか……そうだよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... I guess you're right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -243,8 +243,8 @@
   "offset": 424,
   "jp": "「どうしよう……これじゃ聞き込みできないよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What do I do...? I can't question people if there aren't any people!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "offset": 473,
   "jp": "「事件の目撃者を捜さなきゃならないのに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And I have to find a witness to the case, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -267,8 +267,8 @@
   "offset": 522,
   "jp": "「あれ？　あの女……どこ行きやがった？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? That woman... Where the hell did she go?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -279,8 +279,8 @@
   "offset": 567,
   "jp": "「……諦めちゃダメよ、わたし。\n烏丸君を襲った犯人を見つけるって誓ったんだから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...No, I can't give up! I swore I'd find the culprit who attacked Karasuma-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -291,8 +291,8 @@
   "offset": 651,
   "jp": "「そういや、部活がどうとか言ってたな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come to think of it, she said somethin' about her club...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -303,8 +303,8 @@
   "offset": 698,
   "jp": "「まったく、捜査を途中で抜けるなんざ、無責任な女だ\nぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sheesh. Walkin' out in the middle of an investigation. Talk about irresponsible.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -315,8 +315,8 @@
   "offset": 758,
   "jp": "「播磨君、考え事するから、静かにして」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun, I'm trying to think, so please be quiet.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -327,8 +327,8 @@
   "offset": 801,
   "jp": "「おっと、ワリイワリイ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoops, my bad, my bad.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -339,8 +339,8 @@
   "offset": 830,
   "jp": "「名探偵に一番大事なのは推理力。\n聞き込みが出来ないなら、\n推理で犯人を割り出すだけよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What a great detective needs most is the power of deduction! If I can't question anybody, I'll just have to deduce who the culprit is!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -351,8 +351,8 @@
   "offset": 921,
   "jp": "「女子高生探偵・塚本天満の実力を見せてやるわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Behold the true power of schoolgirl detective Tenma Tsukamoto!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -363,8 +363,8 @@
   "offset": 974,
   "jp": "「まずは現場の状況を思い出すのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "First, I have to remember what the crime scene looked like.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -375,8 +375,8 @@
   "offset": 1013,
   "jp": "「事件の始まりは誰もいない教室……。\nそこに血まみれで倒れている烏丸君……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The case began in an empty classroom... And there lay Karasuma-kun, covered in blood...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -387,8 +387,8 @@
   "offset": 1093,
   "jp": "「おかしい……。\n何か引っかかるわ……。\nわたしの灰色の脳細胞がしきりに\nシグナルを送ってくる……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Something's odd... Something's bothering me... My little grey cells keep sending me signals...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -399,8 +399,8 @@
   "offset": 1195,
   "jp": "「……そうだ。\nどうして烏丸君は教室にいたんだろう？\n夏休みなのに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...That's it! Why was Karasuma-kun in the classroom? It's summer vacation...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "offset": 1270,
   "jp": "「補習を受けに来たわけじゃないだろうし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He can't have come for remedial classes...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -423,8 +423,8 @@
   "offset": 1319,
   "jp": "「何か用があったのかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Did he have something to do here...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -435,8 +435,8 @@
   "offset": 1352,
   "jp": "「もしかしたら、犯人に呼び出されたのかも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe the culprit lured him here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -447,8 +447,8 @@
   "offset": 1403,
   "jp": "「いや、烏丸君のことだから、\nただ単に散歩の途中で立ち寄っただけかも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, this is Karasuma-kun. Maybe he just dropped in while he was out for a walk...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -459,8 +459,8 @@
   "offset": 1481,
   "jp": "「う～～～ん、これは難問だわ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmmmm, this is a tough one...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -471,8 +471,8 @@
   "offset": 1520,
   "jp": "「わたしに会いに来てくれたんだったら\nよかったのに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If only he'd come here to see me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -483,8 +483,8 @@
   "offset": 1580,
   "jp": "「それで補習が終わったわたしをデートに誘うの……。\nきゃあ～、恥ずかしい～。\nでも、二人でどこに行こう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And then, when my remedial class is over, he asks me out on a date... Eeek, how embarrassing! But where would the two of us go...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -495,8 +495,8 @@
   "offset": 1691,
   "jp": "やっぱり映画かな？\nそれとも買い物？{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe a movie?\\nOr maybe shopping?",
+  "status": "done",
   "notes": ""
  }
 ]

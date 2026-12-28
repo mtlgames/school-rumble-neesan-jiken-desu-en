@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「姉さん、大丈夫！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san, are you okay!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 45,
   "jp": "「塚本、しっかりしろ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto, hang in there!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 83,
   "jp": "「ありがと…大丈夫、正気を取り戻したわ！\nわたしは心の平静を保って\nこの事件の謎に挑むことができるわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you... I'm all right. I have regained my senses! Now I can face the mystery of this case with a calm and peaceful mind!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 190,
   "jp": "「…………………………え？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": ".........Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 234,
   "jp": "「わたし、今、何て言った？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What did I just say?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 267,
   "jp": "「正気？　平静？　事件？　……そうよ事件よ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Senses? Calm? Case? ...That's it, the case!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 318,
   "jp": "「これは事件よ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This is a case!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 341,
   "jp": "「まぁ、そうだな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, yeah, guess it is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 368,
   "jp": "「そう、わたしには\nやらなければならないことがあった！\nそれはとっても大切なこと……でも、もう大丈夫！\nわたしは思いっきり取り組むことができるわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's right, there was something I had to do! Something very, very important... But I'm okay now! I can throw myself into it with all my might!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 518,
   "jp": "「それって……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And that is...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,8 +184,8 @@
   "offset": 541,
   "jp": "「そう、それは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why, of course, it's...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -196,8 +196,8 @@
   "offset": 566,
   "jp": "烏丸君を捜すコトよ×１０\n烏丸君を捜すコトよ×２０\n烏丸君を捜すコトよ×３０{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "To look for Karasuma-kun! x10\\nTo look for Karasuma-kun! x20\\nTo look for Karasuma-kun! x30",
+  "status": "done",
   "notes": ""
  }
 ]

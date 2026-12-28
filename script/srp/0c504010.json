@@ -7,8 +7,8 @@
   "offset": 0,
   "jp": "２階にあがって",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Up on the Second Floor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,8 +32,8 @@
   "offset": 24,
   "jp": "「さて……ヒゲはどこかしら……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now, then... Where could Whiskers be...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 74,
   "jp": "「でも……\n仮に逃げたんだとしてもよ。\n人の家の中に隠れる……？\n逃げるならオモテに行くでしょ、フツー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But... even supposing he did run away, who hides inside someone's house...? If you're going to run, you run outside. Normally.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 180,
   "jp": "「天満の部屋か……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma's room, hm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -81,8 +81,8 @@
   "offset": 205,
   "jp": "「こんなとこに\nいるワケないでしょーけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's no way he'd be in here, but still...",
+  "status": "done",
   "notes": ""
  }
 ]

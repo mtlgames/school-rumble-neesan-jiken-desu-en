@@ -29,8 +29,8 @@
   "offset": 9,
   "jp": "「姉妹だからって、今どこにいるかまでわかるはずない\nよ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Just because we're sisters doesn't mean I know where she is right this second!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 80,
   "jp": "「どうしてだ！　どうして分からないのだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why not!? Why do you not know!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 138,
   "jp": "「これはそうとう冷静さを失っちゃってるね……\nともかく落ち着かせなきゃ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He's completely lost his cool... I've got to calm him down somehow.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "offset": 214,
   "jp": "「ちょっと花井君、落ち着いてよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come on, Hanai-kun, calm down!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "offset": 251,
   "jp": "{T:B3808080}「八雲君！　八雲君はどこだー！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:B3808080}Yakumo-kun! Where are you, Yakumo-kuuun!?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "offset": 296,
   "jp": "「だめだ……どうしよう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's no use... What do I do...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 340,
   "jp": "「だれか、助けてー！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Somebody, help!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "offset": 367,
   "jp": "「ん！？　いま何か声がしたか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm!? Did you hear a voice just now?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 404,
   "jp": "「うん、したね……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, I heard it...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 431,
   "jp": "「だれかー！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Somebody!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,8 +197,8 @@
   "offset": 450,
   "jp": "「ど、どうしよう、花井君……\n助けに行かなきゃ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What do we do, Hanai-kun...? We have to go and help!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,8 +209,8 @@
   "offset": 504,
   "jp": "「だれかー！\n{T:B4808080}だれか合気道強い人、助けてー！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Somebody! {T:B4808080}Somebody who's good at aikido, help!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,8 +221,8 @@
   "offset": 562,
   "jp": "「ん？　合気道……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Aikido...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,8 +233,8 @@
   "offset": 589,
   "jp": "「合気道に強いといえば、僕しかいないじゃないか！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good at aikido? Why, that can only mean me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,8 +245,8 @@
   "offset": 644,
   "jp": "{T:B5808080}「仕方ない！　矢神市民のために一肌脱ごう！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:B5808080}I have no choice! For the citizens of Yagami, I shall lend my strength!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,8 +257,8 @@
   "offset": 701,
   "jp": "「ほんと！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Really!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,8 +269,8 @@
   "offset": 720,
   "jp": "「行ってくる！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I am off!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "offset": 741,
   "jp": "「気をつけてね……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Be careful...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,8 +293,8 @@
   "offset": 768,
   "jp": "「なんだろ、今の悲鳴……\nまさか、今度はわたしたちの知らない人がスパイスまみ\nれの被害に！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What was that scream...? Don't tell me somebody we don't even know is the next victim to end up covered in spice!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,8 +305,8 @@
   "offset": 865,
   "jp": "「でも、なんか変だったな。\nまるで花井君を呼んでるみたいな……\n花井君は気にしてなかったみたいだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It was kind of weird, though. It was almost like they were calling for Hanai-kun... Not that he seemed to notice...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,8 +317,8 @@
   "offset": 974,
   "jp": "「それにあの声、どっかで聞いたことがあるような……\n気のせいかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And I feel like I've heard that voice somewhere before... Maybe I'm just imagining it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,8 +343,8 @@
   "offset": 1055,
   "jp": "「天満、大丈夫？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma, are you all right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -355,8 +355,8 @@
   "offset": 1078,
   "jp": "「え？　晶ちゃん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Akira-chan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -367,8 +367,8 @@
   "offset": 1103,
   "jp": "「さっきの悲鳴、私よ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That scream just now was me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -379,8 +379,8 @@
   "offset": 1130,
   "jp": "{T:B6808080}「ええっ！？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:B6808080}Whaaat!?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -391,8 +391,8 @@
   "offset": 1157,
   "jp": "「そういえば、晶ちゃんの悲鳴なんて聞いたことないよ\n悲鳴あげてるとこ……見たかったかも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come to think of it, I've never heard Akira-chan scream. I kind of wish I'd seen it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -403,8 +403,8 @@
   "offset": 1253,
   "jp": "「じゃあ花井君は？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then what about Hanai-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -415,8 +415,8 @@
   "offset": 1278,
   "jp": "「知らない。きっとその辺捜し回ってるわよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Who knows. He's probably running all over the place searching.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,8 +427,8 @@
   "offset": 1325,
   "jp": "「そっか、あははっ。\n花井君には悪いけど、助かったよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, okay! Ahaha! I feel bad for Hanai-kun, but you really saved me!",
+  "status": "done",
   "notes": ""
  }
 ]

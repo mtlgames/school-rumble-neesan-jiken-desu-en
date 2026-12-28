@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「そりゃ、勘違いってもんだぜ、塚本。\n俺はたんに、保健室の常連ってだけさ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You've got it all wrong, Tsukamoto. I'm just a regular at the nurse's office, that's all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 96,
   "jp": "「あっ！　そういえば播磨君、\n授業中、急にいなくなることあるもんね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh! Now that you mention it, you do vanish in the middle of class sometimes, Harima-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 168,
   "jp": "「ああ……そういうことだ。\nただし、このハナシは誰にも内緒だぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah... That's all there is to it. But don't go tellin' anybody, okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 236,
   "jp": "「サボってるのが知られても構わねぇが、\nさっきみたいな誤解は招きたくないからよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I don't care if people find out I'm cuttin' class, but I don't want anybody else gettin' the wrong idea like you did.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 320,
   "jp": "「うん、約束するよ。\n二人だけのヒミツだね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, I promise. It'll be a secret, just between the two of us!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 379,
   "jp": "「うおっ！　二人だけのヒミツ……。\nなんて甘美な響きなんだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa! A secret, just between the two of us... What a sweet, sweet sound...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 445,
   "jp": "「天満ちゃん……。\n俺と君とで、これからもっと\n秘密を共有していこうぜ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma-chan... From now on, let's you and me share all kinds of secrets!",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -20,8 +20,8 @@
   "offset": 11,
   "jp": "「播磨さんあんなに落ち込んで……なんだかちょっと\nかわいそうだな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-san looks so depressed... I feel a little sorry for him...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,8 +78,8 @@
   "offset": 118,
   "jp": "「あ、あの、播磨さん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Um, Harima-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,8 +90,8 @@
   "offset": 145,
   "jp": "「えっ……あ、ああ、妹さん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...? O-Oh, Little Sis.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,8 +102,8 @@
   "offset": 178,
   "jp": "「ど、どうした？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What is it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -114,8 +114,8 @@
   "offset": 201,
   "jp": "「あの……落ち込まないで、がんばってくださいね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... Please don't be depressed. Do your best.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "offset": 254,
   "jp": "「え……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "offset": 269,
   "jp": "「な、何を言ってるんだ妹さん。お、俺ぁ\n何にも落ち込んだりなんかしてねぇぞ、うん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What're you talkin' about, Little Sis? I-I ain't depressed or anything, nope.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,8 +150,8 @@
   "offset": 355,
   "jp": "「いえ、でも、あそこまでわかりやすく\n落ち込んでいるのは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, but when it's that easy to see how depressed you are...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "offset": 421,
   "jp": "「ぬ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urk...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,8 +174,8 @@
   "offset": 436,
   "jp": "「と、とにかく俺はなんともねぇから、心配無用だぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A-Anyway, I'm totally fine, so no need to worry about me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,8 +186,8 @@
   "offset": 491,
   "jp": "「播磨さんを気遣うつもりが、\nかえって悪いことしちゃったみたいだ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I meant to be considerate of Harima-san, but I think I only made him feel worse...",
+  "status": "done",
   "notes": ""
  }
 ]

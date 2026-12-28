@@ -22,8 +22,8 @@
   "offset": 11,
   "jp": "「とにかく、二人を止めなくちゃ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Anyway, I have to stop them both...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -62,8 +62,8 @@
   "offset": 61,
   "jp": "「あ、あの、播磨さん、花井先輩……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Um, Harima-san, Hanai-senpai...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 111,
   "jp": "「おう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sure thing.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 133,
   "jp": "「うむ。何だね、八雲君」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes? What is it, Yakumo-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 162,
   "jp": "「ケンカは……止めてください」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Please... stop fighting.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -159,8 +159,8 @@
   "offset": 197,
   "jp": "「播磨さんと花井先輩が争う理由なんてないじゃない\nですか。だから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You and Hanai-senpai have no reason to fight, do you, Harima-san? So...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "offset": 271,
   "jp": "「だから、このロクデナシがキミにハレンチな行為を\nしようと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "As I said, this good-for-nothing was about to commit a shameless act upon you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -183,8 +183,8 @@
   "offset": 339,
   "jp": "「ですから……違うんです」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "As I was saying... you've got it wrong.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -196,8 +196,8 @@
   "offset": 370,
   "jp": "「へ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -208,8 +208,8 @@
   "offset": 383,
   "jp": "「あれは、たまたま出会い頭にぶつかってしまって、\nそれで、あんな体勢になってしまって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We just happened to run right into each other, and that's how we ended up in that position...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -220,8 +220,8 @@
   "offset": 477,
   "jp": "「な、なんと！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -232,8 +232,8 @@
   "offset": 498,
   "jp": "「ですから、むしろ悪いのは私のほうで……播磨さん\nは悪くないんです」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So if anything, I'm the one to blame... Harima-san did nothing wrong.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -244,8 +244,8 @@
   "offset": 570,
   "jp": "「どうだ、わかったかメガネ！　てめぇの勘違いのせ\nいで、妹さんが困っているだろーが！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "See? Get it now, Four-Eyes!? You're givin' Little Sis a hard time 'cause you got the wrong idea!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -256,8 +256,8 @@
   "offset": 660,
   "jp": "「ぬぬぬ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Grrr...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "offset": 679,
   "jp": "「というわけです。もうケンカはやめてください……\nどうか、お願いします」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So that's what happened. Please don't fight anymore... I'm begging you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -280,8 +280,8 @@
   "offset": 755,
   "jp": "「そ、そんな八雲君！　キミが謝ることはないんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-No, Yakumo-kun! You have nothing to apologize for!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,8 +292,8 @@
   "offset": 808,
   "jp": "「そ、そうだぞ妹さん。悪いのはあんたにぶつかっち\nまった俺の方なんだからな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah, Little Sis. I'm the one who crashed into ya, so it's my fault.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -304,8 +304,8 @@
   "offset": 888,
   "jp": "「では、二人とも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then, will you both...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -316,8 +316,8 @@
   "offset": 915,
   "jp": "「妹さんがそういうなら仕方ねぇ。これで手打ちだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If you say so, Little Sis, I got no choice. Let's call it even.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -328,8 +328,8 @@
   "offset": 968,
   "jp": "「ああ、僕も同意見だ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, I am of the same opinion.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -340,8 +340,8 @@
   "offset": 995,
   "jp": "「よかった……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank goodness...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -352,8 +352,8 @@
   "offset": 1016,
   "jp": "「でしたら、お二人で握手してもらえませんか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In that case, would you two please shake hands?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -364,8 +364,8 @@
   "offset": 1067,
   "jp": "「は？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Pardon?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -376,8 +376,8 @@
   "offset": 1080,
   "jp": "「姉さんが子どもの頃よく言ってたっけ……ケンカの\n仲裁の最後は、お互い握手をさせればカンペキだって」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san used to say it all the time when we were little... If you break up a fight, end it with a handshake and it's perfect.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -388,8 +388,8 @@
   "offset": 1184,
   "jp": "「あの、和解のしるしに、ぜひ握手を……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, please shake hands, as a sign that you've made up...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -400,8 +400,8 @@
   "offset": 1229,
   "jp": "「お、おう……お安い御用だ……なあ、メガネ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "S-Sure... Easy as pie... Right, Four-Eyes?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -412,8 +412,8 @@
   "offset": 1278,
   "jp": "「あ、ああ……他ならぬ八雲君の頼みだからな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yes... Since it is Yakumo-kun, of all people, who asks it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "offset": 1327,
   "jp": "「はい。では二人で握手を」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good. Then please shake hands.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -436,8 +436,8 @@
   "offset": 1358,
   "jp": "「む……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -448,8 +448,8 @@
   "offset": 1373,
   "jp": "「ぬ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ngh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -460,8 +460,8 @@
   "offset": 1388,
   "jp": "「悪かったな、メガネ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sorry about that, Four-Eyes.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -472,8 +472,8 @@
   "offset": 1415,
   "jp": "「ああ、こっちこそ済まなかったな、播磨」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, I am sorry as well, Harima.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -484,8 +484,8 @@
   "offset": 1460,
   "jp": "「二人とも、表情が硬い……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "They both look so stiff...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -496,8 +496,8 @@
   "offset": 1493,
   "jp": "「しかし命拾いしたな。妹さんに感謝しろよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You sure got off easy, though. Better thank Little Sis for savin' your hide.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -508,8 +508,8 @@
   "offset": 1540,
   "jp": "「貴様こそ。ケガをする前に終わってよかったな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The same to you. How fortunate for you that it ended before you were hurt.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -520,8 +520,8 @@
   "offset": 1591,
   "jp": "「あ、あの……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Um...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -532,8 +532,8 @@
   "offset": 1612,
   "jp": "「この、メガネ野郎……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why, you damn Four-Eyes...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -544,8 +544,8 @@
   "offset": 1641,
   "jp": "「播磨さん……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-san...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -556,8 +556,8 @@
   "offset": 1664,
   "jp": "「この、暴力バカ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why, you violent oaf...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -568,8 +568,8 @@
   "offset": 1691,
   "jp": "「花井先輩……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai-senpai...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -580,8 +580,8 @@
   "offset": 1714,
   "jp": "「悪ぃな、妹さん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sorry, Little Sis.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -592,8 +592,8 @@
   "offset": 1737,
   "jp": "「えっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -604,8 +604,8 @@
   "offset": 1750,
   "jp": "「和解は……決裂だ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Our reconciliation... is over!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -616,8 +616,8 @@
   "offset": 1777,
   "jp": "「あっ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -628,8 +628,8 @@
   "offset": 1794,
   "jp": "「八雲君を悲しませるのは本意ではないが……こうい\nう男は一度、ガツンと懲らしめる必要があるんだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It is not my wish to sadden you, Yakumo-kun... but a man like this needs to be taught a harsh lesson, once and for all!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -640,8 +640,8 @@
   "offset": 1896,
   "jp": "「黙れ、メガネ！　貴様こそ本当に強いのが誰なのか\nその身体にたっぷり教え込んでやるぜ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Shut up, Four-Eyes! I'm gonna teach that body of yours exactly who the strong one is around here!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -652,8 +652,8 @@
   "offset": 1988,
   "jp": "「やっぱりダメ……止められない……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's no use... I can't stop them...",
+  "status": "done",
   "notes": ""
  }
 ]

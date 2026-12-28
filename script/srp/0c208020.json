@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「そう言えばヒゲは……天満と補習を\n受けるはずだったのよね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come to think of it, Whiskers was supposed to be in remedial class with Tenma...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 88,
   "jp": "「あんた、もう少し勉強したら？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why don't you study a little more?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "offset": 134,
   "jp": "「あ？\nん、ん～……頭わりぃからな、俺。\nなんでそう思うんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? W-Well... I ain't exactly smart, y'know. What makes ya say that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "offset": 201,
   "jp": "「勉強すれば補習を受ける必要もないでしょ？\nそのほうが夏休みを楽しめるじゃない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If you studied, you wouldn't need to take remedial classes, would you? You'd enjoy your summer vacation more that way.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "offset": 285,
   "jp": "「いや……俺は補習の方が楽しめるっつーか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nah... I kinda enjoy the remedial classes more...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "offset": 336,
   "jp": "「え？\n時々はっきり喋らないのよね……こいつ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? There are times when he just won't speak clearly...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "offset": 386,
   "jp": "「ま、天満もそーなんだけどね。\n応用が効かないと言うか、飲み込み悪いと言うか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, Tenma is the same way. I suppose she isn't very flexible, or she's slow on the uptake...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "offset": 468,
   "jp": "「いや！　塚本はやればできるんだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No! Tsukamoto can do it when she tries!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "offset": 509,
   "jp": "「はあ？　……急にどーしたの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? ...What's gotten into you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "offset": 546,
   "jp": "「え、えっとー……\nと、隣に座ってっと分かんだよ……何となくな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Uhh, well... when you're sittin' next to somebody, you can tell... Kinda.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "offset": 614,
   "jp": "「ああ……そういうものかも知れないわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah... Perhaps that's how it is.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "offset": 659,
   "jp": "「お嬢はその……成績良すぎてよ、\n塚本のことがいまいち分かってねーんじゃ\nねぇかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "See, Princess... your grades are so good, I figure maybe you don't really get what it's like for Tsukamoto...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "offset": 750,
   "jp": "「……言うわね？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...You've got some nerve.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "offset": 773,
   "jp": "「あっと……また口が滑ったぜ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uh-oh... Me and my big mouth again...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "offset": 812,
   "jp": "「……天満のことが分かってない？\nなーに言ってんだか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I don't understand Tenma? What is he talking about...?",
+  "status": "done",
   "notes": ""
  }
 ]

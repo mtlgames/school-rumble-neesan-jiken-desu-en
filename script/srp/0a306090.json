@@ -21,8 +21,8 @@
   "offset": 7,
   "jp": "「捜査再開ね、名探偵天満」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The investigation resumes, Great Detective Tenma.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 47,
   "jp": "「そ、そうよ！　女子高生探偵・塚本天満の復活よ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "R-Right! Schoolgirl Detective Tenma Tsukamoto is back!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 111,
   "jp": "「晶、アンタ、今までどこにいたの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Akira, where have you been all this time?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 152,
   "jp": "「バイト」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Work.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "offset": 176,
   "jp": "「相変わらずマイペースなヤツ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You really do go at your own pace, huh.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 211,
   "jp": "「みんな！　帰るわよ！\nここでやるべきコトはもう無いわ！\n街に戻って、烏丸君を捜すのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Everyone! We're going home! There's nothing left for us to do here! We're going back to town to look for Karasuma-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 304,
   "jp": "「え～～もう帰るのぉ～～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat? We're leaving alreadyyy?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -146,8 +146,8 @@
   "offset": 335,
   "jp": "「充分に遊んだろ？　手伝ってやろうぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We've played plenty, right? Let's give her a hand.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   "offset": 378,
   "jp": "「う～～～～～～む………………」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmmmmm.........",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,8 +170,8 @@
   "offset": 415,
   "jp": "「決まりね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then it's settled.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "offset": 432,
   "jp": "「よーし、すぐに出発よ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okaaay, let's leave right away!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -206,8 +206,8 @@
   "offset": 474,
   "jp": "「ありがとう、夏の海……そして、さようなら\n次に会える時を楽しみにしているわ……\nその時は烏丸君も一緒よ……なんてね、きゃっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you, summer sea... And farewell. I'll be looking forward to the next time we meet... And when that time comes, Karasuma-kun will be with me... Just kidding! Eek!",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -20,8 +20,8 @@
   "offset": 11,
   "jp": "「花井先輩を止めなくちゃ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I have to stop Hanai-senpai...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 55,
   "jp": "「あ、あの、花井先輩……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Um, Hanai-senpai...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 95,
   "jp": "「うむ。何だね、八雲君」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes? What is it, Yakumo-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,8 +92,8 @@
   "offset": 124,
   "jp": "「ケンカは……止めてください」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Please... stop fighting.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "offset": 174,
   "jp": "「花井先輩と播磨さんが争う理由なんてないじゃない\nですか。だから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You and Harima-san have no reason to fight, do you, Hanai-senpai? So...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,8 +128,8 @@
   "offset": 248,
   "jp": "「八雲君……キミは本当に天使のような心の持ち主だ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo-kun... You truly have the heart of an angel.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,8 +140,8 @@
   "offset": 303,
   "jp": "「えっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 316,
   "jp": "「僕のことをそんなにも気遣ってくれるのか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "To think that you would worry about me so...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 367,
   "jp": "「あ、あの、そうじゃなくて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Um, that's not what I...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "offset": 404,
   "jp": "「こんな可憐な八雲君を傷つけたあのロクデナシを、\n僕は絶対に許さない……！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That good-for-nothing hurt you, my delicate Yakumo-kun, and for that I shall never forgive him...!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,8 +188,8 @@
   "offset": 486,
   "jp": "「いや、ですから、その……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, um, what I'm saying is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "offset": 519,
   "jp": "「ああ、どうか待っていてくれたまえ、八雲君。この\n花井春樹、完全なる勝利を君にささげよう……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, please wait for me, Yakumo-kun. I, Haruki Hanai, shall dedicate a total victory to you...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,8 +212,8 @@
   "offset": 619,
   "jp": "「は、はあ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Oh, I see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "offset": 649,
   "jp": "「おう、メガネ。お別れのあいさつは終わったか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Four-Eyes. Ya done sayin' your goodbyes?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -249,8 +249,8 @@
   "offset": 702,
   "jp": "「ふん。貴様こそ最後のお祈りは済ませたのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmph. Have you finished your final prayers, cur?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -261,8 +261,8 @@
   "offset": 753,
   "jp": "「はっ！　あいにく俺様は、カミサマなんて信じちゃ\nいねぇよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hah! Too bad for you, I don't believe in no god!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -273,8 +273,8 @@
   "offset": 819,
   "jp": "「やっぱりダメ……止められない……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's no use... I can't stop them...",
+  "status": "done",
   "notes": ""
  }
 ]

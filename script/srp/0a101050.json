@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「もしかして、補習？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Could it be... remedial class?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -54,8 +54,8 @@
   "offset": 43,
   "jp": "「そう。よろしくね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. I look forward to it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 77,
   "jp": "「なんでぇ、テメエも赤点組か」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What, you're with us flunkers, too?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 112,
   "jp": "「でも晶ちゃん、テストはいつも高得点だよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But Akira-chan, you always get such high scores on tests.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 161,
   "jp": "「ええ、今日はあなたたちの補習を手伝うよう先生に言\nわれて来たの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. The teacher asked me to come and help with your remedial class today.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 231,
   "jp": "「へえ～、じゃあ今日は晶ちゃんが先生なんだね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wow, so you're our teacher today, Akira-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 282,
   "jp": "「早い話が監視役だろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In other words, you're the guard.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 309,
   "jp": "「まあ、そんなところね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Something like that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 338,
   "jp": "「まったく……担任のやろう、手を抜きやがって」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Geez... That damn homeroom teacher's slackin' off on us.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 389,
   "jp": "「そういうことだから、分からないことがあったら何で\nも聞いて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So if there is anything you don't understand, just ask.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -181,8 +181,8 @@
   "offset": 455,
   "jp": "「ち、気にいらねえな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tch. I don't like it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 486,
   "jp": "「あ、播磨君、発言は手を挙げてからね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun. Raise your hand before you speak.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   "offset": 529,
   "jp": "「なんだと～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What'd you saaay!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,8 +217,8 @@
   "offset": 548,
   "jp": "「いやならいいのよ。補習受けてもらわなくても……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If you don't want to, that's fine. You needn't take the class...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "offset": 603,
   "jp": "「てめえ、調子に乗ってんじゃねえぞ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't you get cocky with me, damn it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -241,8 +241,8 @@
   "offset": 648,
   "jp": "「天満、残念だけど播磨君は補習受けるの止めるみたい\nね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma. It's a shame, but it seems Harima-kun is quitting the class...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -253,8 +253,8 @@
   "offset": 712,
   "jp": "「え～、播磨君、一緒にがんばろうよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aww, Harima-kun, let's do our best together!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,8 +265,8 @@
   "offset": 753,
   "jp": "「ダメよ、無理を言っちゃ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, Tenma. You mustn't force him.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -277,8 +277,8 @@
   "offset": 784,
   "jp": "「先生、僕も補習受けますので、よろしくお願いしま～\nす」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Teacher, I shall be taking the class as well, so please take good care of meee!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -289,8 +289,8 @@
   "offset": 844,
   "jp": "「あら、そう？　じゃあよろしく」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh? Very well, then.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,8 +301,8 @@
   "offset": 881,
   "jp": "「は～い」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, ma'aaam!",
+  "status": "done",
   "notes": ""
  }
 ]

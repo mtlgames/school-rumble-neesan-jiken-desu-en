@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「フレー、フレー、つ・か・も・と！\nフレッフレッ塚本、フレッフレッ塚本！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gimme a T! Gimme an S! Go, go, Tsu-ka-mo-to! Hip, hip, Tsukamoto! Hip, hip, Tsukamoto!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 96,
   "jp": "「アンタうるさいっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're too loud!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 132,
   "jp": "「八雲、わかっていると思うけど今鳥君を狙うのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo, I'm sure you already know, but aim for Imadori-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 196,
   "jp": "「でも、今鳥先輩は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But Imadori-senpai is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 225,
   "jp": "「そう、確かに彼はバレーが上手よ…\nでも、前の試合の疲労がまだたまっているはず……\nそこが狙い目よ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, he's good at volleyball... But he must still be worn out from the last match! That's his weak spot!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -118,8 +118,8 @@
   "offset": 330,
   "jp": "「それっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   "offset": 347,
   "jp": "「おし、入った！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, it's in!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,8 +154,8 @@
   "offset": 379,
   "jp": "「あ、来た」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, here it comes.",
+  "status": "done",
   "notes": ""
  }
 ]

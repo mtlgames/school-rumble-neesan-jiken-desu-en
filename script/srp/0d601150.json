@@ -20,8 +20,8 @@
   "offset": 11,
   "jp": "「しゃあねーな、誰かに慰めてもらうか……。\nえーと、そうだっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, for crying out loud. Guess I'll get somebody to go cheer her up... Let's see... I know!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 86,
   "jp": "「おいっ、播磨！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Harima!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 118,
   "jp": "「俺が……天満ちゃんを……悲しませた……。\n俺が……俺が……天満ちゃんを……。\nああ……サイテーだぜ、俺……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I made... Tenma-chan... sad... I did... I did that... to Tenma-chan... Ohh... I'm the lowest of the low...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 231,
   "jp": "「播磨！　こらぁ！　聞いてんのかよ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima! Hey! Are you even listening to me!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 276,
   "jp": "「天満ちゃん……涙……俺、俺……あああああ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma-chan... Tears... I... I... Aaaaargh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 329,
   "jp": "「ダーメだ、こりゃ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, he's a lost cause...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 367,
   "jp": "「僕が行くよ、周防さん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll go, Suou-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -144,8 +144,8 @@
   "offset": 396,
   "jp": "「え……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,8 +156,8 @@
   "offset": 413,
   "jp": "「僕が塚本さんと話してくる……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll go and talk to Tsukamoto-san...",
+  "status": "done",
   "notes": ""
  }
 ]

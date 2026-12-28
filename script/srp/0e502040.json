@@ -19,8 +19,8 @@
   "offset": 11,
   "jp": "「あまり話したことはないけれど、\n周防先輩に話しかけてみよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I've never talked to her much, but I'll try talking to Suou-senpai.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 86,
   "jp": "「あ、あの、周防先輩」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Um, Suou-senpai.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,8 +77,8 @@
   "offset": 122,
   "jp": "「ん？　どーした、八雲ちゃん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? What's up, Yakumo-chan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,8 +89,8 @@
   "offset": 157,
   "jp": "「えっと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -117,8 +117,8 @@
   "offset": 185,
   "jp": "「美っコち～ん♪　ヒマだよぉ～遊んでよぉ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Miiiko-chiiin♪ I'm booored! Come play with meee!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -141,8 +141,8 @@
   "offset": 251,
   "jp": "「いっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yikes!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -153,8 +153,8 @@
   "offset": 268,
   "jp": "「あ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -165,8 +165,8 @@
   "offset": 283,
   "jp": "「その呼び方は──っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I told you...!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "offset": 314,
   "jp": "「ちょ、ちょっと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-Hey, wait...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,8 +189,8 @@
   "offset": 341,
   "jp": "「やめろというとるだろーがぁぁぁ──っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Not to call me thaaaaat!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -201,8 +201,8 @@
   "offset": 390,
   "jp": "「──ぬわあああっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gwaaaaaah!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -213,8 +213,8 @@
   "offset": 419,
   "jp": "「……きゅう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Uuugh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -225,8 +225,8 @@
   "offset": 442,
   "jp": "「ふう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Phew...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "offset": 459,
   "jp": "「……で、何の話だったっけ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...So, what were we talking about?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -249,8 +249,8 @@
   "offset": 494,
   "jp": "「あ、や、やっぱりいいです……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, n-never mind...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -261,8 +261,8 @@
   "offset": 531,
   "jp": "「？　塚本もヘンだけど、あんたもどっかヘンだよな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Tsukamoto's acting weird, but you're kinda weird too, y'know.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -273,8 +273,8 @@
   "offset": 586,
   "jp": "「は、はあ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Oh, I see...",
+  "status": "done",
   "notes": ""
  }
 ]

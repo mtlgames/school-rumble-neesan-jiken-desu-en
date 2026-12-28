@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「……ヒゲのこともあるし……\nここは私が協力して、せめてもの罪滅ぼしを……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...And there's the matter of Whiskers, too... The least I can do to atone is cooperate here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -54,8 +54,8 @@
   "offset": 100,
   "jp": "「私、花井君とデートするわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll go on a date with Hanai-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -88,8 +88,8 @@
   "offset": 142,
   "jp": "「なッ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wha--!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,8 +113,8 @@
   "offset": 168,
   "jp": "「えーっ！？\n愛理ちゃんと花井君が！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat!? Eri-chan and Hanai-kun!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,8 +137,8 @@
   "offset": 221,
   "jp": "「た、確かに……沢近がいた方が\n何かと目立つだろーけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-I guess it's true... you'd stand out more with Sawachika along, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 285,
   "jp": "「知らなかった……沢近君の気持ち……\nそーか、君は僕のことをそんなに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I had no idea... that you felt that way, Sawachika-kun... So, you care for me that deeply...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "offset": 363,
   "jp": "「あ、いや……あくまで設定だから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, no... This is strictly pretend...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 413,
   "jp": "「いいんじゃない？　ものは試しに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why not? It's worth a try...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,8 +197,8 @@
   "offset": 456,
   "jp": "「そーね。善は急げ！\nみんなで二人の門出を祝っちゃう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah. No time like the present! Let's all give the happy couple a big send-off!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,8 +221,8 @@
   "offset": 525,
   "jp": "「良かったなー、花井」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good for you, Hanai!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,8 +233,8 @@
   "offset": 552,
   "jp": "「ありがとう、塚本君。\nありがとう、今鳥。\nありがとう、みんな！\nさあ、行こうか、沢近君！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you, Tsukamoto-kun. Thank you, Imadori. Thank you, everyone! Now, shall we be off, Sawachika-kun!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,8 +245,8 @@
   "offset": 646,
   "jp": "「は、はあ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "R-Right...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,8 +257,8 @@
   "offset": 667,
   "jp": "「沢近君……いや、愛理君と呼んでいいかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sawachika-kun... No, might I call you Eri-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,8 +269,8 @@
   "offset": 716,
   "jp": "「は？　べ……別にいいけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What? I... I don't mind, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "offset": 753,
   "jp": "「驚いたよ……突然だったからね。\n考えてみれば、こうして愛理君と\n二人で話すのは初めてじゃないかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You surprised me... It was so sudden. Come to think of it, is this not the first time you and I have talked alone like this, Eri-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,8 +293,8 @@
   "offset": 858,
   "jp": "「えっと……どうだったかしらね？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well... I wonder. Is it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,8 +305,8 @@
   "offset": 897,
   "jp": "「愛理君はいつも周防たちと一緒だろう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You are always together with Suou and the others, Eri-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,8 +317,8 @@
   "offset": 940,
   "jp": "「そうだけどね……もしかして私って\n話し掛けにくいタイプ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I suppose I am... Could it be that I'm the sort of person who's hard to talk to?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,8 +329,8 @@
   "offset": 1004,
   "jp": "「いや、そんなことはないが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, not at all, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,8 +341,8 @@
   "offset": 1041,
   "jp": "「ほら……ハーフだし、帰国子女だし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You know... I'm half-Japanese, and I grew up abroad.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,8 +353,8 @@
   "offset": 1082,
   "jp": "「偏見は持ってないつもりだ！\nしかし……自分でも知らぬ内に、何か\n歯止めのようなモノを\n掛けてしまっているかも知れないな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I like to think that I hold no prejudices! However... perhaps, without even knowing it, I have been putting on some kind of brake...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -365,8 +365,8 @@
   "offset": 1210,
   "jp": "「歯止め……私もそうだったわね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A brake... I suppose I've been doing the same...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,8 +377,8 @@
   "offset": 1251,
   "jp": "「僕はどうかな？\n愛理君から見て、他の男子と比べてどう映る？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And what of me? How do I look to you, Eri-kun, compared with the other boys?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -389,8 +389,8 @@
   "offset": 1317,
   "jp": "「まあ……比べればやっぱり\nマジメっぽいわよね？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well... compared with them, you do come across as the serious type.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,8 +401,8 @@
   "offset": 1371,
   "jp": "「ふふっ……だろうね。\n自分でもいつからこうなったのか\n覚えてはいないが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heheh... I imagine so. I myself cannot recall when I became this way...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,8 +413,8 @@
   "offset": 1452,
   "jp": "「まあ……最近珍しいタイプかな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well... I'd say you're a rare breed these days.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -425,8 +425,8 @@
   "offset": 1489,
   "jp": "「そう思う。が、恥じてはいないぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I agree. However, I am not ashamed of it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "offset": 1528,
   "jp": "「そうね。それは私も同じよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, why should you be? I feel the same way about myself.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -449,8 +449,8 @@
   "offset": 1561,
   "jp": "「……こうして花井君とお話するのも\nたまにはいいかもね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Perhaps it isn't so bad to talk with Hanai-kun like this once in a while...",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「じゃあ、次の路地に……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, on to the next alley...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 49,
   "jp": "「うぎゃあああああああ～～～～～～～～～！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "GYAAAAAAAAAAAAAAAAAAGH!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 109,
   "jp": "「花井！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 126,
   "jp": "「今の、花井君の叫び声！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Was that Hanai-kun screaming!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 159,
   "jp": "「そうだ！　間違いない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah! No doubt about it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 199,
   "jp": "「ついにあいつもやられちまったかぁ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So they finally got him too, huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -131,8 +131,8 @@
   "offset": 242,
   "jp": "「まだよ！　まだわからない！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Not yet! We don't know that yet!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -143,8 +143,8 @@
   "offset": 279,
   "jp": "「とにかく声のしたほうを捜すのよ！\n近くの路地にいるはずよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Just look where the scream came from! He has to be in one of the alleys nearby!",
+  "status": "done",
   "notes": ""
  }
 ]

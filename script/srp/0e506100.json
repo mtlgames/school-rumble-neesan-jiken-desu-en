@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「やっぱり高野先輩が気になる……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Takano-senpai really does bother me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,8 +33,8 @@
   "offset": 50,
   "jp": "「……いや、人を疑うなんて恥ずかしいことだ。\nやめておこう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...No, it's shameful to suspect people. I'll drop it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 121,
   "jp": "「ねぇ、八雲」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Say, Yakumo.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "offset": 149,
   "jp": "「は、はい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yes?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 166,
   "jp": "「もし私が今回の一連の事件の黒幕だったら……\nキミは、どう思う？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If I were the mastermind behind this whole string of incidents... what would you think?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "offset": 236,
   "jp": "「えっ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 251,
   "jp": "「そ、それは、その……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "W-Well, I'd, um...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 280,
   "jp": "「ふふっ、冗談だよ、冗談」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh. I'm joking. Just joking.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -146,8 +146,8 @@
   "offset": 311,
   "jp": "「せ、先輩……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "S-Senpai...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   "offset": 332,
   "jp": "「どこまでが冗談なのだろう……\nやっぱり、よくわからないな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I wonder how much of that is a joke... I really can't tell.",
+  "status": "done",
   "notes": ""
  }
 ]

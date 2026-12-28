@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「果たし合いなんかじゃねーよ。\nただの練習……スパーリングさ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It wasn't a duel or anything. It was just practice... We were sparring.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 84,
   "jp": "「本当か？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is that true?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 101,
   "jp": "「あ……ああ、本当さ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah, it's true.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 128,
   "jp": "「お前なぁ……。\nまぁ、深くは追及せんが……あまり心配かけるなよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Honestly, Suou... Well, I shall not press you any further, but... do not make me worry so much.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 198,
   "jp": "「お……おう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah...",
+  "status": "done",
   "notes": ""
  }
 ]

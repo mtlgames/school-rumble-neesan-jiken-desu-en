@@ -8,8 +8,8 @@
   "offset": 0,
   "jp": "播磨君の手口確認",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun's Modus Operandi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 26,
   "jp": "「そうよね、どこをどう取っても\nおかしかったのよ……\nそうよね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's right, it was fishy every which way you look at it... Of course it was!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,8 +56,8 @@
   "offset": 95,
   "jp": "「だいたい、なんで補習を受けるのが\nわたしと播磨君の２人なの？\nもっとたくさんいたっていいはずじゃない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I mean, why was it only me and Harima-kun in that remedial class? There should've been lots more people!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 204,
   "jp": "「それはつまり……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In other words...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 229,
   "jp": "「事件を起こした播磨君がアリバイを作るために\nそれが必要だったってことの証明よ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That proves Harima-kun needed it that way, to give himself an alibi for the case he'd caused!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,8 +92,8 @@
   "offset": 315,
   "jp": "「播磨君がいることをわたしに印象付けるためには\n何としても補習は２人でなければ\nならなかったってわけね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "To make sure I'd remember that Harima-kun was there, it absolutely had to be just the two of us in that remedial class!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,8 +104,8 @@
   "offset": 424,
   "jp": "「ふっ……考えたね、播磨君……\n敵ながらアッパレな作戦よ！\nすっかり播磨君も事件に巻き込まれていると\n思っちゃったもんね……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heh... Clever, Harima-kun... Even as your enemy, I've got to applaud you! You had me totally convinced that you'd been dragged into this case, too...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "offset": 554,
   "jp": "「さらには、みんなと一緒に遊んでるふりをしながら\n次の犯行に出る手口の鮮やかさ！\nとても素人とは思えない……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And then he pretended to have fun with everybody while he went on to his next crime! Such skill! That's no amateur...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,8 +128,8 @@
   "offset": 667,
   "jp": "「もしかして……！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't tell me...!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,8 +140,8 @@
   "offset": 694,
   "jp": "「播磨君もしかして、あなたはプロ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun, don't tell me you're a pro!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 737,
   "jp": "「……ま、まさかね……\nさすがにそれはね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...N-Nah... Even I don't believe that...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 787,
   "jp": "「それにしても、こんなに単純明快なカラクリに、\nどうして今まで気づかなかったんだろう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Still, it's such a simple trick. Why didn't I notice it until now...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "offset": 881,
   "jp": "「犯人播磨が悪いのか……\n推理のわたしが悪いのか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is Harima-kun to blame for being the culprit...? Or am I to blame for my deductions...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,8 +188,8 @@
   "offset": 939,
   "jp": "「きっと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It must be...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "offset": 958,
   "jp": "わたしがいけないんだ……\n播磨君がいけないんだ！{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "It's my fault...\\nIt's Harima-kun's fault!",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -19,8 +19,8 @@
   "offset": 11,
   "jp": "「素直に謝られると、何か却ってシャクだな。\nイヤミのひとつでも言ってやるか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "When she apologizes that honestly, it just bugs me more. Maybe I'll get in at least one little dig...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,8 +52,8 @@
   "offset": 104,
   "jp": "「やっぱり……許してもらえないかしら……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I suppose... you won't forgive me after all...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 160,
   "jp": "「あたしだって、カレー屋ばっかハシゴするのは辛かっ\nたんだぞ。けど、塚本のためだから頑張っていたのに。\nそれを、アンタは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It was rough on me too, y'know, going from one curry shop to the next. But I stuck with it for Tsukamoto's sake. And meanwhile, you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 289,
   "jp": "「ご、ごめん……なさい。\n本当に悪かったと思ってるわ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-I'm... sorry. I really do feel bad about it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 351,
   "jp": "「反省してるか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Have you learned your lesson?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 374,
   "jp": "「ええ。今からでも遅くなければ、私も協力するわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. If it's not too late, I'll help too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 427,
   "jp": "「本当だな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You mean it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 446,
   "jp": "「ええ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 463,
   "jp": "「あたしが食った倍の量は食べてもらわないと困るぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You'll have to eat twice as much as I did, or I'm not letting you off.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 518,
   "jp": "「２倍でも３倍でも、持ってらっしゃい！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Twice, three times, just bring it here!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -181,8 +181,8 @@
   "offset": 565,
   "jp": "「持って来させるんじゃなくって、食いに行くんだけど\nな～……その辺のこと、分かってる？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's not getting brought to you. You've gotta go out and eat it... You do get that part, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 657,
   "jp": "「も～っ、分かってるわよ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, honestly, I know that!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   "offset": 692,
   "jp": "「おっと、怒るなよ。冗談だからさ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa, don't get mad. I'm just kidding.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,8 +217,8 @@
   "offset": 731,
   "jp": "「怒るわよ！　美琴のイジワルっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Of course I'm mad! You're such a meanie, Mikoto!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "offset": 768,
   "jp": "「ははははは……ごめん、ごめん。\nでも、本当に反省してくれてるみたいで嬉しいよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hahahahaha... Sorry, sorry. But I'm glad you really do seem to feel bad about it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -241,8 +241,8 @@
   "offset": 852,
   "jp": "「じゃあ、許してくれるのね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then you'll forgive me...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -253,8 +253,8 @@
   "offset": 889,
   "jp": "「もちろんさ。\n愚痴を聞くっていうのも、友達の特権ってヤツだしな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "'Course I will. Listening to each other's griping is one of the perks of being friends, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,8 +265,8 @@
   "offset": 959,
   "jp": "「ありがとう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -277,8 +277,8 @@
   "offset": 978,
   "jp": "「まぁ、いいってことよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eh, don't mention it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -289,8 +289,8 @@
   "offset": 1009,
   "jp": "「美琴って……ときどきカッコイイこと言うわよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You know, Mikoto... you do say something cool every now and then.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,8 +301,8 @@
   "offset": 1062,
   "jp": "「“ときどき”は、余計だ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I could do without the \"every now and then.\"",
+  "status": "done",
   "notes": ""
  }
 ]

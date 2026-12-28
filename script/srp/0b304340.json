@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「おやー？\nこんなところに桜貝が。\nキレイだなー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh myyy. A cherry blossom shell, way out here? It's sooo pretty.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 71,
   "jp": "「ちょっ、ヒゲ！？\nなにやってんの！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait, Whiskers!? What are you doing!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 124,
   "jp": "「そーれっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heeere goes!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 169,
   "jp": "「……！\nつ、塚本君の強烈なサーブが決まった！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...! Ts-Tsukamoto-kun's mighty serve hits the mark!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -131,8 +131,8 @@
   "offset": 230,
   "jp": "「姉さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -143,8 +143,8 @@
   "offset": 249,
   "jp": "「やったね！　てへっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We did it! Teehee!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -167,8 +167,8 @@
   "offset": 289,
   "jp": "「やっぱすげぇよ、天満ちゃん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You really are somethin' else, Tenma-chan...",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「美琴から訊こうかな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I think I'll ask Mikoto first.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "offset": 45,
   "jp": "「おう！　いいぜ。\nえっと……何軒か回って、\nその途中で沢近に会ったんだっけな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sure thing! Let's see... I went around to a few shops, and ran into you on the way, right, Sawachika?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
   "offset": 128,
   "jp": "「そうだったわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 162,
   "jp": "「……私、サボってたのよね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...While I was slacking off...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "offset": 199,
   "jp": "「んで一条と出くわして、成り行きで\n学校に行くことになっちまったんだ。\nま、色々あって……そん時だよ、\nいきなり花井が乱入して来てさ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then I bumped into Ichijo, and one thing led to another and I ended up at school. Stuff happened... and that's when Hanai came barging in.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "offset": 344,
   "jp": "「あっ、花井君ならわたしも会ったよ。\n八雲はどこだって訊かれて、それで\n学校に飛んでっちゃったの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, I saw Hanai-kun, too! He asked me where Yakumo was, and then he went flying off to school.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "offset": 445,
   "jp": "「ああ、そーゆーことだったのか。\nまー、そんなこんなであたしの方は\n収穫ナシで終わっちまった。わりィ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, so that's what that was about. Anyway, what with all that, I came up empty. Sorry.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,8 +150,8 @@
   "offset": 550,
   "jp": "「私もだわ。ごめんなさい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So did I. I'm sorry.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "offset": 581,
   "jp": "「ふっふっふっ……二人とも安心して」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh heh... Fear not, you two.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,8 +174,8 @@
   "offset": 622,
   "jp": "「え？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,8 +186,8 @@
   "offset": 635,
   "jp": "「大きな手掛かりをゲットしたわ！\n最後に行ったカレー屋さんでね、\nあのスパイスを使った\nカレーを発見しちゃったんだから～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I've got a huge clue! At the very last curry shop I went to, I discovered a curry made with that spice!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -198,8 +198,8 @@
   "offset": 761,
   "jp": "「おお、すげーっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa, nice going!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -210,8 +210,8 @@
   "offset": 786,
   "jp": "「やるじゃない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Not bad at all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -222,8 +222,8 @@
   "offset": 807,
   "jp": "「解決への糸口をつかんだワケ！\n二人とも、笹舟に乗ったつもりで\n安心してね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So I've grabbed the thread that'll unravel it all! Just relax, you two. You're in good hands aboard my little toy boat!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,8 +234,8 @@
   "offset": 888,
   "jp": "「……大船な、大船」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...A big ship. You mean a big ship.",
+  "status": "done",
   "notes": ""
  }
 ]

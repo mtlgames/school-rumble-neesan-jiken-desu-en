@@ -19,8 +19,8 @@
   "offset": 9,
   "jp": "「誰のことだよ、そのカレー職人って……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Who's this curry chef supposed to be, anyway...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 65,
   "jp": "「そうね、ぜひとも紹介してもらいたいものだわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, I'd simply love to be introduced.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 125,
   "jp": "「あー！！　愛理ちゃんも美コちゃんも、わたしの言う\nこと信じてないわねー！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aaah!! Eri-chan, Miko-chan, you don't believe a word I'm saying!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 207,
   "jp": "「信じてないわよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Of course we don't...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 234,
   "jp": "「ひっどぉーい！　わたしが苦労に苦労を重ねて導き出\nした答なのに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're so meeean! I went through trial after trial to come up with that answer...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 308,
   "jp": "「苦労して出した答が全部合ってたら、赤点取ったりし\nないんじゃないの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If every answer you struggled over were right, you wouldn't be failing your tests, would you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 395,
   "jp": "「うっわ～、キツ～！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeeeowch, harsh!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 424,
   "jp": "「どーせどーせ、わたしは赤点取って補習の身ですよ～\nだ。みんなみたいに、頭良くないも～ん。\nなにさなにさ、みんな補習受けなくていいからって……\nわたしばっか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Fine, fine, so I flunked and got stuck in remedial classes! I'm not smart like all of you! Hmph, lucky you, no remedial classes... It's always just meee...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -159,8 +159,8 @@
   "offset": 588,
   "jp": "「おいおい、イジケるなよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, hey, don't go sulking on us...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -183,8 +183,8 @@
   "offset": 632,
   "jp": "「姉さん……落ち込まないで。\n赤点と推理は別の話でしょ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san... Don't be sad. Failing tests and making deductions are two different things...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -195,8 +195,8 @@
   "offset": 696,
   "jp": "「そっか！　そうだよね！\n勉強はダメでも、探偵としての素質はあるかもしれない\nわ。ありがとう、八雲。自信、出てきた！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, right! They are! Maybe I'm no good at studying, but I might have a gift for being a detective. Thank you, Yakumo. I feel confident again!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -207,8 +207,8 @@
   "offset": 819,
   "jp": "「では、わたしの推理を披露してあげましょう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then I shall now unveil my deduction!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -219,8 +219,8 @@
   "offset": 870,
   "jp": "「もう立ち直ったのか……つくづく単純なヤツだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She's over it already...? Man, she really is a simple soul.",
+  "status": "done",
   "notes": ""
  }
 ]

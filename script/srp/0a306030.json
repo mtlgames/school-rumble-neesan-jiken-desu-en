@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「わたし、カレー食べてない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I haven't had any curry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 53,
   "jp": "「はあ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 68,
   "jp": "「今鳥君のカレーを見て思い出したの！\n海の家って言えば、ラーメンとかカレーとかよね！\nそんなの海じゃなくても食べられるだろってヤツを\n食べないと海に来たって気がしないじゃない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Imadori-kun's curry reminded me! Beach houses are all about ramen and curry! If you don't eat stuff you could eat anywhere, it doesn't feel like you came to the sea!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 248,
   "jp": "「じゃない…って言われても……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "\"It doesn't feel like it\"? What do you want me to say to that...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 294,
   "jp": "「天満、大丈夫？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma, are you okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "offset": 317,
   "jp": "「ああ……めまいがする……知恵熱かしら……\n頭が混乱してる～～～～～～っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aaah... I'm so dizzy... Is it a fever from thinking too hard...? My head's all in a muuuuddle!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 399,
   "jp": "「ある意味、今鳥よりも重傷だな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In a way, she's worse off than Imadori.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 436,
   "jp": "「そういうアナタは大丈夫なの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What about you? Are you okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -146,8 +146,8 @@
   "offset": 473,
   "jp": "「ああ、全然」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, no problem at all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   "offset": 492,
   "jp": "「あっそ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is that so.",
+  "status": "done",
   "notes": ""
  }
 ]

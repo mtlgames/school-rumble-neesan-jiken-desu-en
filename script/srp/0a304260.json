@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「八雲、トスよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo, set it for me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 41,
   "jp": "「はいっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 58,
   "jp": "「ナイス、トス！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nice set!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 81,
   "jp": "「行くわよ、奥義ペガサス・アタック！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Here I go! Secret technique: Pegasus Attack!",
+  "status": "done",
   "notes": ""
  }
 ]

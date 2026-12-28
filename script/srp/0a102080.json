@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「晶ちゃん、聞き込みするの手伝って」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Akira-chan, help me question people!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 57,
   "jp": "「仕方ない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If I must.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 83,
   "jp": "「俺も一緒に行くぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm comin' too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 108,
   "jp": "「二人とも、ありがとう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you, both of you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "offset": 137,
   "jp": "「な～に、大したことじゃねえって、気にすんなよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aw, it's nothin'. Don't worry about it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "offset": 190,
   "jp": "「ヒマでヒマでしょうがないんだものね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He has so much free time he doesn't know what to do with it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "offset": 233,
   "jp": "「そこ、うるせえぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, pipe down over there.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 258,
   "jp": "「聞き込み、どこから始めようか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So, where should we start asking around?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 297,
   "jp": "「そこら辺にいる奴らに片っ端から聞きゃあ\nいいんじゃねえのか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Can't we just grab everybody we run into and ask 'em one by one?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -159,8 +159,8 @@
   "offset": 363,
   "jp": "「そうね、捜査は足だって言うし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "True. They say good detective work is all about legwork.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "offset": 400,
   "jp": "「じゃあ、さっそく聞き込み開始！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then let the legwork begin!",
+  "status": "done",
   "notes": ""
  }
 ]

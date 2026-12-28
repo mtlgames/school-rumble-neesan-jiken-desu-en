@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "播磨さん発見",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-san Found",
+  "status": "done",
   "notes": ""
  },
  {
@@ -37,8 +37,8 @@
   "offset": 22,
   "jp": "「播磨さん……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-san...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 45,
   "jp": "「こ、これは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Th-This is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 68,
   "jp": "「ま、まさか……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-It can't be...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 93,
   "jp": "「は、播磨さん！　しっかりしてください！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-Harima-san! Please hang in there!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 149,
   "jp": "「う………」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ugh.........",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 177,
   "jp": "「よかった……意識はあるみたい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank goodness... He's conscious...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 218,
   "jp": "「でも……どうして播磨さんが姉さんの部屋に……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But... what was Harima-san doing in Nee-san's room...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 271,
   "jp": "机を見る\n播磨さんを見る\n床を見る{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Look at the desk\\nLook at Harima-san\\nLook at the floor",
+  "status": "done",
   "notes": ""
  }
 ]

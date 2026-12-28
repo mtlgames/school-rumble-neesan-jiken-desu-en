@@ -19,8 +19,8 @@
   "offset": 9,
   "jp": "「そうだ……ＹＡＧＡＭＩ銀座の方に行ってみよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I know... I'll try going toward Yagami Ginza.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,8 +53,8 @@
   "offset": 73,
   "jp": "「……播磨さん、どこに行ったんだろう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I wonder where Harima-san went.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,8 +65,8 @@
   "offset": 116,
   "jp": "「……それに、姉さんたちのことも心配だ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...And I'm worried about Nee-san and the others, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,8 +77,8 @@
   "offset": 165,
   "jp": "「……やっぱり誰もいない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...There's nobody here after all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,8 +89,8 @@
   "offset": 196,
   "jp": "「しかたない、他の場所をさがしてみよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh well. I'll look somewhere else.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,8 +101,8 @@
   "offset": 241,
   "jp": "「姉さんたちがいそうなのは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A place where Nee-san and the others might be...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,8 +113,8 @@
   "offset": 278,
   "jp": "「やっぱり、裏路地とかかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe the back alleys, after all?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "offset": 313,
   "jp": "「なんだか、ここで誰かと会いそうな気が……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Somehow I have a feeling that I'm going to meet someone here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,8 +137,8 @@
   "offset": 362,
   "jp": "「あっ……高野先輩？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... Takano-senpai?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 389,
   "jp": "「あれは……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is that...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "offset": 410,
   "jp": "「確かに高野先輩と烏丸さんだった……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That was definitely Takano-senpai and Karasuma-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 453,
   "jp": "「やっぱり気になる。追いかけてみよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It really does bother me. I'll go after them.",
+  "status": "done",
   "notes": ""
  }
 ]

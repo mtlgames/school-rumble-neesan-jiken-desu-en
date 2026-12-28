@@ -20,8 +20,8 @@
   "offset": 11,
   "jp": "「よ、よし、言うぞ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A-All right, here goes!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 47,
   "jp": "「な、なぁ、今度、二人でどっか遊びに行かねぇか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-Hey, how 'bout the two of us go hang out somewhere sometime?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 111,
   "jp": "「すみませーん、\nちょっと聞きたいことがあるんですけど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Excuse meee! We'd like to ask you a few questions!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -81,8 +81,8 @@
   "offset": 171,
   "jp": "「早！\nもう隣の教室行っちまったのかよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That was fast! She's already in the next classroom!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 217,
   "jp": "「クッ……、だが、まだチャンスは来る！\nその時こそは……！\n待ってろよ、天満ちゃんっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Damn...! But I'll get another chance! And when I do...! Just you wait, Tenma-chan!",
+  "status": "done",
   "notes": ""
  }
 ]

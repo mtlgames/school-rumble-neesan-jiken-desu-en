@@ -19,8 +19,8 @@
   "offset": 9,
   "jp": "「えっと……ごめんなさい。\nここで少し休ませてくれる？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... I'm sorry. Would you let me rest here for a little while?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "offset": 78,
   "jp": "「うん。\n何だか愛理ちゃん、顔色良くないもん。\nそのほーがいいよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sure. You do look kinda pale, Eri-chan. I think that's best!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 156,
   "jp": "「播磨君は、花井君たちが\n運んでくれるそうだから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai-kun and Imadori-kun are going to carry Harima-kun, so...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,8 +92,8 @@
   "offset": 223,
   "jp": "「……お掃除の準備ができました」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...The cleaning things are ready.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,8 +104,8 @@
   "offset": 260,
   "jp": "「あとは私たちに任せて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Leave the rest to us.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 300,
   "jp": "「まいったなぁ……。\nこんなことになるなんて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What a mess... I never thought it would come to this.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 350,
   "jp": "「今日は何かっていうと\nヒゲに怒ってるのよね、私……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I've done nothing but get angry at Whiskers today, one way or another...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 408,
   "jp": "「そりゃーさっきのは、さすがに\nやり過ぎたと思うけど……\nそれも今までの怒りが\n爆発しちゃったってゆーか……そんな感じ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I do think I went too far back there, but... it's as if all the anger I'd stored up until now just exploded... Something like that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 530,
   "jp": "「でも、そのせいでみんなに迷惑かけて……\n何やってんのかしら」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And because of that, I'm causing trouble for everyone... What am I doing?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -181,8 +181,8 @@
   "offset": 596,
   "jp": "「うーん……どう考えても……\nヒゲが天満の部屋にいた理由が分からない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm... No matter how I think about it... I can't see why Whiskers was in Tenma's room.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 670,
   "jp": "「でも分からないまま不意打ちかけた私も……\nちょっとは悪いよーな気が……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then again, I ambushed him without knowing that... so perhaps it was a tiny bit my fault, too...",
+  "status": "done",
   "notes": ""
  }
 ]

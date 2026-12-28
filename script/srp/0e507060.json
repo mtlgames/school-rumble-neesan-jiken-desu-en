@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「まず気になるのは、スパイスです」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What puzzles me first of all is the spice.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 57,
   "jp": "「スパイス？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The spice?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -62,8 +62,8 @@
   "offset": 76,
   "jp": "「ええ。今回の事件にすべて共通するアイテム……\nそれは『スパイス』です」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. There is one item that every incident in this case has in common... and that's the spice.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "offset": 167,
   "jp": "「あの……播磨さんが\n姉さんの部屋で倒れていたときも、\nかたわらにスパイスの小瓶が落ちてたんです」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... When you had collapsed in Nee-san's room, Harima-san, there was a little bottle of spice lying next to you, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 268,
   "jp": "「う……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ugh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "offset": 283,
   "jp": "「播磨さん、このスパイスの小瓶に\n見覚えはありませんか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-san, have you ever seen this spice bottle before?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 345,
   "jp": "「う……し、知らねぇな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ugh... N-Nah, never seen it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 378,
   "jp": "「そ、そうですか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Oh, I see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   "offset": 416,
   "jp": "「播磨さん、何か隠しているようにも見えるけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It looks to me as if Harima-san is hiding something, but...",
+  "status": "done",
   "notes": ""
  }
 ]

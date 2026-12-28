@@ -37,8 +37,8 @@
   "offset": 9,
   "jp": "「ここにいるな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I've got you now!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 32,
   "jp": "「……あれ？　洗濯機の陰かと思ったけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Huh? I thought he'd be behind the washing machine, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 81,
   "jp": "「じゃあ、こっちの陰かな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then maybe he's behind this side?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 114,
   "jp": "「水道ホースの接続、異常なし！　……じゃなくて！\n播磨君はいないな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Water hose connection, all clear! ...Wait, that's not it! No Harima-kun here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 190,
   "jp": "「う～ん……\nじゃあ、洗濯機の中か！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm... Then he's INSIDE the washing machine!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 232,
   "jp": "「……んなわけないよね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Yeah, right...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 265,
   "jp": "「そういえば、夏休みの洗濯は\n八雲と交代でやろうって約束してたんだっけ。\nわたしまだ夏休みに入って\n一度も洗濯してないけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come to think of it, Yakumo and I promised to take turns doing the laundry over summer vacation. I haven't done it even once so far, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 395,
   "jp": "「洗濯物たまってないのかな？\nどれどれ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I wonder if the laundry's piling up. Let's have a look...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 445,
   "jp": "「……きゃっ！　やだ！\n洗濯カゴいっぱいじゃない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Eek! Oh no! The laundry basket's overflowing!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 501,
   "jp": "「いっけな～い！\nわたしが忘れてた分だよ、これ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oopsie! This is all from the turns I forgot!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 555,
   "jp": "「ごめんね、八雲……\nすぐやるから許して！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sorry, Yakumo... I'll do it right now, so please forgive me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 603,
   "jp": "「えっと、洗濯ネットは……\nあれ？　どこかな？\n久しぶりでどこに何があったか忘れちゃったよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's see, the laundry net's... Huh? Where is it? It's been so long, I've forgotten where everything goes.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -181,8 +181,8 @@
   "offset": 698,
   "jp": "「あーあ、いつも八雲に頼りっきりだって証拠だね……\n重ね重ね、ごめんよ八雲……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sigh... That just proves how much I always leave to Yakumo... I'm sorry, Yakumo, again and again...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 782,
   "jp": "「え～とそれから、洗剤は確か棚の上に……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ummm, and I think the detergent was up on the shelf...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   "offset": 829,
   "jp": "「あ、これだこれだ。\nどのくらい入れたらいいんだろ？\nこのくらいかな……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, here it is, here it is. How much am I supposed to put in? About this much...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,8 +217,8 @@
   "offset": 908,
   "jp": "「適当でいいや、えい！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, whatever, that'll do! There!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "offset": 937,
   "jp": "「これでよしっと！\nふぅ……さぁて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And that's that! Phew... Now then...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -241,8 +241,8 @@
   "offset": 981,
   "jp": "「あっ！　いけない！！\nわたし、播磨君を捜してたんじゃない！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah! Oh no!! I was supposed to be looking for Harima-kun!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -253,8 +253,8 @@
   "offset": 1049,
   "jp": "「行かなきゃ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I've got to go!",
+  "status": "done",
   "notes": ""
  }
 ]

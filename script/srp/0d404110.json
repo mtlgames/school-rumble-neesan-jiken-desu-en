@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「か、間一髪っ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Th-That was way too close!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 41,
   "jp": "「まだまだぁ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm not done yet!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 62,
   "jp": "「たあぁぁぁぁぁぁっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Haaaaaaah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 89,
   "jp": "「いつまで逃げてるんですか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How long are you going to keep running away!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 126,
   "jp": "「くっ、くそ～っ、キリがねーぞ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ugh, dammit, there's no end to this...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 167,
   "jp": "かわし続ける\n攻撃に転じる{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Keep dodging\\nGo on the attack",
+  "status": "done",
   "notes": ""
  }
 ]

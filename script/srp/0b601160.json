@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「……いや、待て。\n花井がそんな卑怯な真似をするわけがねぇ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...No, wait. No way would Hanai pull a cowardly stunt like that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,8 +33,8 @@
   "offset": 75,
   "jp": "「こんな真っすぐなヤツ……、そうは見つからねぇ。\n絶滅間近の超天然記念物に指定したっていいくらいだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You don't find many guys as straight as him... They oughta put him on the list of super-protected species on the brink of extinction.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 179,
   "jp": "「ま……俺がこんなこと思ってるなんてことは、\n死んでも言えねぇけどな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well... I'd sooner die than tell anybody I think that, though.",
+  "status": "done",
   "notes": ""
  }
 ]

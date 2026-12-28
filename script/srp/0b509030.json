@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「もう一度、アドレスを調べ直してみるか。\nひょっとしたら、誰かの番号が……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Guess I'll go through my contacts one more time. Maybe I've got somebody's number after all...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "offset": 100,
   "jp": "「チッ……やっぱりねぇか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tch... Nope, nothin'...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
   "offset": 135,
   "jp": "「誰だ、こんな非常時に？\nしかも、番号非通知かよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Who's callin' at a time like this? And from a blocked number, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 193,
   "jp": "「もしも～し、こちら播磨ッスけど？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hello, uh, Harima speakin'?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,8 +102,8 @@
   "offset": 241,
   "jp": "「あ、播磨君？\nその様子だと、目を覚ましたようね？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, Harima-kun? I take it you're awake.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -114,8 +114,8 @@
   "offset": 297,
   "jp": "「って、高野！？\nオメー、どうして俺の番号を……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait, Takano!? How'd you get my number...!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "offset": 353,
   "jp": "「まあ、細かいことはいいじゃない。\nそれより、これから大変なことが起きるから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Never mind the details. More importantly, something terrible is about to happen.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "offset": 435,
   "jp": "「なにっ！　それってまさか、塚本の身に！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!? Don't tell me it's gonna happen to Tsukamoto!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,8 +150,8 @@
   "offset": 484,
   "jp": "「それは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The difference is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "offset": 503,
   "jp": "「あ……バイト先からキャッチが入ったみたい。\nじゃ、切るわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah... Work is on the other line. I'm hanging up now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,8 +174,8 @@
   "offset": 569,
   "jp": "「おい！　言いかけて切るんじゃねー！\n聞いてンのか、高野！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey! Don't hang up in the middle of a sentence! You listenin' to me, Takano!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,8 +186,8 @@
   "offset": 635,
   "jp": "「あっさり切りやがった……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She just hung up on me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -198,8 +198,8 @@
   "offset": 668,
   "jp": "「だが、高野はこの街にいるハズ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But Takano's gotta be somewhere in this town...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -210,8 +210,8 @@
   "offset": 709,
   "jp": "「電話口から、何かヒントになるような音は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Was there any sound on the phone that might be a clue...?",
+  "status": "done",
   "notes": ""
  }
 ]

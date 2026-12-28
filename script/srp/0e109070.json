@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「あまり気は進まないけれど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm not very keen on this, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,8 +33,8 @@
   "offset": 48,
   "jp": "「どうしてもやらなくちゃいけないのなら、もう一度\n同じことをやってもらおう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If there's no way around it, I'll just have him do the same thing again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 137,
   "jp": "「高野先輩、やっぱりもう一度同じ試験をやってもら\nいましょう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Takano-senpai, let's have him take the same test one more time.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,8 +89,8 @@
   "offset": 210,
   "jp": "「ふむ……今ひとつ賛同しかねるな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm... I can't quite get behind that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,8 +102,8 @@
   "offset": 249,
   "jp": "「えっ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -114,8 +114,8 @@
   "offset": 264,
   "jp": "「どうせならもっと目先の変わったことをしたいじゃ\nないか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If we're doing this, don't you want to try something more novel?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "offset": 328,
   "jp": "「そ、そういうものじゃないと思うんですが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-I don't think that's the point...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "offset": 379,
   "jp": "「サラ、キミならどうしたい？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sarah, what would you do?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -165,8 +165,8 @@
   "offset": 423,
   "jp": "「そうですねぇ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let me see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "offset": 448,
   "jp": "「あの、さっきの試験は、正解の確率が三分の一だっ\nたじゃないですか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, in that last test, he had a one-in-three chance of getting it right, didn't he?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,8 +189,8 @@
   "offset": 520,
   "jp": "「だったら、もっと正解の確率が下がるようにするべ\nきじゃないかなって思うんですけれど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So I was thinking we should make the odds of getting it right a lot lower.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -201,8 +201,8 @@
   "offset": 610,
   "jp": "「なるほど。飲んでもらう茶の数をもっと増やすとい\nうわけか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see. In other words, we give him more cups of tea to drink.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -213,8 +213,8 @@
   "offset": 674,
   "jp": "「サ、サラったら……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "S-Sarah, not you, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -225,8 +225,8 @@
   "offset": 701,
   "jp": "「そのアイディア、採用」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We'll go with that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "offset": 730,
   "jp": "「わーい、やったぁ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yay! I did it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -249,8 +249,8 @@
   "offset": 757,
   "jp": "「そ、そんな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Th-That's not...",
+  "status": "done",
   "notes": ""
  }
 ]

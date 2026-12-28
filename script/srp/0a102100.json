@@ -20,8 +20,8 @@
   "offset": 11,
   "jp": "「ダメダメ。\nこんな危険な事件に他人を巻き込むなんて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, no! I can't drag other people into such a dangerous case...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,8 +32,8 @@
   "offset": 73,
   "jp": "「この先、何が起こるか分からないし……。\nここはわたし一人で聞き込みするしかないわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Who knows what might happen from here on...? I'll just have to do the legwork all on my own.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 170,
   "jp": "「どうした塚本、そんなに思いつめた顔して……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's wrong, Tsukamoto? You look like you've got the weight of the world on ya...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,8 +89,8 @@
   "offset": 230,
   "jp": "「えっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,8 +101,8 @@
   "offset": 243,
   "jp": "「もしかして、この事件をたった一人で背負い込もうな\nんて考えてるんじゃねえのか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You ain't thinkin' of shoulderin' this whole case by yourself, are you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,8 +113,8 @@
   "offset": 327,
   "jp": "「ど、どうして分かったの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-How did you know?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "offset": 360,
   "jp": "「お前の考えてることなら何だって分かるさ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I always know what you're thinkin'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,8 +137,8 @@
   "offset": 407,
   "jp": "「播磨君……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 426,
   "jp": "「このヤマ、俺にも手伝わしちゃもらえねえか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Won't you let me in on this case, too?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "offset": 477,
   "jp": "「でも、どんな危険が待ち受けてるか分からないよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But we don't know what kind of danger is waiting for us!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 530,
   "jp": "「なら、尚更女の子一人に任せるわけにはいかねえぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then that's all the more reason I can't leave it to a girl on her own.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -198,8 +198,8 @@
   "offset": 592,
   "jp": "「じゃ、播磨君、天満の助手に任命ね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun is hereby appointed Tenma's assistant.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -210,8 +210,8 @@
   "offset": 633,
   "jp": "「だぁ～、てめぇ、シリアスなムードを壊すんじゃねえ\nよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gaaah! Don't go wreckin' the serious mood, damn it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -222,8 +222,8 @@
   "offset": 693,
   "jp": "「そんなことよりも早く聞き込み始めた方がいいんじゃ\nない？　事件解決には初動捜査が重要だっていうし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "More to the point, shouldn't you start asking around? They say the first few hours are crucial to solving a case.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,8 +234,8 @@
   "offset": 797,
   "jp": "「そうだね。さっそく聞き込み開始よ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're right! Let the legwork begin!",
+  "status": "done",
   "notes": ""
  }
 ]

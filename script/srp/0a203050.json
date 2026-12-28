@@ -22,8 +22,8 @@
   "offset": 7,
   "jp": "「お待たせ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sorry to keep you waiting.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 33,
   "jp": "「うわっ、晶ちゃん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa, Akira-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 60,
   "jp": "「待った？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Were you waiting long?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 77,
   "jp": "「全然……ていうかむしろ早すぎだよ。\n今電話したばっかりなのに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Not at all... I mean, you're way too fast! I only just called you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 149,
   "jp": "「よかった。あら？　播磨君はどうしたの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good. Oh. Where is Harima-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 196,
   "jp": "「それが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, he...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 215,
   "jp": "はぐれた\n行方不明{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Got separated from me\\nWent missing",
+  "status": "done",
   "notes": ""
  }
 ]

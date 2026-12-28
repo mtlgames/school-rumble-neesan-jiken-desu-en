@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "怨恨の線？",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "A Vendetta?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -38,8 +38,8 @@
   "offset": 20,
   "jp": "「……というわけで、わたしと播磨君で、\n殺人事件の捜査をしてるんだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...And that's why Harima-kun and I are investigating a murder case...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 100,
   "jp": "「何か手がかりになるようなこと、ないかな？\n烏丸君の目撃情報とか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Do you have anything that might be a clue? Like, did you happen to see Karasuma-kun...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 183,
   "jp": "「うーん……。\n今日は部室に来るまで、誰とも会ってないですね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm... I didn't run into anybody on my way to the clubroom today.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,8 +101,8 @@
   "offset": 258,
   "jp": "「それより、姉さん、\n事件捜査なんて危険だよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "More importantly, Nee-san, investigating a case is dangerous...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,8 +113,8 @@
   "offset": 312,
   "jp": "「気持ちは分かるけど、\nそういうことは、警察に任せた方がいいと思う」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I understand how you feel, but... I think that sort of thing is better left to the police...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -143,8 +143,8 @@
   "offset": 391,
   "jp": "「ああ、そうだね。\n犯人がまだ、校内にいるかもしれないし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, true. The culprit may still be on school grounds.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,8 +170,8 @@
   "offset": 462,
   "jp": "「って、おい！\nいままでどこにいたんだよ、おめーは！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, wait a sec! Where the hell have you been all this time!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "offset": 522,
   "jp": "「ヒマだったから休んでたけど……何か？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I had nothing to do, so I took a break... Is there a problem?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -194,8 +194,8 @@
   "offset": 567,
   "jp": "「ヒマじゃねぇだろ、ヒマじゃ！\nそもそも、おめぇが塚本を煽ったんだろが！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nothin' to do, my ass! You're the one who egged Tsukamoto on in the first place!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -206,8 +206,8 @@
   "offset": 645,
   "jp": "「まあ、ここは落ち着いて話そうじゃない。\n八雲、サラ……二人にお茶を入れてあげて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's all sit down and talk calmly. Yakumo, Sarah... Make these two some tea.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,8 +218,8 @@
   "offset": 731,
   "jp": "「はい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -230,8 +230,8 @@
   "offset": 748,
   "jp": "「それじゃあ、焼きたてのパイもお出ししますね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then I'll bring out some fresh-baked pie, too!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "offset": 799,
   "jp": "「ああ、そうして」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, do that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -254,8 +254,8 @@
   "offset": 822,
   "jp": "「やったぁ！　ラッキー！\n播磨君、聞き込みしててよかったね♪」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yay! Lucky us! Aren't you glad we came to ask around, Harima-kun♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,8 +266,8 @@
   "offset": 888,
   "jp": "「ああ、そうだな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, guess so...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,8 +292,8 @@
   "offset": 926,
   "jp": "「ま、これはこれで……。\n余計なのを無視すれば、\n天満ちゃんとお茶してるってことだしな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, this ain't half bad... If I just ignore the extras, I'm havin' tea with Tenma-chan.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -304,8 +304,8 @@
   "offset": 1017,
   "jp": "「ところで、天満。\n事件に関してなんだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "By the way, Tenma. About this case...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -316,8 +316,8 @@
   "offset": 1069,
   "jp": "{T:E2808080}「怨恨……という線は考えられない？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:E2808080}Have you considered the possibility... of a vendetta?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -328,8 +328,8 @@
   "offset": 1118,
   "jp": "{T:E3808080}「えんこん……？？？\nゴメン、英語はちょっと苦手で……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:E3808080}Ven... detta...??? Sorry, I'm not so good with foreign words...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -340,8 +340,8 @@
   "offset": 1186,
   "jp": "「怨恨……。\nうらむこと、うらみ。\n例――怨恨による犯罪」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Vendetta. A bitter grudge; a feud. Example: \"A crime driven by a vendetta.\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -352,8 +352,8 @@
   "offset": 1247,
   "jp": "「ああ、サスペンスドラマによく出てくるアレか。\n現実でも、それが動機の事件は多いらしいぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, that thing that's always comin' up in suspense dramas. They say it's behind a lot of real-life cases, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -364,8 +364,8 @@
   "offset": 1341,
   "jp": "「そんな……\n晶ちゃん、ヒドいよ！\n烏丸君は人から恨まれるような人じゃないし！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What...? Akira-chan, that's awful! Karasuma-kun isn't the kind of person anyone would hold a grudge against!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -376,8 +376,8 @@
   "offset": 1424,
   "jp": "「ね、播磨君！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Right, Harima-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -388,8 +388,8 @@
   "offset": 1445,
   "jp": "{T:E4808080}「って、俺に振るなよ、天満ちゃん。\nあいつに関する情報なんて、\n性別以外、まったくのゼロだぜ」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:E4808080}Whoa, don't throw that one at me, Tenma-chan. Aside from the fact that he's a guy, I know absolutely zilch about him!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -400,8 +400,8 @@
   "offset": 1550,
   "jp": "「だが、一応は答えておかないとな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Still, guess I gotta give her some kinda answer...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -412,8 +412,8 @@
   "offset": 1593,
   "jp": "よく知らない\n悪い奴じゃない\n意外と裏では……{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "I don't really know him\\nHe ain't a bad guy\\nMaybe he's got a hidden side...",
+  "status": "done",
   "notes": ""
  }
 ]

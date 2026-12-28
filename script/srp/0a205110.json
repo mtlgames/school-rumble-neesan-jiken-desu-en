@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「今鳥君は頼りにならないな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Imadori-kun is no help at all...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 55,
   "jp": "「これからどうする？　他を当たるか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So what now? Try somebody else?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,8 +78,8 @@
   "offset": 107,
   "jp": "「何？　これからどっか行くの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What, what? You girls going somewhere fun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,8 +90,8 @@
   "offset": 144,
   "jp": "「勘違いするなよ、遊びじゃないんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't get the wrong idea. We're not playing around here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,8 +102,8 @@
   "offset": 185,
   "jp": "「そうだ、今鳥君も捜査に加わってよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I know! Imadori-kun, join our investigation!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -114,8 +114,8 @@
   "offset": 226,
   "jp": "「捜査？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Investigation?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "offset": 241,
   "jp": "「うん、一緒に烏丸君を捜すの手伝ってほしいんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, I'd like you to help us look for Karasuma-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "offset": 294,
   "jp": "「え～、なんか面倒くさそうだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aww, that sounds like kind of a drag.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,8 +150,8 @@
   "offset": 331,
   "jp": "「オメーな、ちったぁ人の役に立つことしたらどうなん\nだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Look, you, how about doing something useful for somebody for once in your life?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "offset": 391,
   "jp": "「じゃあ、捜すの手伝ったら、美コちんデートしてくれ\nる？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, so if I help you look, will you go on a date with me, Miko-chin?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,8 +174,8 @@
   "offset": 453,
   "jp": "「な、どうして、あたしがデートなんかしなきゃならな\nいんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wha-- Why should I have to go on a date with you!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,8 +186,8 @@
   "offset": 517,
   "jp": "「デートしてくれないなら、手伝わない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No date, no help.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -198,8 +198,8 @@
   "offset": 560,
   "jp": "「ああ、そんな条件を呑むくらいなら、お前の手伝い\nなんていらねーよ。なあ、塚本」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Fine! If that's the deal, then we don't need your help. Right, Tsukamoto?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -222,8 +222,8 @@
   "offset": 655,
   "jp": "「う～ん、どうしよう……。\n人手は一人でも多い方がいいんだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm, what should I do...? We could really use every extra pair of hands we can get...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,8 +234,8 @@
   "offset": 727,
   "jp": "美コちゃんとデートさせる\n今鳥君は諦める{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Make Miko-chan go on a date\\nGive up on Imadori-kun",
+  "status": "done",
   "notes": ""
  }
 ]

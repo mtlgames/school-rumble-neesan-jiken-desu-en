@@ -29,8 +29,8 @@
   "offset": 11,
   "jp": "「ん～ン？　カツカレー？　これって、縁起いいかも！\nカツで勝負に勝つって言うじゃない？\nインド人のお店にもカツカレーってあるんだね～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm? Katsu curry? Ooh, this might be good luck! They say katsu helps you win, because it sounds just like \"victory\"! So even Indian restaurants have katsu curry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -41,8 +41,8 @@
   "offset": 148,
   "jp": "「あれ？　でも、カツカレーって日本人が発明した料理\nだってテレビで観た気もする……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? But I think I saw on TV that katsu curry was invented by the Japanese...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,8 +53,8 @@
   "offset": 236,
   "jp": "「それって、怪しいんでない！？\nなんでインド人がそのカツカレーをわざわざ置いてるの\nよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Isn't that kinda fishy!? Why would Indian people go out of their way to serve katsu curry!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,8 +65,8 @@
   "offset": 329,
   "jp": "「ふっ……あっという間に尻尾を出したわね、インド人\nのカレー職人！　このお店でカツカレーを出している理\n由、それは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heh... You showed your true colors in no time at all, curry chef from India! The reason you serve katsu curry in this shop is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,8 +77,8 @@
   "offset": 452,
   "jp": "「日本人である烏丸君から盗んだスパイスを、日本独自\nのカレー料理で提供したかったからよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...because you wanted to take the spice you stole from Karasuma-kun, who's Japanese, and serve it in a curry dish that's unique to Japan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,8 +101,8 @@
   "offset": 555,
   "jp": "「てことは……このカツカレーを食べれば、すべてわか\nるはずよ！\nあのっ！　カツカレーお願いします！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Which means... once I eat this katsu curry, everything will become clear! Excuse me! One katsu curry, please!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,8 +113,8 @@
   "offset": 658,
   "jp": "「待っててね、烏丸君！\n今からカツカレーを食べて動かぬ証拠をつかむから！\nもしかしたら犯人は、インド人を装った日本人……\nって可能性もあるかも……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait for me, Karasuma-kun! I'm about to eat katsu curry and get solid proof! Maybe the culprit is really a Japanese person pretending to be Indian...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "offset": 810,
   "jp": "「ともかく、何が起こってもいいように心の準備しとか\nなきゃ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Anyway, I have to prepare myself, so I'm ready for whatever happens!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,8 +137,8 @@
   "offset": 876,
   "jp": "「来たね、疑惑のカレーライス……\n覚悟っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So you've come, curry rice of suspicion... Prepare yourself!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 926,
   "jp": "「……ん！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Mm!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "offset": 945,
   "jp": "「おいしい！！\nすんごく、美味しい～！　カツもおっきい～～～♪\n満足、満足」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's good!! It's so, so goood! And the katsu is huuuge♪ I'm happy, so happy!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 1024,
   "jp": "「……あっ！　いけない！　疑惑のスパイスは……\nう～ん、これじゃないみたい……\n急いで食べて、次に行かなくちゃ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Oh! Oops! The suspicious spice... Hmmm, I don't think this is it... I'd better hurry up and eat, and get to the next one!",
+  "status": "done",
   "notes": ""
  }
 ]

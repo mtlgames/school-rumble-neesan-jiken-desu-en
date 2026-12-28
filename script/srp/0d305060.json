@@ -26,8 +26,8 @@
   "offset": 9,
   "jp": "「美コちん、カレー……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Miko-chin, your curry...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -38,8 +38,8 @@
   "offset": 38,
   "jp": "「あれ？　どこに行くのさ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Where are you going?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 71,
   "jp": "「ねぇねぇ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, hey...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -62,8 +62,8 @@
   "offset": 92,
   "jp": "「美コちんってばっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "C'mooon, Miko-chin!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,8 +89,8 @@
   "offset": 126,
   "jp": "「ついてくるな！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Quit following me!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,8 +101,8 @@
   "offset": 151,
   "jp": "「そんなこと言わないで、一緒にカレー食べようよぉ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't be like thaaat. Let's eat curry together!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,8 +113,8 @@
   "offset": 206,
   "jp": "「イヤだっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No way!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "offset": 223,
   "jp": "「ほらほら、カレーのいい匂いだよ～。\n食べたくなってきたでしょう？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Look, look, smell that yummy curryyy. Doesn't it make you want some?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,8 +137,8 @@
   "offset": 295,
   "jp": "「いらん！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, thanks!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 314,
   "jp": "「ほれほれ、特製スパイス入りだよーん。\nあーんして、あ～～～んっ♪」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "See, see, it's got a special spice in iiit. Say \"aaah.\" Aaaaaah♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "offset": 386,
   "jp": "「いい加減にしろっ、気色悪いっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Cut it out already, you're creeping me out!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 427,
   "jp": "「いてーよ！\nタンコブの上から殴ったぁ～……！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oww! You hit me right on the luuump...!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,8 +197,8 @@
   "offset": 492,
   "jp": "「しつこすぎるお前が悪いっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's what you get for being such a pest!",
+  "status": "done",
   "notes": ""
  }
 ]

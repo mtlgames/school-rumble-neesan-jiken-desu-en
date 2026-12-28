@@ -24,8 +24,8 @@
   "offset": 9,
   "jp": "「そうね。だから、すぐ傘を買ったわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's right. So I bought an umbrella on the spot.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 59,
   "jp": "「雨が降ってる時は傘が値上がりするのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You know, umbrellas get more expensive when it's raining.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 104,
   "jp": "「値上がり？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "More expensive?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -88,8 +88,8 @@
   "offset": 132,
   "jp": "「そーそー。要するにな。\n沢近みてーに傘を持ってない人は、\nさっきみたいな夕立は困るだろ？\nすぐにでも傘が欲しくなるワケだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yep, yep. See, Sawachika, folks with no umbrella, like you, are in a real fix in a downpour like that, right? So they want one right away.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 258,
   "jp": "「確かにね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Certainly.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 275,
   "jp": "「いつもは売れない１００円の傘が、\n２００円、３００円でもバンバン売れるって、\nそーゆー理屈」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So the 100-yen umbrellas nobody ever buys sell like crazy, even at 200 or 300 yen. That's how it works.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 372,
   "jp": "「あ～、なるほどね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ahh, I see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 397,
   "jp": "「愛理ちゃん、気付かなかったの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You didn't notice, Eri-chan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 436,
   "jp": "「値段なんて気にしてなかったもの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I wasn't paying any attention to the price.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 475,
   "jp": "「ははっ。沢近らしーな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Haha. That's so you, Sawachika.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 504,
   "jp": "「そ……それより、お店の人が\nクレジットカードの扱い方も知らなくって\nそっちの方が困ったわよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-Never mind that. The shopkeeper didn't even know how to handle a credit card. That was the real nuisance.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,8 +184,8 @@
   "offset": 601,
   "jp": "「傘もカードでお買い物か……すげぇ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She even buys umbrellas on plastic... Unreal.",
+  "status": "done",
   "notes": ""
  }
 ]

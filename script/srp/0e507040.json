@@ -30,8 +30,8 @@
   "offset": 9,
   "jp": "「だいじょうぶですか、播磨さん。\n頭はまだ痛みませんか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Are you all right, Harima-san? Does your head still hurt?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -62,8 +62,8 @@
   "offset": 80,
   "jp": "「ああ、だいじょうぶだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nah, I'm fine.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,8 +74,8 @@
   "offset": 109,
   "jp": "「それより……塚本たちの姿が見えねぇが」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Anyway... I don't see Tsukamoto and the others around.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "offset": 154,
   "jp": "「それが、実は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, the truth is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 179,
   "jp": "「……というわけで、みんな揃って\n街に行ってしまいました」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...And so they all went off into town together.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "offset": 241,
   "jp": "「な……なんだそりゃ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What the hell?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 268,
   "jp": "「す、すみません」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-I'm sorry.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 291,
   "jp": "「あ、いや、別に妹さんを責めてるわけじゃねぇから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, no, I ain't blamin' you or anything, Little Sis.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -146,8 +146,8 @@
   "offset": 346,
   "jp": "「そ、そうですね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-No, of course not...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   "offset": 373,
   "jp": "「あ、あの……播磨さん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Um... Harima-san?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,8 +170,8 @@
   "offset": 404,
   "jp": "「ん？　なんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? What is it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "offset": 425,
   "jp": "「播磨さんは、今回の一連の事件の犯人が\n誰か、見当はついているんですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-san, do you have any idea who the culprit behind this string of incidents is?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -194,8 +194,8 @@
   "offset": 503,
   "jp": "「いや、まるでわからん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nah, not a clue.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -206,8 +206,8 @@
   "offset": 532,
   "jp": "「まぁ、どうやら俺が襲われたのは\n今回の件とは直接関係ないみてぇだけどよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, seems like me gettin' attacked doesn't have anything to do with this case directly.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,8 +218,8 @@
   "offset": 610,
   "jp": "「はい？　なにか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes? Did you say something...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -230,8 +230,8 @@
   "offset": 637,
   "jp": "「いや、なんでもねぇ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nah, it's nothin'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "offset": 664,
   "jp": "「あの……私なりに\nちょっと考えてみたんですけれど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... I've been doing a little thinking of my own.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -254,8 +254,8 @@
   "offset": 720,
   "jp": "「おっ、そりゃあちょっと興味あるな。\n聞かせてくれねぇか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh yeah? Now that I'd like to hear. Mind tellin' me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,8 +266,8 @@
   "offset": 784,
   "jp": "「はい、わかりました」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Not at all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -278,8 +278,8 @@
   "offset": 811,
   "jp": "犯人の目的のこと\nスパイスのこと\n高野先輩のこと{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "The culprit's motive\\nThe spice\\nTakano-senpai",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "烏丸がここに？",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma Was Here?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -41,8 +41,8 @@
   "offset": 26,
   "jp": "「あら、ハリオじゃない♪」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh my, if it isn't Hario♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,8 +53,8 @@
   "offset": 57,
   "jp": "「わぁ……夏休みなのに、会いに来てくれたの？\n嬉しいな～♪」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wow... You came all this way to see me, even during summer vacation? I'm so happy♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 130,
   "jp": "{T:E5808080}「ハリオ……？\n播磨君の下の名前って、そうだっけ？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:E5808080}Hario...? Is that really your first name, Harima-kun?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 203,
   "jp": "「ペン……いや、ニックネームさ。\nダチの間じゃ、そう呼ばれたり、\n呼ばれなかったりするんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's my pen... I mean, it's a nickname. My buddies call me that sometimes. And sometimes they don't.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 298,
   "jp": "「へぇ……知らなかったよ。\nハリオって、ちょっと可愛いね♪」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ohhh... I never knew! Hario's kind of a cute name♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -146,8 +146,8 @@
   "offset": 362,
   "jp": "「サ、サンキュー。\nできればその名で呼ばないでくれ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Th-Thanks. But if you could not call me that, that'd be great.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "offset": 429,
   "jp": "「天満ちゃんがどうしてもっていうから、\nしょーがなかったが……\nできればここには来たくなかったぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma-chan insisted, so I didn't have a choice... but this is the last place I wanted to come.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,8 +188,8 @@
   "offset": 530,
   "jp": "「このお姉さん……\n天然でポロッと、天満ちゃんに知られたくない\n俺のヒミツを口にしそうだしな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This Onee-san's such a space case, she could blurt out the secrets I don't want Tenma-chan hearin' any second...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "offset": 631,
   "jp": "{T:E6808080}「たとえば……\n俺がハリマ☆ハリオなんつーペンネームで、\nこっ恥ずかしい漫画描いてるコトとか……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:E6808080}Like, say... how I draw stupidly embarrassin' manga under the pen name Hario☆Harima...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,8 +212,8 @@
   "offset": 740,
   "jp": "{T:E7808080}「あっ、そうだ！\nこの前見せてもらったハリオの漫画だけど……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:E7808080}Oh, that's right! About that manga you showed me the other day, Hario...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,8 +224,8 @@
   "offset": 814,
   "jp": "「さあ～～～っ！　天満ちゃん！\nさっそく聞き込みを始めようぜぇ～～～い！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Awwwright! Tenma-chan! Let's get right down to the questionin', shall weee!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,8 +236,8 @@
   "offset": 892,
   "jp": "「おっ、播磨君、やる気まんまんだね！\nいい助手を持てて、わたしは幸せだよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ooh, you're raring to go, Harima-kun! I'm so lucky to have such a good assistant!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,8 +248,8 @@
   "offset": 970,
   "jp": "「それじゃ、え～と……。\n姉ヶ崎先生、お聞きしたいことがあるんですけど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now then, let's see... Anegasaki-sensei, there's something we'd like to ask you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -260,8 +260,8 @@
   "offset": 1046,
   "jp": "「ん？　ん～～～？\nあなたって、もしかして……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? Hmmm? Could it be that you're...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,8 +272,8 @@
   "offset": 1098,
   "jp": "「えっ？　えっ？\nなになにっ！？　逆に聞き込みですか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Huh? What, what!? Are you questioning me instead!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,8 +284,8 @@
   "offset": 1160,
   "jp": "「なるほど、ヒロインのモデルはこの子なんだね。\nうん、雰囲気とらえてるよ、ハリオ♪」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see, so this girl's the model for your heroine! Mm-hmm, you really captured her, Hario♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -296,8 +296,8 @@
   "offset": 1248,
   "jp": "「マイガッ！！\n天満ちゃんに知られたくない俺のヒミツその２……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "My God!! There goes secret number two that I can't let Tenma-chan find out...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -308,8 +308,8 @@
   "offset": 1316,
   "jp": "「俺の好きな子イコール天満ちゃんを、\n漫画のヒロインにしてるまでっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That the girl I love, aka Tenma-chan, is the heroine of my own damn manga!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "offset": 1392,
   "jp": "「あ、そうだ……\n塚本さん、男の子の好きって気持ちには、\nちゃんと気づいてあげないとダメだゾ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, that's right... Tsukamoto-san, when a boy has feelings for you, you've really got to notice them, okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -332,8 +332,8 @@
   "offset": 1491,
   "jp": "「うぅ……何のことだか分からないよ～！\nわたしの知らないところで、何かが起こってるの！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uuugh... I have no idea what she's talking about! Is something going on that I don't know about!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -344,8 +344,8 @@
   "offset": 1585,
   "jp": "「播磨君、何か知ってる……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Do you know anything, Harima-kun...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,8 +356,8 @@
   "offset": 1620,
   "jp": "「いや～～～、俺にはさっぱりだぜ～～～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nooope, beats meee! I got no cluuue!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -368,8 +368,8 @@
   "offset": 1665,
   "jp": "「あれぇ……？\nハリオが好きな子って……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huuuh...? But Hario, isn't the girl you like...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,8 +380,8 @@
   "offset": 1711,
   "jp": "「だぁ～～～っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "GAAAAAH!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -392,8 +392,8 @@
   "offset": 1736,
   "jp": "「お姉さん、すんません……。\nここは何も言わず、\n塚本の話を聞いてやってください」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Onee-san, I'm beggin' you... Please don't say another word. Just hear Tsukamoto out.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -404,8 +404,8 @@
   "offset": 1821,
   "jp": "「それと、俺と塚本は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And about me and Tsukamoto...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -416,8 +416,8 @@
   "offset": 1852,
   "jp": "「うん……今のでなんとなく分かった。\n二人は付き合ってるワケじゃないんだね？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mm... I think I get the picture now. You two aren't actually going out, are you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -428,8 +428,8 @@
   "offset": 1934,
   "jp": "「ごめんごめん。\n二人して入ってきたから、勘違いしちゃったよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sorry, sorry! You came in together, so I got the wrong idea.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -440,8 +440,8 @@
   "offset": 2000,
   "jp": "「気にしないでください。\nいずれ告白しようとは思ってるッスから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't worry about it. I'm plannin' on tellin' her how I feel one of these days.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -452,8 +452,8 @@
   "offset": 2068,
   "jp": "「あの～。\nお取り込みのところ、申し訳ないんですが～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Excuse meee... I hate to interrupt when you two are so busy, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -464,8 +464,8 @@
   "offset": 2126,
   "jp": "「おっと、すまなかったな。\nさあ、聞き込みを始めてくれ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoops, my bad. Go ahead, start askin' your questions.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "offset": 2186,
   "jp": "「その前に……\n播磨君、ちょっとこっち……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Before that... Harima-kun, come here a second...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -488,8 +488,8 @@
   "offset": 2234,
   "jp": "「どうしたんだ、塚本？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's up, Tsukamoto?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -500,8 +500,8 @@
   "offset": 2263,
   "jp": "「ヒューヒュー！　憎いよっ！\nキミも隅に置けないねぇ♪」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Woo-hoo! You sly dog, you! You're quite the ladies' man, aren't you♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,8 +512,8 @@
   "offset": 2323,
   "jp": "「は……？\nなに言ってんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...? What are you talkin' about?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -524,8 +524,8 @@
   "offset": 2357,
   "jp": "「またまた……とぼけちゃって、このぉ！\n姉ヶ崎先生と、いい雰囲気じゃない～♪」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, come on... Don't play dumb with me, mister! You and Anegasaki-sensei were looking awfully cozy♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -536,8 +536,8 @@
   "offset": 2439,
   "jp": "「はぁ～～～っ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaaaat!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -548,8 +548,8 @@
   "offset": 2464,
   "jp": "「ヤッベェ……。\n天満ちゃん、カンッペキに誤解してるぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, crap... Tenma-chan's got completely the wrong idea.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -560,8 +560,8 @@
   "offset": 2524,
   "jp": "「一難去って、また一難かよ……。\nここはキッチリ、誤解を解いておかないとな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Out of the fryin' pan, into the fire... I gotta set her straight, right here and now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -572,8 +572,8 @@
   "offset": 2604,
   "jp": "保健室の常連だ\n初恋の人だった\n先生が一方的に……{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "I'm a nurse's office regular\\nShe was my first love\\nIt's all on her side...",
+  "status": "done",
   "notes": ""
  }
 ]

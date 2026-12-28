@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「気持ちは分かるけどさ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I get how you feel, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 51,
   "jp": "「どうだか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I rather doubt that...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 72,
   "jp": "「まぁ、機嫌直せよ。\n塚本が困っているんだ、助けてやらなきゃ。\nあたしら、友達なんだぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "C'mon, cheer up. Tsukamoto's in trouble, we've gotta help her. We're her friends, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 163,
   "jp": "「友達だからって、無理なことに付き合う必要はないわ。\nくだらない騒ぎのせいで、夏の貴重な一日が犠牲になる\nのはイヤだもの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Being friends doesn't mean I have to go along with the impossible. I won't have a precious day of summer sacrificed to some ridiculous fuss.",
+  "status": "done",
   "notes": ""
  }
 ]

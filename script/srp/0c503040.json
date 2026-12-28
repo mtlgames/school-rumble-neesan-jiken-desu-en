@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「ねえ。美琴は今の、どー思う？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Say, Mikoto. What do you make of that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 55,
   "jp": "「は？　どーって、そりゃー……\nいくら塚本でも根拠もなく言わねーと\n思うし……詳しく訊いてみねぇとな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? What do I make of it...? Well, I don't think even Tsukamoto would say that with nothing to back it up... We'll have to get the details.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -62,8 +62,8 @@
   "offset": 160,
   "jp": "「うん……えっと～、なんてゆーのかな、\nそりゃねーだろオイ、みたいな意見はない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Right... Um, how shall I put this? Don't you have any opinions more along the lines of \"Oh, come on, no way\"?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,8 +74,8 @@
   "offset": 246,
   "jp": "「……いや。\n言いてぇんなら自分で言えば？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Nope. If you wanna say it, how about you say it yourself?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "offset": 294,
   "jp": "「な……なるほどね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I... I see your point...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 323,
   "jp": "「とりあえず話を聞いてやろーぜ。\n突っ込むのは、それからでもいーだろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's just hear her out for now. We can poke holes in it after that, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "offset": 397,
   "jp": "「……うん、そうね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Yes, I suppose so.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 431,
   "jp": "「そこ！　ムダグチ厳禁よ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You there! No idle chatter!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -146,8 +146,8 @@
   "offset": 462,
   "jp": "「え……いや、ムダグチって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What...? No, it wasn't idle...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   "offset": 499,
   "jp": "「おい、しかられたじゃねーか！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, now you got us in trouble!",
+  "status": "done",
   "notes": ""
  }
 ]

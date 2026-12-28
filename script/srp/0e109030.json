@@ -19,8 +19,8 @@
   "offset": 11,
   "jp": "「花井先輩には申し訳ないけれど、やっぱり……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I feel bad for Hanai-senpai, but I still think...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 71,
   "jp": "「みなさんにご迷惑はかけられません。花井先輩には\n今日は遠慮していただければと思います……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I can't let this trouble everyone. I'd like to ask Hanai-senpai to leave it for today...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,8 +74,8 @@
   "offset": 176,
   "jp": "「や、八雲君！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yakumo-kun!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,8 +101,8 @@
   "offset": 206,
   "jp": "「ふむ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,8 +113,8 @@
   "offset": 223,
   "jp": "「ごめんなさい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sorry.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "offset": 244,
   "jp": "「そ、そんな……つれないことを言わんでくれ、八雲\n君～っ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-Nooo... Do not be so cold to me, Yakumo-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 323,
   "jp": "「……気が変わった」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I've changed my mind.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "offset": 348,
   "jp": "「はい…？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Pardon...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 365,
   "jp": "「私が許可する……花井君、入部試験を受けてよし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll allow it... Hanai-kun, you may take the entrance test.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 418,
   "jp": "「た、高野先輩？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "T-Takano-senpai?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,8 +197,8 @@
   "offset": 441,
   "jp": "「ほ、本当か、高野部長！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "D-Do you mean it, President Takano!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,8 +209,8 @@
   "offset": 472,
   "jp": "「ただし……試験は一回きり。どんな結果が出ても、\n一切文句なし、でいいな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "However... the test happens only once. Whatever the result, no complaints. Agreed?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,8 +221,8 @@
   "offset": 552,
   "jp": "「ああ、それで充分だ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, once is all I need.",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -22,8 +22,8 @@
   "offset": 11,
   "jp": "「ここは捜索の基本、聞き込みだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll go with the basics of any search. Askin' around.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "offset": 48,
   "jp": "「おっ、ちょうどいいトコロに、\n気の弱そうな中坊が……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, perfect timin'. There's a timid-lookin' middle schooler...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -62,8 +62,8 @@
   "offset": 117,
   "jp": "「おい、ちょっといいか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, got a minute?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,8 +74,8 @@
   "offset": 148,
   "jp": "「違う違う……カツアゲじゃねえよ！\nそんなビビんなって」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, no... This ain't a shakedown! Don't be so scared!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "offset": 208,
   "jp": "「って、逃げんじゃねぇぞ、コラァ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, don't you run away from me, you little punk!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 249,
   "jp": "「あ……\n街ゆくみなさん、驚かせちゃってスンマセン。\nボク、見た目は怖いけど、心は少年なんスよ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... Sorry for scarin' you, good people of the town. I might look scary, but I'm just a boy at heart, y'know?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "offset": 350,
   "jp": "「なぜ俺の周りから人が消える……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why's everybody around me disappearin'...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 391,
   "jp": "「クソ……声を掛ける相手を間違えたか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Damn it... Did I pick the wrong guy to talk to?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 436,
   "jp": "「どうする……？\n次はお年寄りにターゲットを絞って……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now what...? Maybe next I'll zero in on old folks...",
+  "status": "done",
   "notes": ""
  }
 ]

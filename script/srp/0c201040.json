@@ -26,8 +26,8 @@
   "offset": 11,
   "jp": "「ひょっとして……デート中なのに\n天満とはぐれちゃったとか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Could it be... they were on a date, and he and Tenma lost each other...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -38,8 +38,8 @@
   "offset": 79,
   "jp": "「あの二人だもの……\n充分、考えられるわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "With those two... it's entirely possible.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 125,
   "jp": "「制服を着てデートって可能性も\n烏丸君なら、なきにしもあらずよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And with Karasuma-kun, I can't quite rule out a date in a school uniform, either.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -62,8 +62,8 @@
   "offset": 195,
   "jp": "「あら……？\n何か変ね……う～ん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm...? Something doesn't add up... Hmmm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,8 +74,8 @@
   "offset": 235,
   "jp": "「あ、そっか！\n天満ったら今日、補習だっけ！\nってことは……デートじゃないわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, that's right! Tenma has remedial class today! Which means... it isn't a date.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "offset": 316,
   "jp": "「はっ……待って……。\n相手が天満とは限らないじゃない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah... Wait... Who says it has to be Tenma he's with!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 378,
   "jp": "「烏丸君のことが好きな子は……\nえーっと……うーん……？\nダメ。思い当たらない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The girls who like Karasuma-kun are... um... hmmm...? No good. I can't think of a single one.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "offset": 461,
   "jp": "「……ま、別にいいか。\nこんなどーでもいいこと考えるのは\n私が退屈してるって証拠よねー……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Oh, who cares? If I'm pondering something this trivial, it only proves how bored I am...",
+  "status": "done",
   "notes": ""
  }
 ]

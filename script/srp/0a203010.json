@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "２－Ｃ女子集結",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "The Girls of 2-C Assemble",
+  "status": "done",
   "notes": ""
  },
  {
@@ -36,8 +36,8 @@
   "offset": 26,
   "jp": "「困ったな……血痕を頼りに犯人の足取りを辿ってきた\nけど血痕はここで途切れちゃってる……\n犯人はここから先、どこへ向かったのかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This is bad... I followed the culprit's trail by the bloodstains, but they stop right here... Where did the culprit go after this...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 163,
   "jp": "「捜査は完全に暗礁に乗り上げちゃったわ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The investigation has run completely aground...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 212,
   "jp": "「播磨君とは、いつの間にかはぐれちゃったし……\n誰か知恵を貸してくれる人がいればいいんだけど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And I lost Harima-kun somewhere along the way... If only there were someone who could lend me their wisdom.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 310,
   "jp": "「他に頼りになりそうな人といえば……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Who else can I count on...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 353,
   "jp": "愛理ちゃんを呼ぶ\n晶ちゃんを呼ぶ\n美コちゃんを呼ぶ{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Call Eri-chan\\nCall Akira-chan\\nCall Miko-chan",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「やっぱり今日は暑いから、アイスティーを出そう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It really is hot today, so I'll serve them iced tea.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 73,
   "jp": "「アイスティーでよろしいですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Would iced tea be all right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,8 +77,8 @@
   "offset": 121,
   "jp": "「うんうん、ＯＫだよっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yep, yep, that's A-OK!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 159,
   "jp": "「お、俺も同じモンでいいや」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-I'll have whatever she's havin'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 192,
   "jp": "「はい。ではお待ち下さい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right. Please wait just a moment...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,8 +150,8 @@
   "offset": 236,
   "jp": "「お待たせしました、どうぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you for waiting. Here you are!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "offset": 269,
   "jp": "「いただきま～す」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Down the hatch!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,8 +174,8 @@
   "offset": 292,
   "jp": "「お味はいかがですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How does it taste?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,8 +186,8 @@
   "offset": 321,
   "jp": "「……うん、おいしいよ、サラちゃん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Mmm, it's yummy, Sarah-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -198,8 +198,8 @@
   "offset": 362,
   "jp": "「よかった……気に入ってもらえて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm so glad... that you like it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -210,8 +210,8 @@
   "offset": 401,
   "jp": "「それにこの香り……甘くてステキだね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And it smells so nice... All sweet and lovely!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -222,8 +222,8 @@
   "offset": 444,
   "jp": "「はい。ブルーベリーのフレイバーティーなんです」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. It's a blueberry-flavored tea.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,8 +234,8 @@
   "offset": 497,
   "jp": "「ブルーベリー？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Blueberry?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -246,8 +246,8 @@
   "offset": 520,
   "jp": "「はい。お姉さんたち、補習のあとで眼が疲れている\nと思ったんで、眼にいいブルーベリーの紅茶を入れて\nみました」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. I thought your eyes might be tired after your remedial class, so I made blueberry tea. Blueberries are good for the eyes!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -258,8 +258,8 @@
   "offset": 633,
   "jp": "「そうなんだ！　ありがとね、サラちゃん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, really? Thanks, Sarah-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,8 +270,8 @@
   "offset": 678,
   "jp": "「眼が疲れるほど、まじめに補習を受けてくれて\nいればいいんだけれど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I only wish she took remedial class seriously enough to tire her eyes...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,8 +282,8 @@
   "offset": 754,
   "jp": "「えっと、ハリマさんは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, and how about you, Harima-san...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "offset": 802,
   "jp": "「ぷは──っ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Pwaaah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -319,8 +319,8 @@
   "offset": 823,
   "jp": "「……播磨、さん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Harima-san?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -331,8 +331,8 @@
   "offset": 848,
   "jp": "「……おかわりっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Gimme another!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,8 +343,8 @@
   "offset": 875,
   "jp": "「は、はい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yes, right away!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -355,8 +355,8 @@
   "offset": 892,
   "jp": "「ど、どうぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-Here you are.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -367,8 +367,8 @@
   "offset": 911,
   "jp": "「うむ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -379,8 +379,8 @@
   "offset": 928,
   "jp": "「わあ、播磨君、いい飲みっぷり！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wow, Harima-kun, you sure can put it away!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -391,8 +391,8 @@
   "offset": 967,
   "jp": "「……うむ。おかわりっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Mm. Another one!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -403,8 +403,8 @@
   "offset": 1000,
   "jp": "「何度もおかわりしてくれるってことは、播磨さんも\n気に入ってくれたってことなのかな……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He keeps asking for more, so does that mean Harima-san likes it, too...?",
+  "status": "done",
   "notes": ""
  }
 ]

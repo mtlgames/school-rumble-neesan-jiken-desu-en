@@ -29,8 +29,8 @@
   "offset": 9,
   "jp": "「まっすぐ行ってみるわ。天満とね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll go straight. With Tenma.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 57,
   "jp": "「わーい！　愛理ちゃんと一緒だぁ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yaaay! I'm with Eri-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "offset": 105,
   "jp": "「よし、別れよう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right, let's split up!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "offset": 137,
   "jp": "「うん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 150,
   "jp": "「行こう、愛理ちゃん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's go, Eri-chan.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 177,
   "jp": "「ＯＫ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -146,8 +146,8 @@
   "offset": 192,
   "jp": "「はぁ、はぁ……。見当たらないわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hah, hah... I don't see him anywhere.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   "offset": 233,
   "jp": "「どこ行っちゃったんだろー？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Where'd he gooo?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,8 +170,8 @@
   "offset": 268,
   "jp": "「建物にでも入り込んでたらアウトよね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If he's gone inside some building, we're out of luck...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "offset": 315,
   "jp": "「やっぱり犯人にさらわれたのかな～？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Do you think the culprit really did kidnap him?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -194,8 +194,8 @@
   "offset": 358,
   "jp": "「いや……さらう理由が……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well... what reason would anyone have to kidnap him...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -206,8 +206,8 @@
   "offset": 391,
   "jp": "「分かンないよー。\nわたしたちがつけてるって犯人が知ったら\n花井君をさらうしかないじゃないの～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You never knooow! If the culprit found out we were tailing Hanai-kun, there'd be no choice but to kidnap him!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,8 +218,8 @@
   "offset": 490,
   "jp": "「そ、そーかな……。\nその前に諦めるような気が……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-You think so...? I'd have thought they'd simply give up first...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -230,8 +230,8 @@
   "offset": 546,
   "jp": "「ついに第４の犠牲者か……。\nかわいそうな花井君……。\nでも仇はきっと討つから見守っていてね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So at last we have a fourth victim... Poor Hanai-kun... But I swear I'll avenge you, so please watch over us.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "offset": 643,
   "jp": "「……あはは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Ahaha...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -254,8 +254,8 @@
   "offset": 666,
   "jp": "「あっ……美琴だわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... It's Mikoto.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,8 +266,8 @@
   "offset": 691,
   "jp": "「沢近か。首尾はどーだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That you, Sawachika? How's it going?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -278,8 +278,8 @@
   "offset": 722,
   "jp": "「ごめん、ダメよ。そっちは？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sorry, no luck. What about you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -290,8 +290,8 @@
   "offset": 757,
   "jp": "「ぜんぜんだ。高野も同じらしい。\n一度、さっきの場所に集まろう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Not a trace. Sounds like Takano's got nothing, either. Let's all meet back at that spot.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -302,8 +302,8 @@
   "offset": 825,
   "jp": "「ええ、分かったわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, all right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,8 +314,8 @@
   "offset": 850,
   "jp": "「じゃ、あとでな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "See you in a bit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -326,8 +326,8 @@
   "offset": 873,
   "jp": "「見つからないみたい。\nさっきのトコに集合だって」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "They can't find him, it seems. She says to meet back at that spot.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -338,8 +338,8 @@
   "offset": 927,
   "jp": "「そう……しょーがないね。\nじゃあ、すぐ行こう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see... Oh, well. Then let's go, quick!",
+  "status": "done",
   "notes": ""
  }
 ]

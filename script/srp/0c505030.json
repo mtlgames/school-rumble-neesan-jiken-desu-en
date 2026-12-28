@@ -20,8 +20,8 @@
   "offset": 11,
   "jp": "「……こ、ここはゴマかすしか……\nでも、どうやって？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I-I'll just have to bluff my way through this... But how?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 78,
   "jp": "「う～ん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 97,
   "jp": "「……はッ！　こ、これだわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Oh! Th-That's it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "offset": 141,
   "jp": "「私、推理できましたー！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I've made a deduction!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 172,
   "jp": "「え゛っ！？　わたしが推理する前に！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat!? Before I've made mine!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 226,
   "jp": "「先を越されたね、姉さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She beat you to it, Nee-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 270,
   "jp": "「興味深いな。ぜひ聞かせてくれ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How intriguing. By all means, let us hear it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 307,
   "jp": "「えっと～……播磨君は\n道に迷ったんじゃないかしら？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well... Perhaps Harima-kun got lost?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 374,
   "jp": "「何だァ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Say WHAT!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,8 +197,8 @@
   "offset": 393,
   "jp": "「普通なら迷ったりしないと思うんだけど、\nさっき居間で見た播磨君って、\n少しボーッとしてたの。\n何かショックを受けたみたいに！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Normally one wouldn't, I know. But when I saw Harima-kun in the living room earlier, he was in a bit of a daze. As if he'd had some kind of shock!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,8 +209,8 @@
   "offset": 523,
   "jp": "「む～……そーだったか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm... Was he?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,8 +221,8 @@
   "offset": 554,
   "jp": "「いやー……でも言われてみると……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I dunno... but now that you mention it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,8 +233,8 @@
   "offset": 595,
   "jp": "「でも、どーして……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But why is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,8 +245,8 @@
   "offset": 622,
   "jp": "「どうして血を流してるか……それは、\nつまずいて転んでタンスで頭を打ったのよ！\n人のお家って、何でもないのに歩きにくく\n感じるコトってあるでしょ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why is he bleeding? Because he tripped, fell, and hit his head on the dresser! You know how someone else's house can feel oddly hard to walk around in?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,8 +257,8 @@
   "offset": 772,
   "jp": "「……そーだよね。\nよく廊下で滑りそーになったりするもんね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Oh, that's so true. I'm always almost slipping in the hallway!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,8 +269,8 @@
   "offset": 838,
   "jp": "「……それにしては血が多いな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...That is rather a lot of blood for a bump on the head...",
+  "status": "done",
   "notes": ""
  }
 ]

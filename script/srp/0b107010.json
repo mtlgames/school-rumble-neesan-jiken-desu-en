@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "いきなり最終回！？",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "The Final Episode Already!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -36,8 +36,8 @@
   "offset": 28,
   "jp": "「……というワケで、\nわたしと播磨君で、聞き込み捜査に回ってるんです」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...And that's why Harima-kun and I are going around asking questions for our investigation.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 102,
   "jp": "{T:E8808080}「これまでいくつか目撃情報はあったんですけど。\n事件解決までには至らなくて……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:E8808080}We've had a few eyewitness reports so far, but nothing that would let us solve the case...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,8 +78,8 @@
   "offset": 203,
   "jp": "「それで、二人して職員室に来たというわけか。\nなるほど……だいたいの事情は分かったよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And so the pair of you came to the staff room. I see... I think I've got the general picture.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,8 +90,8 @@
   "offset": 293,
   "jp": "「それにしても……烏丸君が、そんなことにね。\n君たちも大変な現場に居合わせたものだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Still... for something like that to happen to Karasuma-kun. That's quite a scene you two walked in on.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,8 +102,8 @@
   "offset": 381,
   "jp": "「はい……。\n烏丸君の無念は、このわたしが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes... I swear that I'll avenge poor Karasuma-kun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -114,8 +114,8 @@
   "offset": 433,
   "jp": "「では、さっそく警察に……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well then, let's call the police right away...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "offset": 466,
   "jp": "「え～～～っ！\nこれって捜査妨害！？\nっていうか、いきなり捜査終了ぉ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaaaat!? Isn't this obstruction of justice!? I mean, is the investigation over, just like thaaat!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,8 +150,8 @@
   "offset": 560,
   "jp": "「ときに、拳児君……。\nフックに置いた手をどけてくれないか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "By the way, Kenji-kun... Would you kindly take your hand off the phone hook?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "offset": 635,
   "jp": "「あっれ～～～？\nおかしいなー、手が勝手に動いちまったぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huuuh? That's funny. My hand went and moved all by itself.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "offset": 697,
   "jp": "{T:E9808080}「しかも、いまは固まったみてーに動かないぞー」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:E9808080}And now it won't budge, like it's frozen stiiiff!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "offset": 756,
   "jp": "「ふっ……いいのかな？\n塚本君の前で、私に反抗して……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heh... Are you sure about this? Defying me in front of Tsukamoto-kun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "offset": 816,
   "jp": "{T:EA808080}「私と拳児君の関係……知られたら困るだろ？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:EA808080}You'd be in trouble if she found out about our relationship, Kenji-kun... wouldn't you?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -238,8 +238,8 @@
   "offset": 884,
   "jp": "「チックショー！\nこの女、こーゆー時に限って、\n真面目に職員室なんぞにいやがる……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Damn it all! Why'd this woman have to pick today, of all days, to actually sit in the staff room and work...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,8 +250,8 @@
   "offset": 971,
   "jp": "「それに……絃子の言うとおり、\n状況は俺にとって圧倒的不利だぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Besides... Itoko's right. The odds are stacked way against me here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -262,8 +262,8 @@
   "offset": 1039,
   "jp": "「従姉同士とはいえ、\n絃子と俺が一緒に暮らしてることをバラされたら……\nいらぬ誤解を生む可能性があるからな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We may be cousins, but if she blabs that Itoko and me live together... people could get all kinds of wrong ideas.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -274,8 +274,8 @@
   "offset": 1150,
   "jp": "「しかし、天満ちゃんを助けてもやりてーし……。\nくっそー！　どーすりゃいいんだよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But I wanna help Tenma-chan, too... Damn iiit! What the hell do I do?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -286,8 +286,8 @@
   "offset": 1236,
   "jp": "堂々と立ち向かう\nこっそり懐柔する\n大人しく屈する{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Face her like a man\\nWin her over on the quiet\\nGive in like a good boy",
+  "status": "done",
   "notes": ""
  }
 ]

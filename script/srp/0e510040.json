@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「さあ、みんな！　２年Ｃ組の教室に行きましょう！\n犯人はきっとそこにいるわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come on, everybody! Let's go to the Class 2-C classroom! I'm sure the culprit is there!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 100,
   "jp": "「ああ、急ごう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, let's hurry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 132,
   "jp": "「ま、待ってください、みなさん、これは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "P-Please wait, everyone, this is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 188,
   "jp": "「行きましょ、八雲」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's go, Yakumo.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 213,
   "jp": "「高野先輩……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Takano-senpai...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 236,
   "jp": "「フィナーレは近いわ。みんなでいっしょに\n楽しみましょう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The finale is near. Let's all enjoy it together.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "offset": 322,
   "jp": "「ところでよ、ここで死んでる花井は\nどうするんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So, like, what do we do about Hanai, who's lying here dead?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,8 +174,8 @@
   "offset": 378,
   "jp": "「うーん、ここに置きっぱなしってわけには\nいかないよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm, we can't just leave him lying here, can we?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -198,8 +198,8 @@
   "offset": 447,
   "jp": "「ヒゲ、あんたが担いで行けば？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whiskers, why don't you carry him?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "offset": 493,
   "jp": "「な、なんで俺が……お断りだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-Why me...? No way.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -238,8 +238,8 @@
   "offset": 528,
   "jp": "「お願いできるかな、播磨君？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Could you do it for me, Harima-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,8 +250,8 @@
   "offset": 563,
   "jp": "「はーい、わっかりましたぁ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, ma'aaam! Right awaaay!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -262,8 +262,8 @@
   "offset": 598,
   "jp": "「早っ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That was quick!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -274,8 +274,8 @@
   "offset": 613,
   "jp": "「おい、今鳥。そっち持て」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Imadori. Grab that end.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -286,8 +286,8 @@
   "offset": 644,
   "jp": "「な、なんでオレまで！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-Why me, too!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -298,8 +298,8 @@
   "offset": 675,
   "jp": "「持・て・よ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Grab. That. End.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -310,8 +310,8 @@
   "offset": 694,
   "jp": "「わ、わーったよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Okay, okay, I got it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -322,8 +322,8 @@
   "offset": 717,
   "jp": "「ったくよぉ……人使いが荒いんだよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sheesh... What a slave driver...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -334,8 +334,8 @@
   "offset": 762,
   "jp": "「なんか言ったか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You say somethin'?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "offset": 787,
   "jp": "「いいえ。ひとり言でーす」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nope. Just talking to myself!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -358,8 +358,8 @@
   "offset": 818,
   "jp": "「それじゃあ、学校に向けて出発！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right, off to school we go!",
+  "status": "done",
   "notes": ""
  }
 ]

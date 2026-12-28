@@ -43,8 +43,8 @@
   "offset": 9,
   "jp": "「……と、いろいろ言ってきたけど、わたしたちは\nある固定観念に縛られていたの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...And so, after all I've said, it turns out we were prisoners of a certain preconceived notion.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 100,
   "jp": "「固定観念？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Preconceived notion?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -81,8 +81,8 @@
   "offset": 119,
   "jp": "「うん。それはね、犯人は単独犯とか共犯とか……\n決めつけていたのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah. You see, we'd already decided there was one culprit, or one with an accomplice...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 200,
   "jp": "「でも、たいていそういうものじゃないの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But isn't that how it usually is?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -118,8 +118,8 @@
   "offset": 247,
   "jp": "「そうなんだけど、この事件に関しては\nそうじゃなかったの……\nそれはね、第４の事件でわかったの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It is, but not in this case... And what made me realize that was case number four.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 355,
   "jp": "「やっと僕の出番か！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "At last, my moment has come!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -159,8 +159,8 @@
   "offset": 382,
   "jp": "「でも、４番目の事件は簡単すぎるから後でね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But case number four is too easy, so we'll save it for later!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "offset": 431,
   "jp": "「そんなぁ～～～～～～～～っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How could yooou!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -183,8 +183,8 @@
   "offset": 470,
   "jp": "「単独犯でもなければ共犯でもない……\nでは、なんなのか？\n４つの事件は川の流れのように連鎖していたのよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There was no lone culprit, and there was no accomplice... So what was there? The four cases formed a chain, like the flow of a river...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -195,8 +195,8 @@
   "offset": 581,
   "jp": "「連鎖？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A chain?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -207,8 +207,8 @@
   "offset": 596,
   "jp": "「そう……ズバリ言うわ……最初から順に……\n第１の事件、烏丸君をあんな目にあわせた犯人は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes... Let me spell it out for you... Starting from the beginning... In case number one, the culprit who did that to Karasuma-kun was...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -219,8 +219,8 @@
   "offset": 694,
   "jp": "「今鳥君よ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Imadori-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,8 +245,8 @@
   "offset": 722,
   "jp": "「ほへ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whuh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,8 +257,8 @@
   "offset": 737,
   "jp": "「第２の事件、今鳥君をブッ倒した犯人は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In case number two, the culprit who knocked Imadori-kun flat was...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,8 +269,8 @@
   "offset": 786,
   "jp": "「播磨君！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -295,8 +295,8 @@
   "offset": 812,
   "jp": "「お、俺か～～～～～～っ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "M-Meeeee!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "offset": 845,
   "jp": "「第３の事件、播磨君をノックアウトした犯人は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In case number three, the culprit who knocked out Harima-kun was...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -319,8 +319,8 @@
   "offset": 900,
   "jp": "「花井君！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -331,8 +331,8 @@
   "offset": 917,
   "jp": "「なんだと！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What did you say!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,8 +343,8 @@
   "offset": 938,
   "jp": "「そして、第４の事件、花井君を気絶させてたのは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And in case number four, the one who knocked Hanai-kun unconscious was...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -355,8 +355,8 @@
   "offset": 995,
   "jp": "「花井君本人よ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai-kun himself!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -367,8 +367,8 @@
   "offset": 1018,
   "jp": "「な、なんで、僕だけ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "W-Why am I the only one who...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -379,8 +379,8 @@
   "offset": 1049,
   "jp": "「犯人が被害者になって、被害者が犯人になる……\n見事なトリック！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The culprit becomes the victim, and the victim becomes the culprit... A magnificent trick!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -391,8 +391,8 @@
   "offset": 1119,
   "jp": "「今鳥君なら、夏休みに学校に来ていても\n誰も怪しまないし、播磨君は一緒に海に行ってた……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nobody would think twice about Imadori-kun being at school during summer vacation, and Harima-kun went to the beach with us...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -403,8 +403,8 @@
   "offset": 1213,
   "jp": "「……花井君なら播磨君を\nノックアウトできるだろうし、\n追いつめられた花井君は自ら犠牲者となった……\nおとり役を引き受けてね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Hanai-kun could easily knock out Harima-kun, and then, cornered, Hanai-kun made a victim of himself... by taking on the role of decoy...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -415,8 +415,8 @@
   "offset": 1345,
   "jp": "{T:D0808080}「どお、わたしの推理、完璧でしょ！　まいったか！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:D0808080}Well? My deduction's perfect, isn't it!? Do you give up!?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,8 +427,8 @@
   "offset": 1408,
   "jp": "「あれ、どうしたのみんな？\nあ、わたしの推理が完璧すぎて感動しちゃった？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? What's wrong, everybody? Oh, was my deduction so perfect that you're moved to tears?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -439,8 +439,8 @@
   "offset": 1486,
   "jp": "「塚本……ソレ違うぜ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto... You got it wrong...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -451,8 +451,8 @@
   "offset": 1517,
   "jp": "「え？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "offset": 1530,
   "jp": "「犯人……と、呼んでいいかわからないが、\n僕らが倒れたのは\n一人の男が引き起こしたことなんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I am not certain that \"culprit\" is the right word, but it was one man who caused us all to collapse.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -475,8 +475,8 @@
   "offset": 1627,
   "jp": "「それは誰かっていうとね～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And that somebody iiis...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -499,8 +499,8 @@
   "offset": 1669,
   "jp": "「コイツ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This guy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -511,8 +511,8 @@
   "offset": 1684,
   "jp": "「え～～～～～～～～っ！？\nそんなぁ～～～～～～～～っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaaaaat!? It can't beee!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -523,8 +523,8 @@
   "offset": 1748,
   "jp": "「か……烏丸君！？　いつからそこに……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "K... Karasuma-kun!? How long have you been there...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -535,8 +535,8 @@
   "offset": 1795,
   "jp": "「花井が倒れたところからずっと一緒だったぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He's been with us ever since we found Hanai.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -547,8 +547,8 @@
   "offset": 1844,
   "jp": "{T:D1808080}「気付いてなかったの？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:D1808080}You didn't notice?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -559,8 +559,8 @@
   "offset": 1881,
   "jp": "「な、なんで烏丸君が犯人なの！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-Why is Karasuma-kun the culprit!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -571,8 +571,8 @@
   "offset": 1920,
   "jp": "「あの２－Ｃのスパイスは烏丸が作ったモノなんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That 2-C spice is somethin' Karasuma made.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -583,8 +583,8 @@
   "offset": 1973,
   "jp": "「スパイスの味見を頼まれてね。\nあまりに強烈な味なんで倒れてしまったんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He asked me to taste the spice for him. The flavor was so intense that I collapsed.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -595,8 +595,8 @@
   "offset": 2051,
   "jp": "「じゃあ、烏丸君がここで倒れていたのは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then when Karasuma-kun was lying here on the floor...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -620,8 +620,8 @@
   "offset": 2109,
   "jp": "「……自分で味見した……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I tasted it myself...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,8 +632,8 @@
   "offset": 2140,
   "jp": "「そんな……じゃあ、初めから\n事件でも何でもなかったのね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No way... So there was never any case to begin with...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -644,8 +644,8 @@
   "offset": 2206,
   "jp": "「つーか、事件とかだったんだ、知らなかったよ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Like, I didn't even know this was a case.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -656,8 +656,8 @@
   "offset": 2259,
   "jp": "{T:D2808080}「みんな……黙ってたなんて……ヒドイ……\nヒドイよ～～～～～～～～～～っ！！！！！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:D2808080}Everybody... you knew and didn't tell me... That's mean... That's so meeeeeeean!!!!!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -668,8 +668,8 @@
   "offset": 2355,
   "jp": "「塚本さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto-san...",
+  "status": "done",
   "notes": ""
  }
 ]

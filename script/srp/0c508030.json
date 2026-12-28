@@ -28,8 +28,8 @@
   "offset": 9,
   "jp": "「晶と左の道を行くわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll take the road on the left with Akira.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 43,
   "jp": "「うん。お願い」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay. Please do.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 73,
   "jp": "「決まり！\nそれではレッツゴーッ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's settled! And now, let's gooo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 122,
   "jp": "「右は任せろ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Leave the right to me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 143,
   "jp": "「行きましょう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Shall we.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 164,
   "jp": "「分かった！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 183,
   "jp": "「見当たらないなあ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I don't see him anywhere...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 212,
   "jp": "「犯人の狙いは何だと思う？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What do you think the culprit is after?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 245,
   "jp": "「いや……それ以前に、これって\n犯人がどーとかいう問題なのかなーっていう\n疑問が……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well... before we even get to that, I have to wonder if this really is a question of culprits and so on...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -181,8 +181,8 @@
   "offset": 334,
   "jp": "「……事件性はないって意味？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...You mean there's no crime involved?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 369,
   "jp": "「あ……断言はしないけど……\n誰もホントに死んだワケじゃないし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... I wouldn't say so for certain, but... it's not as if anyone has actually died...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   "offset": 441,
   "jp": "「だからって花井君も無事とは限らない……\n天満がにらんだ通り、ちゃんと狙われたわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That doesn't mean Hanai-kun is safe... He was targeted, just as Tenma suspected.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,8 +217,8 @@
   "offset": 527,
   "jp": "「んー……まあ……。\n晶には犯人の狙いが……分かるの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm... I suppose... Akira, do you know... what the culprit is after?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "offset": 587,
   "jp": "「……難しいわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...It's a difficult question.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -253,8 +253,8 @@
   "offset": 621,
   "jp": "「……なによ、分かってないんじゃない……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Oh, please. You don't know, either...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,8 +265,8 @@
   "offset": 668,
   "jp": "「あっ……天満だわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... It's Tenma.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -277,8 +277,8 @@
   "offset": 693,
   "jp": "「もしもーし、愛理ちゃん？\n花井君、見つかったー？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hellooo, Eri-chan? Did you find Hanai-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -289,8 +289,8 @@
   "offset": 749,
   "jp": "「ごめんね、見つかってないわ。\nと言うことは、そっちもね？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sorry, we haven't found him. Which means you haven't, either?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,8 +301,8 @@
   "offset": 813,
   "jp": "「うん。美コちゃんも同じく。\nもう一度さっきのトコに集まろう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nope. Same goes for Miko-chan. Let's all meet back at that spot.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -313,8 +313,8 @@
   "offset": 879,
   "jp": "「そうね。すぐ行くわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Right. We'll be there in a moment.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -325,8 +325,8 @@
   "offset": 906,
   "jp": "「じゃ、あとでねー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "See you laterrr!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -337,8 +337,8 @@
   "offset": 931,
   "jp": "「天満よ。見つかってないけど\nさっきの場所に集合だって」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That was Tenma. They haven't found him, but she says to meet back at that spot.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -349,8 +349,8 @@
   "offset": 991,
   "jp": "「ん。分かったわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mm. All right.",
+  "status": "done",
   "notes": ""
  }
 ]

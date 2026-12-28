@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「さっきから何度も言ってるけど、私が見たのは烏丸君\nに間違いないわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How many times must I say it? The person I saw was Karasuma-kun, no question about it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 90,
   "jp": "「てことは、烏丸は死んでないってことだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So that means Karasuma's not dead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 144,
   "jp": "「よかったね、天満」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good for you, Tenma.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 178,
   "jp": "「うん……でも、それだと教室で倒れていた烏丸君はな\nんだったんだろう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah... But then, who was the Karasuma-kun lying in our classroom?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 252,
   "jp": "「白昼夢かな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A daydream, perhaps.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 271,
   "jp": "「晶、あんた人ごとみたいに言ってるけど、天満と一緒\nに見たんでしょ、その……血まみれの烏丸君を」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Akira, you talk as if this has nothing to do with you, but you were with Tenma when she saw him, weren't you? That... bloody Karasuma-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 371,
   "jp": "「目に見えるものが全てじゃないわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There is more to this world than meets the eye.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -144,8 +144,8 @@
   "offset": 410,
   "jp": "「もっともらしい言葉でごまかす気だな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're trying to dodge the question by sounding deep, aren't you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,8 +156,8 @@
   "offset": 453,
   "jp": "「分かる？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You noticed.",
+  "status": "done",
   "notes": ""
  }
 ]

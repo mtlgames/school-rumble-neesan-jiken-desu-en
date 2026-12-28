@@ -20,8 +20,8 @@
   "offset": 11,
   "jp": "「とはいえ、慎重にいかねぇとな。\nここはやっぱり様子見しとくか。\nせーのっ……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Still, I gotta be careful. Guess I'd better feel 'em out after all. Here goes...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 105,
   "jp": "「はっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 129,
   "jp": "「ああーっ！　ここで失点！\n播磨君ペア、痛い失点です！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aaah! They give up a point here! Ouch, that one's going to hurt Harima-kun's team!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 198,
   "jp": "「なんだ、今の球は！？\nそよ風に運ばれたタンポポの綿毛かと思ったぞ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What was that ball!? I took it for a bit of dandelion fluff wafting on the breeze!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "offset": 272,
   "jp": "「ひょっとして、手、抜いてくれた？\nあたしたちにチケット譲る気になったってわけね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait, did you go easy on us? So you finally feel like handing over those tickets, huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   "offset": 369,
   "jp": "「そんなわけないでしょ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "As if we would!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -142,8 +142,8 @@
   "offset": 400,
   "jp": "「……ヒゲ！！\nＧｅｔ　ｏｕｔ　ｏｆ　ｈｅｒｅ！\nあんたにコートに立つ資格はないわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Whiskers!! Get out of here! You have no right to stand on this court!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -166,8 +166,8 @@
   "offset": 498,
   "jp": "「グッ……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Guh...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -178,8 +178,8 @@
   "offset": 517,
   "jp": "「慎重すぎたか……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I was too careful...!",
+  "status": "done",
   "notes": ""
  }
 ]

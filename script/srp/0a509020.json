@@ -32,8 +32,8 @@
   "offset": 9,
   "jp": "「聞き込みよ！\n捜査の基本はこれしかない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Asking around! It's the one and only basic of investigation!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 66,
   "jp": "「聞き込みねぇ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Asking around, huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 96,
   "jp": "「それ、天満ちゃんにまかせた～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll leave that one to you, Tenma-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 133,
   "jp": "「だめよ、みんなでやるの！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No way, we're all doing it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 173,
   "jp": "「どう聞き込みするつもり？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How do you intend to ask around?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 206,
   "jp": "「えっと……とりあえず通りすがりの人に、\n四角いめがねの男子高校生を\n見ませんでしたかって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ummm... We stop people passing by and ask if they've seen a high school boy with square glasses...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -146,8 +146,8 @@
   "offset": 305,
   "jp": "「他には？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And what else?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   "offset": 322,
   "jp": "「え？　他に？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? What else?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,8 +186,8 @@
   "offset": 352,
   "jp": "「四角いめがねと男子高校生だけで\n見つかったら奇跡よ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It would be a miracle if we found him with nothing but \"square glasses\" and \"high school boy.\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -198,8 +198,8 @@
   "offset": 410,
   "jp": "「なんかもっと、花井って判る方法じゃないと」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We need some better way to show 'em it's Hanai.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -210,8 +210,8 @@
   "offset": 459,
   "jp": "「そっか……それなら……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Right... In that case...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -222,8 +222,8 @@
   "offset": 490,
   "jp": "「写真だ！　誰か花井君の写真持ってない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A photo! Does anybody have a photo of Hanai-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,8 +234,8 @@
   "offset": 537,
   "jp": "「持ってないわよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I do not.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -246,8 +246,8 @@
   "offset": 560,
   "jp": "「持ってるはずないよな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why the heck would I have one?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -258,8 +258,8 @@
   "offset": 589,
   "jp": "「当然、私も持ってないよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Naturally, I don't have one either.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,8 +270,8 @@
   "offset": 620,
   "jp": "「今鳥君も？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What about you, Imadori-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,8 +282,8 @@
   "offset": 639,
   "jp": "「聞くまでもないんじゃない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Do you even need to ask?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "offset": 674,
   "jp": "「ハハッ、オレそーゆー趣味ねーしな～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Haha, sorry, I'm not into that kinda thing.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -306,8 +306,8 @@
   "offset": 717,
   "jp": "「そうだよね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I guess you're right...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,8 +330,8 @@
   "offset": 751,
   "jp": "「好きな人の写真しか持ち歩かないよね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You only carry around photos of people you love, don't you...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -342,8 +342,8 @@
   "offset": 798,
   "jp": "「じゃあ……似顔絵だ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then... a police sketch!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -354,8 +354,8 @@
   "offset": 827,
   "jp": "「誰が描くんだ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And who's gonna draw it!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -366,8 +366,8 @@
   "offset": 852,
   "jp": "「わたし、描いてみる！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll give it a try!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -378,8 +378,8 @@
   "offset": 881,
   "jp": "「えっと……輪郭はこんな感じで……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ummm... the shape of his face is like this...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -390,8 +390,8 @@
   "offset": 922,
   "jp": "「鼻はこうかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And his nose is like this, maybe...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -402,8 +402,8 @@
   "offset": 947,
   "jp": "「……ねぇ、天満」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Say, Tenma?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -414,8 +414,8 @@
   "offset": 970,
   "jp": "「なーに、愛理ちゃん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What is it, Eri-chan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -426,8 +426,8 @@
   "offset": 999,
   "jp": "「へたくそね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're terrible at this.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -438,8 +438,8 @@
   "offset": 1018,
   "jp": "「う……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urk...",
+  "status": "done",
   "notes": ""
  }
 ]

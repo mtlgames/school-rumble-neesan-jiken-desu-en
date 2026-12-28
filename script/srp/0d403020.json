@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「悪い、一条。今、ちょっと忙しいんだ。\n今度にしてくれねーか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sorry, Ichijo. I'm kinda busy right now. Can we do it some other time?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 86,
   "jp": "「忙しい？　そうは見えませんけど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Busy? You don't look busy to me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,8 +56,8 @@
   "offset": 125,
   "jp": "「いや～、実はいろいろあってな。\nカレー屋巡りをする羽目になっちまったんだよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, y'see, a lot's happened. I got roped into going on this curry crawl.",
+  "status": "done",
   "notes": ""
  }
 ]

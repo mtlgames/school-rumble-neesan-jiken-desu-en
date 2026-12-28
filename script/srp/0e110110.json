@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「どうした、もうおしまいか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's the matter? Had enough already?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 53,
   "jp": "「そっちこそ、腰が退けてるぞ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I might ask you the same. Are you not getting cold feet?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 99,
   "jp": "「あ、あの……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Um...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 120,
   "jp": "「待ってな、妹さん。もうすぐ終わるからな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hang on, Little Sis. It'll be over real soon.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 167,
   "jp": "「その言葉、きっちりノシを付けて貴様に返す！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I return those words to you, cur, gift-wrapped with a bow!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 229,
   "jp": "「ど、どうしよう……二人が争う理由なんてないのに」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What should I do...? They don't have any reason to fight...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 284,
   "jp": "「行くぞ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Here I come!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -146,8 +146,8 @@
   "offset": 301,
   "jp": "「望むところ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Just as I wish!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   "offset": 322,
   "jp": "「早く、止めなくちゃ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I have to stop them, quickly...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,8 +170,8 @@
   "offset": 353,
   "jp": "播磨さんを止める\n花井先輩を止める\n二人を止める{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Stop Harima-san\\nStop Hanai-senpai\\nStop them both",
+  "status": "done",
   "notes": ""
  }
 ]

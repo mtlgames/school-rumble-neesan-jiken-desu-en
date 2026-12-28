@@ -19,8 +19,8 @@
   "offset": 9,
   "jp": "「美コちゃん、一緒に烏丸君を捜そっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Miko-chan, let's look for Karasuma-kun together!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 61,
   "jp": "「おう、いいよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sure, sounds good.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 91,
   "jp": "「天満と美琴が組むのね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So it's Tenma and Mikoto, then.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 120,
   "jp": "「ああ、沢近は高野と組んでくれ。\nそれで二手に分かれて烏丸を捜索しよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah. Sawachika, you go with Takano. Then we can split up two ways and search for Karasuma.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 196,
   "jp": "「私は一人でいいわ。\n三方に分かれたほうが見つけやすいだろうし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm fine on my own. We'd have a better chance of finding him if we split up three ways, anyway.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -118,8 +118,8 @@
   "offset": 271,
   "jp": "「同感」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Agreed.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   "offset": 284,
   "jp": "「そうか。じゃあ、そうしてくれ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah? Okay, do it that way, then.",
+  "status": "done",
   "notes": ""
  }
 ]

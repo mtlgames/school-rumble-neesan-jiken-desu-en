@@ -8,8 +8,8 @@
   "offset": 0,
   "jp": "花井先輩、死す！？",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai-senpai Dies!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "offset": 28,
   "jp": "「は、花井先輩、しっかりしてください！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-Hanai-senpai, please hang in there!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,8 +76,8 @@
   "offset": 97,
   "jp": "「ダメ、完全に気を失っている……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's no use. He's completely unconscious...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 147,
   "jp": "「それにしても……高野先輩と烏丸さんが\n内通していたなんて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Even so... I can't believe that Takano-senpai and Karasuma-san were in league with each other...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -118,8 +118,8 @@
   "offset": 215,
   "jp": "「高野先輩と烏丸さん……二人を繋ぐのは\nきっとこのスパイス……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Takano-senpai and Karasuma-san... I'm sure the thing that connects them is this spice...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   "offset": 283,
   "jp": "「ということはやっぱり、この事件は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And if that's so, then this case really is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 339,
   "jp": "「たしかこっちの方から聞こえたよ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm pretty sure I heard it from over here!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 380,
   "jp": "「姉さん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -181,8 +181,8 @@
   "offset": 397,
   "jp": "「ちょっと目を離したスキに見失うなんて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We take our eyes off him for one second, and we lose him...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 446,
   "jp": "「ったく、これでもし花井がやられてたら、\nおとり作戦の意味がねぇぜ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sheesh, if Hanai's gotten himself taken out, then what was the point of Operation Decoy!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   "offset": 520,
   "jp": "「先輩たちもいっしょだ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The others are with her...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "offset": 562,
   "jp": "「いた！　あそこ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There he is! Over there!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -254,8 +254,8 @@
   "offset": 587,
   "jp": "「……あれ、八雲～！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Huh? Yakumooo!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,8 +266,8 @@
   "offset": 616,
   "jp": "「姉さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -278,8 +278,8 @@
   "offset": 635,
   "jp": "「どうして八雲がここにいるの？　それにこれは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What are you doing here, Yakumo? And what's all this...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -303,8 +303,8 @@
   "offset": 699,
   "jp": "「き……きゃあああ──っ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ee... Eeeeeeek!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -328,8 +328,8 @@
   "offset": 743,
   "jp": "「は、花井が……{T:CB828080}まさか、天満ちゃんが……！？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-Hanai's... {T:CB828080}No way, Tenma-chan, did you...!?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -340,8 +340,8 @@
   "offset": 802,
   "jp": "「ちちち、違うよぉ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-N-No, I didn't!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -352,8 +352,8 @@
   "offset": 829,
   "jp": "「じゃあ……八雲ちゃん、あんたがやったのか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then... Yakumo-chan, was it you!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -364,8 +364,8 @@
   "offset": 882,
   "jp": "「えっ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -376,8 +376,8 @@
   "offset": 901,
   "jp": "「八雲でもないよ、今鳥君！\nわたしが来たときには\nもう花井君は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It wasn't Yakumo, either, Imadori-kun! When I got here, Hanai-kun was already...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,8 +401,8 @@
   "offset": 981,
   "jp": "「花井は見つかった……って、なんじゃこりゃあ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Did you find Hanai...? Whoa, what the heck is this!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,8 +413,8 @@
   "offset": 1036,
   "jp": "「美コちゃん、それが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Miko-chan, you see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -425,8 +425,8 @@
   "offset": 1067,
   "jp": "「塚本！　{T:CC828080}やっぱりお前が犯人だったのか！？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto! {T:CC828080}So you were the culprit all along!?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "offset": 1124,
   "jp": "「だから、ちがうよぉぉぉ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I told you, I'm nooooot!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -449,8 +449,8 @@
   "offset": 1157,
   "jp": "「塚本、そこにいるのか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto, you over there!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -461,8 +461,8 @@
   "offset": 1190,
   "jp": "「……播磨さん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Harima-san?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -488,8 +488,8 @@
   "offset": 1222,
   "jp": "「……あれ？　なんでぇ、みんな揃って」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Huh? What the hell, everybody's here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -500,8 +500,8 @@
   "offset": 1265,
   "jp": "「は、播磨君？　ケガはもうだいじょうぶなの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-Harima-kun? Is your head okay already?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,8 +512,8 @@
   "offset": 1316,
   "jp": "「おうよ。あんなもん、\n蚊に刺されたうちにも入らねぇぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You bet. That was nothin'. I've had mosquito bites worse than that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -524,8 +524,8 @@
   "offset": 1376,
   "jp": "「しかし、これはいったい……って、\n妹さんまでいるじゃねぇか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But what the hell happened here...? Hey, even Little Sis is here!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -536,8 +536,8 @@
   "offset": 1442,
   "jp": "「どうも」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hello.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -548,8 +548,8 @@
   "offset": 1457,
   "jp": "「いつの間にかいなくなっていたから捜したぜ。\nどこに行ってたんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I looked all over for ya when you up and disappeared. Where'd you go?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -560,8 +560,8 @@
   "offset": 1529,
   "jp": "「そ、それは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "W-Well...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -572,8 +572,8 @@
   "offset": 1552,
   "jp": "「それより早く、花井君を病院へ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Never mind that, we have to get Hanai-kun to a hospital, quick!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -598,8 +598,8 @@
   "offset": 1598,
   "jp": "「{T:CE828080}心配しなくていいよ。気絶しているだけだから」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:CE828080}No need to worry. He's only passed out.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -610,8 +610,8 @@
   "offset": 1657,
   "jp": "「あ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -622,8 +622,8 @@
   "offset": 1672,
   "jp": "「晶ちゃん、いつの間に？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Akira-chan, when did you get here?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -634,8 +634,8 @@
   "offset": 1703,
   "jp": "「ん。ちょっとね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm. Just now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -646,8 +646,8 @@
   "offset": 1726,
   "jp": "「でも、でも、頭から血が……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But, but, there's blood coming from his head...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -658,8 +658,8 @@
   "offset": 1761,
   "jp": "「これ、血じゃないよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This isn't blood.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -670,8 +670,8 @@
   "offset": 1788,
   "jp": "「ほっ……よかった」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Phew... Thank goodness.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -682,8 +682,8 @@
   "offset": 1813,
   "jp": "「ん？　こんなところにカレーが落ちてるわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? There's some curry lying here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -694,8 +694,8 @@
   "offset": 1860,
   "jp": "「どうやら花井君は、{T:CD828080}そのスパイスのビンをもって、\nカレーを口にして気絶したようね」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It looks like Hanai-kun {T:CD828080}had that bottle of spice in his hand, took a bite of the curry and passed out!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -706,8 +706,8 @@
   "offset": 1954,
   "jp": "「高野先輩、どういうつもりなのだろう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What does Takano-senpai mean to do...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -718,8 +718,8 @@
   "offset": 2001,
   "jp": "「さっきここで私が見たことを、姉さんに\n教えるべきなのかな……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Should I tell Nee-san about what I saw here just now...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -730,8 +730,8 @@
   "offset": 2071,
   "jp": "話す\n黙っている{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Tell her\\nKeep quiet",
+  "status": "done",
   "notes": ""
  }
 ]

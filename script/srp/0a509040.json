@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「見失っちゃったのはオレらなんだしさぁ、\n地道に捜すしかねぇんじゃねーの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, we're the ones who lost him, so don't we just gotta look for him the hard way?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 98,
   "jp": "「そうだな、足使って捜すのが一番だな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah. Nothing beats using your own two feet.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 150,
   "jp": "「だからって、これ以上ただ歩き回っても\nしょうがないわよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Even so, there's no point in simply wandering around any longer.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 212,
   "jp": "「じゃあどうするんだよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So what do we do, then?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "offset": 241,
   "jp": "「なんかないのかしらね、\n探し物の位置を特定する装置とか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Isn't there something out there? Some device that pinpoints what you're looking for...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "offset": 307,
   "jp": "「レーダーとかってこと？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You mean, like, radar?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,8 +140,8 @@
   "offset": 347,
   "jp": "「レーダー？　それどんなの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Radar? What's that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 382,
   "jp": "「あれだろ？　魚の群れを探知したりするやつ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You know, that thing for finding schools of fish and stuff.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 431,
   "jp": "「あ～たぶん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh yeah, probably.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "offset": 450,
   "jp": "「それで、そのレーダーは簡単に手に入るものなの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So is it easy to get your hands on this radar?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,8 +188,8 @@
   "offset": 505,
   "jp": "「入んねーだろーな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Prob'ly not.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "offset": 530,
   "jp": "「なんだ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aww...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,8 +212,8 @@
   "offset": 549,
   "jp": "「何か花井君の居場所を探知する方法ないのかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Isn't there any way to detect where Hanai-kun is...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -238,8 +238,8 @@
   "offset": 615,
   "jp": "「絶対に何かあるはずだよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's got to be something...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,8 +250,8 @@
   "offset": 650,
   "jp": "「なんかすごい方法があったような気がするの……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I feel like there was some kind of amazing method...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -262,8 +262,8 @@
   "offset": 703,
   "jp": "「ん～、テレビで観たことあるような……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm, I think I saw it on TV...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -274,8 +274,8 @@
   "offset": 748,
   "jp": "「確かカタカナの単語で……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm pretty sure it was some foreign-sounding word...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -286,8 +286,8 @@
   "offset": 781,
   "jp": "「わかった！　思い出したよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I've got it! I remember now!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -298,8 +298,8 @@
   "offset": 816,
   "jp": "「なんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's up?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -310,8 +310,8 @@
   "offset": 833,
   "jp": "ダウジングだ！\nチャネリングだ！{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Dowsing!\\nChanneling!",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -22,8 +22,8 @@
   "offset": 11,
   "jp": "「とにかく、体勢を整えねーと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Anyway, I've gotta get my balance back...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 59,
   "jp": "「逃がさないっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're not getting away!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 82,
   "jp": "「うっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urk!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 99,
   "jp": "「い、いけねー！　倒されちまった！！\nこれじゃ、アマレス技が俄然有利だ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "C-Crap! She got me on the ground!! Now her wrestling has a huge advantage!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 179,
   "jp": "「フォールします！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm going for the pin!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 213,
   "jp": "「むざむざ押さえ込まれてたまるかよ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Like I'm gonna let you pin me that easily!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 258,
   "jp": "倒れたまま正拳突き\n転がってよける{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Punch her from the ground\\nRoll out of the way",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -26,8 +26,8 @@
   "offset": 9,
   "jp": "「今日は体調が優れないので、補習はまた別の日で」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm not feeling very well today, so I'll do my remedial classes some other time!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -54,8 +54,8 @@
   "offset": 71,
   "jp": "「そいつはいけねえ。すぐ保健室に行こう。\n俺が連れていってやるぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's terrible! We gotta get you to the nurse's office, quick. I'll take ya there!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 150,
   "jp": "「待て待て。仮病は良くないぞ仮病は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait, wait. It isn't nice to fake an illness, you know...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 195,
   "jp": "「そんな、先生、仮病だなんて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, Sensei, I'd never fake an illness...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 245,
   "jp": "「ばーれーてーるー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She's ooon to meee!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 270,
   "jp": "「テキトーなこと言って、逃げようとしてるんじゃない\nのか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aren't you just saying whatever comes into your head so you can run away?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 332,
   "jp": "「バカ野郎、そんなこと言って、塚本の病気が手遅れに\nなったらどうする気だよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You idiot! What're you gonna do if you keep talkin' like that and it's too late to save Tsukamoto!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 412,
   "jp": "「ほーっ、塚本さんは病気だったのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ohhh? So Tsukamoto-san is ill, is she?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 455,
   "jp": "「そうだよな、塚本」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ain't that right, Tsukamoto?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -181,8 +181,8 @@
   "offset": 480,
   "jp": "「え、ええ。実は病気なんです」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yes. The truth is, I'm sick.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 515,
   "jp": "「病名は？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And the name of this illness?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   "offset": 532,
   "jp": "「びょ、病名ですか？　えーっと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Th-The name? Ummm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,8 +217,8 @@
   "offset": 573,
   "jp": "「まさか、自分の病名を忘れたりはしないよな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Surely you haven't forgotten the name of your own illness.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "offset": 622,
   "jp": "「そ、そんなことあるわけねえよ……な、塚本」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Of course she hasn't... Right, Tsukamoto?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -241,8 +241,8 @@
   "offset": 671,
   "jp": "「も、もちろん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Of course not...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -253,8 +253,8 @@
   "offset": 696,
   "jp": "「わ、わたしの病気は……しょ、食欲加速症です」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "M-My illness is... A-Accelerated Appetite Syndrome!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,8 +265,8 @@
   "offset": 747,
   "jp": "「食欲加速症？　聞いたことないな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Accelerated Appetite Syndrome? Never heard of it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -277,8 +277,8 @@
   "offset": 786,
   "jp": "「む、無理もねえよ、珍しい病気だからな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "C-Can't blame ya. It's a real rare disease.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -289,8 +289,8 @@
   "offset": 831,
   "jp": "「ええ、日本に患者はわたし一人ですから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's right! I'm the only patient in all of Japan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,8 +301,8 @@
   "offset": 876,
   "jp": "「ほう、そうか。\nよかったらどんな病気なのか説明してもらえるかい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, is that so? Then would you mind explaining what kind of illness it is?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -313,8 +313,8 @@
   "offset": 946,
   "jp": "「えっと、簡単に説明すると、美味しい物を食べると止\nまらなくなってしまう病気です」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, to put it simply, it's an illness where once I start eating something yummy, I can't stop!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -325,8 +325,8 @@
   "offset": 1032,
   "jp": "「それは単にいやしいだけなんじゃないか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Isn't that just called being a glutton?",
+  "status": "done",
   "notes": ""
  }
 ]

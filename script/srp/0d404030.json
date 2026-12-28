@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「こいつのアマレス技に捕まりさえしなければ、なんと\nかなる！　平和的に話し合うためにも、こっちから手出\nしはできねーぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "As long as I don't get caught in one of her wrestling holds, I'll manage! If I want to talk this out peacefully, I can't be the one to attack.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 143,
   "jp": "「やあぁぁぁぁぁぁっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hyaaaaaaah!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 174,
   "jp": "「なんのっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Not so fast!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 193,
   "jp": "「甘い！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Too slow!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 208,
   "jp": "「やりますね、周防さん。私の技を受け止めるなんて。\nだけど、守ってばかりじゃ、私には勝てませんよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're good, Suou-san. You managed to block my move. But you can't beat me just by defending.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 319,
   "jp": "「あたしはアンタと戦いたくねーんだよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm telling you, I don't want to fight you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 362,
   "jp": "「まだ、そんなことを……！\nあなたの実力で私をねじ伏せたらどうなんです？\nそれとも、自信がないんですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're still saying that...! Why don't you use your real strength and pin me down? Or aren't you confident enough?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 471,
   "jp": "「くっ、言ってくれるじゃんか……。\nあんまり気が進まないんだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ugh, listen to you talk... I'm not really in the mood for this, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 545,
   "jp": "闘志に火がついた\n平和的に話し合いたい{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Now I'm fired up\\nTalk it out peacefully",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「何か変わったことは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is anything out of the ordinary...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,8 +33,8 @@
   "offset": 42,
   "jp": "「あれ？　何か落ちてる……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Something is lying here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 75,
   "jp": "「……なんだろう、これ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I wonder what this is.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 113,
   "jp": "「この匂い……香辛料のような……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This smell... It's like some kind of spice...",
+  "status": "done",
   "notes": ""
  }
 ]

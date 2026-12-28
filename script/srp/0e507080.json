@@ -29,8 +29,8 @@
   "offset": 9,
   "jp": "「まぁ、結局どれも疑惑どまりで\n事件の真相に迫るってもんではない……って\nことだよな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, in the end it's all just suspicions, and none of it gets us any closer to the truth of the case... Right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 107,
   "jp": "「はい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 124,
   "jp": "「うーん、なんかひらめきそうなんだけどな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm, I feel like I'm just about to get a flash of inspiration...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 175,
   "jp": "「播磨さん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-san?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 194,
   "jp": "「うーん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 245,
   "jp": "「あ、あの……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Um...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 266,
   "jp": "「……うがああああああ──っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Uuugaaaaaah!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 305,
   "jp": "「きゃっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eek!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 320,
   "jp": "「くそっ、無い知恵絞ってても時間のムダだ！\n俺ぁこれから塚本たちを追いかける！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Dammit, rackin' the brains I don't have is just a waste of time! I'm goin' after Tsukamoto and the others!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -181,8 +181,8 @@
   "offset": 406,
   "jp": "「で、でもまだ頭のケガが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "B-But your head is still hurt...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 441,
   "jp": "「そんなのはツバでも付けておけば、\nそのうち治らぁ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Just gotta slap some spit on it, and it'll heal up sooner or later!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   "offset": 499,
   "jp": "「とにかく俺ぁ行くぜ。世話になったな、妹さん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Anyway, I'm off. Thanks for everything, Little Sis.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "offset": 563,
   "jp": "止める\n行かせる{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Stop him\\nLet him go",
+  "status": "done",
   "notes": ""
  }
 ]

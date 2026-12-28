@@ -19,8 +19,8 @@
   "offset": 11,
   "jp": "「姉さんからのお願いだけど……やっぱり\n無理に頼むのは先輩にも申し訳ないな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san is asking me for a favor, but... I'd feel bad for Senpai if I pushed him into it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 100,
   "jp": "「ね？　ね？　八雲ぉ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Please? Please? Yakumooo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,8 +74,8 @@
   "offset": 136,
   "jp": "「姉さん……やっぱり私からは頼めないよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san... I really can't ask him.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "offset": 181,
   "jp": "「えーっ、どうしてぇ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat? Why nooot?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 210,
   "jp": "「ごめんなさい、姉さん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sorry, Nee-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "offset": 239,
   "jp": "「うー、八雲からのお願いなら\n絶対引き受けてくれると\n思ったんだけどな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aww, I was so sure he'd say yes if you were the one asking, Yakumo...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "offset": 327,
   "jp": "「おい、花井。ちょっとこっち来いや」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yo, Hanai. C'mere a sec.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 377,
   "jp": "「なんだ、今鳥」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What is it, Imadori?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,8 +184,8 @@
   "offset": 398,
   "jp": "「お前、こんなおいしい話をなんで断るんだよ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Dude, why're you turning down such a sweet deal?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -196,8 +196,8 @@
   "offset": 449,
   "jp": "「出来ないものは出来ん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What I cannot do, I cannot do!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -208,8 +208,8 @@
   "offset": 480,
   "jp": "「はあ……アホだなぁ、お前」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Man... You're such an idiot.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -220,8 +220,8 @@
   "offset": 513,
   "jp": "「なな、なんだと！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What did you say!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -232,8 +232,8 @@
   "offset": 538,
   "jp": "「だって、ここでお前が引き受けておけば、\n八雲ちゃんの好感度\n大いにアップじゃねぇかよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I mean, if you take the job right now, you'll totally score major points with Yakumo-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -244,8 +244,8 @@
   "offset": 629,
   "jp": "「うっ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urk...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -256,8 +256,8 @@
   "offset": 646,
   "jp": "「花井先輩、こんな大変な仕事を\n自分から引き受けてくれるなんて、ステキ……って\n思われたくないのかよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "\"Hanai-senpai volunteered for such a tough job. He's so dreamy...\" Don't you want her to think that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "offset": 751,
   "jp": "「そ、それは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "W-Well, that is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -280,8 +280,8 @@
   "offset": 774,
   "jp": "「ほれ、八雲ちゃんがお前に\nアツイ視線を送っているぜ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Check it out, Yakumo-chan's giving you a super hot look, y'know?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,8 +292,8 @@
   "offset": 834,
   "jp": "「ぬぬぬ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Grrr...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -304,8 +304,8 @@
   "offset": 853,
   "jp": "「花井君が引き受けてくれないなら、しかたないね。\n誰か他に……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If you won't do it, Hanai-kun, then I guess that's that. We'll find somebody else...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -316,8 +316,8 @@
   "offset": 921,
   "jp": "「──待ちたまえ、塚本君！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "--Wait, Tsukamoto-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -328,8 +328,8 @@
   "offset": 954,
   "jp": "「えっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -340,8 +340,8 @@
   "offset": 967,
   "jp": "「そのおとり役、僕が引き受けよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I shall take on the role of the decoy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -352,8 +352,8 @@
   "offset": 1006,
   "jp": "「ほ、ホント！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "R-Really!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -364,8 +364,8 @@
   "offset": 1029,
   "jp": "「ああ、僕が喜んでおとりになろう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, I shall gladly be your decoy!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -376,8 +376,8 @@
   "offset": 1068,
   "jp": "「花井先輩……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai-senpai...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -388,8 +388,8 @@
   "offset": 1089,
   "jp": "「学級委員長として、この大役、\n見事に勤め上げてみせよう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "As class rep, I shall perform this grave duty splendidly!",
+  "status": "done",
   "notes": ""
  }
 ]

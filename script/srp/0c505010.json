@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "倒れたヒゲ",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "The Fall of Whiskers",
+  "status": "done",
   "notes": ""
  },
  {
@@ -38,8 +38,8 @@
   "offset": 20,
   "jp": "「播磨君、播磨君！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun, Harima-kun!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -62,8 +62,8 @@
   "offset": 54,
   "jp": "「すごい血」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So much blood.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,8 +90,8 @@
   "offset": 80,
   "jp": "「まさか……死んでるのか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't tell me... he's dead!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -117,8 +117,8 @@
   "offset": 124,
   "jp": "{T:F0818080}「……えっと……その……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:F0818080}...Um... Well...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -146,8 +146,8 @@
   "offset": 172,
   "jp": "「騒々しくてかなわんな。\n今度はいったい何だと言うんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What an intolerable racket. What in the world is it this time?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 243,
   "jp": "「あの……何か……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... Is something wrong...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -198,8 +198,8 @@
   "offset": 281,
   "jp": "「……ど、どうしたら……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Wh-What should I do...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -210,8 +210,8 @@
   "offset": 312,
   "jp": "「……えっ！？　播磨さん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Huh!? Harima-san?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -222,8 +222,8 @@
   "offset": 345,
   "jp": "「なッ！？\n{T:F1818080}僕以外に播磨を葬り去ることのできる\n使い手が潜んでいたのかッ！？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!? {T:F1818080}Was there another master lurking here, besides myself, capable of sending Harima to his grave!?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,8 +234,8 @@
   "offset": 434,
   "jp": "「おい、みんな落ち着けって！！\n播磨は死んじゃいねぇ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, everybody, calm down!! Harima's not dead!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -246,8 +246,8 @@
   "offset": 494,
   "jp": "「えっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -258,8 +258,8 @@
   "offset": 511,
   "jp": "「本当か、周防！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is that true, Suou!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,8 +270,8 @@
   "offset": 536,
   "jp": "{T:F2818080}「ああ。息をしている、ゆっくりとな」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:F2818080}Yeah. He's breathing. Nice and slow.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,8 +282,8 @@
   "offset": 585,
   "jp": "「よ、良かったァ～……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, thank goodnesss...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "offset": 614,
   "jp": "「フッ……コイツは殺しても死なん。\nそう、ゴキブリのよーな男だったな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmph... You could kill this fellow and he would not die. Truly, he was a cockroach of a man.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -306,8 +306,8 @@
   "offset": 688,
   "jp": "「あわわ……ゴキブリやだ～っ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eeek... Cockroaches! Yuck, yuck!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -318,8 +318,8 @@
   "offset": 723,
   "jp": "「た……確かなの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You... You're certain?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,8 +330,8 @@
   "offset": 748,
   "jp": "「確かだ……けど、\nこの血の量は普通じゃねえ。\nいったい何が……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sure... But this much blood isn't normal. What the heck happened...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -342,8 +342,8 @@
   "offset": 819,
   "jp": "{T:F3818080}「……はあ……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:F3818080}...Haah...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -354,8 +354,8 @@
   "offset": 848,
   "jp": "「ねえ、早く手当をしないと！\n八雲っ、特大のバンソーコー持ってきて！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come on, we have to patch him up, quick! Yakumo, bring me a super-jumbo Band-Aid!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -366,8 +366,8 @@
   "offset": 924,
   "jp": "「そんなのないよ……姉さん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We don't have anything like that... Nee-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -378,8 +378,8 @@
   "offset": 957,
   "jp": "「あったらそれで済ますつもりか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And if you did, you'd just slap it on and call it a day?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -390,8 +390,8 @@
   "offset": 996,
   "jp": "「ところで第一発見者は誰だ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Incidentally, who was the first to discover him?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -402,8 +402,8 @@
   "offset": 1031,
   "jp": "「あ、愛理ちゃんよね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, that was Eri-chan, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -414,8 +414,8 @@
   "offset": 1060,
   "jp": "「そうか……ショックが大きいだろう。\n落ち着いたら\n状況を聞かせてもらえるかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see... It must have been quite a shock. Once you have calmed down, might I ask you to tell us what happened?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -426,8 +426,8 @@
   "offset": 1145,
   "jp": "「花井君、\nそれはわたしが言いたかったのにー！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai-kun, I wanted to say thaaat!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -438,8 +438,8 @@
   "offset": 1197,
   "jp": "「ああ～、どうしよう……。\n何て言えば良いのかしら？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ohh, what do I do...? What on earth do I say?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   "offset": 1255,
   "jp": "「え、えっと～…」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "W-Well, ummm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -462,8 +462,8 @@
   "offset": 1278,
   "jp": "正直に白状！\n推理するフリ\nとりあえず泣く{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Make an honest confession!\\nPretend to make a deduction\\nJust cry for now",
+  "status": "done",
   "notes": ""
  }
 ]

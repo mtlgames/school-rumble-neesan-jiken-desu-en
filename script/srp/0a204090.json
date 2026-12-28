@@ -25,8 +25,8 @@
   "offset": 9,
   "jp": "「それにしても、まさか夏休みに人捜しをするハメにな\nるとはね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Still, I never dreamed I'd be stuck looking for a missing person over summer vacation.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 84,
   "jp": "「まあ、そうボヤくなよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, don't gripe about it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -62,8 +62,8 @@
   "offset": 113,
   "jp": "「天満、デートをヤメにして手伝ってるんだから、烏丸\n君を見つけたら、何か賞品よこしなさいよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma, I cut my date short to help you, so if I find Karasuma-kun, there had better be a prize.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,8 +89,8 @@
   "offset": 216,
   "jp": "「セコイ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How petty...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,8 +101,8 @@
   "offset": 235,
   "jp": "「うるさいわね、これはモチベーションの問題なの！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, be quiet. This is a matter of motivation!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,8 +128,8 @@
   "offset": 299,
   "jp": "「賞品って、例えばどんなの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A prize? Like what, for example?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,8 +140,8 @@
   "offset": 334,
   "jp": "「毛ガニとか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Horsehair crab, for example.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 353,
   "jp": "「えーっ、カニ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat? Crab?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 376,
   "jp": "「なんでカニなんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why crab?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "offset": 403,
   "jp": "「愛理はカニが大好物なの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Crab is Eri's favorite food.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,8 +188,8 @@
   "offset": 434,
   "jp": "「勝手なこと言わないでよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't go making things up!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "offset": 465,
   "jp": "「あら、エビの方がよかった？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh. Would you have preferred shrimp?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,8 +212,8 @@
   "offset": 500,
   "jp": "「甲殻類から離れなさいよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Would you get off the crustaceans already!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,8 +224,8 @@
   "offset": 533,
   "jp": "「そうだ。\n烏丸君を見つけてくれたら、何かご馳走してあげる」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I know! If you find Karasuma-kun for me, I'll treat you to something yummy!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,8 +236,8 @@
   "offset": 597,
   "jp": "「ご馳走？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A treat?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,8 +248,8 @@
   "offset": 614,
   "jp": "「何をご馳走しようかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What should I treat you to...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -260,8 +260,8 @@
   "offset": 647,
   "jp": "愛理ちゃんの希望は？\n自分の好みで決める{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "What would you like, Eri-chan?\\nDecide by my own taste",
+  "status": "done",
   "notes": ""
  }
 ]

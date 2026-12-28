@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「播磨君、聞き込みするの手伝ってくれないかな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun, could you maybe help me question people?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 69,
   "jp": "「も、もちろんだぜ。こんな俺でよければ何だってやら\nせてくれ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Of course! If you'll have a guy like me, I'll do anythin' you want!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 135,
   "jp": "「ありがとう。優しいね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you! You're so nice.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 164,
   "jp": "「やめろよ、照れるじゃねえか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Cut it out, you're makin' me blush.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 206,
   "jp": "「天満、気をつけてね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Be careful, Tenma.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 233,
   "jp": "「俺がついてるんだ、心配ねえぜ。大船に乗ったつもり\nで安心してくれ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She's got me with her, so there's nothin' to worry about. Just sit back and relax, you're in good hands.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 305,
   "jp": "「それが心配なんだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Those hands are what worry me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 338,
   "jp": "「じゃあ、さっそく聞き込み開始！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then let the legwork begin!",
+  "status": "done",
   "notes": ""
  }
 ]

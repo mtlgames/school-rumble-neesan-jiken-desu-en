@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "目撃現場",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Scene of the Sighting",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "offset": 18,
   "jp": "「ここで烏丸君を目撃したのね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So this is where you saw Karasuma-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 62,
   "jp": "「ええ、そうよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, that's right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 92,
   "jp": "「流石にもういないな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, no surprise he's gone by now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "offset": 119,
   "jp": "「烏丸君、どんな様子だった？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How did Karasuma-kun look?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 154,
   "jp": "「どんなって……別に普通よ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How did he look? Perfectly normal, really.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 194,
   "jp": "「何か不自然なところとかなかったの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Was there anything unnatural about him?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "offset": 237,
   "jp": "「さあ、どうかな……。\nそんなにジッと見てたわけじゃないし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I couldn't say... It's not as if I was staring at him...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 305,
   "jp": "「まあ、休みなのに制服を着てたから、学校に用でも\nあったのかなって思ったくらいで……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, he was wearing his uniform on a day off, so I did wonder if he had some business at school, but that's all...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 395,
   "jp": "「……烏丸君、死んでいたはずなのに……どうして」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...But Karasuma-kun was supposed to be dead... How can this be?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,8 +197,8 @@
   "offset": 448,
   "jp": "「疑うわけじゃないけど、\n烏丸、本当に死んでたのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's not that I doubt you, but was Karasuma really dead?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,8 +209,8 @@
   "offset": 506,
   "jp": "「そうよ、単に寝てただけじゃないの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Exactly. Wasn't he simply asleep?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,8 +221,8 @@
   "offset": 549,
   "jp": "「そんなことないよ。\n烏丸君は間違いなく死んでた……と思う」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No way! Karasuma-kun was definitely dead... I think.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,8 +233,8 @@
   "offset": 613,
   "jp": "「脈は調べたか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Did you check his pulse?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,8 +245,8 @@
   "offset": 636,
   "jp": "「ううん。現場を荒らしちゃいけないと思って、\n烏丸君には触れなかったから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No. I didn't want to disturb the scene, so I didn't touch Karasuma-kun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,8 +257,8 @@
   "offset": 718,
   "jp": "「じゃ、やっぱり死んでないんじゃないの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then he isn't dead after all, is he?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,8 +269,8 @@
   "offset": 763,
   "jp": "「でも、血まみれで倒れてたし……ね、晶ちゃん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But he was lying there covered in blood... Right, Akira-chan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "offset": 814,
   "jp": "「そうね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "True.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,8 +293,8 @@
   "offset": 829,
   "jp": "「ペンキか何かじゃないの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wasn't it just paint or something?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,8 +305,8 @@
   "offset": 862,
   "jp": "「あれはペンキじゃなかったよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That wasn't paint!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,8 +317,8 @@
   "offset": 897,
   "jp": "「大体、教室でペンキを使う理由がない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There is no reason to use paint in a classroom.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,8 +329,8 @@
   "offset": 940,
   "jp": "「でも、私は烏丸君が歩いているのをこの目で見てるの\nよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But I saw Karasuma-kun walking around with my own two eyes.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,8 +341,8 @@
   "offset": 1000,
   "jp": "「見間違いかも」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Your eyes may have been mistaken.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,8 +353,8 @@
   "offset": 1021,
   "jp": "「私の目が節穴だっていいたいの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Are you implying that my eyes are just for show?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -365,8 +365,8 @@
   "offset": 1060,
   "jp": "「まあまあ、落ち着けって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now, now, calm down, you two...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -389,8 +389,8 @@
   "offset": 1106,
   "jp": "「烏丸君は生きているのか、それとも死んで\nいるのか。……もう何がなんだか分からないよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is Karasuma-kun alive, or is he dead? ...I don't know what's what anymore!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,8 +401,8 @@
   "offset": 1196,
   "jp": "愛理ちゃんと話す\n晶ちゃんと話す\n美コちゃんと話す{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Talk to Eri-chan\\nTalk to Akira-chan\\nTalk to Miko-chan",
+  "status": "done",
   "notes": ""
  }
 ]

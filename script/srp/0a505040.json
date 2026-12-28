@@ -32,8 +32,8 @@
   "offset": 9,
   "jp": "「播磨君が犯人じゃないとすると……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So if Harima-kun isn't the culprit...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 50,
   "jp": "「なんだかこの事件、また容疑者捜しに\n戻っちゃったね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I guess this case is back to looking for suspects again...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 121,
   "jp": "「天満ちゃんの推理だと、犯人はやっぱり\nこの中の誰かなわけ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So by your deduction, Tenma-chan, the culprit's gotta be one of us, yeah?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 187,
   "jp": "「う～ん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,8 +104,8 @@
   "offset": 215,
   "jp": "「それは考えにくい気もするが……\n一緒に家の中に居るんだし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That does seem rather unlikely... We were all in the house together, after all...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -129,8 +129,8 @@
   "offset": 290,
   "jp": "「そんなこともないと思うよ。私たちがバラバラに\n行動している間の出来事なんだから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I wouldn't say that. It happened while we were all off in different places.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -141,8 +141,8 @@
   "offset": 376,
   "jp": "「むしろ、この中の誰かって線が\n濃くなってきたかもしれない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If anything, it's looking more likely that it was one of us.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -153,8 +153,8 @@
   "offset": 440,
   "jp": "「う～～～ん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmmmmm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "offset": 472,
   "jp": "「でも、動機がわかんねーよな？\nだって烏丸と今鳥と播磨に恨みがあるってことだろ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But what about a motive? They'd have to have a grudge against Karasuma, Imadori AND Harima, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -201,8 +201,8 @@
   "offset": 567,
   "jp": "「無差別なのかも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe the victims were chosen at random...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "offset": 603,
   "jp": "「そもそも、その３人が同じ理由で\n倒れていたのかどうか怪しくない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "To begin with, can we even be sure that all three of them collapsed for the same reason?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -238,8 +238,8 @@
   "offset": 675,
   "jp": "「えっ？　どういうこと？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? What do you mean?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,8 +250,8 @@
   "offset": 706,
   "jp": "「同一犯の犯行かどうか、まだ分からないってことよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I mean, we don't know yet whether the same culprit was behind all of it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -262,8 +262,8 @@
   "offset": 761,
   "jp": "「ハッ！　そうか！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gasp! That's right!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -274,8 +274,8 @@
   "offset": 786,
   "jp": "「そうだよね！\n犯人が同じかどうかはまだ断定できないんだね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're right! We can't say for certain yet that it was the same culprit!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -286,8 +286,8 @@
   "offset": 850,
   "jp": "「もう一度じっくり考えなくっちゃ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I've got to think it all through one more time...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -298,8 +298,8 @@
   "offset": 893,
   "jp": "「烏丸君の事件、今鳥君の事件、播磨君の事件……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun's case, Imadori-kun's case, Harima-kun's case...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -310,8 +310,8 @@
   "offset": 946,
   "jp": "「共通しているのは、３人ともスパイスまみれで\n倒れていたという状況……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What they have in common is that all three were found lying there covered in spice...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -322,8 +322,8 @@
   "offset": 1022,
   "jp": "「場所は、教室、海、わたしの部屋……\nバラバラね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The scenes were a classroom, the beach and my room... They're all over the place...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -334,8 +334,8 @@
   "offset": 1080,
   "jp": "「そして消えたのは烏丸君一人……！\nしかもカレー職人になっていた！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And the only one who disappeared was Karasuma-kun...! What's more, he'd become a curry chef!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "offset": 1154,
   "jp": "「う～ん、この状況からして犯人は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm, judging from all this, the culprit is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -358,8 +358,8 @@
   "offset": 1197,
   "jp": "やっぱり同一犯だ！\nやっぱり犯人は播磨君だ！{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "It IS the same culprit!\\nIt IS Harima-kun after all!",
+  "status": "done",
   "notes": ""
  }
 ]

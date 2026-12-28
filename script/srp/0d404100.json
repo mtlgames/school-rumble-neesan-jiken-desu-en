@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「何！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,8 +53,8 @@
   "offset": 33,
   "jp": "「そこまでだ、周防！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That is enough, Suou!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,8 +65,8 @@
   "offset": 60,
   "jp": "「花井……どうしてここに！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai... What are you doing here!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,8 +77,8 @@
   "offset": 95,
   "jp": "「どうして……ではないっ。\n夏休み中の学校で果たし合いなど、同門として見過ごす\nわけにはいかないのだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Do not ask me what I am doing! A duel at school during summer vacation? As a fellow student of our dojo, I cannot overlook this!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 211,
   "jp": "「邪魔しないでください、花井さん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Please stay out of this, Hanai-san!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -118,8 +118,8 @@
   "offset": 252,
   "jp": "「そういうわけにはいかない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That I cannot do!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   "offset": 287,
   "jp": "「なら、花井さんも……私の敵です！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then you're... my enemy too, Hanai-san!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -142,8 +142,8 @@
   "offset": 328,
   "jp": "「ムダだ。この僕にタックルなど通用せんっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It is useless. A mere tackle will not work on me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,8 +154,8 @@
   "offset": 375,
   "jp": "「は、は、離してください！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "P-P-Please let go of me!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -166,8 +166,8 @@
   "offset": 410,
   "jp": "「僕も女性に対してこんなことはしたくないのだ。\nこの場を引くと約束してくれれば、すぐに離そう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I have no wish to do this to a lady, either. Promise me you will withdraw, and I shall release you at once.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -178,8 +178,8 @@
   "offset": 508,
   "jp": "「そ、それは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "B-But that's...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "offset": 531,
   "jp": "「周防の拳はこんなことをするためにあるのではない。\nすまないが、引いてくれたまえ、一条君！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Suou's fists do not exist for this sort of thing. I am sorry, but please withdraw, Ichijo-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,8 +202,8 @@
   "offset": 627,
   "jp": "「でも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -214,8 +214,8 @@
   "offset": 644,
   "jp": "「一条君！！！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ichijo-kun!!!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "offset": 667,
   "jp": "「は、はい……分かりました」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yes... I understand.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -238,8 +238,8 @@
   "offset": 700,
   "jp": "「よろしい！\n行きたまえっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Very good! You may go!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -262,8 +262,8 @@
   "offset": 743,
   "jp": "「花井……お前って……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai... You're really...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -274,8 +274,8 @@
   "offset": 772,
   "jp": "「何をボーッとしている？　僕たちも帰るぞ、周防」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What are you standing there gaping for? We are going home too, Suou.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -286,8 +286,8 @@
   "offset": 825,
   "jp": "「あ……ああ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... Right.",
+  "status": "done",
   "notes": ""
  }
 ]

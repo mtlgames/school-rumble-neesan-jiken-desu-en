@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「それよりコイツ、どっかに移そうぜ？\nこのまんま置いといても仕方ねーよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Anyway, how about we move this guy somewhere? We can't just leave him lying here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 96,
   "jp": "「あっ……そうよね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... You're right...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 134,
   "jp": "「八雲、どーしよー？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo, what do we dooo?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 170,
   "jp": "「とりあえず居間に……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "For now, the living room...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "offset": 208,
   "jp": "「床も早く拭かないとエラいことになるぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If we do not wipe the floor soon, there will be the devil to pay.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 253,
   "jp": "「すぐ、お掃除道具を持って来ます……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll bring the cleaning things right away...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 296,
   "jp": "「……私も何か手伝わないと！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I have to do something to help, too!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -159,8 +159,8 @@
   "offset": 331,
   "jp": "「今鳥のやつ、いねーなー。\n播磨を運ぶぐれー手伝えっつーの！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Imadori's not here, huh. The least he could do is help carry Harima!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "offset": 397,
   "jp": "「さて、播磨を運び出すとするかな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, then, shall we carry Harima out?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -195,8 +195,8 @@
   "offset": 447,
   "jp": "「えっと……私は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... I'll...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -207,8 +207,8 @@
   "offset": 474,
   "jp": "ヒゲを運ぶ\n床を掃除する\n休ませてもらう{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Carry Whiskers\\nClean the floor\\nAsk to lie down for a while",
+  "status": "done",
   "notes": ""
  }
 ]

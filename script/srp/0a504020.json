@@ -30,8 +30,8 @@
   "offset": 9,
   "jp": "「きっとわたしがいけないんだよね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It must be my fault...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -42,8 +42,8 @@
   "offset": 52,
   "jp": "「烏丸君の危機だっていうのに、こんなに推理に\nもたついてしまったんだもん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun was in danger, and here I was, stumbling around with my deductions...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -54,8 +54,8 @@
   "offset": 134,
   "jp": "「こんなことじゃ烏丸君に……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "At this rate, Karasuma-kun will say...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 178,
   "jp": "「すぐに助けてくれなかったね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You didn't save me right away.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 213,
   "jp": "「烏丸君！　これにはいろいろワケが！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun! There were all kinds of reasons for that!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 256,
   "jp": "「君の愛はその程度なんだ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So that's all your love amounts to...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 291,
   "jp": "「そんな！　烏丸君！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No! Karasuma-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -131,8 +131,8 @@
   "offset": 318,
   "jp": "「がっかりしたよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm disappointed.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -143,8 +143,8 @@
   "offset": 341,
   "jp": "「違うのよ！　待って、烏丸君！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's not like that! Wait, Karasuma-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -155,8 +155,8 @@
   "offset": 378,
   "jp": "「さよなら」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Goodbye.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -167,8 +167,8 @@
   "offset": 395,
   "jp": "「いや～～～！！\nそんなの絶対いやぁ～～～～！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nooo!! Anything but thaaat!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -179,8 +179,8 @@
   "offset": 449,
   "jp": "「……ハッ！　そうだ！\n事件はまだ終わってないんだったよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Gasp! That's right! The case isn't over yet!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -191,8 +191,8 @@
   "offset": 513,
   "jp": "「これから解決の糸口をつかめばあるいは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If I find a clue now that cracks it wide open, then maybe...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "offset": 562,
   "jp": "「塚本さん、ありがとう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you, Tsukamoto-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "offset": 591,
   "jp": "「お礼に、僕のオリジナルスパイスで作ったカレーを\n君だけに食べさせてあげる」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "As thanks, I'll let you eat the curry I made with my original spice. Only you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -227,8 +227,8 @@
   "offset": 671,
   "jp": "「ほんと！？　烏丸君、うれしい！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Really!? Oh, Karasuma-kun, I'm so happy!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -239,8 +239,8 @@
   "offset": 710,
   "jp": "「……ってことになるはずよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...That's how it's supposed to go!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -251,8 +251,8 @@
   "offset": 745,
   "jp": "「よぉし、落ち込んでる場合じゃないもんね！\n早く犯人の播磨君を捜さなくっちゃ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okaaay, this is no time to mope! I've got to hurry up and find Harima-kun the culprit!",
+  "status": "done",
   "notes": ""
  }
 ]

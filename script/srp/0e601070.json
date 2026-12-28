@@ -30,8 +30,8 @@
   "offset": 9,
   "jp": "「……いた」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...There she is.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,8 +78,8 @@
   "offset": 50,
   "jp": "「姉さん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,8 +90,8 @@
   "offset": 65,
   "jp": "「八雲……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,8 +102,8 @@
   "offset": 82,
   "jp": "「ごめんね、八雲」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sorry, Yakumo.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -114,8 +114,8 @@
   "offset": 105,
   "jp": "「わたし、お姉ちゃんなのに、いつも失敗ばかりして\n八雲やみんなに迷惑ばーっかりかけちゃって」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm supposed to be the big sister, but I'm always messing up and causing sooo much trouble for you, Yakumo, and everybody else...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "offset": 201,
   "jp": "「こんなんじゃ、お姉ちゃん失格だよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm a failure as a big sister, aren't I?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "offset": 244,
   "jp": "「ううん……そんなこと、ないよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No... That's not true.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,8 +150,8 @@
   "offset": 281,
   "jp": "「……ホント？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Really?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "offset": 302,
   "jp": "「うん、ホントだよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, really.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,8 +174,8 @@
   "offset": 327,
   "jp": "「ホントにホント？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Really and truly?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,8 +186,8 @@
   "offset": 352,
   "jp": "「ホントにホント、間違いないよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Really and truly. There's no doubt about it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -198,8 +198,8 @@
   "offset": 389,
   "jp": "「だって……私の姉さんは世界にたった一人だもん。\nウソなんかつかないよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I mean... you're the only Nee-san I have in the whole world. I wouldn't lie to you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -210,8 +210,8 @@
   "offset": 465,
   "jp": "「八雲……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -222,8 +222,8 @@
   "offset": 484,
   "jp": "「姉さん、もう帰ろう……ね？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san, let's go home now... Okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,8 +234,8 @@
   "offset": 519,
   "jp": "「うん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thanks!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -246,8 +246,8 @@
   "offset": 532,
   "jp": "「今日の夕飯、何が食べたい？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What would you like for dinner tonight?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -258,8 +258,8 @@
   "offset": 567,
   "jp": "「えっと……冷やし中華！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... Cold ramen!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,8 +270,8 @@
   "offset": 598,
   "jp": "「冷やし中華……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Cold ramen...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,8 +282,8 @@
   "offset": 623,
   "jp": "「今日はそういう気分なの……ダメかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's just what I'm in the mood for today... Can't we?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "offset": 668,
   "jp": "「いいよ。冷やし中華にしよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Of course we can. Let's have cold ramen.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -306,8 +306,8 @@
   "offset": 701,
   "jp": "「やったー！　じゃあじゃあ、デザートはスイカ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yaaay! Then, then, let's have watermelon for dessert!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -318,8 +318,8 @@
   "offset": 754,
   "jp": "「はいはい、スイカね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right, all right. Watermelon.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,8 +330,8 @@
   "offset": 781,
   "jp": "「あ、冷やし中華は錦糸玉子いっぱいでね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, and put lots of shredded egg on the cold ramen!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -342,8 +342,8 @@
   "offset": 828,
   "jp": "「うん。いっぱい山盛りでね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay. I'll pile it on, nice and high.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -366,8 +366,8 @@
   "offset": 872,
   "jp": "「……こうして、大騒ぎの夏の一日は、\n静かに暮れてゆきました」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...And so, our wild summer day came quietly to a close.",
+  "status": "done",
   "notes": ""
  }
 ]

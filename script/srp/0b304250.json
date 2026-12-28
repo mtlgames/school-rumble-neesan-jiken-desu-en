@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「白熱の第一試合も最終局面を迎えました！\n勝利の女神は果たしてどちらに微笑むのか！？\n解説の八雲サン、どちらが勝つと思いますか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This white-hot first match is down to the wire! Who will the goddess of victory smile on!? Yakumo-san, our expert commentator, who do you think will win?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 151,
   "jp": "「ええと……どちらもがんばってください」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... Good luck to both teams.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 205,
   "jp": "「ふぁぁ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "*Yaaawn*",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 229,
   "jp": "「どちらが勝つかは、すぐに分かるわ。\nほら……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We'll know who wins soon enough. Look...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -117,8 +117,8 @@
   "offset": 290,
   "jp": "「ヒゲ！\nこのサーブで決めなさいよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whiskers! Finish it with this serve!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -141,8 +141,8 @@
   "offset": 341,
   "jp": "「っしゃ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -165,8 +165,8 @@
   "offset": 369,
   "jp": "「これが最後の攻撃だ！\nビシッと決めるぜ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This is the last attack! I'm gonna nail it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "offset": 417,
   "jp": "やっぱり様子見で\n全力で打つべし！\nここはフェイントで{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Better feel 'em out after all\\nHit it with everythin' I've got!\\nTime for a feint",
+  "status": "done",
   "notes": ""
  }
 ]

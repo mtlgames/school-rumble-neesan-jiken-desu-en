@@ -20,8 +20,8 @@
   "offset": 11,
   "jp": "「結局、殴っちまった……\nあいつだけは、どうしても我慢ならんからなぁ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And I ended up hitting him again... I just can't put up with that guy, no matter how hard I try.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "offset": 94,
   "jp": "「ひでーや、美コちん。\nこれでもオレ、怪我人だぜ。\nなのに、また殴るなんて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's cold, Miko-chin. I'm an injured man here, y'know? And you go and hit me again...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -81,8 +81,8 @@
   "offset": 186,
   "jp": "「アンタが悪いんだろーが！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You had it coming!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 221,
   "jp": "「どうしてさ？\nカレー食っちゃいけないって規則でもあるのか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How come? Is there, like, some rule that says I can't eat curry!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "offset": 289,
   "jp": "「小学生みたいな理屈こいてんじゃねー！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What are you, in grade school!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -117,8 +117,8 @@
   "offset": 334,
   "jp": "「オレは、ただ美コちんのそばで\nカレー食いたかっただけだよ。\nドサクサに紛れて美コちんのムネを触ろうなんて、\nこれっぽっちも思ってないよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I just wanted to eat my curry next to you, that's all. Cop a feel in all the confusion? The thought totally never crossed my mind.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -129,8 +129,8 @@
   "offset": 474,
   "jp": "「で、その手は何だ？\nその、今にも触ってやろうと\n構えているとしか思えないアンタの手は！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So what's that hand doing? The one that looks for all the world like it's about to grab me!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -141,8 +141,8 @@
   "offset": 569,
   "jp": "「あ、バレちゃった？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, busted?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -153,8 +153,8 @@
   "offset": 596,
   "jp": "「そりゃ、バレるって！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, no kidding you're busted!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -165,8 +165,8 @@
   "offset": 625,
   "jp": "「ねぇねぇ、ホントにカレー食うしかしないからさ。\nムネ触ろうとか、お尻触ろうとか\nしないからさー、多分。\nだから、そばにいてもいいだろ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "C'mon, c'mon, I swear all I'll do is eat curry. No touching your chest, no touching your butt. Probably. So I can stay by you, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "offset": 765,
   "jp": "「おかしなヤツだな。\nそんなに、あたしのそばにいたいのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're a weird one. You want to be next to me that bad?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,8 +189,8 @@
   "offset": 829,
   "jp": "「うん、うん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yep, yep!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -201,8 +201,8 @@
   "offset": 848,
   "jp": "「しゃーないなー……。\nただし、少しでもヘンなコトしようとしたら、容赦なく\nかかと落としだからな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, fine... But try anything funny, even a little, and you're getting an axe kick. No mercy!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -213,8 +213,8 @@
   "offset": 951,
   "jp": "「しない、しない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I won't, I won't!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -225,8 +225,8 @@
   "offset": 976,
   "jp": "「誓えるか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You swear?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "offset": 995,
   "jp": "「誓う、誓う。誓っちゃう！\nだから、そばにいさせておくれっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I swear, I swear. I totally swear! So pleeease let me stay by your side!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -249,8 +249,8 @@
   "offset": 1063,
   "jp": "「まったく……\nスケベオヤジなのか\n甘ったれ小僧なのか\nわからないな、こいつは」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sheesh... I can't tell if this guy's a dirty old man or a spoiled little kid.",
+  "status": "done",
   "notes": ""
  }
 ]

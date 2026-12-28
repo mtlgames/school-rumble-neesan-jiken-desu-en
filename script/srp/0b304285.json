@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「同点に追いついた！　次で決着がつくわ……。\n分かってるわね、ヒゲ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We've tied it up! The next one decides it... You know what that means, don't you, Whiskers!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 92,
   "jp": "「おうよ！\n任せとけ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Damn right! Leave it to me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 131,
   "jp": "「今度こそ決めてやるぜ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This time I'm gonna nail it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 162,
   "jp": "全力で打つべし！\nここはフェイントで{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Hit it with everythin' I've got!\\nTime for a feint",
+  "status": "done",
   "notes": ""
  }
 ]

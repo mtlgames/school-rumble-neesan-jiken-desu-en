@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「ピョートル……。\nアイツしかいねぇか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Pyotr... Guess he's all I've got...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,8 +32,8 @@
   "offset": 57,
   "jp": "「だが、ひとつだけ問題が……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's just one problem...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 103,
   "jp": "「天満ちゃんと一緒に、アイツがいるんだよな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She's with Tenma-chan right now, ain't she... That blonde...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 156,
   "jp": "「またあのコトを蒸し返されたら……\n天満ちゃんに誤解されちまう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If she drags that whole thing up again... Tenma-chan'll get the wrong idea.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 224,
   "jp": "「かといって、ピョートル以外で\nこういうとき頼りになるのは……\n鼻の効くライオンのアイツか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But besides Pyotr, who else can I count on at a time like this...? My lion buddy, with that nose of his?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 321,
   "jp": "「……いや、やめとこう。\nアイツは気の良いヤツだが、\n見た目は確実にライオンだからな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Nah, better not. He's a real good guy, but he looks like a lion any way you slice it.",
+  "status": "done",
   "notes": ""
  }
 ]

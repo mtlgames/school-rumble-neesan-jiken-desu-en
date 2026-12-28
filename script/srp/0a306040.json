@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「わたし、ジュース飲んでない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I haven't had any juice!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 55,
   "jp": "「は？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Excuse me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 77,
   "jp": "「塚本……なに言ってんだ、こんな時に……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto... What are you talking about, at a time like this...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 124,
   "jp": "「だって、あのジュースは烏丸君が持ってた\n海の家のサービスチケット・ワリカンバージョンで\n買った物でしょ！　飲まなきゃ、飲まなきゃ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But we bought that juice with Karasuma-kun's beach house service tickets, split-the-bill version! I have to drink it, I have to...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 263,
   "jp": "「いっそのこと飲ました方が落ち着くのかもな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe she'd calm down if we just let her drink it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 312,
   "jp": "「天満、ジュース持ってないわよ。\nさっきの場所に置いて来ちゃったのね。\n新しく買ってくる？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma, you don't have your juice. You must have left it back where we were. Shall I go buy you another?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 407,
   "jp": "「ああ……もう、手遅れなのね……\n烏丸君のチケットで買わなきゃ意味がないわ……\nわたしってば何てコトをしてしまったのかしら……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aaah... It's already too late... It means nothing unless it's bought with Karasuma-kun's tickets... Oh, what have I done...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 538,
   "jp": "「大丈夫そうじゃない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Doesn't she seem fine to you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 567,
   "jp": "「そうだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, she does.",
+  "status": "done",
   "notes": ""
  }
 ]

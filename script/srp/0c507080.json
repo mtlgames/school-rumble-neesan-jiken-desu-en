@@ -20,8 +20,8 @@
   "offset": 11,
   "jp": "「結局、新しい作戦も効果ナシで終わったわ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In the end, the new strategy had no effect at all...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 71,
   "jp": "「残念ねー。\n絶対犯人が食い付くって思ったんだけどなー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What a shaaame. I was so sure the culprit would take the bait.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 138,
   "jp": "「また新しい手を考えればいいわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We'll just have to think of another one.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,8 +92,8 @@
   "offset": 184,
   "jp": "「それまでは花井君に\nがんばってもらうワケね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And until then, Hanai-kun has to do his best, I take it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "offset": 243,
   "jp": "「しっかし今鳥のヤツ、\nまたどっか行っちまったな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Man, that Imadori's gone and disappeared on us again!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,8 +128,8 @@
   "offset": 299,
   "jp": "「……私もどこか行きたくなってきたわ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I'm beginning to want to disappear myself...",
+  "status": "done",
   "notes": ""
  }
 ]

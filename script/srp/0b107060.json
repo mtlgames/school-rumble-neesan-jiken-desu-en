@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「先生よ……\n塚本はああ言ってるが、なにか言うことは？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So, Sensei... You heard Tsukamoto. Got anything to say to that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 78,
   "jp": "「私に反論の機会を与えてくれるのかい？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh? You're giving me a chance to defend myself?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 123,
   "jp": "「いいよな、塚本？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That okay with you, Tsukamoto?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 157,
   "jp": "「もちろん、オッケーよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Of course! Fine by me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 186,
   "jp": "「うわ～、これって、サスペンスドラマみたい！\nなんか燃えるモノがあるよ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ooooh, this is just like a suspense drama! It's getting me all fired up!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 264,
   "jp": "「それでは、言わせてもらうよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then allow me to say a few words...",
+  "status": "done",
   "notes": ""
  }
 ]

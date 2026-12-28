@@ -27,8 +27,8 @@
   "offset": 9,
   "jp": "「……あ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Oh.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   "offset": 33,
   "jp": "「ん？　どうしたの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? What's wrong?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,8 +67,8 @@
   "offset": 60,
   "jp": "「さっきの続きが書いてある」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's more written after that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "offset": 93,
   "jp": "「えっと……『しかし問題はあなたよりむしろ、\nあなたの家族にあるのです』？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... \"However, the problem lies not so much with you as with your family\"?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "offset": 173,
   "jp": "「『今日はあなたの家族に何かとんでもないことが\n起きます。これは絶対です』……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "\"Something outrageous will happen to a member of your family today. This is absolutely certain\"...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "offset": 259,
   "jp": "「た、たいへん！　家族ってお姉さんのことだよね！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Th-This is terrible! By family, it means your sister, right!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "offset": 316,
   "jp": "「『あなたが支えてあげれば、被害は最小限で食い止\nめられます。{T:B6828080}がんばりましょう』……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "\"If you support them, the damage can be kept to a minimum. {T:B6828080}Do your best!\"...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "offset": 414,
   "jp": "「お姉さん、今日はどこにいるの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Where is your sister today?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "offset": 453,
   "jp": "「そ、それが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "W-Well...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "offset": 476,
   "jp": "「今日は補習で……さっきいっしょに学校に来たの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She has a remedial class today... We came to school together earlier.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "offset": 529,
   "jp": "「そっか……じゃあ、何かあってもすぐに駆けつけら\nれるね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see... Then if anything happens, you can rush right over to her.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "offset": 591,
   "jp": "{T:B7828080}「う、うん……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:B7828080}Y-Yes...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "offset": 620,
   "jp": "「そ、それにホラ、こういうのは当たるもポッケ、\n当たらぬもポッケっていうでしょう？　気にしちゃ\nダメだよ……ね？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A-And besides, you know what they say about fortunes, right? They're always hit or mist! Don't let it bother you... okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "offset": 737,
   "jp": "「う、うん……そうだね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yes... You're right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "offset": 777,
   "jp": "「それから、サラ。それをいうなら{T:B8828080}『当たるも八卦、\n当たらぬも八卦』なんだけどな……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Also, Sarah, I think the phrase you want is {T:B8828080}\"hit or miss\"...{t}",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「そのことなんだが……。\n実は俺も困ってるんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, about that... Truth is, it's been givin' me trouble, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -35,8 +35,8 @@
   "offset": 61,
   "jp": "「どうやら、俺のことを誰かと\n勘違いしてるみたいで……。\nたぶん、先生の好きな奴なんだろうけどよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Seems like she's got me mixed up with somebody else... Probably some guy she's sweet on.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 162,
   "jp": "「で、いつもああやって、\n親しげに寄ってくるんだよなー。\nいやー、まいったまいった」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So she's always gettin' all friendly with me like that. Maaan, what a pain, what a pain.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 258,
   "jp": "「だったら播磨君、\nそのことをキチンと言うべきだよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then you ought to set her straight, Harima-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 314,
   "jp": "「えっ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 333,
   "jp": "「それじゃあまるで、\n姉ヶ崎先生の好きな人になりすましてるみたいで……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Otherwise, it's like you're pretending to be the man Anegasaki-sensei loves...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 409,
   "jp": "「播磨君に下心があるって、わたしなら思っちゃうな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If it were me, I'd think you had ulterior motives, Harima-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 464,
   "jp": "「はい……。\n今度、正直に言います……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, ma'am... I'll come clean with her next time...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 519,
   "jp": "「最悪だ……。\n天満ちゃんにウソをついた上に、\n嫌な印象まで持たれちまったよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This sucks... Not only did I lie to Tenma-chan, now she thinks I'm a creep...",
+  "status": "done",
   "notes": ""
  }
 ]

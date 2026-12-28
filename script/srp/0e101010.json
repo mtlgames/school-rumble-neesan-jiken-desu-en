@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "部室にひとり",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Alone in the Clubroom",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "offset": 22,
   "jp": "「……失礼します」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Excuse me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,8 +74,8 @@
   "offset": 73,
   "jp": "「……誰もいない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Nobody's here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "offset": 96,
   "jp": "「おかしいな……サラも高野先輩も来てないなんて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's strange... Neither Sarah nor Takano-senpai has come yet.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 149,
   "jp": "「えっと、カレンダーは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, the calendar says...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "offset": 182,
   "jp": "「マルが付いているから、今日は部活の日だよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's circled, so we do have club today...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 233,
   "jp": "「どうしよう……やっぱり先に準備をしておいた方が\nいいのかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What should I do...? Maybe I should start getting things ready after all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 301,
   "jp": "もう少し待ってみる\n先に準備しておく\nサラをさがしに行く{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Wait a little longer\\nGet things ready first\\nGo and look for Sarah",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "二人で天満たちの元へ",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Off to Join Tenma and the Others, Just the Two of Us",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
   "offset": 58,
   "jp": "「何かしら、この気まずい沈黙……。\nやっぱりヒゲと一緒に行こうなんて\n言うんじゃなかったわ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What is this awkward silence...? I should never have offered to go with Whiskers...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 157,
   "jp": "「お嬢……なんか話してくれねーか……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Princess... Could ya maybe say somethin'...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 211,
   "jp": "「はあ？　……何を？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Excuse me? ...Like what?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 238,
   "jp": "「いやー……この沈黙が気まずいっつーか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I dunno... It's just, this silence is kinda awkward...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 287,
   "jp": "「……あ、あんたもそー思ってたの……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...S-So you were thinking the same thing...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 330,
   "jp": "「そうだ、俺の悪口だって構わねぇ。\n甘んじて受けるぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I know, you can even badmouth me if ya want. I'll take it like a man.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 388,
   "jp": "「私のこと、根に持つタイプだと思ってるの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Do I strike you as the type to hold a grudge?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 437,
   "jp": "「いや、違う！\nそーゆー意味じゃねぇ、ほんとーだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, no! That ain't how I meant it, honest!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 493,
   "jp": "「……んー……どうしようかしら……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Hmm... What should I do...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,8 +184,8 @@
   "offset": 536,
   "jp": "天満のことを話す\n自分のことを話す\nヒゲに話させる{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Talk about Tenma\\nTalk about myself\\nMake Whiskers talk",
+  "status": "done",
   "notes": ""
  }
 ]

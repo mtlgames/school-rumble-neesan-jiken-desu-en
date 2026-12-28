@@ -24,8 +24,8 @@
   "offset": 9,
   "jp": "「えっと、その……怒ってはいませんよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, well... I'm not angry.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,8 +53,8 @@
   "offset": 61,
   "jp": "「……ほっ。そりゃあ助かった」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...*Phew*. Man, that's a load off.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,8 +65,8 @@
   "offset": 96,
   "jp": "「でも、もう少し気をつけた方がいいと思います……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But I do think you should be a little more careful...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,8 +77,8 @@
   "offset": 151,
   "jp": "「へ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,8 +89,8 @@
   "offset": 164,
   "jp": "「出会い頭に人にぶつかるというのは、やっぱり不注\n意が原因だと思います……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "When you run right into someone like that, I think it's because you weren't paying attention...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,8 +101,8 @@
   "offset": 244,
   "jp": "「そ、そうだな……すまんかった、妹さん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah... Sorry, Little Sis.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,8 +113,8 @@
   "offset": 289,
   "jp": "「い、いえ、私のほうも不注意でしたから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-No, I wasn't paying attention, either...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "offset": 338,
   "jp": "「いや、やっぱり今のは俺が１００パーセント悪い！\n本当に済まなかった─！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nah, that was 100 percent my fault! I'm really, truly sorryyy!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,8 +137,8 @@
   "offset": 418,
   "jp": "「あ、あの、ですから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Um, as I was saying...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 449,
   "jp": "「この播磨拳児、いかなるバツも甘んじて受ける！\nさあ、妹さん、何でも言いつけてくれ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Kenji Harima'll take whatever punishment he's got comin'! C'mon, Little Sis, gimme any order ya want!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "offset": 541,
   "jp": "「そんな…そこまで気にしないでください……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, no... Please don't worry about it that much...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 590,
   "jp": "「そ、そうか……わかったぜ、妹さん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Okay... Gotcha, Little Sis.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,8 +197,8 @@
   "offset": 642,
   "jp": "「よかった…わかってくれたみたい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank goodness... I think he understands...",
+  "status": "done",
   "notes": ""
  }
 ]

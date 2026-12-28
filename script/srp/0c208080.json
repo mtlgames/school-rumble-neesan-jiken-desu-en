@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「……すすんで説明したら\nかえって怪しまれるだけね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...If I go out of my way to explain, I'll only look more suspicious...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 80,
   "jp": "「ところで播磨。\nどうして沢近君と一緒なんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "By the way, Harima. Why are you together with Sawachika-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 141,
   "jp": "「ん……？\nああ、ちょっと一悶着あってな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm...? Oh, we had a little run-in earlier.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 187,
   "jp": "「うわわっ！　言わないでよーっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aaagh! Don't tell them!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "offset": 226,
   "jp": "「一悶着？\nクラスの風紀を乱すよーなことは\n男・花井が許さんぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A run-in? I, Haruki Hanai, will not stand for anything that corrupts the morals of our class!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "offset": 293,
   "jp": "「んな大したこっちゃねーよ。\nただウチのキリンが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It wasn't any big deal. It's just, my giraffe...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 360,
   "jp": "「んんーっ、んーっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mm-hmm! MM-HMMM!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 385,
   "jp": "「……はっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Ack!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -159,8 +159,8 @@
   "offset": 406,
   "jp": "「キリンがどーしたって？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What is this about a giraffe?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "offset": 437,
   "jp": "「あ……うん。どーしたのかな。\n俺にも分からんので、この話オシマイ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uh... yeah. I wonder what. I got no idea either, so that's the end of that story.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -183,8 +183,8 @@
   "offset": 509,
   "jp": "「ん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -195,8 +195,8 @@
   "offset": 522,
   "jp": "「……ったく～、\n油断も隙もないわね、ヒゲの奴……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Honestly! I can't let my guard down around that Whiskers for one second...",
+  "status": "done",
   "notes": ""
  }
 ]

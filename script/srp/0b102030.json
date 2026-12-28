@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「落ち着け！\n死ぬわけねぇだろ、そいつが！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Calm down! No way in hell that guy'd die!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 66,
   "jp": "「でも……血が……こんなにたくさん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But... the blood... There's so much of it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 109,
   "jp": "「事件の香りがする！\nこいつは何かヤバイ事件に巻き込まれたんだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I smell a case! He got himself mixed up in some kinda dangerous case!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 179,
   "jp": "「事件……！？\nまさか、そんな……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A case...!? No, it can't be...!",
+  "status": "done",
   "notes": ""
  }
 ]

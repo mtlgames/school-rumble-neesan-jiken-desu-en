@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "がんばりすぎてバテバテ",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Tried Too Hard, Tired Out",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "offset": 32,
   "jp": "「ふう……ぜんッぜん、見つからないわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Phew... I can't find him any-WHERE.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
   "offset": 88,
   "jp": "「広い上に、この暑さ……。\nいいかげんバテて来たわ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's so big, and on top of that, this heat... I'm about ready to drop...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 148,
   "jp": "「みんなの様子を聞いてみよう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll ask how the others are doing...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 187,
   "jp": "「そもそも……\n烏丸君、ケータイとか持ってないわけ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "For that matter... doesn't Karasuma-kun carry a cell phone or anything?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "offset": 245,
   "jp": "「……な、何？　地震！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Wh-What? An earthquake!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "offset": 276,
   "jp": "「えええっ！？　大きいわ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat!? It's a big one!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "offset": 311,
   "jp": "「えっ！？　何！？　空に浮いた！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh!? What!? I'm floating in the air!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 352,
   "jp": "「な、なんで？　どーして！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-Why? How!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 387,
   "jp": "いよいよ世紀末\nＵＦＯにさらわれる\n実はトランポリンの上{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "The end of the century has come\\nI'm being abducted by a UFO\\nI'm actually on a trampoline",
+  "status": "done",
   "notes": ""
  }
 ]

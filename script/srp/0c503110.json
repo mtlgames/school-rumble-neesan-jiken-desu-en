@@ -20,8 +20,8 @@
   "offset": 11,
   "jp": "「身近なトコで見繕っておくか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll just grab someone close at hand...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 59,
   "jp": "「じゃー犯人は美琴で」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Fine, the culprit is Mikoto.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,8 +76,8 @@
   "offset": 95,
   "jp": "「何だ～？\nやる気なさそーな言い方だなー。\nま、とりあえず……\nえー、あたしかよー！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What the? You could at least sound like you mean it. Anyway, I guess I gotta say it... Whaaat, me!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,8 +104,8 @@
   "offset": 194,
   "jp": "「残念ながら違うわ……。\nでも、どうしてそー思ったの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm afraid that's incorrect... But what made you think so?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "offset": 254,
   "jp": "「え？\nべ、別に理由なんて考えてないわよ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? I-I didn't have any particular reason!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,8 +128,8 @@
   "offset": 302,
   "jp": "「惜しいけど違うわね。\n確かに美コちゃんは被疑者の一人だったの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're close, but no. It's true that Miko-chan was one of my suspects.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,8 +140,8 @@
   "offset": 370,
   "jp": "「えっ！？\nい、今のはマジ驚いたぞ。\nどーしてあたしが被疑者なんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh!? O-Okay, that one really did surprise me. Why am I a suspect?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 443,
   "jp": "「この犯行にはある程度、体力が必要よ。\nその点で美コちゃんはピッタリ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This crime calls for a certain amount of physical strength. And there, Miko-chan's a perfect fit!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 519,
   "jp": "「えー……それだけ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uh... That's it...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "offset": 550,
   "jp": "「じゃあ……美琴が真犯人じゃないって\n断定できる理由は？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then... what makes you so certain Mikoto isn't the real culprit?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,8 +188,8 @@
   "offset": 612,
   "jp": "「美コちゃんは今日、学校に行ってない！\n行かないと烏丸君を襲うことは不可能！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Miko-chan didn't go to school today! And without going there, it's impossible to attack Karasuma-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "offset": 694,
   "jp": "「た、確かに行ってはいねーな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "W-Well, it's true I didn't go...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,8 +212,8 @@
   "offset": 733,
   "jp": "「どーして登校してないって言えるの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How can you be sure she didn't?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,8 +224,8 @@
   "offset": 776,
   "jp": "「だって今日わたし、\n学校で美コちゃんと会わなかったもん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Because I didn't see Miko-chan at school today!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,8 +236,8 @@
   "offset": 840,
   "jp": "「え……まぁ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uh... Yeah, okay...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,8 +248,8 @@
   "offset": 863,
   "jp": "「これ以上突っ込んでも意味なさそうね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I don't think there's any point in pursuing this further...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -260,8 +260,8 @@
   "offset": 910,
   "jp": "「えっと……じゃあ真犯人は……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... So the real culprit is...?",
+  "status": "done",
   "notes": ""
  }
 ]

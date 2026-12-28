@@ -20,8 +20,8 @@
   "offset": 7,
   "jp": "「夏休みの早朝、学校に来てやることと言ったら、\nラジオ体操だね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's only one thing to do at school early on a summer vacation morning. Radio calisthenics.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 84,
   "jp": "「えっ！　晶ちゃんもそう思うの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh! You think so too, Akira-chan!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 123,
   "jp": "「と言うのはもちろん冗談。\n小学校ならともかく、うちの学校でラジオ体操が\n行われるわけないし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm joking, of course. This isn't grade school. Nobody would hold radio calisthenics here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 220,
   "jp": "「そ、そうだよね。そんなわけないよね……ははっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah, of course not! Nobody would ever think that... Ahaha...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 282,
   "jp": "「どうしたの姉さん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is something wrong, Nee-san?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -117,8 +117,8 @@
   "offset": 318,
   "jp": "「顔が引きつってますよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Your smile's gone all stiff!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -141,8 +141,8 @@
   "offset": 356,
   "jp": "「そっとしておいてやってくれ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Just leave her be, all right?",
+  "status": "done",
   "notes": ""
  }
 ]

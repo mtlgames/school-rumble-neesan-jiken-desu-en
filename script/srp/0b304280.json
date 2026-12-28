@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「ここは意表をついてフェイントで行くか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll catch 'em off guard with a feint.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 65,
   "jp": "「さぁ、播磨君ペアの攻撃……、\nああっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And now Harima-kun's team is on the attack... Aaah!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 122,
   "jp": "「あっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 144,
   "jp": "「あ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 159,
   "jp": "「ああああ～～～～～～！\nた、タイミングを……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aaaaaaaaah! M-My timin'...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 211,
   "jp": "「まーちーがーえーたー！！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I screeewed uuup!!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 246,
   "jp": "「か、空振り！\nこの大事な局面で播磨君、大ポカですっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A s-swing and a miss! At the most important moment of the match, Harima-kun makes a colossal goof!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,8 +156,8 @@
   "offset": 315,
   "jp": "「……播磨さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Harima-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -180,8 +180,8 @@
   "offset": 349,
   "jp": "「はっはっはっは！\n空振りか！\nこいつは面白い！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hahahaha! He whiffed it! Now that is amusing!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "offset": 411,
   "jp": "「あ～あ……やっちゃった」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aaand... there it goes.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "offset": 442,
   "jp": "「ヒゲ…………あんたってヒトは……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whiskers... You... You are just...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -228,8 +228,8 @@
   "offset": 485,
   "jp": "「こ、こんなはずじゃあ……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Th-This ain't how it was supposed to go...!",
+  "status": "done",
   "notes": ""
  }
 ]

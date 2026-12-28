@@ -8,8 +8,8 @@
   "offset": 0,
   "jp": "天満＆美琴捜査開始",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma and Mikoto on the Case",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 28,
   "jp": "「美コちゃん、聞き込みを始めよっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Miko-chan, let's start canvassing!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 76,
   "jp": "「聞き込みって、誰に聞くんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Canvassing? Who are we gonna ask?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 113,
   "jp": "「通行人とか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "People walking by, for example.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 132,
   "jp": "「まじか。通行人は烏丸のことなんて知らないだろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Seriously? People walking by aren't gonna know anything about Karasuma.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 185,
   "jp": "「それでも、やるのよ。\n誰がどんな手掛かりを持っているか分からないもの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We're doing it anyway! You never know who might be holding what clue.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -131,8 +131,8 @@
   "offset": 261,
   "jp": "「かんべんしてくれよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gimme a break...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -143,8 +143,8 @@
   "offset": 288,
   "jp": "「あれ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -155,8 +155,8 @@
   "offset": 303,
   "jp": "「どうした？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's up?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -167,8 +167,8 @@
   "offset": 322,
   "jp": "「ほら、あそこを見て……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Look, over there...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -179,8 +179,8 @@
   "offset": 353,
   "jp": "「ん、あれは……刑部先生と……げっ！　今鳥」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? That's... Osakabe-sensei and... Ugh! Imadori!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -191,8 +191,8 @@
   "offset": 402,
   "jp": "「こんなところで何をやってるのかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I wonder what they're doing in a place like this.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "offset": 445,
   "jp": "「あいつのことだ、どうせナンパだろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Knowing him, he's just trying to pick her up.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "offset": 486,
   "jp": "「今鳥君に烏丸君のこと聞いてみよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's ask Imadori-kun about Karasuma-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -227,8 +227,8 @@
   "offset": 527,
   "jp": "「無駄だと思うけどな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm telling you, it's a waste of time...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -239,8 +239,8 @@
   "offset": 558,
   "jp": "「おーい、今鳥く～ん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heeey, Imadori-kuuun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,8 +269,8 @@
   "offset": 594,
   "jp": "「ん……あっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm...? Ah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "offset": 615,
   "jp": "「美コち～ん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heeey, Miko-chin!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,8 +293,8 @@
   "offset": 634,
   "jp": "「イキナリそれか！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's the first thing you do!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,8 +305,8 @@
   "offset": 659,
   "jp": "「あう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Owww...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,8 +317,8 @@
   "offset": 676,
   "jp": "{T:8B808080}「美コちゃん、ナイスパンチ」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:8B808080}Nice punch, Miko-chan!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,8 +329,8 @@
   "offset": 717,
   "jp": "「まったく……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Honestly, this guy...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -357,8 +357,8 @@
   "offset": 747,
   "jp": "「相変わらずだなキミ達は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You kids never change, do you...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -369,8 +369,8 @@
   "offset": 782,
   "jp": "「刑部先生……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Osakabe-sensei...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -381,8 +381,8 @@
   "offset": 803,
   "jp": "「先生、今鳥君と何を話してたんですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sensei, what were you and Imadori-kun talking about?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -393,8 +393,8 @@
   "offset": 848,
   "jp": "「補習を受けるように指導していたんだが……。\n{T:8C808080}そういえば、塚本君も補習を逃げ出したんだったね」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I was advising him to attend his remedial classes... {T:8C808080}Come to think of it, you ran out on yours too, didn't you, Tsukamoto-kun?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -405,8 +405,8 @@
   "offset": 954,
   "jp": "「あ、あの補習は今度改めてちゃんと受けますから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, th-those remedial classes! I'll take them properly some other time!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -417,8 +417,8 @@
   "offset": 1007,
   "jp": "「それがいいだろうな。\n二人とも、夏休みだからって、あまりハメを外しすぎな\nいようにな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That would be wise. It may be summer vacation, but don't go too wild, you two.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -429,8 +429,8 @@
   "offset": 1098,
   "jp": "「はい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, ma'am.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -441,8 +441,8 @@
   "offset": 1111,
   "jp": "「は、はい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yes, ma'am!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -453,8 +453,8 @@
   "offset": 1128,
   "jp": "「倒れている彼にもそう伝えておいてくれ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Pass that along to the boy on the ground, too, would you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -465,8 +465,8 @@
   "offset": 1173,
   "jp": "「はい、今鳥にもきつく言っときます」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sure, I'll give Imadori a good talking-to.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -477,8 +477,8 @@
   "offset": 1214,
   "jp": "「じゃ、楽しい休日を」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well then, enjoy your holiday.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,8 +489,8 @@
   "offset": 1241,
   "jp": "「ふう～、やっと行ったか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Phew, she's finally gone...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -501,8 +501,8 @@
   "offset": 1276,
   "jp": "「お前、気絶したフリしてやがったな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You were just playing dead, weren't you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -513,8 +513,8 @@
   "offset": 1317,
   "jp": "「ねえ、今鳥君。烏丸君見かけなかった？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Imadori-kun. Have you seen Karasuma-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -525,8 +525,8 @@
   "offset": 1362,
   "jp": "「烏丸？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -537,8 +537,8 @@
   "offset": 1377,
   "jp": "「うん、この辺りを通らなかったかな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah. Did he come by here?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -549,8 +549,8 @@
   "offset": 1418,
   "jp": "{T:8D808080}「烏丸って誰？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:8D808080}Who's Karasuma?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -561,8 +561,8 @@
   "offset": 1447,
   "jp": "「クラスメートだろうが！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He's in our class!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -573,8 +573,8 @@
   "offset": 1478,
   "jp": "「どんなヤツだっけ。何か特徴とかないの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's he like again? Doesn't he have any, like, distinguishing features?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -585,8 +585,8 @@
   "offset": 1523,
   "jp": "「えっとね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -597,8 +597,8 @@
   "offset": 1544,
   "jp": "リアルに伝える\n面白おかしく伝える{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Describe him realistically\\nDescribe him for laughs",
+  "status": "done",
   "notes": ""
  }
 ]

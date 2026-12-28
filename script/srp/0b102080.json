@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「おおっ、任せとけ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hell yeah, leave it to me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 45,
   "jp": "「ありがとう！\n頼りにしてるよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you! I'm counting on you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 94,
   "jp": "「頼りにしてるよ！\n頼りにしてるよ…！\n頼りにしてるよ……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm counting on you! I'm counting on you...! I'm counting on you......!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -81,8 +81,8 @@
   "offset": 159,
   "jp": "「っしゃー！\nやってやるぜ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Awriiight! Let's do this!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 195,
   "jp": "「おーっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeaaah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -117,8 +117,8 @@
   "offset": 219,
   "jp": "「……二人ともやる気満々ね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...You're both raring to go.",
+  "status": "done",
   "notes": ""
  }
 ]

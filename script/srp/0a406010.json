@@ -8,8 +8,8 @@
   "offset": 0,
   "jp": "最後のカレー",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "The Last Curry",
+  "status": "done",
   "notes": ""
  },
  {
@@ -40,8 +40,8 @@
   "offset": 24,
   "jp": "「ここが最後の店ね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So this is the last shop...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,8 +52,8 @@
   "offset": 53,
   "jp": "「この店、初めて見たけど……\nいつごろできたのかな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I've never seen this place before... I wonder when it opened.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -64,8 +64,8 @@
   "offset": 109,
   "jp": "「なんにしても、これが最後の挑戦！\nこの店がアタリであることを願って……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Anyway, this is my final challenge! Please, let this shop be the winner...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -88,8 +88,8 @@
   "offset": 196,
   "jp": "「カレーライスください！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "One curry rice, please!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 229,
   "jp": "「ああ……カレー食べ過ぎて、なんだか脳みそまで\nカレーって感じ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ohhh... I've eaten so much curry, it feels like even my brain is made of curry...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 314,
   "jp": "「カレーのことしか思いつかない～～～！\nカレーのことなんて考えたくないのに～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I can't think about anything but curryyy! And I don't even WANT to think about curry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 398,
   "jp": "「いや待てよ、こういう時だからこそカレーにどっぷり\n漬かってしまったほうが楽になるのかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, wait. Maybe at a time like this, it'd be easier if I just drowned myself in curry...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 496,
   "jp": "「うん、わかんないけど、そんな気がする！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yep! I don't know why, but I've got a feeling that's right!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 543,
   "jp": "「よぉし、ならばどこのカレーが美味しかったか思い出\nしたりしてやる！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okaaay, then I'm going to remember which shop's curry was yummiest!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 617,
   "jp": "ＹＡＧＡＭＩ銀座の３軒目\nメルカド{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "The third shop in Yagami Ginza\\nMercado",
+  "status": "done",
   "notes": ""
  }
 ]

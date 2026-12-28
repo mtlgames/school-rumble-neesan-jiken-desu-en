@@ -29,8 +29,8 @@
   "offset": 9,
   "jp": "「うーん……だんだん頭が冴えてきたわ。\n何かがひらめきそう……何かが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm... My head's getting clearer and clearer. I think I'm about to have a brainstorm... Something's coming...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -54,8 +54,8 @@
   "offset": 96,
   "jp": "「あの……姉さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... Nee-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 134,
   "jp": "「……八雲ったら、さっきから\n何を話そうとしてるのかしら……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...What has Yakumo been trying to tell us all this time...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,8 +92,8 @@
   "offset": 200,
   "jp": "「ああっ、これは！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aaah! This is...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 234,
   "jp": "「どーした、塚本？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What is it, Tsukamoto?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -131,8 +131,8 @@
   "offset": 259,
   "jp": "「花井君が何か握り締めてると思ったら\nこ、これ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I thought Hanai-kun was clutching something, and l-look!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -143,8 +143,8 @@
   "offset": 313,
   "jp": "「ビン？　……スパイスのビン！？\nヒゲが持ってたのと似てるわね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A bottle? ...A spice bottle!? It looks like the one Whiskers had...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 394,
   "jp": "「それはッ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's...!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -181,8 +181,8 @@
   "offset": 415,
   "jp": "「みんな、よく見て。『２－Ｃ』……これは花井君が\n{T:FD818080}残したダイニングメッセージに違いないわ」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Take a good look, everybody. \"2-C\"... There's no doubt about it. This is the {T:FD818080}dining message Hanai-kun left us!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 517,
   "jp": "「いや、死んでねーから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uh, he's not dead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   "offset": 546,
   "jp": "「２－Ｃと言えば２年Ｃ組……\nわたしたちのクラス……\n思えばすべての始まりは、あの教室なのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And 2-C means Year 2, Class C... our class... Come to think of it, that classroom is where it all began!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,8 +217,8 @@
   "offset": 645,
   "jp": "「そして、こんなセオリーがあるわ……。\nそう、真犯人は……犯行現場に戻る！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And there's a theory that goes like this... Yes! The real culprit... always returns to the scene of the crime!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "offset": 725,
   "jp": "「ついに来たようね……事件解決の瞬間が！\nさあ、行きましょ！！　２年Ｃ組に！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The moment has finally come... It's time to solve this case! Now, let's go!! To Class 2-C!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -241,8 +241,8 @@
   "offset": 807,
   "jp": "「学校に……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "To school...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -253,8 +253,8 @@
   "offset": 826,
   "jp": "「ん～、塚本がそう言うなら、まあ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mmm, well, if you say so, Tsukamoto...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,8 +265,8 @@
   "offset": 869,
   "jp": "「……姉さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Nee-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "offset": 901,
   "jp": "「お～ッ、みーんなー。今度は何の相談～？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heeey, guuuys. What's the big meeting about this time?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -306,8 +306,8 @@
   "offset": 948,
   "jp": "{T:FE818080}「オメーは何回姿を消しゃー気が済むんだ！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:FE818080}How many times are you gonna vanish before you're satisfied!?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -318,8 +318,8 @@
   "offset": 1003,
   "jp": "「今鳥君も学校に行くのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're coming to school too, Imadori-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,8 +330,8 @@
   "offset": 1036,
   "jp": "「はあ～？　なんでー？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huuuh? What for?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -342,8 +342,8 @@
   "offset": 1065,
   "jp": "「愛理ちゃんもいいわよね？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're okay with it too, right, Eri-chan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -367,8 +367,8 @@
   "offset": 1107,
   "jp": "「そうね。私は天満に賛成よ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, I suppose so. I'm with you, Tenma.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -379,8 +379,8 @@
   "offset": 1140,
   "jp": "「わーい、ありがと愛理ちゃん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yaaay! Thanks, Eri-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -391,8 +391,8 @@
   "offset": 1177,
   "jp": "{T:FF818080}「やーだね、オレ、もー帰ろーっと」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:FF818080}No waaay. I'm, like, going home now.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -403,8 +403,8 @@
   "offset": 1224,
   "jp": "「おい小僧……ここまで来ちまったんだ。\n最後まで付き合うのがスジだろーが」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Listen, punk... You've come this far. The right thing to do is stick it out to the end.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -415,8 +415,8 @@
   "offset": 1302,
   "jp": "「んあ～？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaa?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,8 +427,8 @@
   "offset": 1319,
   "jp": "「今鳥～、今さらダダこねんなよ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Imadoriii, it's a little late to be throwing a tantrum.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -451,8 +451,8 @@
   "offset": 1365,
   "jp": "「みんな行くつもりだし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Everyone else plans on going.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "offset": 1394,
   "jp": "「って、オレ待ちなワケ？　スゲー不利？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So, like, you're all waiting on me? Am I totally outnumbered here?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -475,8 +475,8 @@
   "offset": 1439,
   "jp": "「うん……不利かもね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes... I'd say you might be.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -487,8 +487,8 @@
   "offset": 1466,
   "jp": "「……はいはい、分かったよ。行くよー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Okay, okay, I get it. I'll gooo.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -499,8 +499,8 @@
   "offset": 1509,
   "jp": "「よーし！\nではさっそく登校しましょー！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right! Then off to school we go!",
+  "status": "done",
   "notes": ""
  }
 ]

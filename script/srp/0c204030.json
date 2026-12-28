@@ -20,8 +20,8 @@
   "offset": 11,
   "jp": "「私としては、よく知ってる\nこのＹＡＧＡＭＩ銀座だと嬉しいけど……\nでも……好みで決めていいことかしら」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Personally, I'd be happy with Yagami Ginza, since I know it so well... but... is this really something to decide by what I like?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 127,
   "jp": "「やっぱり、こういうことは\n晶が決めた方が確かだと思うわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I think this sort of thing is in surer hands if you decide it, Akira.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,8 +74,8 @@
   "offset": 196,
   "jp": "「そう？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is there?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 220,
   "jp": "「それもそーだな！\n高野の判断ならぜんぜん文句ねーよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good point! If it's Takano's call, I've got zero complaints.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "offset": 287,
   "jp": "「わたしもー！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Me neither!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,8 +137,8 @@
   "offset": 308,
   "jp": "「じゃ……住宅街は、美琴と天満。\nとにかく広いから、美琴の体力と\n天満の熱い情熱がモノを言うと思う」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then... Mikoto and Tenma, the residential area. It's large, so Mikoto's stamina and Tenma's burning passion should count for a lot.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 411,
   "jp": "「ラジャー！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Roger!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "offset": 430,
   "jp": "「よし、任せろ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right, leave it to us!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 453,
   "jp": "「愛理はこの辺りに詳しいでしょ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You know this area well, don't you, Eri?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 492,
   "jp": "「え？　うん、まあね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? Yes, well, I suppose.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,8 +197,8 @@
   "offset": 519,
   "jp": "「あ～、\nしょっちゅーデートしてっからな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ohhh, 'cause you're always here on dates.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,8 +209,8 @@
   "offset": 565,
   "jp": "「ほ、ほっといてよっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "M-Mind your own business!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,8 +221,8 @@
   "offset": 592,
   "jp": "「じゃ、ここは愛理に任せるとして、\n私は学校の周辺を当たってみるわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then I'll leave this place to Eri, and I'll try the area around the school.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,8 +233,8 @@
   "offset": 664,
   "jp": "「ええ、分かったわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, all right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,8 +245,8 @@
   "offset": 689,
   "jp": "「……何だか知らないけど\n思った通りになっちゃった……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I don't know how, but it turned out just the way I wanted...",
+  "status": "done",
   "notes": ""
  }
 ]

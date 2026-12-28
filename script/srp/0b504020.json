@@ -22,8 +22,8 @@
   "offset": 11,
   "jp": "「それじゃ、とりあえず休むとするか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right, guess I'll get some rest...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "offset": 56,
   "jp": "「……って、天満ちゃんのベッドでか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Wait, in Tenma-chan's bed!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 101,
   "jp": "「ダ、ダメだ……。\nその瞬間、確実に俺は壊れちまう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-No way... The second I did that, I'd lose my mind for sure...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 161,
   "jp": "「ああ……いまなら分かるぜェ……。\n目の前のエサにおあずけをくらわされた、\nライオンの心境がよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah... Now I get it... This is how a lion feels when there's meat right in front of him and he's told to stay...",
+  "status": "done",
   "notes": ""
  }
 ]

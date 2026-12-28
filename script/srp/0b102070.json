@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「チッ、仕方ねぇな……。\n塚本一人じゃ危なっかしいからな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tch, guess I got no choice... It's too dangerous for you all by yourself, Tsukamoto...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "offset": 75,
   "jp": "「何があっても……俺がお前を守ってやる」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No matter what happens... I'll protect you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 129,
   "jp": "「大丈夫！　なんとかなるわ！\n『案ずるよりも有無を言わさず』って言うじゃない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't worry! It'll all work out! You know what they say: \"Better safe than say-so!\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 211,
   "jp": "「へ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 242,
   "jp": "「ねっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 257,
   "jp": "「あ、ああ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 278,
   "jp": "「……やる気満々ね、天満」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...You're raring to go, Tenma.",
+  "status": "done",
   "notes": ""
  }
 ]

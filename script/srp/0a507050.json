@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「話しかけてみれば、怪しいか怪しくないか\nわかるじゃない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If you talk to her, we'll find out whether she's suspicious or not.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 80,
   "jp": "「そ、そうだよね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Oh, right...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 116,
   "jp": "「だいじょーぶ！\nいざとなったら美コちんが助けてくれるから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No sweat! If anything happens, Miko-chin'll save you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "offset": 189,
   "jp": "「お前は何もしないのか！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And what'll you be doing!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "offset": 220,
   "jp": "「ま、まぁ、何かあったら\nちゃんと助けてやるけどさあ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "W-Well, sure, I'll save you if something happens, but still...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 282,
   "jp": "「ありがと、美コちゃん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thanks, Miko-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "offset": 324,
   "jp": "「やっぱり美コちゃんがいてくれると心強いな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's so reassuring to have Miko-chan around!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 373,
   "jp": "「じゃあ、話しかけてみるよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, I'm going to go talk to her!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -198,8 +198,8 @@
   "offset": 415,
   "jp": "「気をつけて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Be careful.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -210,8 +210,8 @@
   "offset": 434,
   "jp": "「……もし犯人だったら、わたしも\nスパイスまみれにされちゃうかも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...If she's the culprit, I might end up covered in spice, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -222,8 +222,8 @@
   "offset": 508,
   "jp": "「ううん、そうはさせない！\n絶対とっ捕まえてやるんだから！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, I won't let that happen! I'm going to catch her, just you wait!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,8 +234,8 @@
   "offset": 572,
   "jp": "「あの！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Excuse me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -262,8 +262,8 @@
   "offset": 598,
   "jp": "「え？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -274,8 +274,8 @@
   "offset": 611,
   "jp": "「ちょっといいですか！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Do you have a minute!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -286,8 +286,8 @@
   "offset": 640,
   "jp": "「はい……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -298,8 +298,8 @@
   "offset": 659,
   "jp": "「どうしてこの道を歩いてるんですか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why are you walking down this street!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -310,8 +310,8 @@
   "offset": 704,
   "jp": "「え！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -322,8 +322,8 @@
   "offset": 719,
   "jp": "「ずいぶんとストレートに聞くのね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "My, that's certainly direct...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -334,8 +334,8 @@
   "offset": 762,
   "jp": "「言い方ってもんがあるよな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's gotta be a better way to put it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "offset": 799,
   "jp": "「どうしてって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You ask me why...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -358,8 +358,8 @@
   "offset": 824,
   "jp": "「何か理由があってこの道を歩いてるんでしょ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're walking down this street for a reason, aren't you!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -370,8 +370,8 @@
   "offset": 877,
   "jp": "「理由は家に帰りたいからだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The reason is that I'd like to go home...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -400,8 +400,8 @@
   "offset": 927,
   "jp": "「何か不都合があるかな、塚本君」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is that a problem for you, Tsukamoto-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -412,8 +412,8 @@
   "offset": 964,
   "jp": "「えっ！？　刑部先生！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!? Osakabe-sensei!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "offset": 995,
   "jp": "「げっ！　マジかよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Geh! No way!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -436,8 +436,8 @@
   "offset": 1022,
   "jp": "「でも刑部先生で良かったんじゃねーか？\nあんな不躾な質問、知らない人にするよりさ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe it's good it was Osakabe-sensei, though. Better than asking a stranger something that rude...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -448,8 +448,8 @@
   "offset": 1112,
   "jp": "「そうね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "True.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -460,8 +460,8 @@
   "offset": 1127,
   "jp": "「でも刑部先生、怒ってない……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But isn't Osakabe-sensei angry...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -472,8 +472,8 @@
   "offset": 1166,
   "jp": "「先生、ごめんなさいっ！\nわたし、あの……その……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm so sorry, Sensei! I was, um... I just...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -484,8 +484,8 @@
   "offset": 1222,
   "jp": "「知らない人に話しかけるときには、もうちょっと\n言い方を気をつけるように」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "When you speak to strangers, do try to choose your words a little more carefully.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -496,8 +496,8 @@
   "offset": 1300,
   "jp": "「は、はい！　すみません……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yes, ma'am! I'm sorry...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -508,8 +508,8 @@
   "offset": 1335,
   "jp": "「で？　どうしたのかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So? What is this all about?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -520,8 +520,8 @@
   "offset": 1366,
   "jp": "「あ、あの……\n花井君を狙ってそうな人を捜してるんです！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Um... we're looking for somebody who might be after Hanai-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -532,8 +532,8 @@
   "offset": 1428,
   "jp": "「いえ、そういう遊びなんですよ。\n尾行ごっこ……てゆーか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Er, it's just a game, ma'am. We're playing detective, sort of... following people...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -544,8 +544,8 @@
   "offset": 1494,
   "jp": "「それでこのコ、人違いしちゃったみたいで……\nすみません」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And it seems she got the wrong person... We're very sorry.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -568,8 +568,8 @@
   "offset": 1569,
   "jp": "「まあ、いい。\nあまり人様に迷惑かけないように」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, never mind. Try not to make a nuisance of yourselves.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -580,8 +580,8 @@
   "offset": 1621,
   "jp": "「はい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, ma'am...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -592,8 +592,8 @@
   "offset": 1638,
   "jp": "「じゃ、また……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Be seeing you, then...",
+  "status": "done",
   "notes": ""
  }
 ]

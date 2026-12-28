@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「これだけ取り乱していると、私が説得しても\n聞いてもらえないだろうな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "When he's this frantic, I don't think he'd listen even if I tried to reason with him...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,8 +33,8 @@
   "offset": 89,
   "jp": "「となると、ここはやっぱり緊急手段を……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In that case, I suppose this calls for emergency measures...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 143,
   "jp": "「……はい、これ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Here. Take this.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,8 +89,8 @@
   "offset": 175,
   "jp": "「た、高野先輩？　これって、お盆……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "T-Takano-senpai? This is... a tray?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,8 +101,8 @@
   "offset": 218,
   "jp": "「背後に回って、首筋にまっすぐ打ち下ろす感じで」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Get behind him and bring it straight down on the back of his neck.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,8 +113,8 @@
   "offset": 271,
   "jp": "「う、打ち下ろすって」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "B-Bring it down...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "offset": 298,
   "jp": "「インパクトの瞬間に、手首のスナップを利かすのも\n忘れないでね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't forget to snap your wrist at the moment of impact.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,8 +137,8 @@
   "offset": 366,
   "jp": "「つ、つまりこのお盆を使って、\n播磨さんを叩けということなのかな……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "S-So she's telling me to hit Harima-san with this tray...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -166,8 +166,8 @@
   "offset": 451,
   "jp": "「ぬぅおおおお～っ……天満ちゃ～ん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nuwooooh... Tenma-chaaan...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -178,8 +178,8 @@
   "offset": 496,
   "jp": "「さあ、早く」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Go on. Quickly.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "offset": 515,
   "jp": "「……ごめんなさい！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I'm sorry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,8 +202,8 @@
   "offset": 542,
   "jp": "「ぬおっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gwoh!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -214,8 +214,8 @@
   "offset": 561,
   "jp": "「お、俺はいったい……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What the hell was I...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "offset": 592,
   "jp": "「播磨さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -238,8 +238,8 @@
   "offset": 613,
   "jp": "「俺はいったい、何をしていたんだ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What the hell was I doin'...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,8 +250,8 @@
   "offset": 658,
   "jp": "「播磨さん、正気に戻ってくれたんですね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-san, you've come back to your senses.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -262,8 +262,8 @@
   "offset": 703,
   "jp": "「い、妹さん……俺はどうなっていたんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "L-Little Sis... What happened to me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -274,8 +274,8 @@
   "offset": 748,
   "jp": "「天満がうなされているのを見て、\n相当に取り乱していたんだよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You saw Tenma having a nightmare and became quite frantic.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -286,8 +286,8 @@
   "offset": 814,
   "jp": "「そ、そうか……なんかみっともないところを\n見せちまったな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Oh... Guess I made a real fool of myself.",
+  "status": "done",
   "notes": ""
  }
 ]

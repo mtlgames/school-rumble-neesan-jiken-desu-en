@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「くそっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Dammit!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 35,
   "jp": "「う、うまくかわしましたね……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-You dodged that well...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 74,
   "jp": "「なあ、一条。アンタが強いのは、よく分かったよ。\nだからさ、もうやめにしないか？\nあたしにはアンタとやり合う理由がないんだから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Ichijo. I get it, you're strong. So how about we quit already? I've got no reason to fight you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 205,
   "jp": "「周防さんになくても、私にはある！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe you don't, Suou-san, but I do!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 257,
   "jp": "「いったい、何なんだよ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What the heck is this about!?",
+  "status": "done",
   "notes": ""
  }
 ]

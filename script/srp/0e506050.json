@@ -32,8 +32,8 @@
   "offset": 9,
   "jp": "「……わかったわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I've got it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 43,
   "jp": "「えっ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 62,
   "jp": "「この播磨君殺人事件の全貌がわかったわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I've got the whole picture of this Harima-kun murder case!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 109,
   "jp": "「いや、だから、死んでいないから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, I told you, he isn't dead...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 152,
   "jp": "「あ。そっか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh. Right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 171,
   "jp": "「とにかく、今回の事件の謎は全て解けたのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Anyway, I've solved the whole mystery of this case!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 222,
   "jp": "「姉さん、本当なの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san, is that true?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 249,
   "jp": "「ふっふっふ。お姉ちゃんに任せなさい！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh heh. Leave it to your big sister!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 303,
   "jp": "「ホントにだいじょうぶなのかねぇ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is this really gonna be okay...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,8 +189,8 @@
   "offset": 355,
   "jp": "「ま、お手並み拝見ってとこね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, let's see what she can do.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -201,8 +201,8 @@
   "offset": 390,
   "jp": "「ずばり、今回の播磨君殺人……じゃなかった、\n襲撃事件の犯人は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Simply put, the culprit in this murder-- I mean, in this attack on Harima-kun is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -213,8 +213,8 @@
   "offset": 462,
   "jp": "「犯人は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The culprit is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -225,8 +225,8 @@
   "offset": 481,
   "jp": "「播磨君の、自作自演だったのよ──！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun himself! It was all an act!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -263,8 +263,8 @@
   "offset": 548,
   "jp": "「……ほう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Oh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -275,8 +275,8 @@
   "offset": 565,
   "jp": "「姉さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -287,8 +287,8 @@
   "offset": 584,
   "jp": "「……あれ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -299,8 +299,8 @@
   "offset": 603,
   "jp": "「えーっ！？　みんなこの衝撃の事実に、\n何のリアクションもないの～！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat!? I hit you with this shocking truth, and nobody even reacts!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -311,8 +311,8 @@
   "offset": 679,
   "jp": "「ないの～？　っていわれてもなぁ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You say that, but, uh... what do you want from us?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -323,8 +323,8 @@
   "offset": 718,
   "jp": "「と、とにかく、わたしの推理が\nズバリ的中していることを知った播磨君は、\nもう逃げられないと悟って、\n自ら命を絶とうとしたのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A-Anyway, Harima-kun found out that my deduction had hit the bull's-eye, realized there was no escape, and tried to end his own life!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -335,8 +335,8 @@
   "offset": 848,
   "jp": "「だから、死んでいないって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I told you, he isn't dead...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -347,8 +347,8 @@
   "offset": 885,
   "jp": "「ちょい待ち。なぜ塚本の部屋で\n自殺する必要があったのか、その理由は？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hold on. So why'd he have to kill himself in your room, Tsukamoto? What's the reason?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "offset": 961,
   "jp": "「そ、それは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "W-Well, that's...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -371,8 +371,8 @@
   "offset": 984,
   "jp": "「そ、それはきっと\nたまたまふらっと入ったのが\n天満の部屋だったのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-I'm sure he just happened to wander into a room, and it happened to be Tenma's.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -395,8 +395,8 @@
   "offset": 1066,
   "jp": "「では、あのスパイスの小瓶はいったいなんなのだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then what, pray tell, is that little bottle of spice?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -407,8 +407,8 @@
   "offset": 1121,
   "jp": "「そ、それは……そう！\nあのスパイスの香りをかいで、死のうとしたのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Th-That's... Of course! He tried to die by sniffing that spice!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -419,8 +419,8 @@
   "offset": 1197,
   "jp": "「そう、そうよ！　愛理ちゃんの言うとおりだわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, that's it! It's just like Eri-chan says!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -443,8 +443,8 @@
   "offset": 1259,
   "jp": "「まっさか！　オレたちあの匂いをかいでも、\n何ともなかったぜ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No way! We all sniffed that stuff, and nothing happened to us, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,8 +455,8 @@
   "offset": 1327,
   "jp": "「あ、あう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Uuu...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -467,8 +467,8 @@
   "offset": 1348,
   "jp": "「と、とにかくヒゲは\n自分でスパイスの匂いをかいで倒れたのよ！\nそうに決まってる！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A-Anyway, Whiskers sniffed the spice all by himself and collapsed! That has to be it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -479,8 +479,8 @@
   "offset": 1435,
   "jp": "「愛理、やけに天満の肩を持つわね。何かあったの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eri, you're awfully quick to take Tenma's side. Did something happen?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -491,8 +491,8 @@
   "offset": 1490,
   "jp": "「な、何もないわよ！　ただ、天満の推理が\n正しいんじゃないかなぁって思うだけよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-Nothing happened! I just think that Tenma's deduction might be right, that's all!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -517,8 +517,8 @@
   "offset": 1585,
   "jp": "「たしかに、沢近先輩の様子も\nさっきからヘンといえば、\nヘンだけれど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's true that Sawachika-senpai has been acting strange for a while, too, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -529,8 +529,8 @@
   "offset": 1662,
   "jp": "「それより、姉さんの推理があまりに支離滅裂で……\nこのままじゃ、とんでもないことになってしまいそう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "More importantly, Nee-san's deduction is completely incoherent... At this rate, something awful is going to happen.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
   "offset": 1766,
   "jp": "「やっぱり、ひとこと言っておくべきなのかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe I really should say something?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -553,8 +553,8 @@
   "offset": 1817,
   "jp": "つっこむ\nつっこまない{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Point it out\\nDon't point it out",
+  "status": "done",
   "notes": ""
  }
 ]

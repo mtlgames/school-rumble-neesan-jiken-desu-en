@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「なんだとぉ！？\n播磨！！　お前いったいどういうつもりだ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat!? Harima!! What is the meaning of this!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,8 +53,8 @@
   "offset": 84,
   "jp": "「へ？　だからちょっと相談を……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Like I said, I just wanted some advice...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 132,
   "jp": "「そっかぁ、強そうな播磨君でも\n相談したいときがあるんだね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see... So even a tough guy like you needs advice sometimes, Harima-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 196,
   "jp": "「い、いや……まあ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "W-Well... yeah... I guess.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 225,
   "jp": "「うん、八雲に相談すれば大丈夫だよ。\nしっかりしてるから！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yep, you can't go wrong asking Yakumo! She's got a good head on her shoulders!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 289,
   "jp": "「ああ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 315,
   "jp": "「天満、だまされちゃダメよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't let him fool you, Tenma!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "offset": 350,
   "jp": "「え？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 363,
   "jp": "「この男、ただのナンパよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This man was just trying to pick her up!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 396,
   "jp": "「なっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wha!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,8 +197,8 @@
   "offset": 413,
   "jp": "「相談だなんて、わざとらしい口実つけちゃって！\n八雲を誘いたかっただけだわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Advice? What a transparent excuse! He only wanted to ask Yakumo out!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -222,8 +222,8 @@
   "offset": 504,
   "jp": "「相談にかこつけて八雲君をナンパだと！？\n許せん！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You dared to pick up Yakumo-kun under the pretext of seeking advice!? Unforgivable!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,8 +234,8 @@
   "offset": 562,
   "jp": "「おっ……俺はそんな卑劣な真似はしねーぞ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-Hey... I'd never pull a dirty trick like that!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -246,8 +246,8 @@
   "offset": 611,
   "jp": "「どーだか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I wonder.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -258,8 +258,8 @@
   "offset": 628,
   "jp": "「勝負だ、播磨！　表に出たまえ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I challenge you, Harima! Step outside!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,8 +270,8 @@
   "offset": 669,
   "jp": "「違うよ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's not true!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,8 +282,8 @@
   "offset": 688,
   "jp": "「ン？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "offset": 701,
   "jp": "「播磨君はそんな卑怯な手で誘ったりしないよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun would never use a sneaky trick like that to ask a girl out!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -306,8 +306,8 @@
   "offset": 752,
   "jp": "「つ、塚本！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "T-Tsukamoto!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -318,8 +318,8 @@
   "offset": 773,
   "jp": "「播磨君には本当に八雲に相談したい事が\nあったんだよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun really did want Yakumo's advice about something!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,8 +330,8 @@
   "offset": 833,
   "jp": "「わたしは播磨君を信じるよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I believe in you, Harima-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -342,8 +342,8 @@
   "offset": 868,
   "jp": "「塚本……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -366,8 +366,8 @@
   "offset": 894,
   "jp": "「誘い方なんて、どーでもいーんじゃね～？\nデートできればさ～。ね、美コちん♪」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Who cares how you ask 'em out? Long as you get the date, it's all good! Right, Miko-chin♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -390,8 +390,8 @@
   "offset": 985,
   "jp": "「うるさい！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Shut up!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -402,8 +402,8 @@
   "offset": 1004,
   "jp": "「とにかく、播磨君と八雲が来てくれてよかったよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Anyway, I'm so glad you two came along, Harima-kun and Yakumo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -414,8 +414,8 @@
   "offset": 1059,
   "jp": "「２人とも、ありがと！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you, both of you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -426,8 +426,8 @@
   "offset": 1088,
   "jp": "「いや……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nah...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -438,8 +438,8 @@
   "offset": 1105,
   "jp": "「姉さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san...",
+  "status": "done",
   "notes": ""
  }
 ]

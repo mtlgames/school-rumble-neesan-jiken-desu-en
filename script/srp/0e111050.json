@@ -31,8 +31,8 @@
   "offset": 9,
   "jp": "「で、妹さん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So, Little Sis.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -64,8 +64,8 @@
   "offset": 37,
   "jp": "「は、はい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yes?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,8 +76,8 @@
   "offset": 54,
   "jp": "「この勝負、どっちが勝ったんだ？　俺か？　それと\nもメガネか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Which one of us won this fight? Me? Or Four-Eyes?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -88,8 +88,8 @@
   "offset": 122,
   "jp": "「えっと……相撃ちでした」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... You knocked each other out.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 153,
   "jp": "「ちっ、相撃ちかよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tch, a double knockout, huh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 182,
   "jp": "「こんな腰抜けと相撃ちたぁ、この俺も焼きが回っち\nまったようだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A draw with a wimp like him... I must be losin' my touch.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 252,
   "jp": "「でも、起き上がったのは播磨さんが先でした」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But you were the first one to get up, Harima-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 301,
   "jp": "「そうか……だったら、俺の判定勝ちってところか。\nへへっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah...? Then I guess I win by decision. Heheh.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 363,
   "jp": "「あ、あの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Um...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 380,
   "jp": "「ん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 393,
   "jp": "「やっぱり、暴力はいけないと思います」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I still think that violence is wrong.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,8 +197,8 @@
   "offset": 451,
   "jp": "「お互い謙虚になって話し合えば、きっと……わかり\nあえると思うんです……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If you'd both be humble and talk it over, I'm sure... you could understand each other...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -222,8 +222,8 @@
   "offset": 540,
   "jp": "「播磨さん、怒っている……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-san is angry...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,8 +234,8 @@
   "offset": 573,
   "jp": "「ご、ごめんなさい……勝手なことを言ってしまって」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-I'm sorry... I had no right to say that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -246,8 +246,8 @@
   "offset": 628,
   "jp": "「……すまなかったな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I'm sorry.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -258,8 +258,8 @@
   "offset": 655,
   "jp": "「……えっ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...What?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,8 +270,8 @@
   "offset": 674,
   "jp": "「確かに腕力で何でも解決するのは、俺の悪いクセだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're right. Tryin' to fix everything with my fists is a bad habit of mine.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,8 +282,8 @@
   "offset": 729,
   "jp": "「しかも結果として俺が作っちまったトラブルに……\n妹さん、あんたを巻き込んじまった……すまねぇ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And I ended up draggin' you, Little Sis, into trouble that I went and made... Sorry.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "offset": 829,
   "jp": "「えっ……あ、い、いえ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...? Oh, n-no...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -306,8 +306,8 @@
   "offset": 862,
   "jp": "「播磨さん…そんなに頭を下げなくても……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-san... You don't have to bow so low...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -318,8 +318,8 @@
   "offset": 909,
   "jp": "「さて……そのメガネが目覚めて話がややこしくなる\n前に、俺は失礼するぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well... I'm gonna get goin' before Four-Eyes there wakes up and makes a mess of things.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,8 +330,8 @@
   "offset": 985,
   "jp": "「あっ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -342,8 +342,8 @@
   "offset": 1002,
   "jp": "播磨さんを追いかける\nこのまま見送る{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Go after Harima-san\\nJust watch him leave",
+  "status": "done",
   "notes": ""
  }
 ]

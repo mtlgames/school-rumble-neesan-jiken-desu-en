@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「しかし、こっちから攻撃したら、話し合いにならなく\nなっちまう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But if I attack her, we'll never get to talk...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 92,
   "jp": "「まだまだぁ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm not done yet!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 113,
   "jp": "「そこっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 139,
   "jp": "「しまった！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, crap!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 158,
   "jp": "「くぅ……っ。\nこのあたしが後ろを取られるとは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ngh... I can't believe I let her get behind me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 214,
   "jp": "ひじ鉄を喰らわせる\n投げ技を使う{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Elbow her\\nThrow her",
+  "status": "done",
   "notes": ""
  }
 ]

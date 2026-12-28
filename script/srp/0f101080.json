@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「本当は紅茶の採れた産地の名前だけど……\nわざと間違えて、面白くしてみようかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's really named after the place where the tea is grown... but maybe I'll get it wrong on purpose, just for fun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 108,
   "jp": "「ずばり、カレーの名前からとった！\nやっぱりインドといえばカレーですよね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The answer is: it was named after a curry! When you think of India, you think of curry, after all!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 197,
   "jp": "「５点」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "5 points.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 217,
   "jp": "「３点。八雲は？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "3 points. Yakumo?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "offset": 249,
   "jp": "「え？　点数ってなんのコトですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Points... for what?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "offset": 290,
   "jp": "「ボケにしてはイマイチだったな……似合わないことは\nしないことだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "As jokes go, that one fell a bit flat... Best not to try things that don't suit you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,8 +150,8 @@
   "offset": 360,
   "jp": "「はい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're welcome...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "offset": 377,
   "jp": "「じゃ、仕事があるんで、後は自由に」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, I have work to do, so the rest of the time is yours.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,8 +174,8 @@
   "offset": 418,
   "jp": "「さようなら……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Goodbye...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "offset": 450,
   "jp": "「たのもう！\n今度こそ、茶道部に入部させてもらおうか！\nどんなテストでも合格してみせる！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I seek admittance! This time, you shall let me join the Tea Club! Whatever the test, I shall pass it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "offset": 543,
   "jp": "「花井先輩……ようこそ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai-senpai... welcome...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "offset": 576,
   "jp": "「花井先輩の入部テストって、これで何回目かな……\n高野先輩は絶対に入部を認めないだろうし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How many times has Hanai-senpai taken the entrance test now, I wonder... Takano-senpai is never going to let him in, after all...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "offset": 674,
   "jp": "「本日の部活動は終了いたしました。\n八雲は天満と約束があるって言ってたわね。\n途中まで一緒に帰りましょ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Today's club activities are now over. Yakumo, you said you had plans with Tenma. Let's walk part of the way together.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,8 +247,8 @@
   "offset": 781,
   "jp": "「えっ、あの……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Um, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "offset": 804,
   "jp": "「行って八雲」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Go on, Yakumo.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -271,8 +271,8 @@
   "offset": 823,
   "jp": "「うん、またね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay. See you later.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -283,8 +283,8 @@
   "offset": 844,
   "jp": "「あ、送ろう！　八雲君！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, allow me to escort you! Yakumo-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -295,8 +295,8 @@
   "offset": 875,
   "jp": "「ふう……まるでハリケーンみたい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whew... Just like a hurricane...",
+  "status": "done",
   "notes": ""
  }
 ]

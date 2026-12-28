@@ -24,8 +24,8 @@
   "offset": 11,
   "jp": "「うーっ、全然信じてくれないよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Argh, she doesn't believe a word we say!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 57,
   "jp": "「マズイな……。\nこれじゃあ、聞き込みどころじゃねえぞ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This is bad... How're we supposed to question anybody like this...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -62,8 +62,8 @@
   "offset": 121,
   "jp": "「ヘタしたら、無理やり補習を受けるハメになるかもし\nれねえ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If we ain't careful, we could end up gettin' dragged into remedial class.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 194,
   "jp": "「そしたら、捜査出来なくなっちゃうよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But then we won't be able to investigate!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "offset": 237,
   "jp": "「どうしたもんか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What the hell do we do...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "offset": 264,
   "jp": "「どうして信じてくれないのかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why won't she believe us...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "offset": 305,
   "jp": "「ま、まさか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "C-Could it be...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 328,
   "jp": "「刑部先生はわたし達に捜査させないようにするため、\nワザと嫌がらせをしてるんじゃ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe Osakabe-sensei is being mean on purpose, to keep us from investigating...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 418,
   "jp": "「なぜなら……。\n烏丸君を襲った犯人が刑部先生だから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And the reason is... the culprit who attacked Karasuma-kun is Osakabe-sensei...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -159,8 +159,8 @@
   "offset": 480,
   "jp": "「でも、そんなことって、あり得るかしら……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But could that really be...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "offset": 529,
   "jp": "播磨君に意見を聞く\nさらに推理する{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Ask Harima-kun's opinion\\nKeep on deducing",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「この学校の生徒なのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A student at this school!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 49,
   "jp": "「なんだって！？　ホントか塚本！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!? Are you serious, Tsukamoto!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 90,
   "jp": "「ホントよ\nだって一番自然じゃない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm serious! It's the most natural answer, isn't it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 130,
   "jp": "「そりゃそうだが……で、犯人は誰なんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, sure, but... so who's the culprit?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 177,
   "jp": "「落ち着いて、順番に話すから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Calm down. I'll explain it in order...",
+  "status": "done",
   "notes": ""
  }
 ]

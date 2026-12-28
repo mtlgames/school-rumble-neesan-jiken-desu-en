@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「はい、後片づけ終了！\nちょうどいい時間だわ。私もバイトに行こう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There, all tidied up! And right on time, too. I should head off to my job.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,8 +33,8 @@
   "offset": 81,
   "jp": "「今日の部活もいろいろあって楽しかった。\n私、日本に来て……矢神高校に入って、\n茶道部に入部してホントによかったと思う」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So much happened at the club today, and it was fun. Coming to Japan... entering Yagami High and joining the Tea Club... I'm really glad I did.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 204,
   "jp": "「それに、八雲に会えて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And I got to meet Yakumo, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 246,
   "jp": "「さあ、張り切ってバイトしましょう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right, time to give my job everything I've got!",
+  "status": "done",
   "notes": ""
  }
 ]

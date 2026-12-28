@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "忘れて遊ぶ",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Forget It and Have Fun",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "offset": 20,
   "jp": "「みんなー、着替え終わったかー？\n早く行こうぜ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, guys, everybody done changing? C'mon, let's go already!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 83,
   "jp": "「美琴、なんかやる気満々じゃない？\n水着も新しいし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aren't you all fired up, Mikoto? Even your swimsuit is new...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "offset": 143,
   "jp": "「あ、新しくなんかねーよ。去年と同じ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-It's not new. It's the same as last year's...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "offset": 190,
   "jp": "「デザインは同じでも、おニューなんでしょ？\n変わったのはサイズよね？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The same design, but brand-new, isn't it? What changed is the size, am I right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 273,
   "jp": "「えっ、美コちゃん、またおっきくなったの！？\n{T:93828080}それに引き替え、わたしは……うううう……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!? Miko-chan, they got bigger again!? {T:93828080}And meanwhile, I'm still... Uuuuu...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 373,
   "jp": "「何が、おっきくだ！　何が！？\nそんなことはいいから、行くぞ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What do you mean, \"they\"!? What got bigger!? Forget about that. We're going!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 441,
   "jp": "「はーい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -181,8 +181,8 @@
   "offset": 456,
   "jp": "{T:94828080}「はぁーい！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:94828080}Okaaay!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 483,
   "jp": "「それっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Take that!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   "offset": 500,
   "jp": "「いやぁ～良い天気だねぇ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Maaan, what a beautiful day!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,8 +217,8 @@
   "offset": 533,
   "jp": "「美コちゃん、美コちゃん！　海だよー！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Miko-chan, Miko-chan! It's the ocean!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "offset": 580,
   "jp": "「そりゃ、海だよ。\n海に行こうってことになったんだから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, yeah, it's the ocean. That's where we said we were going.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -241,8 +241,8 @@
   "offset": 640,
   "jp": "「私たちがビーチに出たとたん、周りの男たちが\n一斉にこっちを見たわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The moment we set foot on the beach, every man around turned to look at us.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -253,8 +253,8 @@
   "offset": 712,
   "jp": "「えっ！　あ、そういえば何となく視線を……。\n{T:95828080}わたしたちってやっぱりスゴイの！？\nわたしたちってやっぱりスゴイの～！？\nねぇねぇ！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!? Oh, now that you mention it, I do kinda feel eyes on us... {T:95828080}So are we really something!? We really are something, aren't weee!? Hey, hey!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,8 +265,8 @@
   "offset": 854,
   "jp": "「どうどう……塚本、落ち着けって\nどうせ、みんな沢近のことを見てるんだろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa, girl... Calm down, Tsukamoto. They're all just looking at Sawachika anyway.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -291,8 +291,8 @@
   "offset": 939,
   "jp": "「そうとも限らないわよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I wouldn't be so sure.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -303,8 +303,8 @@
   "offset": 968,
   "jp": "「え？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -315,8 +315,8 @@
   "offset": 981,
   "jp": "「ほら、約１名……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Look, there's at least one...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "offset": 1015,
   "jp": "「美コちーん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Miko-chiiin!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -358,8 +358,8 @@
   "offset": 1036,
   "jp": "「美コちーん、一緒に泳ごう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Miko-chiiin, let's go swimming together!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -370,8 +370,8 @@
   "offset": 1071,
   "jp": "「約１名って、コイツのこと？　カンベンしてよ。\nあれ……？　高野？　どこに消えた？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "By \"at least one,\" you mean this guy? Gimme a break. Huh...? Takano? Where'd she go?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -382,8 +382,8 @@
   "offset": 1159,
   "jp": "「あっち……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Over there...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -394,8 +394,8 @@
   "offset": 1178,
   "jp": "「うわっ！　いつの間にあんな遠くに……！\n未だにアイツのことは理解できないな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa! When did she get all the way out there...!? I still can't figure that girl out...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -406,8 +406,8 @@
   "offset": 1264,
   "jp": "「私も……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll help, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -432,8 +432,8 @@
   "offset": 1290,
   "jp": "「おい、周防！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Suou!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -444,8 +444,8 @@
   "offset": 1311,
   "jp": "「パラソル立てておいたから、荷物は全部\nそこに置いておけよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I have put up a parasol, so leave all of your bags there!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -456,8 +456,8 @@
   "offset": 1375,
   "jp": "「おー、いつも悪いな、花井」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, thanks, Hanai. You're always doing this stuff for us.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -468,8 +468,8 @@
   "offset": 1408,
   "jp": "{T:96828080}「とりあえず荷物番してやるから、泳いでこい」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:96828080}I shall watch over the bags for the time being, so go and have a swim.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -480,8 +480,8 @@
   "offset": 1465,
   "jp": "「花井君もマメよねー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You really are thoughtful, Hanai-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -492,8 +492,8 @@
   "offset": 1492,
   "jp": "「あれは下心アリと見た！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If you ask me, he's got an ulterior motive!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -504,8 +504,8 @@
   "offset": 1523,
   "jp": "「はぁ？　誰に？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? For who?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -516,8 +516,8 @@
   "offset": 1546,
   "jp": "「ああ、そー言えば八雲も荷物番してるって\n言ってたっけ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, that reminds me. Yakumo said she'd be watching the bags, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,8 +528,8 @@
   "offset": 1606,
   "jp": "{T:97828080}「なるほど……下心ミエミエだな」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:97828080}I see... You can spot that ulterior motive a mile off.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -540,8 +540,8 @@
   "offset": 1651,
   "jp": "「おーい！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heeey!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -552,8 +552,8 @@
   "offset": 1668,
   "jp": "「みんなー、何やってんの？　早くおいでよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What are you guys doing? Hurry up and get over here!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -580,8 +580,8 @@
   "offset": 1726,
   "jp": "「塚本、走ると危ねーぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto, you're gonna hurt yourself runnin' around like that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -592,8 +592,8 @@
   "offset": 1755,
   "jp": "「わたくし、塚本天満、海を見ていたら\n{T:98828080}テンションが上がってまいりました！\nただ今より、海遊びをドンドンやっちゃいます！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I, Tenma Tsukamoto, hereby report that looking at the ocean {T:98828080}has gotten me all revved up! From this moment on, I shall play in the sea like there's no tomorrow!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -604,8 +604,8 @@
   "offset": 1886,
   "jp": "「塚本のヤツ、ちょっと張り切りすぎじゃねーのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Isn't Tsukamoto getting a little too pumped up?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -616,8 +616,8 @@
   "offset": 1941,
   "jp": "「いいんじゃない？　そのために来たんだから……。\nで、いったいどこを見てんの！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why not? That's what we came here for... And just where do you think YOU'RE looking!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -628,8 +628,8 @@
   "offset": 2027,
   "jp": "「えっ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -640,8 +640,8 @@
   "offset": 2042,
   "jp": "「ちゃっかり海までついてきたかと思えば……。\n目的は美琴？　天満？　それとも私？\nこーゆーのを、つきまとい行為って言うんでしょ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "First you tag along with us all the way to the beach... So who are you after? Mikoto? Tenma? Or is it me? I believe this is what they call stalking.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -652,8 +652,8 @@
   "offset": 2175,
   "jp": "「だ、誰が、てめーなんかにつきまとうか！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-Who the hell would stalk you!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -664,8 +664,8 @@
   "offset": 2222,
   "jp": "「どーだか……この変態！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I wonder... You pervert!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -676,8 +676,8 @@
   "offset": 2253,
   "jp": "「んだと、こらぁ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What'd you say, damn it!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -688,8 +688,8 @@
   "offset": 2280,
   "jp": "「愛理ちゃん。海に来てまで播磨君と睨めっこ？\nんー、それも楽しいかもしれないけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eri-chan. You came all the way to the beach just to have a staring contest with Harima-kun? Hmm, I guess that could be fun, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -700,8 +700,8 @@
   "offset": 2370,
   "jp": "「好きで睨んでるわけじゃないわ！　……って、\n何よ、いきなり！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm not glaring at him because I enjoy it! ...Wait, what are you doing all of a sudden!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -712,8 +712,8 @@
   "offset": 2440,
   "jp": "「愛理ちゃんも泳ごう！　ね？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You come swimming too, Eri-chan! Okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -724,8 +724,8 @@
   "offset": 2475,
   "jp": "「えー！？　私はイヤよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat!? I don't want to!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -736,8 +736,8 @@
   "offset": 2506,
   "jp": "「そんなこと言わないで！\nせっかく来たんだもん、\n泳がにゃソンソン！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't be like that! We came all this way, so if you don't swim, you lose, lose, lose!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -748,8 +748,8 @@
   "offset": 2581,
   "jp": "「あーっ、そんなに引っ張らないでよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aah, stop pulling me like that!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -760,8 +760,8 @@
   "offset": 2624,
   "jp": "「いーから、いーから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Never mind, never mind!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -772,8 +772,8 @@
   "offset": 2651,
   "jp": "「ああ、置いて行かないでくれ～！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aaah, don't leave me behiiind!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -784,8 +784,8 @@
   "offset": 2692,
   "jp": "「なんか、せわしないねぇ……ん？\n今鳥、お前……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Boy, they sure can't sit still... Hm? Imadori, are you...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -808,8 +808,8 @@
   "offset": 2771,
   "jp": "「おい、今鳥……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Imadori...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -820,8 +820,8 @@
   "offset": 2796,
   "jp": "「いいねぇ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Niiice...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -832,8 +832,8 @@
   "offset": 2817,
   "jp": "「は？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -844,8 +844,8 @@
   "offset": 2830,
   "jp": "「美コちんのＤは最高だ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Miko-chin's D is the greatest!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -856,8 +856,8 @@
   "offset": 2861,
   "jp": "「静かにしていると思えば、ずっと見てたんか！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I thought you were being awful quiet! You were staring this whole time!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -868,8 +868,8 @@
   "offset": 2912,
   "jp": "「ねーねー美コちーん、オレたちも泳ごうぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, hey, Miko-chiiin, let's you and me go swimming, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -880,8 +880,8 @@
   "offset": 2959,
   "jp": "「まー、せっかく来たんだから楽しまないとな……。\nそれにしても……何か忘れているような気が……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, we did come all this way, so I might as well enjoy it... But still... I feel like I'm forgetting something...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -892,8 +892,8 @@
   "offset": 3059,
   "jp": "{T:99828080}「海に来た本来の目的は……？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:99828080}And the original reason we came to the beach was...?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -916,8 +916,8 @@
   "offset": 3113,
   "jp": "「あっ、そうだ！\n元々、塚本が来たいって言ったんだよな！\n烏丸がどーのって……いいのかな……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, right! It was Tsukamoto who wanted to come here in the first place! Something about Karasuma... Is this really okay...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -928,8 +928,8 @@
   "offset": 3212,
   "jp": "天満の様子を見る\n天満と話をする\n気にしないことにする{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "See how Tenma is doing\\nTalk to Tenma\\nDecide not to worry about it",
+  "status": "done",
   "notes": ""
  }
 ]

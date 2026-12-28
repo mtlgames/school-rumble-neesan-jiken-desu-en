@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「……あの、やっぱりいいです」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Um, never mind. It's all right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 51,
   "jp": "「ふっ……賢明な判断だね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heh... A wise decision.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 91,
   "jp": "「えーっ、どうして？　八雲は知りたくないの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aww, why? Don't you want to know, Yakumo?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 142,
   "jp": "「『Ｃｕｒｉｏｃｉｔｙ　ｋｉｌｌｅｄ　ｔｈｅ　\nＣａｔ』だよ、サラ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "As they say in your language, \"Curiosity killed the cat,\" Sarah.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 214,
   "jp": "「は、はあ……そうですか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Oh... I see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 245,
   "jp": "「サラ、どういう意味？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sarah, what does that mean?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 274,
   "jp": "「うーん……『好奇心は猫を殺す』つまり、世の中に\nは知らなくてもいいことがあるって意味」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm... \"Curiosity killed the cat.\" It means there are things in this world you're better off not knowing.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 366,
   "jp": "「そういうこと……ふふっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Exactly... Heh heh.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,8 +156,8 @@
   "offset": 408,
   "jp": "「結局うやむやにされちゃった……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In the end, she dodged the question...",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「吉……みたい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It says... \"Luck.\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 39,
   "jp": "「ただの吉？　大とか小とか付かないの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Just luck? Not great, or small, or anything?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 84,
   "jp": "「うん、ただの吉……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, just luck...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 111,
   "jp": "「他には何が書いてある？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What else does it say?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 142,
   "jp": "「えっと……『今日のあなたは、きわめて凡庸な運勢\nでしょう。でも、それが一番平和に過ごせるのです』\nだって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... \"Your fortune today is utterly ordinary. But that is the most peaceful way to spend a day,\" it says...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 257,
   "jp": "「うーん、わかったような。わからないような」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm, I think I get it. Or maybe I don't.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 306,
   "jp": "「う、うん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Okay...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 338,
   "jp": "「でも、これくらいの運勢が私にはちょうどいい\nかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But a fortune like this might be just right for me...",
+  "status": "done",
   "notes": ""
  }
 ]

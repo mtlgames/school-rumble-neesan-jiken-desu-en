@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「何事も段階が必要だろ？\n妹さんは、どうやら人の多いトコが苦手みてーだし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ya gotta take everythin' one step at a time, right? Looks to me like Little Sis ain't too good with crowds.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 96,
   "jp": "「そうですね……。\nあまり得意ではないです」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's true... I'm not very comfortable with them.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 153,
   "jp": "「う～ん、ホント言うと、\n今日は八雲の人見知りをなんとかしたくて、\n海に連れ出したんだよねぇ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm. To tell you the truth, I brought Yakumo to the sea today because I wanted to do something about how shy she is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 254,
   "jp": "「とりあえず、妹さんは海に付いて来たワケだし……。\nここで無理矢理連れ回すのも、どうかと思うぜ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, she did come along to the sea, didn't she? I dunno about draggin' her all over the place on top of that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 356,
   "jp": "「播磨君はああ言ってるけど……どうする、八雲？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's what Harima-kun says, but... what do you want to do, Yakumo?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 409,
   "jp": "「できれば……播磨さんのお言葉に甘えて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If I may... I'd like to take Harima-san up on his kind offer...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 458,
   "jp": "「そっか……。\nお姉ちゃんとしては少し寂しいけど、\n八雲の意志は尊重しないとね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see... Your big sister's a little lonely, but I have to respect your wishes, Yakumo.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 541,
   "jp": "「それと……播磨君、ありがとう。\n危うく、八雲に無理強いさせるトコだったよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And... thank you, Harima-kun. I almost ended up forcing Yakumo into it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 621,
   "jp": "「礼なんていらないぜ……。\n俺は思ったことを口にしたまでよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No need to thank me... I just said what I was thinkin'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 696,
   "jp": "「つーことで、天満ちゃん……。\nあとはいよいよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So anyway, Tenma-chan... All that's left now is, at long last...",
+  "status": "done",
   "notes": ""
  }
 ]

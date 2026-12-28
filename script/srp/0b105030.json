@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「まあ、悪い奴じゃねえことはたしかだ。\nそんなに深く付き合ったワケじゃねーけどよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, I know he ain't a bad guy. Not that we've ever been all that close or anythin'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 104,
   "jp": "「だよね♪\n播磨君の言うとおり、烏丸君はいい人だよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I know, right♪ It's just like you say, Harima-kun! Karasuma-kun is a good man!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 162,
   "jp": "「いや、そこまで言ってねーが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uh, I didn't go that far...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 201,
   "jp": "「ありがとう、播磨君！\nそう言うキミも、いい人だよ♪」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you, Harima-kun! And you're a good man too, you know♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 259,
   "jp": "「よ、よせよ……塚本。\n不良に向かって、いい人はないぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "C-Cut it out... Tsukamoto. You don't go callin' a delinquent a good man.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 330,
   "jp": "「うお～～～っ！\n天満ちゃんにとって、俺はいい人……。\n天満ちゃんのいい人……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoooa! To Tenma-chan, I'm a good man... Her good man... Tenma-chan's man...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 413,
   "jp": "「それって、つまりは恋人ってヤツだろ、おい！？\n『続　三匹が斬られる！』で万石が言ってたんだ、\n間違いねぇ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In other words, her boyfriend, right!? Mangoku said so in \"Three Get Slashed: The Sequel,\" so there's no mistake!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 526,
   "jp": "「にしても、可愛いすぎだぜ、天満ちゃん。\nそんな古風かつ遠回しな言い方で\nコクってくるとはよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Damn, Tenma-chan, you're just too cute. Confessin' your love in such an old-fashioned, roundabout way...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 627,
   "jp": "「だが、安心してくれ。\n俺はちゃんと気づいているからな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But don't you worry. I heard you loud and clear!",
+  "status": "done",
   "notes": ""
  }
 ]

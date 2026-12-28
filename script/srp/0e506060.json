@@ -19,8 +19,8 @@
   "offset": 11,
   "jp": "「やっぱりここは、姉さんにひとこと言っておこう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I think I should say something to Nee-san after all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 73,
   "jp": "「あの、姉さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, Nee-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,8 +78,8 @@
   "offset": 107,
   "jp": "「なあに、八雲」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What is it, Yakumo?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,8 +90,8 @@
   "offset": 128,
   "jp": "「あのね……姉さんの推理はやっぱりおかしいと思う」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You see... I do think there's something wrong with your deduction, Nee-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,8 +102,8 @@
   "offset": 183,
   "jp": "「な、何よっ。わたしのカンペキな推理の、\nどこがおかしいっていうのよ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What!? What could be wrong with my perfect deduction?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -114,8 +114,8 @@
   "offset": 259,
   "jp": "「えっと、まず……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, first of all...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "offset": 284,
   "jp": "「播磨さんが倒れていたのは、\nスパイスの匂いが原因じゃなくて、\n側頭部に打撃を受けたからだと思う」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I don't think Harima-san collapsed because of the smell of the spice. I think it was because he took a blow to the side of the head.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "offset": 385,
   "jp": "「そ、それはきっと倒れたときのショックよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Th-That must be from the shock when he fell down!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,8 +150,8 @@
   "offset": 434,
   "jp": "「でも、播磨さんとぶつかったようなものは\nあの部屋にはなかったよ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But there wasn't anything in that room that Harima-san could have hit his head on, was there?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "offset": 506,
   "jp": "「う……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urk...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,8 +174,8 @@
   "offset": 521,
   "jp": "「やっぱり、播磨さんが姉さんの部屋に迷い込んで、\nたまたまをスパイスの香りをかいでいるときに\n誰かと鉢合わせになったと考えるのが\n自然じゃないかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Isn't it more natural to think that Harima-san strayed into your room, happened to be smelling the spice, and just then ran into someone?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,8 +186,8 @@
   "offset": 673,
   "jp": "「じゃあ、八雲はこの中に\n播磨君を倒しちゃった人がいると思っているの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So, Yakumo, you think the person who knocked out Harima-kun is one of us?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -198,8 +198,8 @@
   "offset": 749,
   "jp": "「う、うん……たぶん、そんな気がする」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yes... I just have a feeling that might be the case.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -210,8 +210,8 @@
   "offset": 792,
   "jp": "「まっさかぁ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No waaay!",
+  "status": "done",
   "notes": ""
  }
 ]

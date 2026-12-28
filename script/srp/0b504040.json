@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「ゴクリ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "*Gulp*",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 39,
   "jp": "「おや？　クローゼットの扉が開き掛けてるぞ？\nうっかり屋さんだなぁ、塚本は」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh myyy? The closet door's comin' open. You're so careless, Tsukamoto.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 119,
   "jp": "「俺が閉めといてやるか。\nでも、間違えてあけちゃうかもなぁ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Guess I'll close it for ya. But gee, I might just open it by mistaaake.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 183,
   "jp": "「って、なに小芝居してんだ、俺は……！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, what's with the little stage act...!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 230,
   "jp": "「すまなぇ、天満ちゃん！\n一瞬でも不埒なコトを考えた俺を罵ってくれ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sorry, Tenma-chan! I had an indecent thought, if only for a second! Yell at me all you want!",
+  "status": "done",
   "notes": ""
  }
 ]

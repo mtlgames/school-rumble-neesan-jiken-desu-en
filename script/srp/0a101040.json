@@ -22,8 +22,8 @@
   "offset": 7,
   "jp": "「おはよう、天満、播磨君」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good morning, Tenma. Harima-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 47,
   "jp": "「あ、晶ちゃん。おはよ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, Akira-chan! Morniiing!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 87,
   "jp": "「ち、せっかくいいムードだったのによ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tch, and just when the mood was gettin' good...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 134,
   "jp": "「あら、お邪魔だったかしら」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh. Did I interrupt something?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 167,
   "jp": "「な、なんでもねぇ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-It's nothin'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 192,
   "jp": "「フッ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 209,
   "jp": "「……こいつ油断ならねえ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Gotta watch my back around this one...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 244,
   "jp": "「ねえねえ晶ちゃん、今日はどうしたの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, hey, Akira-chan, what are you here for today?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 289,
   "jp": "もしかして補習？\nやっぱり部活？{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Remedial class, maybe?\\nYour club after all?",
+  "status": "done",
   "notes": ""
  }
 ]

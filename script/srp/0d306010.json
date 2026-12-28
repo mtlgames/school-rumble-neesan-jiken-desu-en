@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "今鳥殺害事件発生",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "The Imadori Murder",
+  "status": "done",
   "notes": ""
  },
  {
@@ -38,8 +38,8 @@
   "offset": 26,
   "jp": "「美～コちんの隣で食うもーん……カレー、カレー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm gonna eat right next to Miko-chin... Curry, curry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,8 +67,8 @@
   "offset": 90,
   "jp": "「疲れちまったよ……もう勝手にしろって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm worn out... Do whatever you want already...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "offset": 139,
   "jp": "「じゃあさ、じゃあさ。\nオレ、海の家の中でゆっくり食いたい。\n美コちんも一緒に来て来て～♪」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, so, so! I wanna take my time and eat inside the beach house. C'mon, Miko-chin, you come too♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 243,
   "jp": "「あ～、分かった、分かった。\nったく……だだっ子か、お前は！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, yeah, all right. Sheesh... What are you, a whiny toddler!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 311,
   "jp": "「……ん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Hm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 328,
   "jp": "{T:9D828080}「高野だ……あんなところで何やってんだろう？\n他に誰かいるのか？　う～ん……のぼりが邪魔で\nよく見えないな……男……？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:9D828080}That's Takano... What's she doing way over there? Is somebody with her? Hmm... That banner's in the way, I can't really see... A guy...?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 459,
   "jp": "「美コちーん、席取ったよ～。早く早く～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Miko-chiiin, I got us a table! Hurry, hurry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 504,
   "jp": "「あ……ああ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... Right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 523,
   "jp": "「こっち、こっち！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Over here, over here!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,8 +184,8 @@
   "offset": 548,
   "jp": "「お前、はしゃぐと子どもみたいだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're like a little kid when you get all excited, you know that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -196,8 +196,8 @@
   "offset": 589,
   "jp": "「だって、人生楽しまなきゃ損じゃ～ん。\nいっただっきまーす！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, if you're not having fun, you're totally wasting your life! Let's eeeat!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -208,8 +208,8 @@
   "offset": 655,
   "jp": "「子どもじゃなくても、人生楽しめるだろーに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You can have fun without being a kid about it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -220,8 +220,8 @@
   "offset": 708,
   "jp": "「それにしても……高野のヤツ、何してたんだろう？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Still... What the heck was Takano up to?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -232,8 +232,8 @@
   "offset": 763,
   "jp": "「うぐっ、ぐぐぐぐぐ……がぁぁぁぁ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urgh... Gggggh... Gaaaaaah!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -244,8 +244,8 @@
   "offset": 808,
   "jp": "「えっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -256,8 +256,8 @@
   "offset": 825,
   "jp": "「い、今鳥？　どうしたんだ？\nお、おい、しっかりしろよ。\nな、なに……冗談だろ？　なあ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-Imadori? What's wrong? H-Hey, hang in there. C-C'mon... You're kidding, right? Right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "offset": 918,
   "jp": "「きゃあぁぁぁぁぁぁぁぁぁぁぁぁっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Kyaaaaaaaaaaaaaah!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "offset": 972,
   "jp": "「す、周防！？　何があったのだ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "S-Suou!? What has happened!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "offset": 1022,
   "jp": "「どうした～ぁ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's goin' ooon!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -347,8 +347,8 @@
   "offset": 1056,
   "jp": "「美琴？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mikoto?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -374,8 +374,8 @@
   "offset": 1080,
   "jp": "「美コちゃん！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Miko-chan!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "offset": 1112,
   "jp": "「周防先輩っ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Suou-senpai!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -422,8 +422,8 @@
   "offset": 1138,
   "jp": "「何？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What is it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -434,8 +434,8 @@
   "offset": 1151,
   "jp": "「い、今鳥が……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-It's Imadori...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -446,8 +446,8 @@
   "offset": 1174,
   "jp": "「近寄っちゃイカーン！　現場保存は捜査の鉄則だ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Do not come any closer! Preserving the crime scene is the iron rule of investigation!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,8 +458,8 @@
   "offset": 1229,
   "jp": "「捜査の鉄則？\nそのセリフ……{T:9E828080}最近、どっかで聞いたような……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The iron rule of investigation? That line... {T:9E828080}I'm sure I heard it somewhere just recently...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -470,8 +470,8 @@
   "offset": 1303,
   "jp": "「偉そうに仕切らないでよ、花井君。\n……で、何があったの、美琴？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't go acting like you're in charge, Hanai-kun. ...So, what happened, Mikoto?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -482,8 +482,8 @@
   "offset": 1373,
   "jp": "「い、いや、それが、よく分からねーんだ。\nあたしのそばでカレーを食べていたはずなんだが、\n急に倒れて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "W-Well, that's the thing, I don't really know. He was eating curry right next to me, and then he just keeled over...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -494,8 +494,8 @@
   "offset": 1482,
   "jp": "「ま、まさか……美コちゃんが今鳥君を……！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "D-Don't tell me... Miko-chan, did you do this to Imadori-kun...!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -506,8 +506,8 @@
   "offset": 1533,
   "jp": "「何を言い出す、塚本君！？\n周防がそんなことするわけがなかろう！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What are you saying, Tsukamoto-kun!? Suou would never do such a thing!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -518,8 +518,8 @@
   "offset": 1605,
   "jp": "「いや、そうとも言えねー。この女には動機があるっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nah, I wouldn't be so sure. This woman's got a motive!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -530,8 +530,8 @@
   "offset": 1660,
   "jp": "「確かに……美琴は今鳥君に\nしつこくせまられて困っていたけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's true... Imadori-kun wouldn't stop pestering Mikoto, and she was fed up with it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -542,8 +542,8 @@
   "offset": 1730,
   "jp": "「ち、違う……あたしじゃない……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-No... It wasn't me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
   "offset": 1769,
   "jp": "「第一発見者が一番怪しいって、{T:9F828080}刑事ドラマで\nよく言ってるわっ」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The first one to find the body is always the most suspicious. {T:9F828080}They say so on cop shows all the time!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -566,8 +566,8 @@
   "offset": 1843,
   "jp": "「あたしじゃないんだ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm telling you, it wasn't me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -578,8 +578,8 @@
   "offset": 1874,
   "jp": "「そうだ、こいつは第一発見者……ということは、\nアリバイがない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's right, she's the one who found the body... Which means she's got no alibi!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -590,8 +590,8 @@
   "offset": 1944,
   "jp": "「美琴は限りなく容疑者に近いと言っていいわね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I suppose we can say Mikoto is as close to a suspect as one can get...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -602,8 +602,8 @@
   "offset": 1999,
   "jp": "「勝手に話を進めるな！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't go deciding that without me!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -614,8 +614,8 @@
   "offset": 2030,
   "jp": "弁明する\n開き直る\n検視を勧める{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Explain myself\\nGet defiant\\nSuggest examining the body",
+  "status": "done",
   "notes": ""
  }
 ]

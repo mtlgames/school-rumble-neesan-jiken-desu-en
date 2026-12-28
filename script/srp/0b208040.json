@@ -19,8 +19,8 @@
   "offset": 9,
   "jp": "「……手掛かりはねぇ。\n塚本の助手ってことになってるのに、\n役に立てなくて……悪ィな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I got no leads. I'm supposed to be your assistant, Tsukamoto, and I was no use to ya... Sorry.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "offset": 107,
   "jp": "「播磨君……。\nい、いいよ、そんな……謝らなくても」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun... I-It's okay, really... You don't have to apologize.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,8 +67,8 @@
   "offset": 172,
   "jp": "「へーぇ、意外。\nヒゲが素直に謝るなんて。\n明日の天気は大荒れかも」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "My, what a surprise. Whiskers, giving an honest apology. We may be in for a terrible storm tomorrow.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "offset": 252,
   "jp": "「あはっ、そうかもね！\nでもまぁ、播磨が気にすることじゃないって！\nホラ、元々烏丸って行動読めないところがあるから\n捜そうったってそう簡単にはいかないよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ahaha, could be! But hey, don't let it get to you, Harima! I mean, you never know what Karasuma's gonna do. He's not the kinda guy you can just go out and find.",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「どう、完璧な推理でしょ。\n夏休みといえば宿題だもんね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well? Isn't it a perfect deduction? I mean, summer vacation means homework!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 78,
   "jp": "「でもよ、宿題を見せるのを断られたぐらいで、相手を\n襲うか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But would ya really attack a guy just 'cause he wouldn't let you copy his homework?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 144,
   "jp": "「襲わないかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You wouldn't?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 167,
   "jp": "「普通は襲わねえな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Normal people wouldn't, no.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 203,
   "jp": "「それに他の人に知られたくないから早朝の教室に呼び\n出したっていう推理にも無理があると思うの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And calling him to a classroom early in the morning so nobody else would find out? I think that's a bit of a stretch, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 301,
   "jp": "「えっ、どうして？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Why?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 326,
   "jp": "「だって、それなら直接、烏丸くんの家に借りに行けば\nいいわけだし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, they could've just gone straight to Karasuma-kun's house to borrow it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 396,
   "jp": "「あ、そっか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, right...",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「理由なんかねーよ。\nお嬢様は俺みたいな不良が、元々嫌いなんだろ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There ain't no reason. Her Highness here just hates delinquents like me in the first place, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 90,
   "jp": "「ちょっと……\nその言い方、何か引っ掛かるんだけど？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hold on... Something about the way you said that bothers me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 148,
   "jp": "「ほれ見ろ。\nこの程度で、すぐに怒るじゃねーか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "See? One little thing like that, and she's already mad!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 200,
   "jp": "「やっぱ俺とオメーは、生理的に合わないんだよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Face it, you and me just can't stand each other. It's in our blood.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 251,
   "jp": "「そんなこと、\n言われなくても分かってるわよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I don't need you to tell me that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 301,
   "jp": "「私たちは近くにいない方がいいみたいね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I suppose we'd better keep away from each other.",
+  "status": "done",
   "notes": ""
  }
 ]

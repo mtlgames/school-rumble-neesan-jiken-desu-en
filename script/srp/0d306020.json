@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「あたしは何もしていないぞ。\n今鳥があたしのそばに来て、勝手にカレー食って、\n勝手に倒れたんだ。\n第一、あたしは凶器なんか持っていない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I didn't do anything. Imadori came over by himself, ate curry by himself and keeled over by himself. Besides, I don't even have a weapon!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 158,
   "jp": "「いや、おめーは、まだ凶器を持っているぜ。\nしかも、堂々と、な」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh yeah, ya do. You've still got the weapon on ya. Right out in the open, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 226,
   "jp": "「何！？　どこだよ、\nどこにあるって言うんだよ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!? Where? Where's this weapon supposed to be!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 282,
   "jp": "「それは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 301,
   "jp": "「そこだあぁぁぁぁぁぁ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Right theeeeeere!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 343,
   "jp": "「なるほど……美琴のかかとなら、\n立派な凶器になり得るわ。\nよく気がついたわね、ヒゲ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see... Mikoto's heel would make a perfectly good murder weapon. How clever of you to notice, Whiskers.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 432,
   "jp": "「ふっ……今鳥の脳天にタンコブができていた。\nそれこそ、凶器のかかとで殴られた痕に違いない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heh... Imadori's got a lump on top of his skull. Gotta be the spot where he got punched with that deadly heel.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 528,
   "jp": "「かかとで殴るっていう表現には違和感があるけれど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "\"Punched with a heel\" does sound rather odd, though.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 583,
   "jp": "「えっ？　言わない？\nかかとで殴るって、普通は言わないの？？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Ya don't say that? People don't normally say \"punched with a heel\"??",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 649,
   "jp": "「まぁ、文法はともかく、\nあまり一般的な言い方じゃないわよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, grammar aside, it's hardly a common way of putting it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 715,
   "jp": "「へ～っ、そうなんだ……知らなかったな～っ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huuuh, no kiddin'... I never knew that...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,8 +184,8 @@
   "offset": 764,
   "jp": "「そんなことより……美琴！\nもう言い逃れはできないわよ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Never mind that... Mikoto! You can't talk your way out of this any longer!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -208,8 +208,8 @@
   "offset": 837,
   "jp": "「正直に白状した方がいいよ、美コちゃん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You'd better just come clean, Miko-chan.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -232,8 +232,8 @@
   "offset": 891,
   "jp": "「待ってよ、姉さん。\nまだ、周防先輩が犯人と決まったわけじゃ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait, Nee-san. We don't know yet that Suou-senpai is the culprit...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -256,8 +256,8 @@
   "offset": 970,
   "jp": "「八雲君の言うとおりだ！！\nそもそも、そこに倒れている今鳥が\n死体であるということすら、\n確認されてはいないのだぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It is just as Yakumo-kun says!! To begin with, it has not even been confirmed that Imadori, lying there, is a corpse!",
+  "status": "done",
   "notes": ""
  }
 ]

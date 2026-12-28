@@ -29,8 +29,8 @@
   "offset": 9,
   "jp": "「犯人は花井君よ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The culprit is Hanai-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
   "offset": 43,
   "jp": "「なに！？　この僕が犯人だと！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!? You claim that I am the culprit!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 82,
   "jp": "「そうよ、花井君！　あなたは動機があるのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's right, Hanai-kun! You have a motive!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 133,
   "jp": "「よ、よし！　じゃあその推理を聞こうじゃないか！\n僕は逃げも隠れもせんぞ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "V-Very well! Then let us hear this deduction of yours! I shall neither run nor hide!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "offset": 213,
   "jp": "「いい覚悟ね、花井君！\n心して聞くのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You've got guts, Hanai-kun! Then listen well!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "offset": 259,
   "jp": "「花井君、あなた、お料理ができるわよね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai-kun, you know how to cook, don't you...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "offset": 308,
   "jp": "「まあ、多少はな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, to some extent.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 331,
   "jp": "「みんなで遊びに出かけたりすると、進んで\nお料理係をするタイプよね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And when everybody goes out somewhere for fun, you're the type who volunteers to do the cooking!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 405,
   "jp": "「うむ、そうかもしれんな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm, that may well be so.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -159,8 +159,8 @@
   "offset": 436,
   "jp": "「鍋では鍋奉行に徹し、\nバーべキューではお肉を焼くタイプ！\nそしてそれはつまり……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "At a hot pot party, you're the one giving the orders! At a barbecue, you're the type who grills the meat! And in other words, that means...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "offset": 523,
   "jp": "「キャンプではカレーを作るタイプよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "When you go camping, you're the type who makes the curry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -183,8 +183,8 @@
   "offset": 566,
   "jp": "「それがどうした！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And what of it!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -195,8 +195,8 @@
   "offset": 591,
   "jp": "「キャンプで美味しいカレーを作りたいあなたは、\n烏丸君の発明したオリジナルスパイスを\n手に入れたかったのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You wanted to make delicious curry at camp, so you had to get your hands on the original spice that Karasuma-kun invented!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -207,8 +207,8 @@
   "offset": 704,
   "jp": "「なっ、なんという強引な推理！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What a far-fetched deduction!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -219,8 +219,8 @@
   "offset": 741,
   "jp": "「しかし塚本君！\n君は重要なところを誤解しているぞ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "However, Tsukamoto-kun! You are mistaken on one crucial point!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -231,8 +231,8 @@
   "offset": 799,
   "jp": "「え……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -243,8 +243,8 @@
   "offset": 816,
   "jp": "「僕は確かにキャンプで美味しいカレーを作りたいと\n思うだろう。\n僕が参加したということは、八雲君が参加している\nキャンプなのだろうからな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Certainly, I would wish to make delicious curry at camp. For if I am there, then it is surely a camp that Yakumo-kun is attending!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "offset": 958,
   "jp": "「しかし、僕には烏丸のオリジナルスパイスなど\n必要ない……なぜなら……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "However, I have no need of Karasuma's original spice... And the reason is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -267,8 +267,8 @@
   "offset": 1034,
   "jp": "「僕には八雲君への愛があるからだ！\n愛こそが最高のスパイスなのだ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I have my love for Yakumo-kun! Love is the greatest spice of all!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -279,8 +279,8 @@
   "offset": 1108,
   "jp": "「なっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gasp!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -304,8 +304,8 @@
   "offset": 1136,
   "jp": "「確かに……確かに愛に勝るスパイスはない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's true... It's true, no spice can beat love!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -316,8 +316,8 @@
   "offset": 1185,
   "jp": "「そうよね！　そうよね、花井君！\nわたしったらそんな花井君を疑ったりして……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Of course! Of course, Hanai-kun! And I went and suspected you...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -328,8 +328,8 @@
   "offset": 1269,
   "jp": "「ごめんなさい！　花井君！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm so sorry, Hanai-kun!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -340,8 +340,8 @@
   "offset": 1304,
   "jp": "「わかってくれたか！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So you understand at last!",
+  "status": "done",
   "notes": ""
  }
 ]

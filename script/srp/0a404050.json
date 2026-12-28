@@ -28,8 +28,8 @@
   "offset": 11,
   "jp": "「カレーライスにしよっと！\nなんてったって、カレー巡りだもん。\n浮気しないでカレーを食べるのが一番よね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll have the curry rice! This is a curry crawl, after all! I've got to be faithful to my curry and not go flirting with other dishes!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,8 +52,8 @@
   "offset": 129,
   "jp": "「すみませーん、カレーライスお願いしまーす！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Excuse me! One curry rice, please!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -64,8 +64,8 @@
   "offset": 180,
   "jp": "「ここのカレーはなんだか、昔ながらのカレーライスっ\nて感じがするんだったよね？\nということは、ここのカレーは違う気がするんだけど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The curry here is sort of like good old-fashioned curry rice, isn't it? So I've got a feeling it's not the one...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,8 +76,8 @@
   "offset": 313,
   "jp": "「いや、でも分らないもん！\nちゃんと調べなきゃ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, wait, I can't be sure! I have to investigate properly!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -88,8 +88,8 @@
   "offset": 367,
   "jp": "「きた！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Here it comes!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 382,
   "jp": "「……う～む……もうこれで何皿目だっけ……？\nさすがにそろそろ見るだけでキツイね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Urgh... How many plates does this make now...? It's getting to where it hurts just to look at it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 472,
   "jp": "「とりあえず一口……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, just one bite...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 499,
   "jp": "「……やっぱり思ったとおり……\nここのカレー職人は犯人じゃない……\n探してるスパイスは、このカレーとはまったく\n違った感じだったもんね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Just as I thought... The curry chef here isn't the culprit... The spice I'm looking for was nothing at all like this curry...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 641,
   "jp": "「でも確かめてみないことには確信がもてなかったんだ\nからこれでよかったのよ！\nよし、このカレーもおいしくいただくんだから！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But I couldn't be certain until I checked, so it was the right thing to do! Okay, I'm going to enjoy every bite of this curry, too!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 768,
   "jp": "「いただきます！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's eat!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 791,
   "jp": "「……く、苦しい……カレーさん、ごめんね……\n元気に食べて上げられなくて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Ugh, I'm so full... I'm sorry, Mr. Curry... I'm sorry I can't eat you with a smile...",
+  "status": "done",
   "notes": ""
  }
 ]

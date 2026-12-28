@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「烏丸君が倒れていた場所をもう一度調べてみよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's take another look at the spot where Karasuma-kun was lying.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "offset": 71,
   "jp": "「そうだな。全てはあそこから始まったからな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good idea. That's where this whole thing started...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
   "offset": 124,
   "jp": "「えーっと、確か……この辺りだったよね、烏丸君が倒\nれてた所」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's see, it was... right around here, wasn't it? Where Karasuma-kun was lying.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 190,
   "jp": "「ああ、この辺で血まみれになっていたはずだが……死\n体と一緒に血だまりまで消えちまったようだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, he was around here, all covered in blood... Looks like the pool of blood vanished right along with the body.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 290,
   "jp": "「きっと何かで拭き取ったのね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "They must have wiped it up with something...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "offset": 329,
   "jp": "「証拠隠滅のためとはいえ、念の入ったことだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Destroyin' the evidence, huh? Talk about thorough.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "offset": 380,
   "jp": "「あれ？　ちょっと、待って……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Hey, wait a second...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "offset": 417,
   "jp": "「ん？　どうした、塚本」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? What's up, Tsukamoto?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 446,
   "jp": "「よく見ると小さな血痕が床に残ってるわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If you look closely, there are still tiny bloodstains on the floor.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 491,
   "jp": "「どれ？　あ、本当だ。\n廊下の方まで点々と続いてるぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Where? Oh, you're right. There's a trail of 'em goin' all the way out to the hallway.",
+  "status": "done",
   "notes": ""
  }
 ]

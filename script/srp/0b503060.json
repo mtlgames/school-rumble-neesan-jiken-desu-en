@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「八雲君、タオルを冷やしてきたぞ。\nさあ、思う存分使ってくれたまえ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo-kun, I have chilled some towels. Please, use them to your heart's content!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "offset": 83,
   "jp": "「フゥ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Phew...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 109,
   "jp": "「花井先輩っ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai-senpai!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 141,
   "jp": "「ったく、無理すっから……。\nまだ休んでなきゃダメだろーが」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Jeez, that's what you get for pushing yourself... You're supposed to be resting, y'know.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 205,
   "jp": "「ちょうどいいや。\nこのタオル、使わせてもらうとすっか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh well, good timing. I'll just use one of these towels on you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 276,
   "jp": "「おい！　どいつもこいつも、やかましーな！\nこれじゃ、天満ちゃんがゆっくり休めねーだろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey! You guys are all too damn loud! How's Tenma-chan supposed to get any rest?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 368,
   "jp": "「あっ！？　姉さんが……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah!? Nee-san is...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "offset": 410,
   "jp": "「塚本がどうしたっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's wrong with Tsukamoto!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 448,
   "jp": "「う……ん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mm... nn...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,8 +197,8 @@
   "offset": 469,
   "jp": "「おっ……！　意識が戻ってるみたいだぜ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa...! Looks like she's comin' to!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,8 +209,8 @@
   "offset": 516,
   "jp": "「そうですね……。\n呼びかければ、目を覚ますかも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes... If we call out to her, she might wake up...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,8 +221,8 @@
   "offset": 574,
   "jp": "「ここで一発、ビシッと呼びかければ……\n天満ちゃんの目には、まず俺の顔が映るハズ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If I call out to her good and loud right now... the first thing Tenma-chan sees oughta be my face!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,8 +233,8 @@
   "offset": 660,
   "jp": "「それって、スゲェ格好いいよな！\n天満ちゃんは、間違いなく俺に惚れる！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Man, wouldn't that be cool as hell!? Tenma-chan's gonna fall for me, no doubt about it!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,8 +245,8 @@
   "offset": 738,
   "jp": "「いける……いけるぜ！\nさーて、なんて声を掛けようか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's gonna work... It's really gonna work! Okay, what do I say to her?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,8 +257,8 @@
   "offset": 798,
   "jp": "カレーができたぞ\n妹さんが心配してるぞ\n学校に行く時間だぞ{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "The curry's ready!\\nYour little sister's worried!\\nTime to go to school!",
+  "status": "done",
   "notes": ""
  }
 ]

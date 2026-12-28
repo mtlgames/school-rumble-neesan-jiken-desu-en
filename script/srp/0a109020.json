@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「播磨君……烏丸君はどこ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun... where's Karasuma-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 51,
   "jp": "「そいつは犯人に聞いてみねえことには分からねえな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Guess we'd have to ask the culprit that one.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 106,
   "jp": "「犯人？　\nもしかして、これって烏丸君を襲った犯人の仕業？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The culprit? You mean the culprit who attacked Karasuma-kun did this, too?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 170,
   "jp": "「そう考えるのが自然だろうな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That'd be the natural way to look at it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 209,
   "jp": "「事件はまだ続いていたのね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So the case isn't over yet...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 246,
   "jp": "「ああ、問題は何のために死体を消したか、だな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah. The question is, why'd they make the body disappear?",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -19,8 +19,8 @@
   "offset": 11,
   "jp": "「左隅だ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The left corner!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "offset": 37,
   "jp": "「確実に点をもぎ取って来なさいよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You had better come back with that point!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,8 +67,8 @@
   "offset": 87,
   "jp": "「うぉぉぉぉぉぉ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uooooooooh!!",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「こういう時は、天満に訊けば話が早いわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "At times like this, the quickest way is to ask Tenma.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,8 +33,8 @@
   "offset": 56,
   "jp": "「……あっ、ダメよ！\n天満ったら今日、補習じゃない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Ah, I can't! Tenma has remedial class today!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 114,
   "jp": "「電源を切ってたらいいけど、\nもし繋がっちゃったら\n勉強の邪魔になるとこだったわ。\n良かった、かけなくて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It would be fine if her phone were off, but if I'd gotten through, I would have disturbed her studies. Thank goodness I didn't call...",
+  "status": "done",
   "notes": ""
  }
 ]

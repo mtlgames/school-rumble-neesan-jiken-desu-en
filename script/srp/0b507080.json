@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「だってよ……\n俺だけ仲間外れなんて、ヒドくないか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I mean, come on... Ain't it mean to leave out just me!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 78,
   "jp": "「仲間外れってことはないと思いますけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I don't think they meant to leave you out...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 127,
   "jp": "「い～や！\n犯人を追いつめるなんて見せ場に、\n俺だけ置いてくなんてありえねぇ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh yes, they did! Cornerin' the culprit's the big scene! No way can they leave me behind for that!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 210,
   "jp": "「アイツら、俺抜きで楽しもうとしてるんだよ！\nそうはさせねーぞ……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "They're tryin' to have all the fun without me! Well, I ain't gonna let 'em...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 284,
   "jp": "「あ……でも……\nたしかに、姉さんたち、\nちょっと楽しそうだったかも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah... Well... Nee-san and the others did look like they were having a little fun, maybe...",
+  "status": "done",
   "notes": ""
  }
 ]

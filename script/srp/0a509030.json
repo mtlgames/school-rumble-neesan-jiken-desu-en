@@ -27,8 +27,8 @@
   "offset": 9,
   "jp": "「張り込みよ！\n捜査の基本は現場に出ること！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Stakeouts! The basics of investigation are all about getting out in the field!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,8 +53,8 @@
   "offset": 68,
   "jp": "「張り込みって……\nなんか勘違いしてないか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A stakeout...? I think you've got the wrong idea.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "offset": 127,
   "jp": "「そうよ、張り込みってゆーのは、\n犯人のアジトとか浮気現場とかに身を隠して、\n相手が出てくるのを待つって方法よ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She's right. A stakeout is when you hide outside the culprit's hideout, or some love nest, and wait for them to come out.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "offset": 242,
   "jp": "「言い方はどうでもいいの！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Who cares what it's called!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "offset": 275,
   "jp": "「よくないわよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "One really should care.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "offset": 298,
   "jp": "「だよな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "offset": 313,
   "jp": "「つまり、動かないで、花井君が出てくるのを\n待つのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What I mean is, we stay put and wait for Hanai-kun to come out!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "offset": 380,
   "jp": "「どこで？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Where?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "offset": 397,
   "jp": "「例えば、その電柱の陰に隠れて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Like, we hide in the shadow of that telephone pole, for example...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "offset": 438,
   "jp": "「親分、やつの気配はありやせんぜ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "\"Boss, there ain't no sign of the scoundrel...\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "offset": 481,
   "jp": "「てめぇ、もうちょっとちゃんと見やがれ！\nこの辺に出るに決まってんだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "\"Then look harder, ye dolt! He's bound to show his face 'round these parts!\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "offset": 557,
   "jp": "「へ、へい！\nすいません、親分！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "\"Y-Yes, Boss! Beggin' your pardon, Boss!\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "offset": 595,
   "jp": "「時代劇ごっこに付き合うんなら帰るわよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If you expect me to play samurai drama with you, I'm going home.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "offset": 640,
   "jp": "「あー、待って待って！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aaah, wait, wait!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "offset": 669,
   "jp": "「なんにしたって、待ってるだけで\n花井が出てくるなんて、都合のいいこと\n考えないほうがいいぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Anyway, don't go thinking Hanai's just gonna pop out if we sit and wait. We won't get that lucky.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,8 +247,8 @@
   "offset": 766,
   "jp": "「やっぱりそうかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I guess you're right...",
+  "status": "done",
   "notes": ""
  }
 ]

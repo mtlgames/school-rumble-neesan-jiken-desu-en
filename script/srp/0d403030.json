@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「悪いが、アンタの相手はしてられねーんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sorry, but I don't have time to take you on.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 65,
   "jp": "「なぜ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why not!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 82,
   "jp": "「だって、何だか怖いんだもん、今日のアンタ。\nあんまり関わり合いたくねーなって感じだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "'Cause you're kinda scary today. Makes me not wanna get too involved, y'know?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 172,
   "jp": "「ふざけないでっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Please don't make fun of me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 195,
   "jp": "「ふざけているつもりはないんだけどな。気に障ったの\nなら謝るよ。\nどっちにしろ、今はカレー屋巡りのことで頭がいっぱい\nでさぁ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm not trying to. If I ticked you off, I'm sorry. Either way, my head's totally full of this curry crawl right now...",
+  "status": "done",
   "notes": ""
  }
 ]

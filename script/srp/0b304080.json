@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「防御はブロック！\nこれに限るぜ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Defense means blockin'! Nothin' else comes close!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 60,
   "jp": "「花井の攻撃は強烈だ。\nここは俺が盾になり、\n『漢・播磨拳児ここに有り！』ってとこを、\n天満ちゃんにアピールするぜ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai's spikes are brutal. I'll be the shield here, and show Tenma-chan that Kenji Harima is a man among men!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 189,
   "jp": "「頼んだわよ、ヒゲ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm counting on you, Whiskers!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 225,
   "jp": "「ッ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tch!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 238,
   "jp": "「うぉぉっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uooooh!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -131,8 +131,8 @@
   "offset": 266,
   "jp": "「わぁっ！\n花井君のアタックを防いだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wow! He stopped Hanai-kun's spike!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -155,8 +155,8 @@
   "offset": 319,
   "jp": "「惜しいッ！　美コちゃん、レシーブミス！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sooo close! Miko-chan flubs the receive!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -167,8 +167,8 @@
   "offset": 366,
   "jp": "「Ｙｅｓ！　その調子よ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes! Keep it up!",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -46,8 +46,8 @@
   "offset": 41,
   "jp": "「まあ、さぁ……。\nそんな落ち込まないでよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come on, now... Don't be so down...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 93,
   "jp": "「君の作品が、\nまったくダメってワケじゃないんだから。\n少し変えれば、俄然良くなると思うよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's not like your work is a complete loss. Change it a little and it'll get a whole lot better.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 188,
   "jp": "「あ……すんません……。\n別に落ち込んでいたワケじゃないッス……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah... Sorry. It's not that I'm down or anythin'...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 258,
   "jp": "「ただ……漫画も実生活も、\n俺って独りよがりだなと思って……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's just... in my manga and in real life, it's always all about me...",
+  "status": "done",
   "notes": ""
  }
 ]

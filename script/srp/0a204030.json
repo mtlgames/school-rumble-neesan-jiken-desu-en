@@ -24,8 +24,8 @@
   "offset": 7,
   "jp": "「愛理が見たのは、もしかしたら烏丸君の双子の弟かも\n知れない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The person Eri saw might have been Karasuma-kun's twin brother.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 82,
   "jp": "「えーっ！　烏丸君って双子だったの！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat!? Karasuma-kun has a twin!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -62,8 +62,8 @@
   "offset": 127,
   "jp": "「知らない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I don't know.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 153,
   "jp": "「テキトーなこと言って、混乱させないでよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Would you stop confusing us with whatever nonsense pops into your head?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "offset": 202,
   "jp": "「古典ミステリーでは良くあるでしょ双子のトリック。\nあれだったら面白いなと思ったんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Classic mysteries often use the twin trick. I thought it would be amusing if this were one.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "offset": 301,
   "jp": "「コラ、事件を面白おかしく脚色するな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey! Don't go spicing up the case for laughs.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,8 +137,8 @@
   "offset": 344,
   "jp": "「でも、有り得ないことじゃないよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But it's not impossible, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 385,
   "jp": "「有り得ないわよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It is quite impossible.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "offset": 408,
   "jp": "「ほら見ろ、高野がヘンなこと言うから、塚本が信じか\nけてるじゃないか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "See? You say weird stuff like that, Takano, and now Tsukamoto's starting to believe it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 482,
   "jp": "「天満、ごめんなさい。双子というのは冗談」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sorry, Tenma. The twin was a joke.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 529,
   "jp": "「なんだ。そうなの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aww. It was?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,8 +197,8 @@
   "offset": 554,
   "jp": "「実は烏丸君は三つ子なの……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In fact, Karasuma-kun is one of triplets...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,8 +209,8 @@
   "offset": 589,
   "jp": "「コラコラコラ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, hey, hey!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,8 +221,8 @@
   "offset": 612,
   "jp": "「冗談冗談」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Joking, joking.",
+  "status": "done",
   "notes": ""
  }
 ]

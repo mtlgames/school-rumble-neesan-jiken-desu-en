@@ -19,8 +19,8 @@
   "offset": 9,
   "jp": "「あのとき、播磨が急にいなくなって、\nみんなで捜したんだよなぁ。\n播磨の行き先を知らない花井には、\n犯行は不可能なんじゃないのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima suddenly disappeared that time, and we all went looking for him, remember? Hanai didn't know where Harima had gone, so how could he have done it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 152,
   "jp": "「その通りだ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Precisely!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 184,
   "jp": "「いいえ、花井君！　播磨君と仲良しのあなたになら、\n行き先は簡単に予測できたはずよ！\n逆に言えば、この犯行は\nあなたにしかできないのよ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, Hanai-kun! You're such good friends with Harima-kun that you could easily guess where he'd go! To put it another way, only you could have committed this crime!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 326,
   "jp": "「僕には、こんな男と仲良しになった憶えはなーい！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I have no recollection of ever becoming friends with a man like thiiis!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 390,
   "jp": "「俺にだってねーよ！　頼まれたってゴメンだね！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That goes for me, too! I wouldn't be your friend if ya begged me!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 445,
   "jp": "「誰が頼むか、そんなことー！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Who would ever beg for such a thiiing!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -131,8 +131,8 @@
   "offset": 482,
   "jp": "「俺は頼まねぇ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, I sure as hell ain't gonna beg!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -143,8 +143,8 @@
   "offset": 507,
   "jp": "「ほらね。こんなに仲良しさんっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "See? They're such good friends!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -167,8 +167,8 @@
   "offset": 555,
   "jp": "「違う……絶対、違う……！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No... They are so, so not...!!",
+  "status": "done",
   "notes": ""
  }
 ]

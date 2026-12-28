@@ -28,8 +28,8 @@
   "offset": 9,
   "jp": "「そうだ。美コちゃんを呼ぼう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I know! I'll call Miko-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -40,8 +40,8 @@
   "offset": 46,
   "jp": "「確か番号がメモリーの中にあったはず……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Her number should be in my phone's memory...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,8 +52,8 @@
   "offset": 93,
   "jp": "「美コちゃん、美コちゃん……あった」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Miko-chan, Miko-chan... Found it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -64,8 +64,8 @@
   "offset": 134,
   "jp": "「早く早く……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hurry, hurry...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 164,
   "jp": "「はい、周防です……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hello, Suou speaking...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "offset": 191,
   "jp": "「あ、美コちゃん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, Miko-chan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -117,8 +117,8 @@
   "offset": 216,
   "jp": "「なんだ塚本か、どうした？\n夏休みの宿題ならあたしもまだ終わってないぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, it's just you, Tsukamoto. What's up? If it's about the summer homework, I'm not done with mine yet, either.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -129,8 +129,8 @@
   "offset": 292,
   "jp": "「それどころじゃないよ、\n緊急事態、緊急事態なんだから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Forget about that! It's an emergency! An emergency, I tell you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -141,8 +141,8 @@
   "offset": 352,
   "jp": "「なんだ？　緊急事態って……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? What kinda emergency...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -153,8 +153,8 @@
   "offset": 387,
   "jp": "「それが……。\n電話だと説明しにくいんだけど、事件なの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well... it's hard to explain over the phone, but there's been an incident!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -165,8 +165,8 @@
   "offset": 447,
   "jp": "「事件？　何のことかサッパリ分からないけど、\nとにかくそっち行くよ。今どこにいるんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "An incident? I've got no clue what you're on about, but I'm heading over. Where are you now?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "offset": 539,
   "jp": "「えっと、えっと……坂があるところ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Umm, umm... Somewhere with a hill.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,8 +189,8 @@
   "offset": 580,
   "jp": "「坂？　矢神坂のことか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A hill? You mean Yagamizaka?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -201,8 +201,8 @@
   "offset": 611,
   "jp": "「そう。矢神坂矢神坂」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes! Yagamizaka, Yagamizaka!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -213,8 +213,8 @@
   "offset": 638,
   "jp": "「分かった。すぐ行くからそこで待ってな。それじゃ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Got it. I'll be right there, so wait for me. See ya.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -225,8 +225,8 @@
   "offset": 693,
   "jp": "「さすが美コちゃん。頼りになるなあ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's Miko-chan for you. You can always count on her!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -249,8 +249,8 @@
   "offset": 745,
   "jp": "「そうだ。\n折角だから、愛理ちゃんや晶ちゃんも呼ぼう。\n人手は多い方がいいし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I know! While I'm at it, I'll call Eri-chan and Akira-chan, too. The more hands, the better...",
+  "status": "done",
   "notes": ""
  }
 ]

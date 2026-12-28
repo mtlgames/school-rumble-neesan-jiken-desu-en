@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "勝者は誰だ",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Who Is the Winner?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -36,8 +36,8 @@
   "offset": 22,
   "jp": "「ダメ……もう、見ていられない──」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No... I can't watch anymore--",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,8 +76,8 @@
   "offset": 87,
   "jp": "「……どっちが勝ったの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Which one of them won?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -118,8 +118,8 @@
   "offset": 136,
   "jp": "「あれ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   "offset": 155,
   "jp": "「……けっ、ちったぁやるじゃねぇか、メガネ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Heh, you ain't half bad, Four-Eyes.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -142,8 +142,8 @@
   "offset": 204,
   "jp": "「ふっ……貴様こそ、よく僕の必殺技を受けたな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heh... You did well yourself, to take my deadly technique head-on.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,8 +154,8 @@
   "offset": 255,
   "jp": "「アホぬかせ。ちっともきいちゃいねぇ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't make me laugh. I didn't feel a damn thing...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -166,8 +166,8 @@
   "offset": 302,
   "jp": "「は、播磨さん！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-Harima-san!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -178,8 +178,8 @@
   "offset": 327,
   "jp": "「勝った……僕は、勝ったぞ──！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I won... I have wooon!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "offset": 368,
   "jp": "「……うっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Urk!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,8 +202,8 @@
   "offset": 389,
   "jp": "「は、花井先輩！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-Hanai-senpai!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -214,8 +214,8 @@
   "offset": 414,
   "jp": "「う～ん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uuugh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "offset": 433,
   "jp": "「大変、二人とも倒れてしまった……早く介抱しなく\nちゃ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh no, they've both collapsed... I have to look after them, quickly...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -238,8 +238,8 @@
   "offset": 497,
   "jp": "播磨さんを介抱する\n花井先輩を介抱する\n二人を介抱する{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Look after Harima-san\\nLook after Hanai-senpai\\nLook after them both",
+  "status": "done",
   "notes": ""
  }
 ]

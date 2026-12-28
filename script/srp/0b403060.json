@@ -25,8 +25,8 @@
   "offset": 9,
   "jp": "「誰にも言うんじゃねぇぞ……。\n彼女は、俺の主治医だ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't tell a soul... She's my personal physician.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,8 +52,8 @@
   "offset": 76,
   "jp": "「主治医……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Personal physician...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -64,8 +64,8 @@
   "offset": 97,
   "jp": "「俺は原因不明の奇病に冒され、\n明日をも知れない命だった……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I was struck down by a rare disease of unknown cause. I never knew if I'd live to see tomorrow...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,8 +76,8 @@
   "offset": 163,
   "jp": "「そこで出会ったのが、先生さ……。\n彼女のおかげで、俺は命を長らえ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And that's when I met her... Thanks to her, my life was spared, and...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -88,8 +88,8 @@
   "offset": 239,
   "jp": "「で、病名は……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And what is it called...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 264,
   "jp": "「は……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 281,
   "jp": "「だから、その奇病の名前を聞いてるのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm asking you the name of this rare disease.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 326,
   "jp": "「えーーーと……シュート肘？\n小学生の時、野球でシュートを投げすぎて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uhhhh... Screwball elbow? I threw too many screwballs playin' baseball in grade school...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 404,
   "jp": "「それが原因で、野球の道を断念した俺は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's how I had to give up on my baseball career, and then...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 453,
   "jp": "「ウソでしょ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're lying, aren't you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 474,
   "jp": "「ハイ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, ma'am...",
+  "status": "done",
   "notes": ""
  }
 ]

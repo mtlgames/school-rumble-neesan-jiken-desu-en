@@ -24,8 +24,8 @@
   "offset": 9,
   "jp": "「ここまでの流れは、塚本君ペアが優勢！\nこのまま決まってしまうのか！？\nおーっと！　播磨ペアにチャンス到来か！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thus far, Tsukamoto-kun's team has the upper hand! Will it end like this!? But wait! Is this a chance for Team Harima!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 135,
   "jp": "「チャンスよ、ヒゲ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now's our chance, Whiskers!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,8 +78,8 @@
   "offset": 171,
   "jp": "「ああ……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "offset": 201,
   "jp": "「このまま行けば、天満ちゃんたちの勝ちだ。\nだが……あまりに点差がつくと、\n俺がイカサマしてることがバレちまう恐れがある。\nここはちょっとだけ良いところを見せるか……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "At this rate Tenma-chan's team wins. But... if the gap gets too big, they might catch on that I'm throwin' the game. Better show off just a little...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -117,8 +117,8 @@
   "offset": 373,
   "jp": "「狙うは……ここだっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And I'm aimin' for... right there!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -183,8 +183,8 @@
   "offset": 444,
   "jp": "「その調子よ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's more like it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -195,8 +195,8 @@
   "offset": 465,
   "jp": "「おう。……ん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah. ...Hm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -207,8 +207,8 @@
   "offset": 488,
   "jp": "「……び、びっくりしたぁ～～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Th-That scaaared me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -219,8 +219,8 @@
   "offset": 523,
   "jp": "「し、しまった！　やり過ぎた！\n天満ちゃんのこと……怖がらせちまったか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "C-Crap! I overdid it! Did I... Did I frighten Tenma-chan!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -231,8 +231,8 @@
   "offset": 603,
   "jp": "「……燃えてきた」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I'm fired up now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -243,8 +243,8 @@
   "offset": 626,
   "jp": "「は」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "offset": 637,
   "jp": "「燃えてきたわーっ！\n絶対に負けないわよ、播磨君！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I am so fired up nooow! I'm never, ever going to lose to you, Harima-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -267,8 +267,8 @@
   "offset": 693,
   "jp": "「お、おうよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-You got it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -279,8 +279,8 @@
   "offset": 714,
   "jp": "「俺だって負けねぇよ、天満ちゃん。\n君を想う気持ちは、誰にも負けねぇ……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I ain't losin' either, Tenma-chan. When it comes to lovin' you, I won't lose to anybody...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -291,8 +291,8 @@
   "offset": 794,
   "jp": "「ところで、八雲君。\nあとで一緒にお茶でも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "By the way, Yakumo-kun. Perhaps you would care to join me for tea later...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -315,8 +315,8 @@
   "offset": 855,
   "jp": "「あの、でも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -339,8 +339,8 @@
   "offset": 887,
   "jp": "「花井、いい加減にしなさいよ！\nほら、実況はどうしたの！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai, give it a rest already! And what happened to the commentary!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -351,8 +351,8 @@
   "offset": 951,
   "jp": "「ん？　あ、ああ……。ゴホン。\nえーと、試合は相変わらず塚本君ペアが有利！\n攻撃のペースをすっかり掴んでいる！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? A-Ah, yes... Ahem. Let us see, the match continues in favor of Tsukamoto-kun's team! They have full control of the attack!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -363,8 +363,8 @@
   "offset": 1066,
   "jp": "「頼むよ、晶ちゃん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's up to you, Akira-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -375,8 +375,8 @@
   "offset": 1093,
   "jp": "「……ふぅ……疲れた……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Whew... I'm tired...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -387,8 +387,8 @@
   "offset": 1124,
   "jp": "「播磨ペア、またもやピンチだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Team Harima is in peril once again!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -399,8 +399,8 @@
   "offset": 1161,
   "jp": "「来るわっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Here it comes!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "offset": 1180,
   "jp": "あー、太陽が眩しいなー\n天満ちゃん…！\nおや、カニが…{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Man, that sun sure is bright\\nTenma-chan...!\\nOh my, a crab...",
+  "status": "done",
   "notes": ""
  }
 ]

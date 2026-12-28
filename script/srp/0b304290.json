@@ -19,8 +19,8 @@
   "offset": 9,
   "jp": "「ということで……白熱の第一試合は、\n愛理ちゃん・播磨君ペアの勝利です！\nおめでとうございま～す」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And sooo... the winners of this white-hot first match are Eri-chan and Harima-kun! Congratulatiooons!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "offset": 121,
   "jp": "「第一試合\n愛理・播磨ペア　勝利」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Match 1: Eri & Harima win",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,8 +67,8 @@
   "offset": 170,
   "jp": "「っしゃーー！　やったぜ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hell yeahhh! We did it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "offset": 212,
   "jp": "「あーあ、負けちゃったね！\nま、いい試合だったよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aww, we lost! Oh well, it was a good match.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "offset": 275,
   "jp": "「勝負あったか……。仕方ない、潔く負けを認めよう。\nただし！　……今回だけだ。次は負けん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So it is decided... Very well, I shall admit defeat like a man. However! ...Only this once. Next time, I will not lose!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,8 +140,8 @@
   "offset": 380,
   "jp": "「あー、はいはい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, yeah, whatever.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 412,
   "jp": "「この調子で次も勝つわよ、ヒゲ。\nサービスチケットは私たちがもらうんだから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We're winning the next one too, Whiskers. Those service tickets are ours.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "offset": 492,
   "jp": "「おう、任せとけっての」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, just leave it to me.",
+  "status": "done",
   "notes": ""
  }
 ]

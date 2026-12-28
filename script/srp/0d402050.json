@@ -26,8 +26,8 @@
   "offset": 9,
   "jp": "「あ、あなたはどうしたの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What about you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,8 +56,8 @@
   "offset": 51,
   "jp": "「どうしたって……？\nあたしは、この辺のカレー屋の担当だからさ。\nいや～、カレーばっか食べ続けるっていうのも、辛いも\nんだよなぁ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What about me...? I've got the curry shops around here. Man, eating curry after curry is pretty rough, huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 183,
   "jp": "「そ……そう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-Is it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 206,
   "jp": "「沢近はどうだ？\nカレー食い過ぎて、目ぇ廻りそうだったりして……。\nあ、そうか……腹ごなしに散歩してたのか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How's it going for you, Sawachika? Bet your head's spinning from all that curry... Oh, I get it... You were walking it off, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,8 +92,8 @@
   "offset": 317,
   "jp": "「そんなんじゃないわよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's nothing like that...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,8 +104,8 @@
   "offset": 350,
   "jp": "「あ……そう。違うのか……じゃあ、何で……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... It's not? Then why are you...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "offset": 399,
   "jp": "「私がここを歩いていちゃいけないの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Am I not allowed to walk around here?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,8 +128,8 @@
   "offset": 442,
   "jp": "「な……っ。そ、そんなこと言ってねーだろ？\nアンタのカレー屋巡りはどうなったのか、知りたいだけ\nだ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wha...! I-I didn't say that, did I? I just want to know how your curry crawl's going!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,8 +140,8 @@
   "offset": 549,
   "jp": "「カレーライスの食いだおれなんか、最初からやってな\nいわよ……くだらない……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eating curry rice till I drop? I never even started... It's ridiculous...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 631,
   "jp": "「何ぃ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 648,
   "jp": "「あら、聞こえなかったのかしら？\nカレーショップ巡りなんて、付き合ってられないってこ\nとよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, didn't you hear me? I said I can't be bothered with some curry crawl.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "offset": 743,
   "jp": "「本気かよ……塚本に協力するって約束したのに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Are you serious...? You promised you'd help Tsukamoto...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,8 +188,8 @@
   "offset": 798,
   "jp": "「天満が勝手に盛り上がっていただけでしょ。\n美琴だって、本当はイヤなんじゃないの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma simply got carried away on her own. You don't really want to do it either, do you, Mikoto?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "offset": 886,
   "jp": "「そ、そりゃ……ちょっとキツイとは思ってるけど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "W-Well... I do think it's kinda rough, yeah.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,8 +212,8 @@
   "offset": 939,
   "jp": "「ほーら、イヤなんだ。\nだいたい、せっかくの夏休みなのに、何で苦しい思いま\nでしてカレーを食べなきゃいけないのよ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "See, you don't want to. It's our precious summer vacation. Why must we suffer through plate after plate of curry!?",
+  "status": "done",
   "notes": ""
  }
 ]

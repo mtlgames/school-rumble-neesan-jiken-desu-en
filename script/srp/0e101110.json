@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「中吉……みたい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It says... \"Middling Luck.\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 41,
   "jp": "「へえ、中吉かぁ……なんか八雲らしいね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ooh, middling... That's so you somehow, Yakumo.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 86,
   "jp": "「そ、そうかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-Is it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 109,
   "jp": "「他にはどんなことが書いてあるの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What else does it say?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 150,
   "jp": "「えっと……『今日のあなたは、何ごともほどほどが\n吉。多くを望んだり、無理は禁物です』だって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... \"Today, moderation in all things brings you luck. Do not wish for too much or push yourself,\" it says...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 252,
   "jp": "「うーん、やっぱり八雲らしいよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mmm, that really is so you, Yakumo.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 291,
   "jp": "「う、うん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Okay...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 323,
   "jp": "「そうだね……無理するより、自分のペースが大切だ\nよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's true... Going at my own pace matters more than pushing myself.",
+  "status": "done",
   "notes": ""
  }
 ]

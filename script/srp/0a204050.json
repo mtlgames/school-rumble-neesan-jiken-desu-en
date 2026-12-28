@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「結局のところ、烏丸が生きてるのか死んでるのか確認\nするには、本人を見つけるしかないだろうな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Bottom line, if we wanna know whether Karasuma's alive or dead, we've just gotta find the guy himself.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 114,
   "jp": "「そうね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "True.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 138,
   "jp": "「それが一番手っ取り早いわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I suppose that would be quickest.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 182,
   "jp": "「でも、そんな簡単に見つけられるかな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But will he really be that easy to find?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 225,
   "jp": "「手分けして捜せば見つかるんじゃない、人数もいるこ\nとだし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If we split up and look, I expect he'll turn up. There are enough of us, after all...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 293,
   "jp": "「でも、塚本を一人で行動させるのは、ちょっと心配だ\nな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But I'm kinda worried about letting Tsukamoto go off on her own.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 353,
   "jp": "「それじゃあ、二人一組になって、烏丸君を捜しに\n行こっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then let's pair up in twos and go look for Karasuma-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -144,8 +144,8 @@
   "offset": 415,
   "jp": "愛理ちゃんと組む\n晶ちゃんと組む\n美コちゃんと組む{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Team up with Eri-chan\\nTeam up with Akira-chan\\nTeam up with Miko-chan",
+  "status": "done",
   "notes": ""
  }
 ]

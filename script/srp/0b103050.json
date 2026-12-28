@@ -37,8 +37,8 @@
   "offset": 9,
   "jp": "「すみませーん。\nちょっと聞きたいことがあるんですけど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Excuse meee! We'd like to ask you a few questions!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 69,
   "jp": "「先ほど、２－Ｃで殺人事件が発生したんですが、\n何か気づいたことは、ありませんか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A murder took place in 2-C a little while ago. Did you notice anything unusual?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 157,
   "jp": "「……………………そうですか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": ".............. Oh. I see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 196,
   "jp": "「何にも知らないって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "They don't know a single thing...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "offset": 238,
   "jp": "「天満ちゃん……なんて悲しそうな……。\nあいつら……俺のハニーをがっかりさせやがって！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma-chan... She looks so sad... Those bastards! How dare they let my honey down!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "offset": 330,
   "jp": "「播磨君？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 356,
   "jp": "「オイ、お前ら！　『何も知らねぇ』で済むと\n思ってんのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, you punks! Ya think \"we don't know nothin'\" is gonna cut it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 433,
   "jp": "「し、知らねーものは知らねーんだから、\n仕方ねぇだろ！\nホントに殺人だってんなら、警察呼べよ、警察！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "W-We don't know 'cause we don't know! What do you want from us!? If it's really a murder, then call the cops! The cops!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,8 +184,8 @@
   "offset": 538,
   "jp": "「ふ～ん、へーえ、ほーう。\nムキになるとは怪しいな……。\nしらばっくれても、いいことねぇぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm. Ohhh? Is that riiight? Gettin' all worked up like that is mighty suspicious... Playin' dumb ain't gonna do you any good, pal.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -196,8 +196,8 @@
   "offset": 633,
   "jp": "「待って、播磨君」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun, wait!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -208,8 +208,8 @@
   "offset": 656,
   "jp": "「ん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -220,8 +220,8 @@
   "offset": 669,
   "jp": "「そんなに怖い顔しちゃダメよ。\nほら、怯えてるじゃない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You can't go making such a scary face! Look, the poor thing's trembling!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -232,8 +232,8 @@
   "offset": 729,
   "jp": "「でもよ、塚本……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But Tsukamoto...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -244,8 +244,8 @@
   "offset": 754,
   "jp": "「コホン……。\nもう一度聞きます。\n本当に、何も気づかなかったんですね？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ahem... I shall ask you one more time. You really and truly didn't notice anything?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -256,8 +256,8 @@
   "offset": 831,
   "jp": "「だから、さっきからそう言ってるだろ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's what I've been telling you this whole time!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "offset": 876,
   "jp": "「……わかりました。\nご協力、感謝します」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Understood. Thank you for your cooperation.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -280,8 +280,8 @@
   "offset": 922,
   "jp": "「うーん、なかなか手強いわね。\n飴とムチでも口を割らないってことは、\n今の人、本当に何も知らないのかも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm, a tough nut to crack. If even the carrot and the stick won't make him talk, maybe he really doesn't know anything...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,8 +292,8 @@
   "offset": 1033,
   "jp": "「ね、晶ちゃんはどう思う？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, what do you think, Akira-chan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -316,8 +316,8 @@
   "offset": 1077,
   "jp": "「……あれ？　晶ちゃん？\n――いない……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Huh? Akira-chan? ...She's gone...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -328,8 +328,8 @@
   "offset": 1123,
   "jp": "「そういや、さっきから姿が見えねぇな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come to think of it, I ain't seen her for a while now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -340,8 +340,8 @@
   "offset": 1166,
   "jp": "「んもー、またぁ？\nすぐいなくなっちゃうんだから！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, not agaaain! She's always disappearing on us!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -352,8 +352,8 @@
   "offset": 1222,
   "jp": "「もういいっ。\nこのまま捜査を続けよう！\nわたしたち、いいコンビって感じしたもんね？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Fine, be that way! We'll carry on with the investigation ourselves! We were starting to feel like a pretty good team anyway, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -364,8 +364,8 @@
   "offset": 1311,
   "jp": "「そ、そうだな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah, you bet!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -376,8 +376,8 @@
   "offset": 1334,
   "jp": "「いいコンビ……つまり、最高の相性、\n最高のカップルってことか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A good team... In other words, the perfect match! The perfect couple!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -388,8 +388,8 @@
   "offset": 1406,
   "jp": "「ハッ！　しかも、あの影の薄い女がいねぇ。\n俺と天満ちゃんはまさに正真正銘二人きりか！\nいいぞ、いいぞ、この調子だ……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hah! And that girl with the presence of a ghost is gone. So now it's just me and Tenma-chan, truly and completely alone! Good, good, keep it rollin'...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -400,8 +400,8 @@
   "offset": 1531,
   "jp": "「播磨君、早く早く！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun, hurry, hurry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -412,8 +412,8 @@
   "offset": 1558,
   "jp": "「お、おう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "R-Right!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "offset": 1575,
   "jp": "「こんなに早くチャンスが巡ってくるとは\n思わなかったぜ。\nよぉぉぉっし！！\nここでめいっぱい点数稼いでやる！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Never thought I'd get my chance this soon. Awwwright!! Time to rack up all the points I can!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -436,8 +436,8 @@
   "offset": 1687,
   "jp": "「すみませーん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Excuse meee!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -448,8 +448,8 @@
   "offset": 1708,
   "jp": "「あれ？　……誰もいないね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? ...There's nobody here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -460,8 +460,8 @@
   "offset": 1741,
   "jp": "「まぁ、夏休みだしな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, it is summer vacation.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -472,8 +472,8 @@
   "offset": 1768,
   "jp": "「待て待て、そうサラリと流すな、俺！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa, whoa! Don't just brush it off like that, me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -484,8 +484,8 @@
   "offset": 1811,
   "jp": "「天満ちゃんが困ってる！\nこれ即ちチャンスじゃねーか！\nここで気の利いたセリフの一つも言えば、\n播磨株急上昇だぜ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma-chan's in trouble! And that means opportunity! One smooth line right here, and Harima stock goes through the roof!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -496,8 +496,8 @@
   "offset": 1929,
   "jp": "「だが……何て言やーいい？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But... what the hell do I say?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -508,8 +508,8 @@
   "offset": 1962,
   "jp": "お前と過ごせて嬉しいぜ\n事件を迷宮入りにさせねぇ\nどっか遊びに行かねぇか？{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "I'm happy to be here with you\\nI won't let this case go cold\\nWanna go hang out somewhere?",
+  "status": "done",
   "notes": ""
  }
 ]

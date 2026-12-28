@@ -30,8 +30,8 @@
   "offset": 11,
   "jp": "「これをかけたらどうなっちゃうんだろ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I wonder what happens if I put this on...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -42,8 +42,8 @@
   "offset": 58,
   "jp": "「やっぱりさっきの人みたいに運び出されるの\nかな……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Would I get carried out like that person just now...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -54,8 +54,8 @@
   "offset": 118,
   "jp": "「ううん、運ばれたってかまわないじゃない！\nそれで烏丸君を襲った犯人がわかるなら！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, what do I care if I get carried out!? Not if it tells me which culprit attacked Karasuma-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,8 +66,8 @@
   "offset": 206,
   "jp": "「そうよ！\n烏丸君のためなら、わたしは何も怖くないのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's right! For Karasuma-kun, I'm not afraid of anything!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,8 +78,8 @@
   "offset": 268,
   "jp": "「……とはいっても……\nその前にちょっと説明書きを読んでからね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...That said... Maybe I'll just read the label a little first...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,8 +90,8 @@
   "offset": 340,
   "jp": "「なになに……？　『当店のみでしかご賞味\nいただけない特製のスパイスです。なお、想像以上の\n激辛ですのでお気をつけください』……ええっ！？\n想像以上の激辛！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's see...? \"A special spice you can taste only at our shop. Please be careful, as it is much hotter than you can imagine\"... What!? Hotter than I can imagine!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,8 +102,8 @@
   "offset": 502,
   "jp": "「たいへん！　そんなの、わたし絶対食べられないよ！\nどうしよう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, no! I could never eat something like that! What do I do...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -114,8 +114,8 @@
   "offset": 574,
   "jp": "「でも、食べてみないと……\nこれこそが動かぬ証拠になるかもしれないんだし……\n仕方ない……ちょっとだけかけてみよう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But if I don't try it... This could be the solid proof I need... I've got no choice... I'll put on just a tiny bit...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "offset": 697,
   "jp": "「……わっ！！　やだー、緊張してるのかな、\nテーブルにかけちゃったよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Whoops!! Oh, nooo, I must be nervous. I spilled it on the table...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "offset": 775,
   "jp": "「……ン？　このスパイス、黄色い？\nということはもしかして……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Hm? This spice is yellow? Then maybe...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,8 +150,8 @@
   "offset": 843,
   "jp": "「やっぱり……水に溶かしても黄色い……\n烏丸君に付着していたのも今鳥君に付着していたのも、\n血に見えたってことは水に溶かした時に赤く見えるスパ\nイスだってことよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I knew it... It's still yellow when you dissolve it in water... What was on Karasuma-kun and Imadori-kun looked like blood, so that spice must turn red in water!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "offset": 1009,
   "jp": "「つまり……この店じゃないってことね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In other words... it's not this shop...",
+  "status": "done",
   "notes": ""
  }
 ]

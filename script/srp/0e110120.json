@@ -20,8 +20,8 @@
   "offset": 11,
   "jp": "「播磨さんを止めなくちゃ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I have to stop Harima-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 55,
   "jp": "「あ、あの、播磨さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Um, Harima-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 95,
   "jp": "「おう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sure thing.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,8 +92,8 @@
   "offset": 108,
   "jp": "「ケンカは……止めてください」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Please... stop fighting.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,8 +104,8 @@
   "offset": 143,
   "jp": "「あんだって？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "offset": 164,
   "jp": "「播磨さんと花井先輩が争う理由なんてないじゃない\nですか。だから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You and Hanai-senpai have no reason to fight, do you, Harima-san? So...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,8 +128,8 @@
   "offset": 238,
   "jp": "「理由がない、か……確かにそうかもしれねぇな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No reason, huh... Yeah, maybe you're right about that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,8 +140,8 @@
   "offset": 289,
   "jp": "「じゃあ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 308,
   "jp": "「けどよ……妹さん。女のアンタにはよくわからねぇ\nだろうけど、この勝負、投げるわけにはいかねぇんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But y'know, Little Sis... You're a girl, so ya probably won't get this, but I can't just throw this fight.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 412,
   "jp": "「そ、それは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "W-Well...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "offset": 435,
   "jp": "「アンタから見たらつまんねぇ意地の張り合いにしか\n見えねぇかもしれねぇ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "To you, it probably looks like nothin' but a stupid clash of egos.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,8 +188,8 @@
   "offset": 511,
   "jp": "「だがな、こんなつまらねぇ意地の張り合いにこそ、\n男の本当の価値は見えるってもんなんだよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But it's in a stupid clash of egos like this that ya see what a man's really worth.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "offset": 605,
   "jp": "「は、はあ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Oh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,8 +212,8 @@
   "offset": 622,
   "jp": "「悪ぃな……頼みごと、聞けなくて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sorry... that I can't do what ya asked.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "offset": 670,
   "jp": "「さっきから何を話している！　八雲君から離れろ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What have you been talking about over there!? Get away from Yakumo-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -249,8 +249,8 @@
   "offset": 725,
   "jp": "「だまれメガネ！　次の一発でカタ付けてやる！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Shut up, Four-Eyes! My next punch is gonna finish this!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -261,8 +261,8 @@
   "offset": 776,
   "jp": "「ほざくな！　返り討ちにしてやる！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Spare me your prattle! I shall turn the tables on you!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -273,8 +273,8 @@
   "offset": 819,
   "jp": "「やっぱりダメ……止められない……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's no use... I can't stop them...",
+  "status": "done",
   "notes": ""
  }
 ]

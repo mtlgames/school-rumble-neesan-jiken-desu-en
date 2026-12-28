@@ -24,8 +24,8 @@
   "offset": 9,
   "jp": "「……よかったら、今鳥君呼ぶけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...If you like, I could call Imadori-kun over...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,8 +52,8 @@
   "offset": 61,
   "jp": "「えっ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -64,8 +64,8 @@
   "offset": 78,
   "jp": "「一緒に来てるんだ。\nせっかくだから、今鳥君と\n夏の海をエンジョイしちゃわない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He came here with us. Now that you're here, don't you want to enjoy the summer sea with Imadori-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,8 +76,8 @@
   "offset": 163,
   "jp": "「で…でも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "B-But...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -88,8 +88,8 @@
   "offset": 184,
   "jp": "「トレーニングが大切なのもわかるけど、\n夏の海を男の子と満喫するのも\n大切だと思うなぁ……\nましてや好きな男の子なら……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I know your training's important, but I think it's important to enjoy the summer sea with a boy, too... Especially if it's the boy you like...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 308,
   "jp": "「……私は……いいです……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I'm... fine, thank you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 341,
   "jp": "「え？　でも……ん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? But... Hm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,8 +140,8 @@
   "offset": 379,
   "jp": "「カレリンなんか遠くの方を見ているような……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karelin seems to be looking at something way over there...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 430,
   "jp": "「あ……今鳥君、美コちゃんに声かけてる……\nあれって……そうだよね、なにを話しているのか\n聞こえないけど……{T:A4808080}今鳥君は美コちゃんのことが……\nはっ、カレリン！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... Imadori-kun is talking to Miko-chan... That's... Of course. I can't hear what they're saying, but... {T:A4808080}Imadori-kun is in love with Miko-chan... Ah! Karelin!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 598,
   "jp": "「あ、あのねカレリン……わたし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Um, Karelin... I...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "offset": 639,
   "jp": "「……ありがとう塚本さん…私、行きますね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Thank you, Tsukamoto-san... I'll be going now...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,8 +188,8 @@
   "offset": 690,
   "jp": "「あ…うん、トレーニングがんばってね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... Okay, good luck with your training...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "offset": 737,
   "jp": "「はいっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,8 +212,8 @@
   "offset": 752,
   "jp": "「……ああっ、もおっ！\nわたしのばかっ！！　鈍感！\nいくら夏の海をステキに満喫しているからって……\nこんな大切なことを忘れるなんて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Aaargh! Stupid me!! I'm so dense! I may be having a wonderful time at the summer sea... but how could I forget something so important...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,8 +224,8 @@
   "offset": 890,
   "jp": "{T:A5808080}「……夏の海、恐るべし！！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:A5808080}...The summer sea is a fearsome thing!!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,8 +236,8 @@
   "offset": 931,
   "jp": "{T:A6808080}「これは、気を引き締めてエンジョイしないと……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:A6808080}I'd better brace myself before I enjoy it any further...{t}",
+  "status": "done",
   "notes": ""
  }
 ]

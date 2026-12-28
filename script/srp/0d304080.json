@@ -26,8 +26,8 @@
   "offset": 9,
   "jp": "「アターーーーーーック！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "ATTAAAAAAACK!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 51,
   "jp": "「甘いっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Not good enough!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 66,
   "jp": "「僕のアタックを難なく受けるとは、さすがだ、周防」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You received my attack with ease. I would expect no less of you, Suou.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,8 +92,8 @@
   "offset": 121,
   "jp": "「今鳥っ、行ったぞ！　頼む！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Imadori, it's coming your way! It's all yours!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,8 +137,8 @@
   "offset": 188,
   "jp": "「何やってるんだ！？\nポイント、取られちゃったじゃねーか！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What are you doing!? They got the point off us!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 254,
   "jp": "「いや～、美コちんの後ろ姿……\n実にいいな～と思ってね～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Weeell, I was just thinking how, like, really nice you look from behind, Miko-chin...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "offset": 316,
   "jp": "「試合中に、何見てんだよ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What are you staring at in the middle of a match!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 351,
   "jp": "「美コちんのお尻」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Your butt, Miko-chin.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 374,
   "jp": "「お前はまた……！\nバカなコト言ってないで試合に集中しろ！\n来るぞ、花井の必殺アタックが！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Not again...! Quit talking garbage and focus on the match! Here comes Hanai's killer attack!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,8 +197,8 @@
   "offset": 471,
   "jp": "「喰らえぇぇぇぇぇぇぇっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Take thiiiiiiiis!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,8 +209,8 @@
   "offset": 506,
   "jp": "「なんのっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No sweat!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,8 +221,8 @@
   "offset": 527,
   "jp": "「……ほいっ、トス！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Hup, there's your set!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,8 +233,8 @@
   "offset": 554,
   "jp": "「いいぞ！　今鳥！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nice one, Imadori!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,8 +245,8 @@
   "offset": 581,
   "jp": "「お返しだ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Right back at ya!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,8 +257,8 @@
   "offset": 602,
   "jp": "「まだまだぁっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I am not finished yet!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,8 +269,8 @@
   "offset": 627,
   "jp": "「やればできるじゃないか、今鳥。この調子で頼む！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "See, you can do it when you try, Imadori. Keep it up just like that!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "offset": 682,
   "jp": "「ふ～ん、この調子でねぇ……ほいよっ、トスッ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm, just like that, huh... Here ya go, set!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,8 +293,8 @@
   "offset": 733,
   "jp": "「よし！　タイミング、どんぴしゃっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right! Perfect timing!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,8 +305,8 @@
   "offset": 778,
   "jp": "「行っけ～ぇ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gooooo!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,8 +317,8 @@
   "offset": 801,
   "jp": "「ひょおぉぉぉっ、いい眺め～っ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hyooooo, what a viewww!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,8 +329,8 @@
   "offset": 838,
   "jp": "「バ、バカ！！　何やってる！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-You moron!! What are you doing!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,8 +341,8 @@
   "offset": 875,
   "jp": "「ローアングルの美コちんもステキ～っ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Miko-chin from a low angle is gorgeous, tooo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,8 +353,8 @@
   "offset": 918,
   "jp": "「隙あり！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "An opening!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -365,8 +365,8 @@
   "offset": 935,
   "jp": "「しまった！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, crap!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,8 +377,8 @@
   "offset": 954,
   "jp": "「いぃ～まぁ～どぉ～りぃ～！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Imadoriiiiiiiiii!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -389,8 +389,8 @@
   "offset": 991,
   "jp": "「ドンマイ、ドンマイ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No biggie, no biggie!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,8 +401,8 @@
   "offset": 1020,
   "jp": "「誰のせいで苦戦していると思ってるんだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whose fault do you think it is we're struggling here!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,8 +413,8 @@
   "offset": 1067,
   "jp": "「美コちん、知ってる？\nバレーって手じゃないところで\nボールを受けてもいいんだよ。\n例えば、そのＤ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Miko-chin, did you know? In volleyball, you can hit the ball with stuff besides your hands. Like, for example, that D...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -425,8 +425,8 @@
   "offset": 1173,
   "jp": "「いい加減にせんかーぃ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Cut it out alreadyyy!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "offset": 1206,
   "jp": "「ナイスなアドバイスなのに～……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But that was such niiice advice...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -464,8 +464,8 @@
   "offset": 1252,
   "jp": "「Ｄチーム、失格」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Team D is disqualified.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "offset": 1275,
   "jp": "「え～っ、何でぇ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat, how come!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -488,8 +488,8 @@
   "offset": 1302,
   "jp": "「選手１名負傷のため試合続行不能。\nよってＣチームの勝利！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "One of the players is injured, so the match can't go on. Team C wins.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -513,8 +513,8 @@
   "offset": 1377,
   "jp": "「あちゃー！\nかかと落としは、やりすぎだったか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yikes! Maybe the axe kick was going too far...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -525,8 +525,8 @@
   "offset": 1433,
   "jp": "「ふっ……僕に勝とうなんて、百万光年早いのだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heh... You are a million light-years too early to defeat me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -537,8 +537,8 @@
   "offset": 1484,
   "jp": "「アンタに負けたわけじゃねーって！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's not you I lost to!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -549,8 +549,8 @@
   "offset": 1525,
   "jp": "「続いて、第２試合！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Next up, match two.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -561,8 +561,8 @@
   "offset": 1552,
   "jp": "「高野、アンタ審判なんか\nやってる場合？\n試合に出るんだろ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Takano, should you really be playing referee? You're in this one, aren't you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -573,8 +573,8 @@
   "offset": 1617,
   "jp": "「だから、あとはお願い」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Which is why I leave the rest to you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -585,8 +585,8 @@
   "offset": 1646,
   "jp": "「あたしが審判やるんかぃ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm the referee now!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -597,8 +597,8 @@
   "offset": 1681,
   "jp": "快く引き受ける\n審判をやる自信がない\n他の誰かに押しつける{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Gladly take the job\\nI'm not sure I can referee\\nPush it onto somebody else",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -19,8 +19,8 @@
   "offset": 11,
   "jp": "「やっぱり、きちんと問いただした方がいいよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I think I should question her properly after all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 71,
   "jp": "「姉さん、ウソついちゃだめだよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san, you mustn't tell lies.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 117,
   "jp": "「へ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 130,
   "jp": "「そんなに都合よく、姉さんが補習を免れるはずない\nもの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's no way you'd get out of remedial class that conveniently, Nee-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 190,
   "jp": "「うっ、するどい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urk! She's sharp...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -118,8 +118,8 @@
   "offset": 217,
   "jp": "「姉さん、正直に答えて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san, please answer me honestly.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   "offset": 246,
   "jp": "「あう、やっぱり八雲にウソは通じないよぉ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Awww, I just can't fool you, Yakumo...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,8 +156,8 @@
   "offset": 306,
   "jp": "「じゃあ、やっぱり……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So then, you really did...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -168,8 +168,8 @@
   "offset": 335,
   "jp": "「あ、あのね、補習が中止になったのはホントだよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Um, it's true that remedial class got canceled!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -194,8 +194,8 @@
   "offset": 403,
   "jp": "「ちょっと予想外のトラブルがあって、急遽中止に……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There was some kinda unexpected trouble, so it was suddenly called off...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -206,8 +206,8 @@
   "offset": 460,
   "jp": "「ホントなんだからぁ、信じてぇ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's truuue! Believe meee!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,8 +218,8 @@
   "offset": 497,
   "jp": "「晶ちゃん、サラちゃん、何とか言ってぇ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Akira-chan, Sarah-chan, say something for meee!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -230,8 +230,8 @@
   "offset": 542,
   "jp": "「八雲、お姉さんの言うこと、信じてあげようよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo, let's believe what your sister says.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "offset": 593,
   "jp": "「ううっ、今日のサラちゃん、天使みたいに見えるよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sniff... You look like an angel today, Sarah-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -254,8 +254,8 @@
   "offset": 648,
   "jp": "「あははっ、どうも」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ahaha! Thank you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -278,8 +278,8 @@
   "offset": 680,
   "jp": "「まぁ、理由はどうであれ、ここで追い返してしまう\nのはしのびないな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, whatever the reason, it would be a pity to turn her away now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -290,8 +290,8 @@
   "offset": 752,
   "jp": "「晶ちゃ～ん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Akira-chaaan...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -302,8 +302,8 @@
   "offset": 775,
   "jp": "「わかりました。一応、信じておきます」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right. I'll believe you, for the time being.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,8 +314,8 @@
   "offset": 818,
   "jp": "「ううっ、八雲のいぢわる……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sniffle... Yakumo, you big meanie...",
+  "status": "done",
   "notes": ""
  }
 ]

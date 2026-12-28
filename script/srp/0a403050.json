@@ -20,8 +20,8 @@
   "offset": 11,
   "jp": "{T:AF808080}「もうやだー！\n花井君わけわかんない」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:AF808080}I can't take any more! Hanai-kun makes no sense at all!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,8 +32,8 @@
   "offset": 61,
   "jp": "「誰か助けに来て～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Somebody come and save meee!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -64,8 +64,8 @@
   "offset": 95,
   "jp": "「あら、二人とも」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh. Hello, you two.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "offset": 127,
   "jp": "{T:B0808080}「晶ちゃん！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:B0808080}Akira-chan!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 163,
   "jp": "「高野君か！　ちょうどいい！\n聞きたいことがあるのだが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, Takano-kun! Perfect timing! There is something I wish to ask you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 227,
   "jp": "「後にしてくれる？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Could it wait?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 252,
   "jp": "「へ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 269,
   "jp": "「あのね、天満……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Listen, Tenma...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 294,
   "jp": "{T:B1808080}「ちょっと待て！　僕は急いでいるのだ！\n質問に答えてくれたっていいだろう！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:B1808080}Hold it right there! I am in a hurry! Surely you can answer one question!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -181,8 +181,8 @@
   "offset": 382,
   "jp": "「こっちも急いでるのよ。\n質問ならひとことでお願い」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm in a hurry too. If you have a question, keep it to one word.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 438,
   "jp": "「わかった。一言で質問しよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Very well. I shall ask it in one word.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   "offset": 473,
   "jp": "「八雲君がどこにいるか知らないか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Do you know where Yakumo-kun is?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,8 +217,8 @@
   "offset": 514,
   "jp": "「八雲なら、この裏の通りで会ったよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo? I met her on the street behind this one.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "offset": 555,
   "jp": "「ほ、ほんとか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "R-Really!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -241,8 +241,8 @@
   "offset": 580,
   "jp": "「早く行かないといなくなるよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She'll be gone if you don't hurry.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -253,8 +253,8 @@
   "offset": 615,
   "jp": "「行かねば！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I must fly!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,8 +265,8 @@
   "offset": 634,
   "jp": "「フッ……天満もたいへんね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heh... You have it rough, Tenma.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -277,8 +277,8 @@
   "offset": 667,
   "jp": "「助かったよ～、晶ちゃん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You saved me, Akira-chan...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -289,8 +289,8 @@
   "offset": 702,
   "jp": "「でも、また来たらごめん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He may be back, though. Sorry.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,8 +301,8 @@
   "offset": 733,
   "jp": "「どーゆーこと？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What do you mean?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -313,8 +313,8 @@
   "offset": 756,
   "jp": "{T:B2808080}「いま、てきとーなウソ言ったから……\nどうせならもっと遠い場所を言えばよかったんだけど」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:B2808080}I just made that up. I should have picked somewhere farther away.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -325,8 +325,8 @@
   "offset": 856,
   "jp": "「あははっ、そっか。\n裏の通りじゃすぐ戻ってきちゃうかもしんないね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ahaha, I get it! If it's only one street over, he might be back in no time!",
+  "status": "done",
   "notes": ""
  }
 ]

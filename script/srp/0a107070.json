@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「いえ、なんでもないです」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, it's nothing!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 49,
   "jp": "「そう、こっちの話だ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, just talkin' to ourselves.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 85,
   "jp": "「ふ～ん……。\nさてと、私が監督してやるから、今から教室に戻って補\n習を始めようか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm... Well then, I'll supervise you myself, so shall we go back to the classroom and start your remedial classes?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 172,
   "jp": "「えーっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 189,
   "jp": "「今日はそのために貴重な夏休みを一日つぶして、わざ\nわざ登校して来たんだろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You gave up a precious day of your summer vacation and came all the way to school for that, didn't you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 269,
   "jp": "「それは……そうですけど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well... yes, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 300,
   "jp": "「なら、公式の一つも覚えて帰らなきゃ、もったいない\nだろう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then it would be a waste not to go home with at least one formula in your heads.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 375,
   "jp": "「もう、それどころじゃないのに……。\n何とかごまかしてここから逃げ出さないと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ugh, we don't have time for this...! I have to come up with some excuse and get us out of here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 461,
   "jp": "「あ、あの……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Um...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 482,
   "jp": "言い訳をする\n播磨君に任せる{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Make an excuse\\nLeave it to Harima-kun",
+  "status": "done",
   "notes": ""
  }
 ]

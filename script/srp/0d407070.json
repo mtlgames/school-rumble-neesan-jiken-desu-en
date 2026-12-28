@@ -19,8 +19,8 @@
   "offset": 9,
   "jp": "「今鳥には、僕から連絡をしよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I shall contact Imadori.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 55,
   "jp": "「じゃあ、高野に電話を……。\nあ、いっけねーっ。あいつ、最近ケータイ変えたんだっ\nた。新しい番号、聞いてないや……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, I'll call Takano... Oh, shoot. She just got a new phone. I never asked her for the new number...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 183,
   "jp": "「それなら、姉さんのケータイに登録してあると思いま\nすから……。高野先輩には、私が連絡します」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In that case, I think it's saved in my sister's phone... I'll contact Takano-senpai.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 281,
   "jp": "「悪いな、八雲ちゃん。あたしは沢近に連絡するよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thanks, Yakumo-chan. I'll get hold of Sawachika.",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -32,8 +32,8 @@
   "offset": 9,
   "jp": "「烏丸の血痕を探そう！\n手掛かりは今のところソレしかねぇもんな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll look for Karasuma's bloodstains! That's the only lead I've got right now, anyway.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 77,
   "jp": "「えーっと……、こう点々ときて……、\nここで途切れてるんだよな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Lessee... They come along like this, drip, drip... and then they stop right here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,8 +56,8 @@
   "offset": 149,
   "jp": "「このまま真っすぐ行ったとするとだ、\nこう……ずーっと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So if he kept goin' straight ahead, then he'd go... allll the way...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 224,
   "jp": "「ふふっ、だ～れだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heehee, guess whooo?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 251,
   "jp": "「どわぁ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gwaah!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 270,
   "jp": "「だれだか当ててごらん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Can you guess who it is?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 301,
   "jp": "「ああ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -131,8 +131,8 @@
   "offset": 316,
   "jp": "「当ててみて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Take a guess.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 346,
   "jp": "「当てろって……、あー、分かったぞ。\nこんなことをするのは……、\n天満ちゃんしかいねぇ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Take a guess, she says... Oh, I get it. Only one person would do somethin' like this... It's gotta be Tenma-chan!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 441,
   "jp": "「ちょっと姿を隠して俺をハラハラさせて、\nこうして小悪魔的に顔を出そうって寸法だな！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ya disappear for a bit to get me all worried, then pop up again like a little devil. That's your game, ain't it!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,8 +184,8 @@
   "offset": 533,
   "jp": "「くぅっ！\n可愛いことをしてくれるじゃねーか！\nよ、よーし、んじゃあ、俺もこのオフザケに\nいっちょ乗ってやるとするか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Kuh! What a cute little stunt to pull! A-All right, guess I'll play along with her joke!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -196,8 +196,8 @@
   "offset": 653,
   "jp": "「え～と、誰かなぁ？\nうーん、うーん、わかんねぇなぁ……、\nヒントくれ、ヒント！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm, I wonder who it could beee? Uhh, uhh, I just can't figure it out... Gimme a hint, a hint!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -208,8 +208,8 @@
   "offset": 738,
   "jp": "「『あなたの大切な人だよ♪』とか\n言われたりしてなー！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And then she goes, \"It's somebody very special to you♪\" or somethin'!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -220,8 +220,8 @@
   "offset": 800,
   "jp": "「ブブー。はい、時間切れ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Bzzzt! Sorry, time's up!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -252,8 +252,8 @@
   "offset": 844,
   "jp": "「わたしよ、ハリオ♪\nふふっ、びっくりした？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's me, Hario♪ Heehee, did I surprise you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -264,8 +264,8 @@
   "offset": 894,
   "jp": "「お姉さんか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, it's you, Onee-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -276,8 +276,8 @@
   "offset": 917,
   "jp": "「ねね、どうしたの？\nこんなところでウロウロして」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Say, what's the matter? What are you doing, wandering around in a place like this?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -288,8 +288,8 @@
   "offset": 971,
   "jp": "「ちょっと探し物してたんだ。\n血痕の続きがどこかにねぇかなぁって」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I was lookin' for somethin'. Thought maybe the bloodstains picked up again somewhere around here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -300,8 +300,8 @@
   "offset": 1041,
   "jp": "「血痕？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Bloodstains?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -312,8 +312,8 @@
   "offset": 1056,
   "jp": "「ああ。烏丸が教室からいなくなって、\n代わりに点々と血痕が続いてたんだ。\nそれを辿ってここまで来たはいいが、\n途切れちまってよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah. Karasuma disappeared from the classroom, and there was a trail of bloodstains instead. I followed it all the way here, but then it just stops...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -324,8 +324,8 @@
   "offset": 1190,
   "jp": "「まぁ、良かったじゃない！\n烏丸君の血が止まったってことでしょ？\n怪我はあんまり酷くないみたいね♪」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, isn't that wonderful! That means Karasuma-kun has stopped bleeding, right? It sounds like he isn't hurt too badly♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -336,8 +336,8 @@
   "offset": 1293,
   "jp": "「お、そうか、そう言われりゃ、そーだな。\nそっかー、無事だってことだよな。\n良かった良かった」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, yeah? Now that ya mention it, I guess so. Huh, so he's okay. Good, good.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -348,8 +348,8 @@
   "offset": 1390,
   "jp": "「ねー♪」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Isn't it♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -360,8 +360,8 @@
   "offset": 1405,
   "jp": "「って！　なに和んでんだ、俺！？\nあいつのことなんざ、どーでもいいんだ。\n俺が捜してるのは、天満ちゃん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait! What am I gettin' all warm and fuzzy for!? Who gives a damn about him!? The one I'm lookin' for is Tenma-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "offset": 1514,
   "jp": "「それより、塚本のこと見なかったか？\nちょっと見失っちまってよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Never mind that, have ya seen Tsukamoto? I kinda lost track of her.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -384,8 +384,8 @@
   "offset": 1582,
   "jp": "「え？　ごめんなさい、知らないわ。\nわたし、今来たばかりだし……。\n捜すの、手伝いましょうか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? I'm sorry, I haven't. I only just got here... Shall I help you look?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -396,8 +396,8 @@
   "offset": 1681,
   "jp": "「あー……いや、エンリョしとくわ。\n用事あるんだろ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uhh... Nah, I'll pass. You got stuff to do, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -408,8 +408,8 @@
   "offset": 1739,
   "jp": "「でも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -420,8 +420,8 @@
   "offset": 1756,
   "jp": "「いいって、すぐに見つかるからよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's fine. I'll find her in no time.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -432,8 +432,8 @@
   "offset": 1795,
   "jp": "「そう？　じゃあ行くけど……\n何か手伝えることがあったら、いつでも言ってね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Are you sure? Then I'll be going... but if there's anything I can help you with, just say so any time.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -444,8 +444,8 @@
   "offset": 1875,
   "jp": "「わたし、ずーっと保健室で待ってるから☆」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll be waiting for you in the nurse's office, always and forever☆",
+  "status": "done",
   "notes": ""
  },
  {
@@ -456,8 +456,8 @@
   "offset": 1922,
   "jp": "「お、おう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "R-Right!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -468,8 +468,8 @@
   "offset": 1939,
   "jp": "「お姉さんの言う通り、血が止まっちまったなら、\n血痕を追うのは無理そうだな……。\nだが、そうなると、どうやって天満ちゃんを\n捜しゃいいんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If it's like Onee-san says and the bleedin' stopped, there's no way I can follow the bloodstains... But then how am I supposed to find Tenma-chan?",
+  "status": "done",
   "notes": ""
  }
 ]

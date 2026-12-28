@@ -26,8 +26,8 @@
   "offset": 9,
   "jp": "「さんせー！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Agreed!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,8 +53,8 @@
   "offset": 37,
   "jp": "「えっ！？　ちょっと塚本、\nお前さっきここでカレー食べたんだろ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!? Hang on, Tsukamoto, didn't you just eat curry here a while ago!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,8 +65,8 @@
   "offset": 109,
   "jp": "「うん、２皿も食べちゃった！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yep, I had two whole plates!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,8 +92,8 @@
   "offset": 153,
   "jp": "「なんで２皿も食べてんのよ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why on earth would you eat two plates!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "offset": 199,
   "jp": "「すっげー、男子並み」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa, you eat like a guy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,8 +128,8 @@
   "offset": 226,
   "jp": "「違うんだよ～、スパイスの味を調べるために\n必要だったんだよ～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's not it! I needed two to investigate the taste of the spice!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,8 +140,8 @@
   "offset": 296,
   "jp": "「美味しかったから２皿食べた、なんて返事じゃなくて\n良かったわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, at least the answer wasn't \"I had two because it was yummy.\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 364,
   "jp": "「とにかく、２皿も食べたならやめたほうがいーって！\nさっきまでカレー食べ過ぎて倒れてたんだぞ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Look, if you had two plates, don't have any more! You only just collapsed from eating too much curry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 464,
   "jp": "「それはそうだけど……\nでももう平気だもん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's true, but... I'm all better now!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "offset": 514,
   "jp": "「すごい食欲ね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's quite an appetite.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,8 +188,8 @@
   "offset": 535,
   "jp": "「うん……なんでだろ……\nあんなにカレーはもうイヤだって思ったのに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah... I wonder why... I was so sure I never wanted to see curry again...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -213,8 +213,8 @@
   "offset": 618,
   "jp": "「スパイスは癖になるって言うからね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "They say spice is addictive.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -225,8 +225,8 @@
   "offset": 659,
   "jp": "「そっか、それだ！\nすっかり癖になっちゃったみたいだよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, that's it! I must be totally hooked!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "offset": 721,
   "jp": "「天満がいいって言うなら、いいんじゃない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If Tenma says she's fine with it, why not?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -249,8 +249,8 @@
   "offset": 770,
   "jp": "「そうね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "True.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -261,8 +261,8 @@
   "offset": 785,
   "jp": "「だーめ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Noooope!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -273,8 +273,8 @@
   "offset": 802,
   "jp": "「え～！　どうしても？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Awww! Not even a little?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -285,8 +285,8 @@
   "offset": 831,
   "jp": "「どうしても！\nお前のために言ってんだからな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Not even a little! I'm telling you this for your own good!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -297,8 +297,8 @@
   "offset": 883,
   "jp": "「はーい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okaaay...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -321,8 +321,8 @@
   "offset": 913,
   "jp": "「カレー食べたいけど……やっぱり心配してくれる\n美コちゃんの言うこときこ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I do want curry... but Miko-chan's worried about me, so I'd better do what she says...",
+  "status": "done",
   "notes": ""
  }
 ]

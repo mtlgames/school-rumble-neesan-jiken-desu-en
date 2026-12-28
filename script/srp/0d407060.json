@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「今鳥には、僕から連絡をしよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I shall contact Imadori.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 55,
   "jp": "「じゃ、あたしは沢近のところにかけるよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, I'll give Sawachika a call.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,8 +56,8 @@
   "offset": 100,
   "jp": "「播磨は高野君のところを頼む」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima, you handle Takano-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 144,
   "jp": "「高野？　それって誰だ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Takano? Who's that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,8 +104,8 @@
   "offset": 184,
   "jp": "「あ、いいです。\n高野先輩の番号、姉さんのケータイに登録してあるはず\nですから、私が……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, it's all right. Takano-senpai's number should be saved in my sister's phone, so I'll...",
+  "status": "done",
   "notes": ""
  }
 ]

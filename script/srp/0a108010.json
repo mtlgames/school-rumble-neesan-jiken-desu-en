@@ -8,8 +8,8 @@
   "offset": 0,
   "jp": "美術室にて",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "In the Art Room",
+  "status": "done",
   "notes": ""
  },
  {
@@ -40,8 +40,8 @@
   "offset": 20,
   "jp": "「失礼しま～す」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Excuse meee!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 50,
   "jp": "「誰もいないみてえだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Looks like nobody's here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 79,
   "jp": "「美術の笹倉先生はお休みかな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe Sasakura-sensei, the art teacher, is off today.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 114,
   "jp": "「ちょうどいい。\n絃子……じゃなかった、刑部に見つかると、\n補習補習うるせーから、しばらくここに隠れてようぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Works for us. If Itoko... I mean, Osakabe, finds us, it'll be remedial this, remedial that. Let's hide out here for a while.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 227,
   "jp": "「そうだね。ちょっと休憩……。\nあっ、こんなところにみんなの描いた絵があるよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good idea. Time for a little break... Oh, look, here are the pictures everybody drew!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -118,8 +118,8 @@
   "offset": 309,
   "jp": "「ん？　ああ、この前の授業で描かされた\n石膏像の絵だな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? Oh, yeah, those're the plaster statue drawings they made us do in class the other day.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   "offset": 369,
   "jp": "「みんな同じものを見て描いたはずなのに、随分デキが\n違うね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We were all supposed to be drawing the same thing, but they came out so different!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -142,8 +142,8 @@
   "offset": 433,
   "jp": "「絵は描き手の心が出るからな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A drawing shows what's in the artist's heart...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,8 +154,8 @@
   "offset": 472,
   "jp": "「描き手の心が出るか……。\n播磨君、絵に詳しいの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's in the artist's heart... Harima-kun, do you know a lot about art?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -166,8 +166,8 @@
   "offset": 528,
   "jp": "「い、いや、全然詳しくねえよ。\n何となくそんな気がしただけだぜ……あはははっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-Nah, I don't know the first thing about it! Just kinda felt that way, is all... Ahahaha!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -178,8 +178,8 @@
   "offset": 610,
   "jp": "「そうだ！\nみんなの絵を調べれば事件のことが何か分かるかもしれ\nないよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's it! If we examine everybody's drawings, we might learn something about the case!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "offset": 685,
   "jp": "「どういうことだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What d'ya mean?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,8 +202,8 @@
   "offset": 710,
   "jp": "「さっき播磨君が言ったじゃない。絵には描き手の心が\n出るって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You just said it yourself, Harima-kun! A drawing shows what's in the artist's heart...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -214,8 +214,8 @@
   "offset": 780,
   "jp": "「ということは、もしクラスメートの中に犯人が\nいるとしたら、絵に何か心の闇が投影されているかも\nしれない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So if the culprit is one of our classmates, the darkness in their heart might be reflected in their drawing!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "offset": 891,
   "jp": "「なるほど。\n絵から心理分析をしようっていうんだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I get it. You wanna do a psychological analysis of the drawings.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -238,8 +238,8 @@
   "offset": 947,
   "jp": "「そうよ。きっとこの絵の中に……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Exactly! Somewhere in these drawings there must be...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,8 +250,8 @@
   "offset": 986,
   "jp": "事件のヒントが！\n犯人のヒントが！{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "A clue to the case!\\nA clue to the culprit!",
+  "status": "done",
   "notes": ""
  }
 ]

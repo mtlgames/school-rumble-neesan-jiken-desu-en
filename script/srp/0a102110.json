@@ -19,8 +19,8 @@
   "offset": 11,
   "jp": "「今からわたしは探偵……。\n{T:84808080}そう、女子高生探偵・塚本天満よ！{t}\n{T:85808080}この名にかけて、必ず事件を解決してみせるわ！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "From this moment on, I'm a detective... {T:84808080}Yes! Schoolgirl detective Tenma Tsukamoto!{t} {T:85808080}I swear I'll solve this case, in the name of Tenma Tsukamoto!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 147,
   "jp": "「おい、烏丸はこのままでいいのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, are we just gonna leave Karasuma like this?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 197,
   "jp": "{T:86808080}「播磨君、急いで！　犯人が逃げちゃうよ」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:86808080}Harima-kun, hurry! The culprit's going to get away!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 250,
   "jp": "{T:87808080}「塚本、慌てるな……。\n犯人はどんな凶暴なヤツか分からねえ。\n俺のそばを離れるなよ」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:87808080}Don't rush, Tsukamoto... We dunno how vicious this culprit is. Stick close to me, got it?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 345,
   "jp": "「うん、もしもの時はお願いね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay! I'm counting on you if anything happens!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 380,
   "jp": "「任せとけ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Leave it to me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 406,
   "jp": "「凶暴さでは負けないものね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nobody is more vicious than he is, after all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -144,8 +144,8 @@
   "offset": 439,
   "jp": "「うるせぇ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Shaddup.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,8 +156,8 @@
   "offset": 456,
   "jp": "「みんな、行くよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come on, everybody, let's go!",
+  "status": "done",
   "notes": ""
  }
 ]

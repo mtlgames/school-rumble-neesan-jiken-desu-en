@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「それにしても、天満ったらほんと呆れるわね～、\n倒れるまで食べるなんて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Still, Tenma, you really are hopeless. Honestly, eating until you collapse...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 98,
   "jp": "「他に方法思いつかなかったのか？\n色で判断するとかさあ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You couldn't think of any other way? Like, I dunno, going by the color...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,8 +74,8 @@
   "offset": 171,
   "jp": "「思いつかなかったんだよぅ～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, I couldn't think of anythiiing!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 217,
   "jp": "「ハハッ、おもしろいね～、天満ちゃんは」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Haha! You're a riot, Tenma-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 271,
   "jp": "「スパイスなんだから、香りで判断するのが\nいいと思うがな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "As it was a spice, I should think it best to judge by the aroma.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 333,
   "jp": "「そんなに鼻きかないもん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "My nose isn't that good!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   "offset": 373,
   "jp": "「まぁ、ひたすら食べるってのが天満らしいけど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, eating and eating and eating is very Tenma.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "offset": 435,
   "jp": "「ハッ！！　そんなことよりも！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gasp!! Never mind all that!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -194,8 +194,8 @@
   "offset": 474,
   "jp": "「そうよ！　事件の解明を急がなくちゃ！\nどんどん謎が増えていってるのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's right! We've got to hurry and solve the case! The mysteries just keep piling up!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -206,8 +206,8 @@
   "offset": 552,
   "jp": "「まずは烏丸君が教室で倒れていた事！\n次は今鳥君が襲われた事！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "First, Karasuma-kun was found lying in the classroom! Next, Imadori-kun was attacked!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,8 +218,8 @@
   "offset": 620,
   "jp": "「そして今度は、犯人であるはずのカレー職人が\n烏丸君自身であった事！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And now the curry chef, who's supposed to be the culprit, turns out to be Karasuma-kun himself!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -230,8 +230,8 @@
   "offset": 694,
   "jp": "「これはひとつひとつ、きちんと整理して\n考える必要がありそうね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It looks like we'll have to sort these out properly, one by one!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "offset": 764,
   "jp": "烏丸君スパイスまみれ事件\n今鳥君スパイスまみれ事件\n烏丸君カレー職人変身事件{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun Covered in Spice Case\\nImadori-kun Covered in Spice Case\\nKarasuma-kun Turned Curry Chef Case",
+  "status": "done",
   "notes": ""
  }
 ]

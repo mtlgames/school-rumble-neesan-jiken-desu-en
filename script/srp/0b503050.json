@@ -24,8 +24,8 @@
   "offset": 11,
   "jp": "「はぁ……疲れるぜ。\nアイツを相手にすっと、結局こうだからな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Haah... I'm beat. It always ends up like this when I deal with her.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   "offset": 86,
   "jp": "「なあ、播磨。\n事情を知らないあたしが\n口を挟む問題じゃないかもしれないけどさ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Harima. I don't know what happened, so maybe it's not my place to butt in, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,8 +67,8 @@
   "offset": 173,
   "jp": "「もうちょっと、キチンと謝ったらどうなんだ？\n沢近の様子を見てっと、\nケッコーなコトしたみてーじゃねーか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How about giving her a proper apology? The way Sawachika's acting, looks like you did something pretty bad.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 293,
   "jp": "「あん？\nなんでオメーにまで……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Why do I gotta hear it from you, too...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 340,
   "jp": "「そーだそーだ！\nよく分からんけど、美コちんの言うと～りだ～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, yeah! I dunno what's going on, but it's just like Miko-chin saaays!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 408,
   "jp": "「♪播磨がわっるい、播磨がわっるい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "♪It's all Harima's fauuult, it's all Harima's fauuult",
+  "status": "done",
   "notes": ""
  },
  {
@@ -144,8 +144,8 @@
   "offset": 449,
   "jp": "「くっ！　チョーシに乗りやがって！\nコイツなら、一発ブチのめしても……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Grr! He's gettin' cocky! I could deck this one, at least...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,8 +156,8 @@
   "offset": 525,
   "jp": "「あ～、播磨がオレに殺意を抱いてる……。\n助けて～、美コち～～～ん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uh-oh, Harima wants to murder me... Save me, Miko-chiiin!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -168,8 +168,8 @@
   "offset": 599,
   "jp": "「ダ～～～ッ！！　まとわりつくなって！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aaargh!! Get offa me!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 653,
   "jp": "「状況は圧倒的に不利よ、播磨君……。\n弁護士を呼びましょうか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The odds are overwhelmingly against you, Harima-kun... Shall I call you a lawyer?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   "offset": 721,
   "jp": "「それとも……素直に土下座でもする？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Or... will you just get down on your hands and knees and beg?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,8 +217,8 @@
   "offset": 764,
   "jp": "「誰が土下座なんかすっかよ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Like hell I'm gettin' on my hands and knees!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "offset": 801,
   "jp": "「まあ、土下座は大げさにしても……\n『ごめんなさい』って頭下げるくれーはしても\nバチは当たらないと思うぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, that might be overdoing it... but it wouldn't kill you to bow your head and say \"I'm sorry,\" y'know.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -241,8 +241,8 @@
   "offset": 910,
   "jp": "「おい……カンペキ、俺が悪役決定かよ。\n日頃のイメージの悪さがたたってるぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey... So they've all decided I'm the bad guy? That's what I get for the rotten image I've got.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -253,8 +253,8 @@
   "offset": 990,
   "jp": "「はぁ……\nなんかメンドくせーし、頭くらい下げても……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Haah... This is gettin' to be a pain. Maybe I should just bow my head and...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "offset": 1059,
   "jp": "「ちょっと、美琴……それに晶も。\n勝手に口を挟まないでくれる？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Excuse me, Mikoto... You too, Akira. Would you mind not butting in?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,8 +293,8 @@
   "offset": 1127,
   "jp": "「どーしたんだよ、沢近……。\nあたしらは、アンタのために……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's up with you, Sawachika...? We were doing it for you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,8 +305,8 @@
   "offset": 1193,
   "jp": "「だから、それが余計なお世話だっていうの。\nこれは私たちの問題なんだから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And I'm telling you it's none of your business. This is between the two of us.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,8 +317,8 @@
   "offset": 1271,
   "jp": "「それに……みんなでよってたかってっていうの、\n私は好きじゃないのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Besides... I don't care for everyone ganging up on one person.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,8 +329,8 @@
   "offset": 1345,
   "jp": "「なるほど……そうだったな。\nアンタは正々堂々、戦うヤツだっけか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I get it... Yeah, that's right. You're the type who fights fair and square, huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,8 +341,8 @@
   "offset": 1415,
   "jp": "「悪かったよ、余計なちょっかい出して。\nそれに、播磨も……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "My bad, I shouldn't have stuck my nose in. Sorry to you too, Harima...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,8 +353,8 @@
   "offset": 1479,
   "jp": "「あ、ああ……。\n気にしちゃいねーよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah... No hard feelin's.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -365,8 +365,8 @@
   "offset": 1521,
   "jp": "「どうしたってんだ、金髪のヤツ……。\nまさか、俺に助け船を出してくれたのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's gotten into Blondie...? Don't tell me she just threw me a lifeline?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,8 +377,8 @@
   "offset": 1603,
   "jp": "「勘違いしないでよね。\nアンタを責めていいのは、私だけってコトなんだから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't get the wrong idea. It just means the only one allowed to blame you is me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -389,8 +389,8 @@
   "offset": 1681,
   "jp": "「決着は、いずれつけるから……覚悟しといてよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We'll settle this one day... So prepare yourself.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,8 +401,8 @@
   "offset": 1732,
   "jp": "「ああ、覚悟しとくぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, I'll be ready.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,8 +413,8 @@
   "offset": 1759,
   "jp": "「決着か……。\nもしかしたらアイツは、\nこれまで戦ったどんな猛者よりも手強いかもな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Settle this, huh... She might just turn out tougher than any bruiser I've ever fought...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -425,8 +425,8 @@
   "offset": 1850,
   "jp": "「な、なんだなんだ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What's going on here...?",
+  "status": "done",
   "notes": ""
  }
 ]

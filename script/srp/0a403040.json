@@ -22,8 +22,8 @@
   "offset": 11,
   "jp": "「おいしかったけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That was yummy, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "offset": 40,
   "jp": "「お腹苦しい……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "My tummy's gonna burst...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,8 +66,8 @@
   "offset": 74,
   "jp": "「塚本君？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 100,
   "jp": "「え？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 113,
   "jp": "「やっぱり塚本君か！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So it is you, Tsukamoto-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 140,
   "jp": "「あー、花井君！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, Hanai-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -131,8 +131,8 @@
   "offset": 163,
   "jp": "「いいところで会った！\n八雲君を捜しているのだが、見つからない。\n居場所を教えてくれたまえ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You have come at just the right time! I am searching for Yakumo-kun, but I cannot find her. Tell me where she is, if you please!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -143,8 +143,8 @@
   "offset": 260,
   "jp": "「八雲？　八雲なら、どっかのカレー屋さんにいると\n思うんだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo? If you mean Yakumo, I think she's at some curry shop somewhere...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -155,8 +155,8 @@
   "offset": 332,
   "jp": "「そんなあいまいな情報では困る！\n僕は八雲君に急ぎの用事があるのだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Such vague information is of no use to me! I have urgent business with Yakumo-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -167,8 +167,8 @@
   "offset": 406,
   "jp": "「そんなこと言われても……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, what do you want me to do about it...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -179,8 +179,8 @@
   "offset": 439,
   "jp": "「今すぐ八雲君に会う必要があるのだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It is imperative that I see Yakumo-kun this very instant!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -191,8 +191,8 @@
   "offset": 482,
   "jp": "「それはもちろん用事があるからでもあるが、\nそれだけではないぞ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That is, of course, because I have business with her, but that is not the only reason!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "offset": 552,
   "jp": "「僕は用事があろうとなかろうと、常に八雲君には会い\nたいのだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Business or no business, I wish to see Yakumo-kun at all times!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "offset": 620,
   "jp": "「塚本君！　八雲君がどこにいるのか教えてくれ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto-kun! I beg you, tell me where Yakumo-kun is!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -227,8 +227,8 @@
   "offset": 673,
   "jp": "「わかった、わかったけど……\nわたしもわかんないんだよぅ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, okay, I get it, but... I don't know where she is, eitherrr!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -239,8 +239,8 @@
   "offset": 737,
   "jp": "「なに、わからないだと！？\n君は一応仮にも八雲君と姉妹だというのに、彼女の居場\n所がわからないと言うのか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What, you do not know!? You are, if only in name, Yakumo-kun's own sister, and yet you claim not to know her whereabouts!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -251,8 +251,8 @@
   "offset": 850,
   "jp": "「ちょ、ちょっと……\n落ち着いてよ花井君！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-Hey, wait... Calm down, Hanai-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -263,8 +263,8 @@
   "offset": 898,
   "jp": "「困ったなぁ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What am I going to do...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -275,8 +275,8 @@
   "offset": 921,
   "jp": "どうにかしてほしいよ\nとにかく落ち着かせなきゃ{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Somebody do something about him\\nI have to calm him down somehow",
+  "status": "done",
   "notes": ""
  }
 ]

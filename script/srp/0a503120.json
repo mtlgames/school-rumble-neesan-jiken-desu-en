@@ -28,8 +28,8 @@
   "offset": 9,
   "jp": "「それじゃあ、いったい誰？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then who in the world was it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,8 +52,8 @@
   "offset": 51,
   "jp": "「もっと怪しい人、いるっしょ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "C'mon, there's somebody way shadier than us, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,8 +77,8 @@
   "offset": 97,
   "jp": "「そうだな、冷静に推理をすべきだ、塚本君！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Indeed. You must make your deductions with a cool head, Tsukamoto-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,8 +89,8 @@
   "offset": 146,
   "jp": "「うん……もう一度よく考えてみるよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah... I'll think it over one more time...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -114,8 +114,8 @@
   "offset": 200,
   "jp": "「ね～天満、ものすご～く怪しい人物がいるわよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, Tenma? There IS one person who's terribly suspicious.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "offset": 251,
   "jp": "「え？　だれだれ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Who? Who!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "offset": 278,
   "jp": "「全現場に必ず最初に居合わせた人物よ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The one who was at the scene from the very start, every single time.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,8 +150,8 @@
   "offset": 321,
   "jp": "「全現場に必ず最初に居た人……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The one who was at the scene from the very start, every time...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "offset": 360,
   "jp": "「あ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,8 +186,8 @@
   "offset": 384,
   "jp": "「あっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -198,8 +198,8 @@
   "offset": 399,
   "jp": "「播磨君だ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -210,8 +210,8 @@
   "offset": 420,
   "jp": "「播磨君は烏丸君を発見したときも\n今鳥君を発見したときも、\nカレーショップでわたしが倒れたときも、\n必ず最初から居たんだよね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "When we found Karasuma-kun, when we found Imadori-kun, and when I collapsed in the curry shop, Harima-kun was always there from the very start!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "offset": 561,
   "jp": "「どう考えても播磨君がいちばん怪しいじゃない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Any way you look at it, Harima-kun's the most suspicious of all!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,8 +247,8 @@
   "offset": 614,
   "jp": "「それに何よりもあの真っ黒のサングラス！\n何かを隠している証拠よ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And most of all, those pitch-black sunglasses! They're proof that he's hiding something!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "offset": 688,
   "jp": "「これで分かったわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now it all makes sense!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -271,8 +271,8 @@
   "offset": 715,
   "jp": "「播磨君！　あなたが犯人よ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun! You're the culprit!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -283,8 +283,8 @@
   "offset": 752,
   "jp": "「え！？　播磨君は？\n確かずっとそこに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh!? Where's Harima-kun? I'm sure he was right over there...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "offset": 809,
   "jp": "「さっきトイレに行きたいって出て行ったのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He went out a little while ago. He said he needed the bathroom...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -319,8 +319,8 @@
   "offset": 858,
   "jp": "「おのれ、播磨君！　逃げたな！！\nみんなで家中を捜すのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Curse you, Harima-kun! You've fled!! Everybody, search the whole house!",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「やっぱりデートは絶対ダメ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, the date is absolutely off!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 51,
   "jp": "「えーっ、なんで？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat? How come?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -62,8 +62,8 @@
   "offset": 76,
   "jp": "「捜査のために美コちゃんを犠牲にするわけにはいかな\nいもん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I can't sacrifice Miko-chan for the sake of the investigation!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "offset": 149,
   "jp": "「そうそう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, exactly.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "offset": 166,
   "jp": "「犠牲だなんて……。\nきっと楽しいデートになると思うんだけどな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sacrifice? Harsh... I bet it'd be a super fun date, though...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "offset": 238,
   "jp": "「デートできれば相手は誰でもいいんだろ、お前は」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "As long as you get a date, you don't care who it's with, do you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "offset": 291,
   "jp": "「それは誤解だよ。オレだって、相手は選ぶよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yo, that's a misunderstanding. Even I'm picky about who I go out with.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "offset": 340,
   "jp": "「そ、そうなのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-You are?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "offset": 365,
   "jp": "「そう。Ｄカップ以上の持ち主じゃないとダメ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yep. She's gotta be a D cup or bigger.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "offset": 414,
   "jp": "「はいはい、そんなことだと思ったよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, yeah, I figured it'd be something like that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "offset": 455,
   "jp": "「だから、ごめんね天満ちゃん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So, like, sorry, Tenma-chan.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "offset": 490,
   "jp": "「えっ、なになに？　どういうこと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? What, what? What do you mean...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "offset": 533,
   "jp": "「なんでもない、気にするな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's nothing. Don't worry about it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "offset": 566,
   "jp": "「ねえ～、美コちん、デートしようよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "C'mooon, Miko-chin, let's go on a date!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "offset": 607,
   "jp": "「却下だ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Denied.",
+  "status": "done",
   "notes": ""
  }
 ]

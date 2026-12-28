@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "烏丸が死んだらしい",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Looks Like Karasuma's Dead",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "offset": 30,
   "jp": "「まあいいさ。\nまだいくらでもチャンスは巡ってくる。\nこれから二人で仲良く並んでお勉強、だからな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, who cares. I'll have plenty more chances. From here on, it's the two of us studyin' side by side, nice and cozy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,8 +66,8 @@
   "offset": 140,
   "jp": "「播磨君、はい、プリント」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun, here's your worksheet.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 180,
   "jp": "「おう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sure thing.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 193,
   "jp": "「痛っ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ouch...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 210,
   "jp": "「っ！　手、切ったのか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "--! You cut your hand!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 243,
   "jp": "「ううん、平気」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, I'm fine.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 264,
   "jp": "「どこが平気だ！　見せてみろ！\n血が……やっぱり切ってるじゃねぇか。\n保健室行こう。俺がついてってやる」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Like hell you're fine! Lemme see! You're bleedin'... You did cut yourself. Let's go to the nurse's office. I'll go with you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 371,
   "jp": "「えっ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 388,
   "jp": "「……優しいんだね、播磨君……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...You're so kind, Harima-kun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -181,8 +181,8 @@
   "offset": 425,
   "jp": "「たりめーだろ。\n俺にとってお前は一番大切な……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "'Course I am. To me, you're the most precious...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 479,
   "jp": "「てな具合にな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, somethin' like that!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   "offset": 502,
   "jp": "「きゃあああっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eeeeek!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "offset": 540,
   "jp": "「どうしたっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What happened!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -241,8 +241,8 @@
   "offset": 563,
   "jp": "「か、烏丸君……！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "K-Karasuma-kun...!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -277,8 +277,8 @@
   "offset": 610,
   "jp": "「は？　烏丸？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Karasuma?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -289,8 +289,8 @@
   "offset": 631,
   "jp": "「烏丸君っ！　どうしたの！？\nねぇ、起きてよ……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun! What's wrong!? Come on, wake up...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,8 +301,8 @@
   "offset": 687,
   "jp": "「イヤ……！　……死んじゃイヤ～～～っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No...! ...Don't die! Please don't dieee!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -313,8 +313,8 @@
   "offset": 736,
   "jp": "「つ、塚本……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ts-Tsukamoto...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -325,8 +325,8 @@
   "offset": 759,
   "jp": "諦めろ。そいつはもう……\n落ち着け！\n見ちゃダメだ！{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Give it up. He's already...\\nCalm down!\\nDon't look!",
+  "status": "done",
   "notes": ""
  }
 ]

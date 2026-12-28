@@ -22,8 +22,8 @@
   "offset": 11,
   "jp": "「……待って……\n取りあえず賛成しておけば、話は混乱しないかも\nうん、きっとそーよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Hold on... If I simply agree with her for now, perhaps things won't get out of hand. Yes, that must be it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 109,
   "jp": "「私もそう思うわ！\nえっと……ほら、犯人は身近な所にいたりするし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I think so, too! Um... You know, the culprit is often someone close to you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 188,
   "jp": "「ふむ。同意見だな、沢近君」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm. I am of the same opinion, Sawachika-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 221,
   "jp": "「え……そーね。うふふ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh...? Yes, quite. Ohoho...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 254,
   "jp": "「いや……違うわ、多分……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No... It's probably none of us...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 296,
   "jp": "「応援ありがと、愛理ちゃん！\nただし愛理ちゃんも『この中』の一人だけど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thanks for backing me up, Eri-chan! Of course, you're one of the people in this room, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 372,
   "jp": "「……えっ？\n私も疑われてるの？\nてことは私……容疑者なの！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...What? I'm under suspicion, too? Which would make me... a suspect!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 439,
   "jp": "「面白い……。\nこの僕も犯人かも知れんということだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How intriguing... In other words, even I myself may be the culprit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 504,
   "jp": "「嬉しーのかよ……花井」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're happy about that...? Hanai, seriously.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -181,8 +181,8 @@
   "offset": 533,
   "jp": "「そう！\nあなたの隣に犯人が座ってるかもよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Exactly! The culprit could be sitting right next to you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 583,
   "jp": "「あおってどーするのよ～？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What good will it do to stir them up!?",
+  "status": "done",
   "notes": ""
  }
 ]

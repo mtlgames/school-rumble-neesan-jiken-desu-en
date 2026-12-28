@@ -24,8 +24,8 @@
   "offset": 9,
   "jp": "「悪いのは俺だ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm the one to blame!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 41,
   "jp": "「播磨君……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -62,8 +62,8 @@
   "offset": 62,
   "jp": "「あいつのそばの席に座ってた俺が、\nもう少し気を遣っていれば……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I sit right near him. If I'd just looked out for the guy a little more...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,8 +74,8 @@
   "offset": 132,
   "jp": "「すまねぇ、烏丸！\n恨むなら、俺を恨みやがれ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Forgive me, Karasuma! If ya gotta hate somebody, hate me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 195,
   "jp": "「って、なに言ってんだ、俺！？\n天満ちゃんを励ますためとはいえ、\n心にもねぇことを……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait, what the hell am I sayin'!? I know it's to cheer up Tenma-chan, but I don't mean a word of it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 286,
   "jp": "「ありがとう……。\n播磨君って、優しいんだね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you... You're so kind, Harima-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 336,
   "jp": "「あ……いや……。\nそんなこたぁねェけどよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah... Nah... I ain't all that...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 388,
   "jp": "「おっ！？\nよく分からんが、なにやら好感触だぞ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa!? I don't really get it, but it feels like I just scored some points!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 442,
   "jp": "「感謝するぜ、烏丸。\n記憶にはないが、お前はたぶんいい奴だ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I owe you one, Karasuma. I can't remember a thing about you, but you're probably a good guy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 506,
   "jp": "「でも、知らなかったな。\n播磨君と烏丸君が、\nそんなに仲良しだったなんて！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But I had no idea! I never knew you and Karasuma-kun were such close friends!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 585,
   "jp": "「ま、まぁな。\n烏丸は俺にとって、心の友ってヤツさ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah, well. Karasuma's what you'd call my soul brother.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,8 +184,8 @@
   "offset": 641,
   "jp": "「だから、俺には分かるぜ。\nきっとあいつは、塚本が悪いだなんて\n思ってないはずだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's how I know. There ain't no way he'd think any of this was your fault, Tsukamoto.",
+  "status": "done",
   "notes": ""
  }
 ]

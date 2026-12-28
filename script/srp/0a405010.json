@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "カレー巡り第４ステージ",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Curry Crawl: Stage 4",
+  "status": "done",
   "notes": ""
  },
  {
@@ -42,8 +42,8 @@
   "offset": 34,
   "jp": "「う～、おなか苦しい……今度はＢＯＮＧカレーか……\nそういえば、この辺でよく烏丸君を見かける気がする\nな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ugh, I'm so full... Next up is BONG Curry... Come to think of it, I feel like I see Karasuma-kun around here a lot...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -54,8 +54,8 @@
   "offset": 147,
   "jp": "{T:BB808080}「てことは、今度こそ当たりかもしれない！？\nよおし！　気合いでがんばらなくちゃ！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:BB808080}So maybe this time I'll hit the jackpot!? Okaaay! I've got to do this with fighting spirit!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,8 +66,8 @@
   "offset": 241,
   "jp": "「アレ？　店の前に旗が立ってるけどなんだろ？\nなにかキャンペーン中かな？　なになに？　激辛はずし\nクイズ……？　美味しいＢＯＮＧオリジナルカレーを当\nてたらタダ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? There's a banner outside the shop. Is it some kind of campaign? Let's see... \"Dodge the Super-Spicy Quiz\"...? Pick the delicious BONG Original Curry and it's free...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,8 +78,8 @@
   "offset": 409,
   "jp": "「タダ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "FREE!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,8 +90,8 @@
   "offset": 426,
   "jp": "「よし、それに決めた！\nこんなに苦しいのにがんばって食べるんだもん。\n{T:BC808080}タダになるくらいのご褒美ほしいよね！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, that settles it! I'm working so hard to eat when I'm this full. {T:BC808080}I deserve a reward, like getting it for free!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "offset": 556,
   "jp": "「いらっしゃいませー！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Welcome!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 594,
   "jp": "「あの、激辛はずしに挑戦したいんですけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, I'd like to try the Dodge the Super-Spicy challenge...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 645,
   "jp": "「よおし、そうこなくっちゃ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now that's what I like to hear!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 680,
   "jp": "「え！？　姉ヶ崎先生！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh!? Anegasaki-sensei!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,8 +202,8 @@
   "offset": 720,
   "jp": "「あら、バレちゃったー？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh my, you found me out!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -214,8 +214,8 @@
   "offset": 751,
   "jp": "「えっ？　えっ？\nなんで先生がカレー屋さんに？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Huh? What's our school nurse doing in a curry shop?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "offset": 803,
   "jp": "{T:BD808080}「キャンペーン期間中、アルバイトしてるのよ。\nまあ、細かい事は気にしない、気にしない」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:BD808080}I'm working here part-time during the campaign. Now, now, don't sweat the little things!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -238,8 +238,8 @@
   "offset": 901,
   "jp": "「いいのかなー、先生がアルバイトして……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is it really okay for a teacher to have a part-time job...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,8 +250,8 @@
   "offset": 948,
   "jp": "「あ、でも、みんなに言いふらしたりしちゃだめよー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, but you mustn't go telling everybody, okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -262,8 +262,8 @@
   "offset": 1003,
   "jp": "{T:BE808080}「ん～、まぁいっか！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:BE808080}Hmm... Oh well, why not!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -274,8 +274,8 @@
   "offset": 1038,
   "jp": "「安心して！　わたしは先生との秘密守るから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't you worry! Your secret's safe with me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -286,8 +286,8 @@
   "offset": 1087,
   "jp": "「ありがと」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you, dear.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -298,8 +298,8 @@
   "offset": 1104,
   "jp": "「ではキャンペーンの説明をしまーす！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And now, let me explain our campaign!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -310,8 +310,8 @@
   "offset": 1147,
   "jp": "「カレーは３皿出るんだけど、そのうち２つは激辛！\n１つだけがＢＯＮＧオリジナルの美味しいカレーよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You'll get three plates of curry, but two of them are super-spicy! Only one is the delicious BONG Original Curry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -322,8 +322,8 @@
   "offset": 1251,
   "jp": "「見事ＢＯＮＧオリジナルカレーを当てたら、今日のお\n代はチャラ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Pick out the BONG Original Curry, and today's meal is on the house!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -334,8 +334,8 @@
   "offset": 1321,
   "jp": "「ガンバってね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good luck!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "offset": 1344,
   "jp": "「３つに１つかぁ……大丈夫かな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "One out of three, huh... I wonder if I'll be okay...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -358,8 +358,8 @@
   "offset": 1385,
   "jp": "「あら、やめちゃう？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh? Are you giving up?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -370,8 +370,8 @@
   "offset": 1412,
   "jp": "「いえ、やりますやりますっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, I'll do it, I'll do it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -382,8 +382,8 @@
   "offset": 1447,
   "jp": "「そうよ、今やわたしはカレーのプロじゃない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's right! I'm a curry pro by now!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -394,8 +394,8 @@
   "offset": 1498,
   "jp": "「よ～し！\nじゃあ、そうねぇ……あの奥の席にドーゾ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's the spirit! Now, let's see... Take that seat at the back, please!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -406,8 +406,8 @@
   "offset": 1556,
   "jp": "「はーい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okaaay!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -418,8 +418,8 @@
   "offset": 1571,
   "jp": "「ドキドキするなぁ……\nなんだかちょっと楽しみになってきたよ♪」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "My heart's pounding... I'm actually starting to look forward to this♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -430,8 +430,8 @@
   "offset": 1639,
   "jp": "「……ン？　あれ？　姉ヶ崎先生は？\nどこ行っちゃったのかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Hm? Huh? Where's Anegasaki-sensei? Where did she go...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,8 +442,8 @@
   "offset": 1707,
   "jp": "とりあえず席に着く\n呼んでみる\nしばらく待ってみる{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Take a seat for now\\nCall her\\nWait for a while",
+  "status": "done",
   "notes": ""
  }
 ]

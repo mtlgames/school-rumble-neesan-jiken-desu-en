@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「そうだな……とりあえず他に手掛かりもないし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, okay... It's not like we've got any other clues.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 67,
   "jp": "「それがいい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good idea.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 95,
   "jp": "「よしっ、愛理ちゃん。\n烏丸君の目撃現場まで案内して」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right! Eri-chan, take us to the place where you saw Karasuma-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 162,
   "jp": "「しょうがないわね……。\nまったく……夏休みだっていうのに女四人で何やってる\nんだか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, very well... Honestly... It's summer vacation, and what are the four of us girls doing with it...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 255,
   "jp": "「探偵ごっこ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Playing detective.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 274,
   "jp": "「コラ！　ごっこいうな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey! Don't call it playing!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 303,
   "jp": "「あんた達、ボヤボヤしてると置いてくわよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If you two keep dawdling, I'm leaving you behind.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -144,8 +144,8 @@
   "offset": 350,
   "jp": "「ほら、晶ちゃんも美コちゃんも急いで急いで」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come on, Akira-chan, Miko-chan, hurry, hurry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,8 +156,8 @@
   "offset": 399,
   "jp": "「へいへい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, yeah.",
+  "status": "done",
   "notes": ""
  }
 ]

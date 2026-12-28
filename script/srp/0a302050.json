@@ -25,8 +25,8 @@
   "offset": 9,
   "jp": "「…ったく、一人でいなくなるなよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sheesh... Don't go disappearin' on your own like that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,8 +52,8 @@
   "offset": 57,
   "jp": "「ごめ～ん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sooorry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -64,8 +64,8 @@
   "offset": 74,
   "jp": "「まあ、無事ならいいけどよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, long as you're safe, it's all good.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,8 +76,8 @@
   "offset": 107,
   "jp": "「播磨君、ありがとね。わたしのこと捜してくれて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you, Harima-kun. For looking for me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -88,8 +88,8 @@
   "offset": 160,
   "jp": "「い、いや……いいってことよ……\n大したことじゃねぇから……気にすんなって……\nグスッ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-Nah... Don't mention it... It wasn't nothin' special... So don't you worry about it... *sniff*...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 255,
   "jp": "「播磨君、どうしたの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun, what's wrong?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 284,
   "jp": "「なんでもねえ……気にすんな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's nothin'... Don't worry about it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,8 +137,8 @@
   "offset": 334,
   "jp": "「肩を震わせて、鼻をすすって……\nどうしちゃったんだろ？\n怒っているようには見えないけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "His shoulders are shaking, and he's sniffling... What's the matter with him? He doesn't look angry, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 431,
   "jp": "「あのよ、塚本……これからも一人になんねえように\nついててやるからよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Look, Tsukamoto... From now on, I'll stick with ya, so you won't ever be alone...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "offset": 509,
   "jp": "「播磨君……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 528,
   "jp": "「播磨君……それってもしかして……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun... Could he be...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 569,
   "jp": "女として守ってくれてる？\n子ども扱いしてる？\nわからない！{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Protecting me as a woman?\\nTreating me like a child?\\nI have no idea!",
+  "status": "done",
   "notes": ""
  }
 ]

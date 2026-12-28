@@ -24,8 +24,8 @@
   "offset": 9,
   "jp": "「大丈夫。これくらいじゃ、へこたれないわ。\nところでカレリン、夏休みはずっと練習なの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm fine! It takes more than this to get me down. By the way, Karelin, are you practicing all summer vacation?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,8 +53,8 @@
   "offset": 110,
   "jp": "「うん、試合も近いし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, we have a match coming up.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "offset": 146,
   "jp": "「このクソ暑いのによくやるな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're somethin' else, doin' this in this damn heat.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "offset": 181,
   "jp": "「一日くらい休めないの？\n今度、みんなを誘ってプールにでも行こうかななんて、\n思ってるんだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Can't you take even one day off? I'm thinking of inviting everybody to the pool sometime...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "offset": 284,
   "jp": "「ごめんなさい……。\n今、ちょうど追い込みの時期だから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sorry... We're right in the middle of our final push...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "offset": 348,
   "jp": "「そっか。\nでも、それだと今鳥君とあんまり会えないね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, okay. But then you won't get to see much of Imadori-kun, will you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "offset": 406,
   "jp": "「えっ、あの……その……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Oh, um... that's...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "offset": 437,
   "jp": "「もう何度もデートしてるの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Have you two been on lots of dates already?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "offset": 472,
   "jp": "「いえ、まだ、その……こ、声が大きい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, we haven't, um... P-Please, not so loud...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "offset": 519,
   "jp": "「ん、何の話をしてるんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? What're you two talkin' about?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "offset": 552,
   "jp": "「な、なんでもないです」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-Nothing at all!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "offset": 581,
   "jp": "「そうそう、一般的な恋愛についてのお話」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Right, right! We're just talking about love in general!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "offset": 626,
   "jp": "「恋愛か……難しい問題だな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Love, huh... That's a tough one.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "offset": 659,
   "jp": "「そうですよね。私、そういうの苦手で……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It is, isn't it? I'm not very good at that sort of thing...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "offset": 717,
   "jp": "「もう、カレリンったら、じれったいなぁ……。\nここはわたしが一肌脱いであげなきゃ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Jeez, Karelin's hopeless! I'll just have to roll up my sleeves and help her out...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,8 +247,8 @@
   "offset": 807,
   "jp": "デートの攻略法を伝授\n男心をアドバイス{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Teach her how to conquer a date\\nAdvise her on a man's heart",
+  "status": "done",
   "notes": ""
  }
 ]

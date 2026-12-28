@@ -19,8 +19,8 @@
   "offset": 11,
   "jp": "「……やっぱり黙ってるなんて良くないわ。\nもう……話すしかない……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...No, it isn't right to keep quiet. I have no choice anymore... but to tell them...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 92,
   "jp": "「あのね、みんな……聞いてほしいことがあるの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Listen, everyone... There's something I want you to hear.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 152,
   "jp": "「なんだ……いつになく深刻だな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's up...? You're awfully serious for once.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 191,
   "jp": "「ヒゲのことだけど……\n彼が気絶したのはスパイスのせいじゃないのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's about Whiskers... It wasn't the spice that knocked him out.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 272,
   "jp": "「……愛理ちゃん……まさか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Eri-chan... You don't mean...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 309,
   "jp": "「そう……そのまさかなの……実は私！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes... I'm afraid I do... The truth is, I...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 352,
   "jp": "「愛理ちゃんも探偵になるつもりでしょー！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You want to be a detective, too, don't you, Eri-chan!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 401,
   "jp": "「……は？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Excuse me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 418,
   "jp": "「絶対ダメー！\nわたしが探偵なんだからー！\nどーしてもとゆーなら助手見習いよ！\nいくら愛理ちゃんでも、それだけは譲れないわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No way! I'm the detective! If you really insist, you can be an assistant in training! Even for you, Eri-chan, that's the one thing I won't give up!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 544,
   "jp": "「……いや……あの……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...No... Um...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -196,8 +196,8 @@
   "offset": 580,
   "jp": "「天満探偵、そんなに大声出さない。\n犯人に聞こえるわよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Not so loud, Detective Tenma. The culprit will hear you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -208,8 +208,8 @@
   "offset": 640,
   "jp": "「あわわっ……ごめんなさーい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eek...! Sorryyy!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -220,8 +220,8 @@
   "offset": 675,
   "jp": "「沢近。スパイスのせいじゃ\nないってどうして分かるんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sawachika. How do you know it wasn't the spice?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -232,8 +232,8 @@
   "offset": 737,
   "jp": "「あ……いや、もういいわ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... No, never mind...",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -24,8 +24,8 @@
   "offset": 9,
   "jp": "「あのヤローのせいで、\nせっかくのスパイスを台無しにされたからな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "'Cause that bastard ruined my precious spice!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 90,
   "jp": "「スパイスならたしかに、\n播磨さんの周りに散らばってましたけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's true there was spice scattered all around you, Harima-san, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -62,8 +62,8 @@
   "offset": 162,
   "jp": "「妹さん……俺はな、\n食い物を粗末にするヤツは許しちゃおけんのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Little Sis... I just can't forgive anybody who wastes food.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,8 +74,8 @@
   "offset": 232,
   "jp": "「しかもあれは、俺がようやく手に入れた\n極上のスパイスだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And that was top-quality spice. I'd finally got my hands on it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "offset": 294,
   "jp": "「あの……つかぬ事を伺いますが、\nどうして姉さんの部屋でスパイスを……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... If you don't mind my asking, why did you have spice in Nee-san's room...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 372,
   "jp": "「うっ……！　そ、それは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urk...! Th-That's...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "offset": 418,
   "jp": "「言えねェ……。\n興奮を抑えるためにだなんて、マジ言えねェよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I can't tell her... No way in hell can I tell her I was tryin' to calm myself down...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 484,
   "jp": "「それはな……気絶しそうになった時、\nとっさに気付けとして使おうとしたんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "See... I was about to pass out, so I grabbed it to use as smellin' salts.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 564,
   "jp": "「そうだったんですか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, is that what happened...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -159,8 +159,8 @@
   "offset": 595,
   "jp": "「ま、スパイスが強烈すぎて、\nそのせいで気絶しちまったんだけどな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, only the spice was so strong that it knocked me out instead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "offset": 665,
   "jp": "「ということにしといてくれ、妹さん。\nその顔は、明らかに疑ってるみてーだが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's just leave it at that, Little Sis. Though that face of yours sure looks like you don't buy it...",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「どんな犯人かは知らんが、この花井春樹が\nアッサリ成敗してくれよう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I know not what manner of culprit this is, but I, Haruki Hanai, shall vanquish him with ease!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 92,
   "jp": "「さっすが花井君！\nいざというとき頼りになるわね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's our Hanai-kun! You're so reliable when it counts!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 157,
   "jp": "「それに、いざとなったら、あたしが\n助っ人してやるから安心しろ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And if push comes to shove, I'll jump in and help, so don't worry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 227,
   "jp": "「なに言ってる！　僕一人で充分だ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What are you saying!? I alone am more than enough!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "offset": 277,
   "jp": "「かっこい～。\nねぇ、聞いた聞いた？　美コちん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So cool! Hey, did you hear that? Did you, Miko-chin?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "offset": 331,
   "jp": "「なにを？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hear what?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 348,
   "jp": "「花井のやつ、一人で大丈夫って言ってるから、\nオレらデートしよっか！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai says he's fine by himself, so let's you and me go on a date!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 422,
   "jp": "「しない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -159,8 +159,8 @@
   "offset": 437,
   "jp": "「あ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aw...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -183,8 +183,8 @@
   "offset": 459,
   "jp": "「まぁがんばってよ、花井君」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Do your best, Hanai-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -195,8 +195,8 @@
   "offset": 492,
   "jp": "「頼りにしてるわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We're counting on you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -219,8 +219,8 @@
   "offset": 524,
   "jp": "「気をつけてください」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Please be careful.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -231,8 +231,8 @@
   "offset": 551,
   "jp": "「うむ、任せてくれたまえ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Indeed! Leave everything to me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "offset": 593,
   "jp": "「じゃあとりあえず、おとり作戦どこで始める？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, so where should we start Operation Decoy?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -267,8 +267,8 @@
   "offset": 644,
   "jp": "家の中に居よう\n海に行こう{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Let's stay in the house\\nLet's go to the beach",
+  "status": "done",
   "notes": ""
  }
 ]

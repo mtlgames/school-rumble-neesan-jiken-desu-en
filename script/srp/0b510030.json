@@ -19,8 +19,8 @@
   "offset": 9,
   "jp": "「いつもみてーにバカにしないのか？\n天罰が下りたとか、なんだとかよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ain't you gonna make fun of me like always? Say it was divine punishment or somethin'?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 90,
   "jp": "「天罰って言えば、そうかもね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Divine punishment... Now that you mention it, perhaps it was...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 129,
   "jp": "「まあ、いいわ。\nアンタも充分痛い目に遭ったみたいだし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, fine. You seem to have suffered quite enough already...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 193,
   "jp": "「今日のコトは全部水に流してあげる」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll let everything that happened today be water under the bridge.",
+  "status": "done",
   "notes": ""
  }
 ]

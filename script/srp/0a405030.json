@@ -22,8 +22,8 @@
   "offset": 11,
   "jp": "「あれ？　おかしいな。\nまだちゃんと注文してないのに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? That's weird. I haven't even ordered properly yet...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "offset": 82,
   "jp": "「せんせー？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Senseiii?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 112,
   "jp": "「ハイ、ここよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, right here!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 133,
   "jp": "「メニューも一応見たら？\nキャンペーンカレー以外もいろいろあるから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Want to have a look at the menu, just in case? We've got all sorts of things besides the campaign curry.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 205,
   "jp": "「あ、はい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, okay...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 226,
   "jp": "「ところで……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "By the way...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -131,8 +131,8 @@
   "offset": 247,
   "jp": "「女のコが一人で、カレーのタダ食いあて？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A girl all on her own, after free curry?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -144,8 +144,8 @@
   "offset": 294,
   "jp": "「え？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,8 +156,8 @@
   "offset": 307,
   "jp": "「なんかワケあり？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is there a story behind this?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -168,8 +168,8 @@
   "offset": 332,
   "jp": "「えっと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -180,8 +180,8 @@
   "offset": 351,
   "jp": "「あ、よけーなお世話よね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, listen to me, being nosy!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -192,8 +192,8 @@
   "offset": 382,
   "jp": "「でも、なんだかスゴ～くやる気マンマンみたいだから\n気になっちゃった。ごめんネ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But you looked sooo fired up that I couldn't help wondering. Sorry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "offset": 466,
   "jp": "「もしこの店のカレー職人が犯人だったら、\n姉ヶ崎先生もグルなのかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If this shop's curry chef is the culprit, does that mean Anegasaki-sensei's in on it, too...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "offset": 542,
   "jp": "「けど姉ヶ崎先生はバイトしてるだけで\n何も知らないのかもしれないし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But maybe Anegasaki-sensei just works here part-time and doesn't know a thing...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -228,8 +228,8 @@
   "offset": 618,
   "jp": "「とりあえず、今はカレーを食べる事が先決よ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Anyway, eating the curry comes first!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -240,8 +240,8 @@
   "offset": 669,
   "jp": "「姉ヶ崎先生、あまり詳しくは話せないけど……\nわたし、好きな人を助け出すために\nカレーを食べなくちゃならないんです！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Anegasaki-sensei, I can't tell you very much, but... I have to eat curry to rescue the boy I love!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -252,8 +252,8 @@
   "offset": 790,
   "jp": "「だから、カレーを……\nとにかくカレーを出してください！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So please, the curry... Just bring me the curry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -264,8 +264,8 @@
   "offset": 852,
   "jp": "「……そう。……じゃー待っててネ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I see. ...Then you wait right there, okay?",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -22,8 +22,8 @@
   "offset": 11,
   "jp": "「私一人だと不安……でも美琴と晶がいるわ。\nできる限り褒めてみよう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm not sure I can do it alone... But I have Mikoto and Akira. Let's praise her as best we can!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 94,
   "jp": "「……ね、美琴、晶」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Mikoto, Akira, you know...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,8 +77,8 @@
   "offset": 126,
   "jp": "「言いたいことは」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What you want to say?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,8 +104,8 @@
   "offset": 158,
   "jp": "「だいたい分かる！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, we've got a pretty good idea!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "offset": 183,
   "jp": "「さっすがー。頼むわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I knew I could count on you. Here goes, then.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,8 +128,8 @@
   "offset": 212,
   "jp": "「すごいわ、天満！\nこんな複雑なナゾを解いちゃうなんて！\n私には全然、分からなかったのに！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's amazing, Tenma! Imagine solving such a complicated mystery! I didn't have the faintest idea!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -155,8 +155,8 @@
   "offset": 316,
   "jp": "「え～、そお～？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Awww, you think sooo?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -167,8 +167,8 @@
   "offset": 339,
   "jp": "「好感触！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She likes it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -179,8 +179,8 @@
   "offset": 356,
   "jp": "「そーそー。犯人が次の被害者になるなんて、\n想像もつかなかったよ、ホント」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, yeah. The culprit turns out to be the next victim? I never saw that one coming, honest.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -191,8 +191,8 @@
   "offset": 434,
   "jp": "「うん。私も同感」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. I feel the same.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "offset": 457,
   "jp": "「やっぱりねー、てへへ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I knew iiit! Teehee!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "offset": 488,
   "jp": "「美琴も言うわね。晶はまあ、それで良し」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nicely put, Mikoto. As for Akira... well, that will do.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -227,8 +227,8 @@
   "offset": 533,
   "jp": "「そもそも今鳥君の勘違いが事件の発端だったのね。\nあとから考えれば、なーんだって思うけど、\nそこを解くのが一番難しいのよねー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So Imadori-kun's mix-up was what started this whole case. It seems so obvious afterward, but working that part out is always the hardest.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -239,8 +239,8 @@
   "offset": 662,
   "jp": "「そーそー。あと\n犯人が一人だって思い込んでたからな、あたしたちは。\nその辺やっぱ凄いよ、\n塚本の妄想……じゃなくて推理は」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, yeah. And we were all dead sure there was just one culprit. That's where you're really something, Tsukamoto. What a delusion... I mean, deduction.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -251,8 +251,8 @@
   "offset": 788,
   "jp": "「うん。同感」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. I feel the same.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -263,8 +263,8 @@
   "offset": 807,
   "jp": "「あ～、そこは我ながらナイスよね～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ooh, I have to admit, that part was pretty niiice!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -275,8 +275,8 @@
   "offset": 848,
   "jp": "「えーっと……動機がね～！\nフツーの人には思い付かないわよ。\n私も色々考えてたけど、\nぜーんぜん見当外れだったわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's see... And that motive! No ordinary person would ever think of it. I had all sorts of ideas myself, and I was completely off the mark!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -287,8 +287,8 @@
   "offset": 966,
   "jp": "「そーそー。あたしなんか推理しよーとすら\n思わなかったからなー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, yeah. Me, I never even felt like trying to deduce anything.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -299,8 +299,8 @@
   "offset": 1034,
   "jp": "「同感」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Agreed.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -311,8 +311,8 @@
   "offset": 1047,
   "jp": "「あはは～、素質なのかなぁ～？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ahaha! Maybe I'm just a natural?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -323,8 +323,8 @@
   "offset": 1084,
   "jp": "「えっと……いつまで続ければいいのかしら」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... How long do we have to keep this up?",
+  "status": "done",
   "notes": ""
  }
 ]

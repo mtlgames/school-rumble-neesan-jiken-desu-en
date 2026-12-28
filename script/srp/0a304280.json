@@ -24,8 +24,8 @@
   "offset": 9,
   "jp": "「入って～～～～っ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Go iiiiin!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "offset": 45,
   "jp": "「あたしに任せてっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Leave it to me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
   "offset": 72,
   "jp": "「はあっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Haaah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 89,
   "jp": "「ミスった！　今鳥っ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I messed up! Imadori!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,8 +101,8 @@
   "offset": 127,
   "jp": "「は～～いよっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okey-dokeyyy!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,8 +113,8 @@
   "offset": 150,
   "jp": "「とどめだーーーーっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And this finishes iiiit!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "offset": 181,
   "jp": "「八雲っ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "offset": 207,
   "jp": "「くっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ngh!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "offset": 231,
   "jp": "「美琴・今鳥ペア、ポイント！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Point to Mikoto and Imadori!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "offset": 266,
   "jp": "「八雲っ！　大丈夫！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo! Are you okay!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "offset": 295,
   "jp": "「うん……ごめんなさい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes... I'm sorry...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "offset": 328,
   "jp": "「いいってことよ、元気出して！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't worry about it! Cheer up!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "offset": 365,
   "jp": "「うん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,8 +250,8 @@
   "offset": 391,
   "jp": "「くぅ～～～～っ！　おしい～～～～っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Arrrgh! So cloooose!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -276,8 +276,8 @@
   "offset": 447,
   "jp": "「あーもー\n天満たちがポイントを取っても取られても\nうるさいんだから！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, honestly! Tenma wins a point, he's loud. Tenma loses a point, he's still loud!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -288,8 +288,8 @@
   "offset": 522,
   "jp": "「塚本姉妹は必ず勝つ！　お前らも、応援しろ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The Tsukamoto sisters are gonna win, no matter what! You guys cheer 'em on, too!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -313,8 +313,8 @@
   "offset": 580,
   "jp": "「どうかしら」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I wonder.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -325,8 +325,8 @@
   "offset": 599,
   "jp": "「なんだと、コラ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What was that!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -337,8 +337,8 @@
   "offset": 624,
   "jp": "「確かに今のプレイで\n流れが美琴たちの方に移った感じがするけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It does feel like that last play swung things Mikoto and Imadori-kun's way...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -349,8 +349,8 @@
   "offset": 696,
   "jp": "「どっちも簡単には勝てないでしょうけどね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Neither side will have an easy win, though.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -361,8 +361,8 @@
   "offset": 743,
   "jp": "「これから先、何が起こるかわからねえってことか……\nガンバレ～～塚本～～っ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So from here on, anythin' could happen... Go for iiit! Tsukamotooo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -373,8 +373,8 @@
   "offset": 825,
   "jp": "「結局、うるさいのね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So you're loud either way.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "offset": 852,
   "jp": "「ほっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hup!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -397,8 +397,8 @@
   "offset": 869,
   "jp": "「美コち～～ん、行ったよ～～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Miiiko-chiiin, it's all yooours!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -409,8 +409,8 @@
   "offset": 904,
   "jp": "「八雲、来るわよっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo, here it comes!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -421,8 +421,8 @@
   "offset": 931,
   "jp": "八雲をおとりに使う\n自分がおとりになる{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Use Yakumo as a decoy\\nBe the decoy myself",
+  "status": "done",
   "notes": ""
  }
 ]

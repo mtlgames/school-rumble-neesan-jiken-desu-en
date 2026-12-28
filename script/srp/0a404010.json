@@ -8,8 +8,8 @@
   "offset": 0,
   "jp": "カレー巡り第３ステージ",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Curry Crawl: Stage 3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -37,8 +37,8 @@
   "offset": 34,
   "jp": "「やだぁ、雨降ってきちゃった……！\n夕立かなぁ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh no, it's starting to rain...! Is it one of those evening showers...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 90,
   "jp": "「ちょうどいいトコにメルカドが……\nそうそう、確かここにもカレーあったし、雨宿りがてら\nに食べてみようかな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And there's Mercado, right where I need it... Oh yeah, they have curry here, too! I could try some while I wait out the rain.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 201,
   "jp": "「メルカドのカレー、何度も食べてるけど詳しく\n思い出せって言われたら思い出せないもんよねぇ……\n確認する価値ありだわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I've had Mercado's curry tons of times, but if you asked me to describe it, I couldn't... It's worth investigating!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 324,
   "jp": "「雨かぁ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Rain, huh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 343,
   "jp": "「でも、夏の夕立ってちょっといいよね。\n一瞬だけ大泣きして、そのあとはカラッと笑ってるって\n感じでさ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But summer showers are kind of nice. It's like the sky has one big cry, and then it's all sunny smiles again...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 452,
   "jp": "「……ン？　あれ、なんだろ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Hm? Huh, what's that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 487,
   "jp": "雨の中の結婚式\n雨の中の男女{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "A wedding in the rain\\nA couple in the rain",
+  "status": "done",
   "notes": ""
  }
 ]

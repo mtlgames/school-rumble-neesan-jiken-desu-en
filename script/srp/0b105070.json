@@ -19,8 +19,8 @@
   "offset": 9,
   "jp": "「悪いのは、見回りの教師だぜ。\nちゃんと確認すれば、\n烏丸のことにだって気づいただろうによ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's the teacher on patrol who's to blame. If he'd done his rounds right, he would've noticed Karasuma in there.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "offset": 113,
   "jp": "「それでも……。\nわたしがもう少し早起きしていれば……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But still... If only I'd gotten up a little earlier...",
+  "status": "done",
   "notes": ""
  }
 ]

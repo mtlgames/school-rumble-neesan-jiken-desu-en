@@ -19,8 +19,8 @@
   "offset": 9,
   "jp": "「そう言われてもな……。\nあいつのことは、正直よく知らないんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Not sure what to tell ya... To be honest, I don't really know the guy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "offset": 86,
   "jp": "「あ……そうだよね。\n播磨君、クラスの男子とはあまり話さないから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... I guess you wouldn't. You don't talk much with the other boys in class, Harima-kun.",
+  "status": "done",
   "notes": ""
  }
 ]

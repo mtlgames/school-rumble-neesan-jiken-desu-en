@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "花井君はいずこ",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Whither Hanai-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -35,8 +35,8 @@
   "offset": 24,
   "jp": "「だめだわ。花井君、見つからない……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's no use. I can't find Hanai-kun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
   "offset": 76,
   "jp": "「結局、発見できずじまいか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So we never did track him down, huh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,8 +92,8 @@
   "offset": 122,
   "jp": "「よーし、みんな！\n今度こそ必ず花井君を見つけるわよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, everybody! This time we're going to find Hanai-kun for sure!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -118,8 +118,8 @@
   "offset": 193,
   "jp": "「あ、そうだわ！\n花井君にばかり気が向いてたけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, that's it! We were so focused on Hanai-kun himself, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   "offset": 251,
   "jp": "「ちょっと待って。\n花井君に何かあったとしたら、手掛かりになる\n証拠品が落ちてるんじゃないかしら」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait a moment. If something happened to Hanai-kun, mightn't there be some evidence lying around that could give us a clue?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -142,8 +142,8 @@
   "offset": 352,
   "jp": "「手掛かり……そうね、ウッカリしてたわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A clue... You're right, how silly of me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,8 +154,8 @@
   "offset": 399,
   "jp": "「うん、そーだな。\n見落とさねーように、足元に気を付けよう！\nおい、分かったか、今鳥！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, good point. Let's watch the ground so we don't miss anything! Hey, you got that, Imadori?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -180,8 +180,8 @@
   "offset": 499,
   "jp": "「あ～い、美コちん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You got it, Miko-chin!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -192,8 +192,8 @@
   "offset": 526,
   "jp": "「じゃーもう一度、捜査よ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then let's investigate one more time!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "offset": 559,
   "jp": "「ん～……あんなこと言ったけど\nなかなかそれらしい物証は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm... I did say that, but it isn't so easy to find anything that looks like evidence...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "offset": 625,
   "jp": "「みんな、何か見つかった？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Did anybody find anything?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -228,8 +228,8 @@
   "offset": 658,
   "jp": "「私は万年筆を見つけたわ。\nもちろん誰の物か分からないけど……\n美琴、見覚えない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I found a fountain pen. Of course, I've no idea whose it is... Mikoto, does it look familiar?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -240,8 +240,8 @@
   "offset": 745,
   "jp": "「アイツの持ち物なんか知らねーよ！\nでも……万年筆一本ぐらい持ってたかもな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How should I know what he carries around!? But... I guess he might've had a fountain pen or something.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -252,8 +252,8 @@
   "offset": 825,
   "jp": "「わたし、メガネ見つけたよ。\n花井君のに似てない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I found a pair of glasses! Don't they look like Hanai-kun's?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -264,8 +264,8 @@
   "offset": 881,
   "jp": "「似てるっちゃ似てるけど……。\nっつーよりメガネなんてフツー落とさねぇから\nちょっと気になるよな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I guess they do, kinda... I mean, people don't normally go dropping their glasses, so that does bug me a little...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -276,8 +276,8 @@
   "offset": 986,
   "jp": "「オレなーんにも見っけらんなかったー。\n美コちんはどーなの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I didn't find a single thiiing. How about you, Miko-chin?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -288,8 +288,8 @@
   "offset": 1052,
   "jp": "「このメモ帳、見つけた……。\n使ってねーけどこれ、\nクラスの委員長しか持ってねーヤツだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I found this memo pad... It hasn't been used, but only a class rep would have one of these.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -300,8 +300,8 @@
   "offset": 1143,
   "jp": "「委員長！？　じゃあ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A class rep!? Then...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -312,8 +312,8 @@
   "offset": 1174,
   "jp": "「アタリじゃねーの、それ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Isn't that, like, a bull's-eye?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -324,8 +324,8 @@
   "offset": 1207,
   "jp": "「本命はどれかしら……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Which one is the likeliest, I wonder...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -336,8 +336,8 @@
   "offset": 1238,
   "jp": "自分が見つけた万年筆\n天満が見つけたメガネ\n美琴が見つけたメモ帳{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "The fountain pen I found\\nThe glasses Tenma found\\nThe memo pad Mikoto found",
+  "status": "done",
   "notes": ""
  }
 ]

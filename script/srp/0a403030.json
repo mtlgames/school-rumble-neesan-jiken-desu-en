@@ -24,8 +24,8 @@
   "offset": 11,
   "jp": "「やっぱりここはライスカレーってのをたのんで\nみなきゃね！　カレーライスたのんだら、普通の\nカレーライスが出てくるに決まってるもんね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I've got to go with this rice curry thing here! If I order the curry rice, they're obviously just going to bring me normal curry rice!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -36,8 +36,8 @@
   "offset": 148,
   "jp": "「よし、決めた。ライスカレーにしよう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, I've decided. I'm getting the rice curry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 193,
   "jp": "「……？　わたし、ライスカレー注文したよね……？\nどう見ても普通のカレーライスに見えるけど……\n聞いてみよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...? I did order the rice curry, right...? No matter how I look at it, it's just normal curry rice... I'll ask.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 315,
   "jp": "「あの……これライスカレーですか？\nあ、そうですか……それならいいんです……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Excuse me... Is this the rice curry? Oh, I see... Then never mind...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 397,
   "jp": "「やっぱり、これはライスカレーで間違いないんだ……\nとりあえず食べてみよ。食べたら何か判るかもしれない\nし……いただきまーす」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So this really is the rice curry... I'll just try eating it. Maybe I'll figure something out once I taste it... Let's eeeat!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 526,
   "jp": "「ん～～なかなか……なんだか上等な感じの味だな\n疑惑のスパイスとは違うけど、こーなってくると、\nこの店のカレーライスはどんなものなのかが気に\nなるなぁ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mmmm, not bad... It tastes kinda classy! It's not the suspicious spice, but now I'm curious what the curry rice at this shop is like...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 684,
   "jp": "「カレーライスもたのみたいけど、今日はまだカレー屋\nさん巡りしなきゃだし……仕方ない。\nまた今度食べにこよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I want to order the curry rice, too, but I still have to go around to more curry shops today... Oh, well. I'll come back and eat it some other time!",
+  "status": "done",
   "notes": ""
  }
 ]

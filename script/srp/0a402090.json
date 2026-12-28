@@ -24,8 +24,8 @@
   "offset": 11,
   "jp": "「どうしよう……同じもの２皿食べるしかないの？\nでも、さっきのは違った気がするよね……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What do I do...? Do I have to eat two plates of the same thing? But I feel like that one wasn't it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -36,8 +36,8 @@
   "offset": 105,
   "jp": "「……けどそれもいまいち、自信がないし……\nう～ん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...But I'm not really sure about that, either... Hmmm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 165,
   "jp": "「…………でも……まぁいっか！\n時間のムダムダ！　次のお店に行っちゃおう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "......But... Oh, well! It's a waste of time! On to the next shop!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 254,
   "jp": "「え？\nあ、あの……わたし、もう食べたんですけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Um, excuse me... I've already eaten...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 312,
   "jp": "「え？　さっきのカレー、間違いなんですか？\n甘口じゃなくて中辛だったんですか？\nそれでこれが、代わりの甘口ですか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What? The curry I just had was a mistake? It wasn't mild, it was medium? So this is the mild one, to make up for it...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 433,
   "jp": "「なんか納得いかないけど、お店の人がそう言うならそ\nうなのかな……せっかく出されたんだから、食べないと\n悪いよね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It seems kinda odd, but if the staff say so, maybe it's true... They went to the trouble of bringing it, so it'd be rude not to eat it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 554,
   "jp": "「まぁいっか、これでもう一度ちゃんとスパイスの点検\nできるし……よし、食べちゃお！\nいただきま～す」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, well, now I can check the spice properly one more time... Okay, I'll eat it! Let's eeeat!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 657,
   "jp": "「うん、おいしい！　けど……これは……\nやっぱり疑惑のスパイスとは違うみたいだね。\nそうと分かれば、急いで平らげて次のお店よ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mm, it's good! But... this doesn't seem to be the suspicious spice after all. Now that I know that, I'll hurry and clean my plate, and then it's on to the next shop!",
+  "status": "done",
   "notes": ""
  }
 ]

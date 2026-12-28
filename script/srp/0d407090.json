@@ -25,8 +25,8 @@
   "offset": 9,
   "jp": "「何！？　ケータイに！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!? In her phone!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "offset": 51,
   "jp": "「ん？　播磨……？　\n八雲ちゃんに近寄って、何をしようってんだろう？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? Harima...? He's getting awfully close to Yakumo-chan. What's he up to?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
   "offset": 125,
   "jp": "「俺がかけるぜ、妹さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Lemme make that call, Little Sis...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 158,
   "jp": "「心配いらねー。\nてん……いや、お姉さんのケータイを貸してくれれば、\n大丈夫っ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nothin' to worry about. Just lend me Ten-- I mean, your big sister's phone, and I'll take care of it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 250,
   "jp": "「そ、それは、ちょっと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Th-That's a little...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "offset": 292,
   "jp": "「播磨！　八雲君を困らせるんじゃない！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima! Stop troubling Yakumo-kun!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "offset": 339,
   "jp": "「誰が妹さんを困らせてるってんだ、こらぁ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Who's troublin' Little Sis, huh!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "offset": 390,
   "jp": "「貴様しか、おらんだろーが！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There is nobody here but you, cur!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "offset": 425,
   "jp": "「知らねーよ。俺は塚本のケータイを、ちょっと触って\nみたかっただけだ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Beats me! I just wanted to touch Tsukamoto's phone a little!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "offset": 503,
   "jp": "「……どういう意味なのだ？\n塚本君のケータイには特別な機能でもあるのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...What do you mean by that? Does Tsukamoto-kun's phone have some sort of special function?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "offset": 581,
   "jp": "「いっけね～……口が滑った……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, craaap... That just slipped out...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "offset": 618,
   "jp": "「何をパニクッてんだ、播磨……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's Harima panicking about...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "offset": 657,
   "jp": "「あ、あの……連絡とれました。\n高野先輩、直接うちに来るそうです……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Um... I got through. Takano-senpai says she'll come straight to our house...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "offset": 731,
   "jp": "「あ……そーですか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... Is that so...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "offset": 760,
   "jp": "「時々、訳分かんねぇ反応をするよな、播磨って」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sometimes Harima reacts to stuff in ways I just don't get.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,8 +247,8 @@
   "offset": 811,
   "jp": "「では、これより塚本君のお宅にお邪魔しに行くことと\nする！　よろしいかな、諸君！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then we shall now go and call upon the Tsukamoto-kun residence! Are we all agreed, ladies and gentlemen!?",
+  "status": "done",
   "notes": ""
  }
 ]

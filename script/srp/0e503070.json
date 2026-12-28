@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「ふぅ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Phew...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 37,
   "jp": "「姉さん……目が覚めてくれてよかった……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san... I'm so glad you woke up...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,8 +74,8 @@
   "offset": 93,
   "jp": "「うう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uuu...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "offset": 110,
   "jp": "「播磨さん、あんなに喜んでくれている」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-san is so happy for her.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 153,
   "jp": "「うう……あううう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uuu... Awuuu...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "offset": 182,
   "jp": "「……ちょ、ちょっと大げさ……かな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Isn't he... overdoing it a little?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 225,
   "jp": "「く、くっそぉぉぉ──っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "D-Dammiiiiit!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 269,
   "jp": "「ええっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -159,8 +159,8 @@
   "offset": 288,
   "jp": "「ぢぎじょぉぉ～俺が、俺がキスして、\n目覚めさせたかったのにぃぃぃ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Dabbiiit! I wanted... I wanted to be the one to wake her up with a kiiiss!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "offset": 362,
   "jp": "「なあ、妹さんよぉ。\nどおして俺が起こしても\nアンタのお姉さんは\n起きてくれなかったんだよぉぉ～！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Little Siiis. How come your sister wouldn't wake up when I was the one tryin'!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -183,8 +183,8 @@
   "offset": 466,
   "jp": "「そ、それは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "W-Well...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -195,8 +195,8 @@
   "offset": 489,
   "jp": "慰めの言葉をかける\n放置しておく{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Offer some words of comfort\\nLeave him alone",
+  "status": "done",
   "notes": ""
  }
 ]

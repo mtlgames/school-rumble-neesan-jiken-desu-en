@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「どうしよう……。\n晶ちゃんは何かいい案ない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What should we do...? Do you have any good ideas, Akira-chan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 68,
   "jp": "「そうね……。\n捜査は完全に行き詰ってしまったことだし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let me see... The investigation has hit a complete dead end...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 132,
   "jp": "「あとは愛理が新情報をキャッチしてることを祈るのみ\nね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All we can do now is pray that Eri has picked up some new information...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 205,
   "jp": "「じゃあ、あたし、沢近のとこに電話してみるわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, I'll give Sawachika a call.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 256,
   "jp": "「美コちゃん、お願い」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Please do, Miko-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 283,
   "jp": "「ちょっと待ってろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hang on a sec.",
+  "status": "done",
   "notes": ""
  }
 ]

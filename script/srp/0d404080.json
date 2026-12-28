@@ -45,8 +45,8 @@
   "offset": 33,
   "jp": "「だんだん余裕がなくなってきましたね……。\n今度は逃しません！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're starting to run out of breathing room... You won't get away this time!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 101,
   "jp": "「ちぃっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tch!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 120,
   "jp": "「今度攻撃されたら、かわしきれねーかもしれない。\nなら、こっちから！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I might not be able to dodge the next one. In that case, I'll go first!!",
+  "status": "done",
   "notes": ""
  }
 ]

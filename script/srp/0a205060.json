@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「おサルさんだよね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He's a monkey, isn't he...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 47,
   "jp": "「アイツは本能のみで動いてるからな……。\n動物だよ、動物。人に害のある動物」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The guy runs on pure instinct... He's an animal. An animal, I tell you. The kind that's harmful to humans.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,8 +77,8 @@
   "offset": 138,
   "jp": "「あら、みんな。こんにちは」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, hello there, everyone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,8 +89,8 @@
   "offset": 171,
   "jp": "「先生、こんなところで何してるんですか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sensei, what are you doing in a place like this?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,8 +101,8 @@
   "offset": 216,
   "jp": "「別に、ただ通りかかっただけよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nothing special. I was just passing by.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,8 +128,8 @@
   "offset": 262,
   "jp": "「先生はこれからオレとデートなんだよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She's about to go on a date with me. Right, Sensei?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,8 +140,8 @@
   "offset": 307,
   "jp": "「あら、そうなの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh my, am I?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 332,
   "jp": "「そうなんです」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You totally are.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 353,
   "jp": "「お前な……いいかげんにしろよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Look, you... Knock it off already.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "offset": 390,
   "jp": "「もしかして美コちん、やきもち妬いてくれてんの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa, Miko-chin, are you, like, jealous over me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,8 +188,8 @@
   "offset": 445,
   "jp": "「えっ！　そうなの、美コちゃん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh!? Are you, Miko-chan!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "offset": 482,
   "jp": "「違う違う」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, no, no!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,8 +212,8 @@
   "offset": 499,
   "jp": "「美コちんがデートしてくれるなら、\nもうナンパ止める～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If you'll go on a date with me, Miko-chin, I'll give up hitting on girls foreeever!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,8 +224,8 @@
   "offset": 559,
   "jp": "「するか！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Not happening!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,8 +236,8 @@
   "offset": 576,
   "jp": "「あらあら、二人とも仲がいいのね。\nじゃ、わたしはお邪魔でしょうからもう行くね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "My, my, what a close pair you two are. Well, I'd only be in the way, so I'll be off now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,8 +248,8 @@
   "offset": 660,
   "jp": "「ちょ、ちょっと、だから違うっての」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-Hey, wait, I'm telling you it's not like that!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -260,8 +260,8 @@
   "offset": 701,
   "jp": "「行っちゃった……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She's gone...",
+  "status": "done",
   "notes": ""
  }
 ]

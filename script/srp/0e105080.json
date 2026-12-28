@@ -30,8 +30,8 @@
   "offset": 9,
   "jp": "「……おや」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Oh my.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 35,
   "jp": "「あっ、刑部先生」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, Osakabe-sensei.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 58,
   "jp": "「ほう。これは……珍しいお客さんだね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, well. We have... some unusual guests.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "offset": 110,
   "jp": "「こんにちは、刑部先生」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hello, Osakabe-sensei!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "offset": 139,
   "jp": "「やあ、塚本君。それと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hello there, Tsukamoto-kun. And...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 181,
   "jp": "「ぬ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urk...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -159,8 +159,8 @@
   "offset": 196,
   "jp": "「元気かね、播磨君？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Keeping well, are we, Harima-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 238,
   "jp": "「ハ・リ・マ・君？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ha-ri-ma-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,8 +197,8 @@
   "offset": 263,
   "jp": "「は、はい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yes, ma'am...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,8 +209,8 @@
   "offset": 284,
   "jp": "「そうか……それはよかった」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see... Glad to hear it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "offset": 328,
   "jp": "「？　どうしたんだろう、播磨さん……なんだか刑部\n先生のことを避けているみたい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "? What's the matter with Harima-san...? It's almost as if he's avoiding Osakabe-sensei...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,8 +247,8 @@
   "offset": 416,
   "jp": "「……ごちそうさまでした！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Thanks for the tea!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -273,8 +273,8 @@
   "offset": 458,
   "jp": "「おかわりはいかがですか、お姉さん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Would you like another cup, Onee-san?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -285,8 +285,8 @@
   "offset": 501,
   "jp": "「うーん、もう一杯！　って言いたいとこなんだけど、\nそろそろ行かなくちゃ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mmm, fill 'er up! ...Is what I'd like to say, but I've gotta get going.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -297,8 +297,8 @@
   "offset": 579,
   "jp": "「まだ補習？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Do you still have remedial class?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -309,8 +309,8 @@
   "offset": 598,
   "jp": "「ううん。違うけど……ちょっと、ね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nope, not that... It's just, you know, a little something.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -321,8 +321,8 @@
   "offset": 639,
   "jp": "「そうですか……だったら、また遊びに来てくださいね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see... Then please come and visit us again!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "offset": 696,
   "jp": "「ああ、塚本君ならいつでも歓迎するよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, you're welcome here anytime, Tsukamoto-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -345,8 +345,8 @@
   "offset": 739,
   "jp": "「はい、ありがとうございます」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, thank you very much!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -357,8 +357,8 @@
   "offset": 774,
   "jp": "「えっと、播磨君はどうする？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, what about you, Harima-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -369,8 +369,8 @@
   "offset": 809,
   "jp": "「へ？　お、俺？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? M-Me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -381,8 +381,8 @@
   "offset": 832,
   "jp": "「キミもゆっくりしていってもらっても\nかまわないぞ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're welcome to stay and make yourself comfortable, too, you know.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -393,8 +393,8 @@
   "offset": 890,
   "jp": "「だ、誰がっ──！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Like hell I'm gonna--!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -405,8 +405,8 @@
   "offset": 915,
   "jp": "「けっ……お、俺もそろそろ失礼するぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tch... I-I'll be headin' out, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -417,8 +417,8 @@
   "offset": 958,
   "jp": "「くそっ、イトコのヤツ、もてあそびやがって……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Damn that Itoko, toyin' with me like that...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -429,8 +429,8 @@
   "offset": 1013,
   "jp": "「そうか……残念だな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see... What a shame.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -441,8 +441,8 @@
   "offset": 1040,
   "jp": "「妹さん、茶、うまかったぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Little Sis, that was some good tea.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -453,8 +453,8 @@
   "offset": 1073,
   "jp": "「は、はい。どうも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yes. Thank you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -465,8 +465,8 @@
   "offset": 1102,
   "jp": "「てん……塚本、それじゃ行くか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ten-- Tsukamoto, we headin' out?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -477,8 +477,8 @@
   "offset": 1139,
   "jp": "「あ、ちょっと待って！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, wait a sec!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,8 +489,8 @@
   "offset": 1168,
   "jp": "「何、姉さん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What is it, Nee-san?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -501,8 +501,8 @@
   "offset": 1189,
   "jp": "「えっと……この中で今日、ウチのクラスの烏丸君を\n見た人はいるかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... Has anybody here seen Karasuma-kun from our class today?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -513,8 +513,8 @@
   "offset": 1263,
   "jp": "「いや、見なかったが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, I haven't...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -525,8 +525,8 @@
   "offset": 1294,
   "jp": "「さあ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm afraid not...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -537,8 +537,8 @@
   "offset": 1311,
   "jp": "「八雲は？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What about Yakumo?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -549,8 +549,8 @@
   "offset": 1328,
   "jp": "「ううん、見ていない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, I haven't seen him.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -561,8 +561,8 @@
   "offset": 1355,
   "jp": "「そっか……晶ちゃんは？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... How about you, Akira-chan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -587,8 +587,8 @@
   "offset": 1393,
   "jp": "「ああ、それなら……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, now that you mention it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -599,8 +599,8 @@
   "offset": 1420,
   "jp": "「……いや、やっぱり見ていないな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...No. I haven't seen him after all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -611,8 +611,8 @@
   "offset": 1459,
   "jp": "「あれ？　おかしいな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? That's strange...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -623,8 +623,8 @@
   "offset": 1490,
   "jp": "「高野先輩、何か知っていそうな口ぶりだったのに、\n急に知らないなんて言い出して」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Takano-senpai sounded as if she knew something, but then she suddenly said she didn't...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -635,8 +635,8 @@
   "offset": 1574,
   "jp": "先輩にツッコむ\n先輩にツッコまない{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Call Takano-senpai out\\nDon't call Takano-senpai out",
+  "status": "done",
   "notes": ""
  }
 ]

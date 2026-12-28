@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「つ、塚本君。\nどうしてこの僕が犯人だと言うんだ？\n証拠でもあるのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ts-Tsukamoto-kun. Why do you say that I am the culprit? Have you any proof?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 95,
   "jp": "「あーあ、思いっきり動揺しちゃってるよ。\n天満ちゃんも罪作りだな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aw, man, he's totally rattled. You're a cruel woman, Tenma-chan...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 178,
   "jp": "「もちろんあるわ。証人もここに揃っているし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Of course I do. And all of my witnesses are right here, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 231,
   "jp": "「証人！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Witnesses!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 248,
   "jp": "「ここに集まった全員が証人よ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Everyone gathered here is a witness.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 283,
   "jp": "「……なに？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...What?",
+  "status": "done",
   "notes": ""
  }
 ]

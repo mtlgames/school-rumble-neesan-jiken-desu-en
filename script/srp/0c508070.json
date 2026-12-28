@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「あなたが決めるべきよ、天満」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You should be the one to decide, Tenma.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,8 +52,8 @@
   "offset": 53,
   "jp": "「えっ？　どーして？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Why?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -64,8 +64,8 @@
   "offset": 80,
   "jp": "「どーしてって、結局みんなは\n天満を手伝ってるんだもの。\nあなたの熱意にうたれて、ってゆーか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why? Because when all's said and done, it's you everyone is helping, Tenma. Your enthusiasm won us over, so to speak.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,8 +89,8 @@
   "offset": 184,
   "jp": "「それはそうね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's true.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,8 +101,8 @@
   "offset": 205,
   "jp": "「ここまで努力してきた天満なら、\n私たち以上に判断力が付いてると思うわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You've worked so hard to get this far, Tenma. I'm sure your judgment has grown sharper than any of ours.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "offset": 290,
   "jp": "「うーん……むしろ想像力が豊かそーだけど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm... If you ask me, it's more like her imagination that's sharp.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "offset": 337,
   "jp": "「そっかー……じゃあ判断力と想像力を\n総動員して考えてみるわ。えーっと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I seee... Then I'll put all my judgment and all my imagination to work on it! Ummm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "offset": 428,
   "jp": "「天満、がんばるのよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You can do it, Tenma...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "offset": 459,
   "jp": "「天満アンテナが花井君をキャッチしたわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The Tenma Antenna has picked up Hanai-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "offset": 506,
   "jp": "「えっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "offset": 523,
   "jp": "「マジか……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "For real...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "offset": 544,
   "jp": "「みんな、わたしに付いてきて！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Everybody, follow me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "offset": 581,
   "jp": "「タイム。全員で行くことはないでしょ。\n私は残って、できるだけ念入りに捜すわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Time out. There's no need for all of us to go. I'll stay behind and search as carefully as I can.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "offset": 663,
   "jp": "「あっ、それがいーよね！\nじゃあ晶ちゃん以外はわたしと一緒に行っくわよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, that's a good idea! Then everyone except Akira-chan is coming with meee!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,8 +247,8 @@
   "offset": 739,
   "jp": "「いいわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Very well.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -271,8 +271,8 @@
   "offset": 763,
   "jp": "「アンテナって\n頭の横に飛び出てるアレかな……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "By antenna, does she mean those things stickin' out the sides of her head...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -283,8 +283,8 @@
   "offset": 817,
   "jp": "「真剣に考えることかよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is that really worth thinking about?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -295,8 +295,8 @@
   "offset": 846,
   "jp": "「よし、ものども遅れるな～っ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Onward, men! Don't fall behiiind!",
+  "status": "done",
   "notes": ""
  }
 ]

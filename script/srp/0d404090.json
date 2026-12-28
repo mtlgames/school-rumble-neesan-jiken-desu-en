@@ -20,8 +20,8 @@
   "offset": 11,
   "jp": "「ダメだっ、かわしきれねぇ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's no good, I can't dodge it!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 57,
   "jp": "「捕まえた！　トドメ！！\nジャーマン……スープレックスぅぅぅぅぅ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Got you! Now to finish it!! German... suupleeeeex!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,8 +78,8 @@
   "offset": 140,
   "jp": "「何！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "offset": 164,
   "jp": "「み……見事な決め技だ……一条……く……ん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A... A magnificent finisher... Ichijo... -kun... Urgh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "offset": 217,
   "jp": "「は、花井！　どうしてここに！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-Hanai! What are you doing here!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "offset": 256,
   "jp": "「う……うぐぅ……！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ugh... Uuugh...!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "offset": 285,
   "jp": "「花井？　おいっ、花井！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai? Hey, Hanai!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "offset": 318,
   "jp": "「あーあ。完全に気を失ってる……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aw, man. He's out cold...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "offset": 357,
   "jp": "「すみません……花井さんに技をかけるつもりは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sorry... I never meant to use that on Hanai-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "offset": 412,
   "jp": "「分かってるよ。\nいきなり飛び込んできたこいつが悪いのさ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I know. It's his own fault for jumping in out of nowhere.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "offset": 474,
   "jp": "「でも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "offset": 491,
   "jp": "「なあ、一条」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Ichijo.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "offset": 510,
   "jp": "「はい？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "offset": 525,
   "jp": "「スパーリングの途中だけど、帰ってもいいかな？\n花井のヤツを、このままにしておくわけにもいかないだ\nろう？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I know we're in the middle of sparring, but mind if I head home? I can't just leave Hanai like this, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "offset": 636,
   "jp": "「え……そ、そうですね。\nでも……どうするんですか？\n花井さん、気絶してますけど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... Y-You're right. But... what are you going to do? Hanai-san is unconscious...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,8 +247,8 @@
   "offset": 721,
   "jp": "「おぶって帰る」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Carry him home on my back.",
+  "status": "done",
   "notes": ""
  }
 ]

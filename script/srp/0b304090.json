@@ -19,8 +19,8 @@
   "offset": 9,
   "jp": "「ッ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tch!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 53,
   "jp": "「さ、さすが、愛理ちゃん！\n花井君のアタックを防ぎましたっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Th-That's our Eri-chan! She stopped Hanai-kun's spike!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 119,
   "jp": "「ま、このくらいはできないとね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, I should at least be able to do that much.",
+  "status": "done",
   "notes": ""
  }
 ]

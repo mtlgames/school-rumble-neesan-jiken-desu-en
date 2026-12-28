@@ -20,8 +20,8 @@
   "offset": 11,
   "jp": "「播磨なんかにやらせたら\n試合にならなくなっちまいそうだし\n今鳥は面倒くさがるだろうし……\nここは、あたしがやるのが一番かもな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If we let Harima do it, it'd stop being a match at all, and Imadori would call it a pain... Maybe I really am the best one for the job.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 150,
   "jp": "「分かったよ、高野。あたしが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, Takano. I'll do...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,8 +74,8 @@
   "offset": 198,
   "jp": "「僕が引き受けよう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I shall take it on!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "offset": 225,
   "jp": "「花井！　お前にできるのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai! You think you can handle it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 260,
   "jp": "「失敬な！　僕ほど審判に相応しい人物はいないぞ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How rude! No one is better suited to be a referee than I!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "offset": 315,
   "jp": "「うーん……それもそうだな。よし、任せたよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm... Good point. All right, it's all yours!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 366,
   "jp": "「おう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Very well!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 381,
   "jp": "「ただし……八雲ちゃんの水着姿に見とれて、\nジャッジを疎かにするんじゃねーぞっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But... don't you dare get so busy ogling Yakumo-chan in her swimsuit that you mess up the calls!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -146,8 +146,8 @@
   "offset": 465,
   "jp": "「心配ご無用！\n八雲君に見とれるのが第一の目的だが、\n審判役も完璧にこなしてみせる！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Your worries are unfounded! Gazing upon Yakumo-kun is my primary objective, but I shall perform my duties as referee to perfection as well!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   "offset": 556,
   "jp": "「結局、八雲ちゃんが目当てだったのか……\n確かに審判は特等席に座れるよな。\nああ、イマイチ不安だ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So he was after Yakumo-chan all along... The referee does get the best seat in the house, that's for sure. Aah, I've got kind of a bad feeling about this...",
+  "status": "done",
   "notes": ""
  }
 ]

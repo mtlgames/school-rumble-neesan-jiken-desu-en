@@ -31,8 +31,8 @@
   "offset": 11,
   "jp": "「そりゃ当然かけるよね、この特製スパイス！\nそれを調査しに来たんだもんね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, of course I'm putting this special spice on it! That's what I came here to investigate!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "offset": 91,
   "jp": "「このスパイスが原因で、わたしもタンカで運ばれるか\nもしれないけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This spice might be why I get carried out on a stretcher, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   "offset": 167,
   "jp": "「ううん、運ばれたってかまわないじゃない！\nそれで烏丸君を襲った犯人がわかるなら！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, what do I care if I get carried out!? Not if it tells me which culprit attacked Karasuma-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,8 +67,8 @@
   "offset": 255,
   "jp": "「そうよ！\n烏丸君のためなら、わたしは何も怖くないのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's right! For Karasuma-kun, I'm not afraid of anything!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "offset": 317,
   "jp": "「……とはいっても……\nかけるのは少しにしとこ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...That said... I'll only put on a little...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "offset": 373,
   "jp": "「スパイスって、たくさんかけなくたってわかるんだよ\nね、きっと……よし、それでは……\nいただきまーす！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You don't need a whole lot of spice to tell, I'm sure... Okay, then... Let's eeeat!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "offset": 480,
   "jp": "「……ん！！\nひ～～～～っ！！\nかっ、かっ、カラい～～～～～っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Mm!! Hyaaaah!! H-H-HOOOOOOT!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "offset": 551,
   "jp": "「な、なにこれ！？\nとんでもないカラさじゃない！\nちょっとしかかけなかったのに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What is this!? It's insanely spicy! And I only put on a tiny bit...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "offset": 638,
   "jp": "「……そっか、このスパイスをたくさんかけてしまった\n人が倒れちゃうんだね……\nひどいよ～！　スパイスの入れ物には何も……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I get it. The people who put on a lot of this spice are the ones who collapse... That's so meeean! And there's nothing on the spice jar that...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "offset": 763,
   "jp": "「あれ？　なんか書いてある……？　『この特製\nスパイスは想像以上に激辛です』……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? There's something written here...? \"This special spice is much hotter than you can imagine\"...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "offset": 849,
   "jp": "「あ～ん、わたしのバカバカ！\nちゃんと見ないから～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Waaah, stupid me, stupid, stupid! That's what I get for not reading it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "offset": 907,
   "jp": "「でも、少しにしといて良かった……\nかかってないところ、なんとか食べられそう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm glad I only used a little, though... I think I can manage to eat the part without any on it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "offset": 993,
   "jp": "「そうそう、今鳥君に付いてた疑惑のスパイス……\nん～、これとは違うな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, right, the suspicious spice that was on Imadori-kun... Hmmm, this isn't the same...",
+  "status": "done",
   "notes": ""
  }
 ]

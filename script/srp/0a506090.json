@@ -26,8 +26,8 @@
   "offset": 9,
   "jp": "「犯人の居そうなところに目星が付けばな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If only we had some idea of where the culprit might be...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,8 +53,8 @@
   "offset": 67,
   "jp": "「う～ん、まだ家の中にいるんじゃないのかなぁ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm, maybe they're still inside the house?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,8 +78,8 @@
   "offset": 129,
   "jp": "「え？　家の中に！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What? Inside the house!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,8 +90,8 @@
   "offset": 156,
   "jp": "「うん。だって犯行現場はどんどん\nわたしたちの近くになってるじゃない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah. I mean, the crime scenes keep getting closer and closer to us, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,8 +102,8 @@
   "offset": 232,
   "jp": "「次はわたしたちの目の前でって可能性だって\nあるでしょ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So the next one could be right before our very eyes!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "offset": 303,
   "jp": "「やだっ！　やめてよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eek! Stop that!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "offset": 332,
   "jp": "「この家の中だとすると、どこに居るのがいいんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Supposing it is inside this house, where should I position myself?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "offset": 387,
   "jp": "「そうだねぇ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "offset": 410,
   "jp": "「や、八雲君の部屋がいいんじゃないかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "P-Perhaps Yakumo-kun's room would be best...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "offset": 459,
   "jp": "「え？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -201,8 +201,8 @@
   "offset": 481,
   "jp": "「やらしー！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You perv!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -213,8 +213,8 @@
   "offset": 500,
   "jp": "「下心みえみえね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Your ulterior motives are showing.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -225,8 +225,8 @@
   "offset": 523,
   "jp": "「何を言うのだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What are you saying!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "offset": 546,
   "jp": "「僕はただ、塚本君の部屋の次は\n八雲君の部屋になる可能性もあると思ってだな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I merely thought that after Tsukamoto-kun's room, Yakumo-kun's room might well be next...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -261,8 +261,8 @@
   "offset": 637,
   "jp": "「言い訳は見苦しいわよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Excuses are unbecoming.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -273,8 +273,8 @@
   "offset": 666,
   "jp": "「そゆこと」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What she said.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -285,8 +285,8 @@
   "offset": 683,
   "jp": "「そうじゃなくて……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That is not what I...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -297,8 +297,8 @@
   "offset": 712,
   "jp": "「フッ……まぁいい。\nならば……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmph... Very well. In that case...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -309,8 +309,8 @@
   "offset": 750,
   "jp": "「脱衣所なんかどうだろう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How about the changing room by the bath?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -321,8 +321,8 @@
   "offset": 781,
   "jp": "「ハハッ、おもしろいねー花井～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Haha, you're a riot, Hanai!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -345,8 +345,8 @@
   "offset": 827,
   "jp": "「この期に及んで！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're still at it!?",
+  "status": "done",
   "notes": ""
  }
 ]

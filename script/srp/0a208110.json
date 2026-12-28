@@ -30,8 +30,8 @@
   "offset": 9,
   "jp": "「それがこっちは何も……愛理ちゃんは？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, we've got nothing over here... What about you, Eri-chan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 63,
   "jp": "「私もさっぱりよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I haven't the faintest idea, either...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 90,
   "jp": "「困ったな……どうしよう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This is bad... What do we do...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 134,
   "jp": "「捜査は完全に暗礁へ乗り上げたな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This investigation's run completely aground...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 177,
   "jp": "「このままじゃ、迷宮入りだよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "At this rate, it'll turn into a cold case!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 212,
   "jp": "「手掛かりさえあればな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If only we had some kinda clue...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,8 +156,8 @@
   "offset": 252,
   "jp": "「手掛かりならあるよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I have a clue.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -168,8 +168,8 @@
   "offset": 279,
   "jp": "「えっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -180,8 +180,8 @@
   "offset": 294,
   "jp": "「これよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -192,8 +192,8 @@
   "offset": 309,
   "jp": "「海の家のサービスチケットじゃないの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aren't these service tickets for a beach house?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "offset": 352,
   "jp": "「しかも８人分もあるぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's enough for eight people, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "offset": 381,
   "jp": "「これが手掛かりなの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This is a clue?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -228,8 +228,8 @@
   "offset": 410,
   "jp": "「ええ、事件現場で見つけたの……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. I found them at the scene of the crime...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -240,8 +240,8 @@
   "offset": 449,
   "jp": "「事件現場ってことは……２－Ｃの教室？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "By the scene of the crime, you mean... classroom 2-C?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -252,8 +252,8 @@
   "offset": 494,
   "jp": "「そう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -264,8 +264,8 @@
   "offset": 507,
   "jp": "「そんな大事なこと、どうして今まで黙ってたんだよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why didn't you say something that important before now!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -276,8 +276,8 @@
   "offset": 562,
   "jp": "「言い出すキッカケがなくて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I never found the right moment...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -300,8 +300,8 @@
   "offset": 608,
   "jp": "「高野先輩……ワザと黙ってたんですね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Takano-senpai... You kept quiet on purpose, didn't you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -312,8 +312,8 @@
   "offset": 651,
   "jp": "「何のことやら……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I have no idea what you mean...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -324,8 +324,8 @@
   "offset": 676,
   "jp": "「これはきっと重要な手掛かりに違いないわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This has got to be a vital clue!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -336,8 +336,8 @@
   "offset": 723,
   "jp": "「事件解決のカギは海にあるのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The key to solving the case lies at the sea!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -361,8 +361,8 @@
   "offset": 769,
   "jp": "「海！　行く行く！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The sea!? I'm in, I'm in!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -373,8 +373,8 @@
   "offset": 794,
   "jp": "「うわっ、今鳥……お前どっから湧いてきやがった」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa, Imadori... Where the heck did you spring up from?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "offset": 847,
   "jp": "{T:9D808080}「美コちんの行くとこなら、どこでも現れるのさ」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:9D808080}Wherever Miko-chin goes, I will appear!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -397,8 +397,8 @@
   "offset": 906,
   "jp": "「やめろ、気持ち悪い」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Cut it out, you're creeping me out.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -421,8 +421,8 @@
   "offset": 942,
   "jp": "「海か……肌を焼きてぇなーと思ってたところだから{T:9E808080}\nちょうどいい。俺も行くぜ」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The sea, huh... I was just thinkin' I could use a tan, {T:9E808080}so that works out great. I'm comin', too!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -445,8 +445,8 @@
   "offset": 1039,
   "jp": "「チケットが８人分あるなら、僕もいかないと一枚余っ\nてしまうな……{T:9F808080}仕方ない僕もついて行こうじゃないか」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If there are tickets for eight, then one would go to waste without me... {T:9F808080}I have no choice. I, too, shall accompany you!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -457,8 +457,8 @@
   "offset": 1153,
   "jp": "「せっかくの夏休みだし、\nみんなでパーッと行きましょう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It is summer vacation, after all. Let's all go and have a grand time.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -469,8 +469,8 @@
   "offset": 1213,
   "jp": "「そうだな。思いっきり楽しむか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, let's go all out and enjoy ourselves!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -481,8 +481,8 @@
   "offset": 1250,
   "jp": "「愛理ちゃん、美コちゃん、あくまで事件の捜査なんだ\nからね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eri-chan, Miko-chan, we're only going there to investigate the case, okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -493,8 +493,8 @@
   "offset": 1314,
   "jp": "「分かってる分かってる」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, yeah, we know.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -505,8 +505,8 @@
   "offset": 1343,
   "jp": "「かたいコトいいっこなしよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, don't be so stuffy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -517,8 +517,8 @@
   "offset": 1376,
   "jp": "「もう、本当に大丈夫かな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Honestly, is this really going to be okay...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -529,8 +529,8 @@
   "offset": 1411,
   "jp": "「まあ、いいじゃない。\nもともとみんなでプールにでも行こうって、計画立てて\nたところだし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why not? We were already planning to go to the pool together.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
   "offset": 1504,
   "jp": "「行き先がプールから海に変わっても、大した違いじゃ\nないわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Pool or sea, it makes little difference.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -553,8 +553,8 @@
   "offset": 1568,
   "jp": "「晶ちゃんまでそんなこと言って……。\n海には捜査をしに行くんだからね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Not you, too, Akira-chan... We're going to the sea to investigate, remember!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -565,8 +565,8 @@
   "offset": 1642,
   "jp": "「もちろんよ。\n天満、事件解決のカギを見つけに行きましょう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Of course. Let's go and find the key to solving the case, Tenma.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -577,8 +577,8 @@
   "offset": 1706,
   "jp": "「えっ……うん。\nじゃあ、海へ出発！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...? Y-Yeah! Okay, off to the sea we go!",
+  "status": "done",
   "notes": ""
  }
 ]

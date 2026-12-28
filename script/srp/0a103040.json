@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「ど、どうした、塚本」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What's wrong, Tsukamoto?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 45,
   "jp": "「えっ？　ううん、何でもない何でもないよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Oh, nothing! It's nothing at all!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 92,
   "jp": "「で、考えはまとまったのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So, you got your thoughts together?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 127,
   "jp": "「あ、えっと……烏丸君が教室にいた理由がどうしても\nわからないの……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, um... I just can't figure out why Karasuma-kun was in the classroom...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 201,
   "jp": "「確かにあいつは補習も部活も関係なさそうだな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, can't see him havin' remedial classes or a club to go to...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 256,
   "jp": "「ねえ、晶ちゃんはどうしてだと思う？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Akira-chan, why do you think he was there?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 299,
   "jp": "「あれ……晶ちゃん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...? Akira-chan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 337,
   "jp": "「さっきまでいたのに……どこに行ったのかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She was here just a minute ago... Where did she go?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 390,
   "jp": "播磨君に聞く\n自ら推理する{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Ask Harima-kun\\nDeduce it myself",
+  "status": "done",
   "notes": ""
  }
 ]

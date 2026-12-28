@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「やっぱりちゃんとお願いするのが一番だよね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I knew it. The best way is just to ask her properly!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "offset": 71,
   "jp": "「姉ヶ崎先生、実は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Anegasaki-sensei, the truth is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 111,
   "jp": "「ン？　どーしたの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? What's the matter?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,8 +92,8 @@
   "offset": 138,
   "jp": "「わたし、カラいの苦手なんです……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I can't handle spicy food...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,8 +104,8 @@
   "offset": 179,
   "jp": "「あら、そーなんだー。\nよく挑戦したね～、カラいのにあたる確率のほうが高い\nのに」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh my, really? And you still took the challenge? How brave! You had a better chance of getting a spicy one than not!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "offset": 264,
   "jp": "「だって、あたったらタダだって言うから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But they said it was free if I got it right...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,8 +128,8 @@
   "offset": 313,
   "jp": "「そっか。学生さんにはそれが何より魅力よね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see. For a student, nothing's more tempting than that!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,8 +140,8 @@
   "offset": 362,
   "jp": "「あの、お金はちゃんと払うから……\n普通のカレーに換えてもいいですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, I promise I'll pay for it... so could I swap this for a normal curry?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 438,
   "jp": "「いいけど、でも……\nそしたら普通のカレーの値段と、キャンペーンカレーの\n値段と両方取られちゃうよ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You could, but... then you'd be charged for the normal curry AND the campaign curry, you know?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 543,
   "jp": "「え～～～！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaaat!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "offset": 564,
   "jp": "「それじゃあ、最初からお金出して普通のカレー食べた\nほうが良かったじゃない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then I'd have been better off paying for a normal curry in the first place!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,8 +188,8 @@
   "offset": 646,
   "jp": "「やっぱり我慢して激辛カレー食べようかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe I should just grin and bear it and eat the super-spicy curry...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "offset": 697,
   "jp": "「なーんてね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Just kidding!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,8 +212,8 @@
   "offset": 716,
   "jp": "「え？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,8 +224,8 @@
   "offset": 729,
   "jp": "「ヒミツにしといてあげるから、正解のカレー食べてい\nいよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll keep it a secret, so go ahead and have the right curry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,8 +236,8 @@
   "offset": 793,
   "jp": "「わ～、姉ヶ崎先生ありがとー！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yaaay! Thank you, Anegasaki-sensei!",
+  "status": "done",
   "notes": ""
  }
 ]

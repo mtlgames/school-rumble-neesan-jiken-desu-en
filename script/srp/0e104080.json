@@ -26,8 +26,8 @@
   "offset": 9,
   "jp": "「……ただいま」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I'm back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,8 +52,8 @@
   "offset": 39,
   "jp": "「あ、刑部先生」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, Osakabe-sensei!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "offset": 69,
   "jp": "「補習はもう終わったんですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is the remedial class over already?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "offset": 106,
   "jp": "「ああ、それなんだが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, about that...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "offset": 137,
   "jp": "「補習が始まるなり『この夏のご予定は？』とか\n『いっしょに海に行きませんか』とかしつこく聞いて\nくるので、面倒になって自習にしてしまったよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The moment the remedial class began, it was \"Any plans this summer?\" and \"Won't you come to the beach with us?\" It got so tiresome that I told them to study on their own.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "offset": 280,
   "jp": "「は、はあ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Oh, I see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "offset": 301,
   "jp": "「それよりこの香り……インドの秘境、ベラマッチャ\n地方の茶葉だな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Never mind that. This aroma... It's tea from the Beramatcha region, that unexplored corner of India, isn't it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,8 +154,8 @@
   "offset": 380,
   "jp": "「さすがは刑部先生……よくわかりましたね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Impressive as ever, Osakabe-sensei... You could tell.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -166,8 +166,8 @@
   "offset": 427,
   "jp": "「ふふっ……やはり部長の仕業か」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh... So this was the president's doing after all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -178,8 +178,8 @@
   "offset": 464,
   "jp": "「ええ、あるルートから巡ってきたもので」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. It came my way through a certain channel.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "offset": 509,
   "jp": "「まさかとは思うが、やばいものには手を出していな\nいだろうな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I trust you haven't been dabbling in anything dangerous?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,8 +202,8 @@
   "offset": 577,
   "jp": "「ええ、ご安心を。アシが付くようなシロモノではあ\nりませんから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Rest assured. It's nothing that could be traced back to us...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -214,8 +214,8 @@
   "offset": 649,
   "jp": "「あ、あのぉ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Um...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "offset": 672,
   "jp": "「ああ、すまない。私もそのお茶を頂こうかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, sorry. Could I have some of that tea as well?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -238,8 +238,8 @@
   "offset": 723,
   "jp": "「は、はい。今いれてきますね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yes, of course. I'll make some right now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -263,8 +263,8 @@
   "offset": 769,
   "jp": "「高野先輩も謎の多い人だけれど、刑部先生も時々謎\nめいたことを口にする……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Takano-senpai is full of mysteries, but Osakabe-sensei says some enigmatic things at times, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -275,8 +275,8 @@
   "offset": 849,
   "jp": "「八雲君、その顔は私たちのことがよくわからない、\nと言いたいようだね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo-kun, that face of yours says you can't make head or tail of us.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -287,8 +287,8 @@
   "offset": 923,
   "jp": "「い、いえ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-No, it's fine...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -299,8 +299,8 @@
   "offset": 944,
   "jp": "「ふふ……世の中には、まだまだ知らない味が埋もれ\nている……そういうこと、八雲」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heh... The world is still full of buried, unknown flavors... That's all it is, Yakumo.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -311,8 +311,8 @@
   "offset": 1028,
   "jp": "「そ、そうですか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Oh, I see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -323,8 +323,8 @@
   "offset": 1055,
   "jp": "「今日の高野先輩、いつも以上にミステリアスだ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Takano-senpai is even more mysterious than usual today...",
+  "status": "done",
   "notes": ""
  }
 ]

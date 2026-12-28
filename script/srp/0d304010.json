@@ -8,8 +8,8 @@
   "offset": 0,
   "jp": "組み合わせはクジ引きで",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Drawing Lots for Partners",
+  "status": "done",
   "notes": ""
  },
  {
@@ -37,8 +37,8 @@
   "offset": 32,
   "jp": "「おっ！　けっこういい感じのコートじゃん！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ooh! This court's pretty darn nice!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 92,
   "jp": "「さっさとチーム分けしちゃいましょう。\n男どもが騒がしいから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's hurry up and split into teams. The boys are making a racket...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 171,
   "jp": "「ぜってー天満ちゃんと組んでやる……\nでも、どうやって誘えばいいのか\nわからねぇ……むむむっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm gonna team up with Tenma-chan no matter what... But I got no clue how to ask her... Hrrrmmm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 277,
   "jp": "「僕と八雲君なら最強のタッグが組めるぞ！\nともに勝利を目指そうじゃないか！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo-kun and I would make the mightiest of tag teams! Come, let us strive for victory together!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 368,
   "jp": "「美～コちーんっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Miiiko-chiiin!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   "offset": 402,
   "jp": "「あー、もう～……鬱陶しい！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aah, jeez... What a pain in the neck!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,8 +184,8 @@
   "offset": 448,
   "jp": "「あの……私は本当に見ているだけで……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... I really would be fine just watching...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -196,8 +196,8 @@
   "offset": 493,
   "jp": "「だめだよ。\n八雲ちゃんが入ってくれなきゃ、人数合わないもん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No can do. If you don't play, Yakumo-chan, we won't have even numbers.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -208,8 +208,8 @@
   "offset": 559,
   "jp": "「でも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -220,8 +220,8 @@
   "offset": 576,
   "jp": "「花井のことなんか、気にしなくていいって。\n八雲ちゃん、スポーツ苦手じゃないだろ？\nだったら、自信持って参加しろよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't you worry about Hanai. You're not bad at sports, are you, Yakumo-chan? Then have a little confidence and join in!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -232,8 +232,8 @@
   "offset": 697,
   "jp": "「え、あ……はい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, um... Okay.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -244,8 +244,8 @@
   "offset": 720,
   "jp": "「よーし、決まりだな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right, that settles it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -256,8 +256,8 @@
   "offset": 749,
   "jp": "「で、組み合わせなんだが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now, about the pairs...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "offset": 791,
   "jp": "「はい、クジ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Here. Draw a lot.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,8 +293,8 @@
   "offset": 810,
   "jp": "「おおっ、サンキュッ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ooh, thank...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,8 +305,8 @@
   "offset": 841,
   "jp": "「……って、妙に用意がいいじゃねーか……\n何か企んでるのか？\nでも、見たところ、ただのアイスの棒だよな……\n平気か……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Wait, she's awfully well prepared... Is she up to something? But they look like regular old ice pop sticks to me... Guess it's okay...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,8 +317,8 @@
   "offset": 963,
   "jp": "「１本引いて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Draw one.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,8 +329,8 @@
   "offset": 982,
   "jp": "仕組みを訊く\nツッコミを入れる{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Ask how it works\\nCall her out on it",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "花井と歩く帰り道",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Walking Home with Hanai",
+  "status": "done",
   "notes": ""
  },
  {
@@ -36,8 +36,8 @@
   "offset": 26,
   "jp": "「怪我はないか、周防？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Are you hurt, Suou?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 64,
   "jp": "「あ……あたしは大丈夫だけど……。\n花井の方こそ、痛かったんじゃないのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah, I'm fine, but... What about you, Hanai? Didn't that hurt?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 144,
   "jp": "「痛い？　何がだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hurt? Did what hurt?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 169,
   "jp": "「あたしの正拳、手で受け止めただろ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You caught my punch with your bare hand, remember?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 212,
   "jp": "「はっはっはっはっはっ……。\nあの程度の拳、どうということはない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hahahahaha... A mere punch of that level is nothing to me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 293,
   "jp": "「むっ！　あたしの渾身の一撃を、あの程度、だと！？\nしかも、笑って……何かムカつく……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey! I put everything I had into that punch, and it's \"a mere punch of that level\"!? And he's laughing about it... That kinda ticks me off...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 385,
   "jp": "「しかし、なぜ一条君と果たし合いなど？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But why were you dueling with Ichijo-kun, of all people?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 430,
   "jp": "訳が解らない\nただケンカを買っただけ\nあれはスパーリングだ{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "I don't get it either\\nShe wanted a fight, so I took it\\nWe were just sparring",
+  "status": "done",
   "notes": ""
  }
 ]

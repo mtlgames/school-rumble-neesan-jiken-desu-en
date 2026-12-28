@@ -22,8 +22,8 @@
   "offset": 11,
   "jp": "「こ、これはちょっと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Th-This is a bit...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "offset": 42,
   "jp": "「たしかに口当たりは悪くないけど、香りが強烈で味も\n何も打ち消してしまって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It does go down smoothly, but the aroma is so strong that it wipes out the taste and everything else...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 135,
   "jp": "「……先輩、なかなかおいしいじゃないですか！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Senpai, this is really quite delicious!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 186,
   "jp": "「そ、そうなの……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-It is...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 220,
   "jp": "「そうか……八雲、キミはどうかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see... What about you, Yakumo?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 270,
   "jp": "「あ、そ、その……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, w-well, um...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 295,
   "jp": "「その感じでは、お口に合わなかったみたいね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "By the look of you, it wasn't to your taste.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 344,
   "jp": "「す、すみません……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-I'm sorry...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 371,
   "jp": "「謝ることはないよ。人それぞれ、好みは色々という\nことだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No need to apologize. To each their own.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 435,
   "jp": "「せっかくおすそわけしてもらったのに、悪いことを\nしちゃったかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She went out of her way to share it with us... I feel bad about that...",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「きゃあああっ！　キ、キリン～～～！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eeeek! A-A giraaaffe!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 63,
   "jp": "「な、なんだありゃ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What the heck is that!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 101,
   "jp": "「ピョートル……悪いな、呼び出して。\nお前に協力してもらいたいことがあってな……。\n頼んでもいいか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Pyotr... Sorry for callin' ya out here. I need your help with somethin'... Can I ask ya a favor?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 206,
   "jp": "「……そうか。\n頼まれてくれるか、ありがとうな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I see. You'll do it for me? Thanks, pal.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 258,
   "jp": "「今、人を捜してるんだ。\n塚本天満っていう名前で……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm lookin' for somebody. Her name's Tenma Tsukamoto, and...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 316,
   "jp": "俺の…好きな子だ\n笑顔の可愛い子だ\n心の優しい子だ{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "She's... the girl I like.\\nShe's got a cute smile.\\nShe's got a kind heart.",
+  "status": "done",
   "notes": ""
  }
 ]

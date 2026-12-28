@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「播磨君、夏休みは何か予定ある？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun, got any plans for summer vacation?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 57,
   "jp": "「俺は一年中多忙だからな……スケジュールを確認して\nみねえことには分からねえけど……たぶんヒマだと」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm a busy man all year round, see... Can't say for sure till I check my schedule... but I'm probably free.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,8 +78,8 @@
   "offset": 168,
   "jp": "「播磨君は無理っと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun can't make it. Noted.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,8 +90,8 @@
   "offset": 197,
   "jp": "「て、てめぇ、勝手に決めるなよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-Hey! Don't you go decidin' that for me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,8 +102,8 @@
   "offset": 234,
   "jp": "「多忙なんでしょ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're a busy man, aren't you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -114,8 +114,8 @@
   "offset": 259,
   "jp": "「播磨君、忙しいの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Are you busy, Harima-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "offset": 286,
   "jp": "「いや、ヒマだよ、ヒマヒマ。夏休みのスケジュールは\n真っ白。もうヒマ過ぎて目が回りそうなくらいだぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nah, I'm free! Free, free! My summer schedule's a blank page. I'm so free it's makin' my head spin!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "offset": 390,
   "jp": "「複雑な言い回しね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What a complicated way to put it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,8 +150,8 @@
   "offset": 415,
   "jp": "「それじゃあ、播磨君も一緒にプールへ行こっ。\nきっと楽しいよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then come to the pool with us, Harima-kun! It'll be so much fun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "offset": 481,
   "jp": "「そこまで頼まれちゃ仕方ねえな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, if you're gonna beg me like that, guess I got no choice...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,8 +174,8 @@
   "offset": 522,
   "jp": "「嫌ならいいのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You don't have to come.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,8 +186,8 @@
   "offset": 545,
   "jp": "「行く！　行くぜ！　ぜってぇ行く！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm goin'! I'm goin', all right!? I'm goin' if it kills me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -198,8 +198,8 @@
   "offset": 586,
   "jp": "「それじゃあ、決まりね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then it's settled!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -210,8 +210,8 @@
   "offset": 615,
   "jp": "「あとの詳しいことは補習が終わってから考えましょ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We can work out the details after your remedial class.",
+  "status": "done",
   "notes": ""
  }
 ]

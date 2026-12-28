@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「いーじゃないの、休憩くらい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, what's wrong with a little break?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 53,
   "jp": "「だよねー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I know, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 79,
   "jp": "「とにかく、まずは犯人を捕まえなきゃ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Anyway, first we have to catch the culprit!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,8 +104,8 @@
   "offset": 131,
   "jp": "「まぁ仕方ないわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, it can't be helped.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "offset": 156,
   "jp": "「あれ？　刑部先生じゃない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Isn't that Osakabe-sensei?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 200,
   "jp": "「お、ちょうどいいところで会った」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, just the people I needed.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -159,8 +159,8 @@
   "offset": 239,
   "jp": "「先生、どうしたんですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's the matter, Sensei?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "offset": 272,
   "jp": "「この辺に、郵便局に抜ける\n裏道があった気がするんだが……分かるか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I seem to recall a back road around here that leads to the post office... Do you know it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -183,8 +183,8 @@
   "offset": 346,
   "jp": "「ここからだとちょっと分かりにくいわよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's a little hard to find from here, isn't it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,8 +209,8 @@
   "offset": 402,
   "jp": "「大通りから行ったほうがいいですよ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You'd be better off taking the main street.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,8 +221,8 @@
   "offset": 445,
   "jp": "「君たちはいま手が放せないのかな？\n案内してもらえるとありがたいが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Do you all have your hands full at the moment? I'd be grateful if you could show me the way...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,8 +233,8 @@
   "offset": 521,
   "jp": "「あ、あの……\n案内したいんですけど……いま尾行……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Um... I'd love to show you, but... right now we're tailing...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,8 +245,8 @@
   "offset": 579,
   "jp": "「あ、ちょっと野暮用がありまして……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Er, there's this little errand we've gotta take care of...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,8 +257,8 @@
   "offset": 622,
   "jp": "「なにを尾行してるんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tailing what?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,8 +269,8 @@
   "offset": 653,
   "jp": "「聞かれたよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She heard you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "offset": 676,
   "jp": "「あ、あの……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Um...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -306,8 +306,8 @@
   "offset": 708,
   "jp": "「こうなったら変に隠しても怪しいだけね。\n正直に話そう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now it'll only look suspicious if we try to hide it. I'll just be honest.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -318,8 +318,8 @@
   "offset": 768,
   "jp": "「そうよ、先生なんだから\n何か力を貸してくれるかもしれないし！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah! She's a teacher, so maybe she'll even help us out!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,8 +330,8 @@
   "offset": 836,
   "jp": "「実は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The truth is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -342,8 +342,8 @@
   "offset": 853,
   "jp": "「言うのか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're telling her!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -354,8 +354,8 @@
   "offset": 874,
   "jp": "「友達が、カレーのスパイスまみれになって\n気絶するって事件が続いてて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's been a string of cases where our friends keep getting knocked out and covered in curry spice...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -366,8 +366,8 @@
   "offset": 952,
   "jp": "「スパイスまみれで気絶？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Knocked out and covered in spice?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -378,8 +378,8 @@
   "offset": 983,
   "jp": "「その犯人を捜すために、いま花井君に\nおとりになってもらってるんです」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We're looking for the culprit, so Hanai-kun's being our decoy right now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -390,8 +390,8 @@
   "offset": 1057,
   "jp": "「……それで彼を尾行しているのか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...And that's why you're tailing him...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -402,8 +402,8 @@
   "offset": 1100,
   "jp": "「はい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, ma'am.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -414,8 +414,8 @@
   "offset": 1113,
   "jp": "「私は極めてクールに\n天満に付き合っているだけですわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm merely keeping Tenma company. With the utmost cool.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -426,8 +426,8 @@
   "offset": 1171,
   "jp": "「なるほど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -438,8 +438,8 @@
   "offset": 1188,
   "jp": "「先生、犯人に心当たりないですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sensei, do you have any idea who the culprit is?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   "offset": 1229,
   "jp": "「その犯人は……私だ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The culprit... is me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -474,8 +474,8 @@
   "offset": 1265,
   "jp": "「ええっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -486,8 +486,8 @@
   "offset": 1284,
   "jp": "そんなはずない！\n本当なの！？{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "That can't be true!\\nIs that true!?",
+  "status": "done",
   "notes": ""
  }
 ]

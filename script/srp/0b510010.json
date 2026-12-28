@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "花井倒れる",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai Goes Down",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "offset": 20,
   "jp": "「天満ちゃんの声は、たしかこっちの方から……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm pretty sure Tenma-chan's voice came from over here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 82,
   "jp": "「無事でいてくれよ……天満ちゃん。\nすぐにすっ飛んで行くからなっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Please be safe, Tenma-chan... I'm comin' to you at top speed!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "offset": 163,
   "jp": "「おい、しっかりしろっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, stay with us!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "offset": 196,
   "jp": "「この声は、周防だな？\nあそこの曲がり角から聞こえてきたが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's Suou's voice, ain't it? Sounded like it came from around that corner...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "offset": 264,
   "jp": "「おい！　大丈夫か……！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey! You all right...!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 306,
   "jp": "「あっ……播磨君！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah... Harima-kun!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "offset": 333,
   "jp": "「塚本……何があったんだ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto... What happened here...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 370,
   "jp": "「……ん？\nそこに倒れてるのは、メガネ……だよな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Hm? That guy lyin' there... That's Four-Eyes, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 426,
   "jp": "「つーことは、さっきの悲鳴は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So that scream just now was...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,8 +197,8 @@
   "offset": 465,
   "jp": "「うん……わたしだよ。\n花井君がこんなになってるのを見つけて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah... That was me. I found Hanai-kun like this, and...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,8 +209,8 @@
   "offset": 535,
   "jp": "「そうか……襲われたのがコイツで安心したぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see... Man, what a relief it was just him that got attacked.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -239,8 +239,8 @@
   "offset": 591,
   "jp": "「播磨君、それ正直すぎ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun, that was a little too honest.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -251,8 +251,8 @@
   "offset": 620,
   "jp": "「にしても、こりゃひでェな……。\nあの花井が、完全にノビてるじゃねーか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Still, this is pretty bad... I mean, it's Hanai, and he's out stone cold.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -263,8 +263,8 @@
   "offset": 696,
   "jp": "「ちょっと調べさせてもらうわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let me take a look at him.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -275,8 +275,8 @@
   "offset": 733,
   "jp": "「鑑識さん、お願いします」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Forensics, he's all yours.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -287,8 +287,8 @@
   "offset": 764,
   "jp": "「おいおい……花井は死んでねーって」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, c'mon... Hanai's not dead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -299,8 +299,8 @@
   "offset": 805,
   "jp": "「うーーーん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -311,8 +311,8 @@
   "offset": 824,
   "jp": "「どうだ？　花井がやられた原因は分かったのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well? Did you figure out what took Hanai down?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -335,8 +335,8 @@
   "offset": 898,
   "jp": "「凶器らしきモノは、何もないわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There is nothing here that looks like a weapon.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "offset": 962,
   "jp": "「高野のヤツ……\nいまポケットに、何か隠さなかったか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Takano... Did she just stash somethin' in her pocket?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -371,8 +371,8 @@
   "offset": 1022,
   "jp": "「播磨君……何か不審なことでも？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun... Did you notice anything suspicious?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -383,8 +383,8 @@
   "offset": 1061,
   "jp": "「いや、別に……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nah, it's nothin'...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -395,8 +395,8 @@
   "offset": 1084,
   "jp": "「ならいいんだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good, then...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -407,8 +407,8 @@
   "offset": 1113,
   "jp": "「気のせい……だよな？\n一瞬だけしか見えなかったが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Just my imagination... right? I only saw it for a split second, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -419,8 +419,8 @@
   "offset": 1173,
   "jp": "「どことなく、烏丸からもらったスパイスのビンに\n見えなくもなかったっつーか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It kinda, sorta looked like that bottle of spice I got from Karasuma...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -447,8 +447,8 @@
   "offset": 1266,
   "jp": "「ヒゲ……ちょっとこっち来て」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whiskers... Come over here a minute.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -459,8 +459,8 @@
   "offset": 1301,
   "jp": "「……ん？　なんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Hm? What is it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -471,8 +471,8 @@
   "offset": 1328,
   "jp": "「いいから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Just come...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -483,8 +483,8 @@
   "offset": 1349,
   "jp": "「ったく、強引な女だな……。\nそういうトコは直した方がいいぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sheesh, you're one pushy woman... You oughta work on that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -495,8 +495,8 @@
   "offset": 1415,
   "jp": "「大きなお世話よ。\nそれよりアンタ、怪我の方は大丈夫なの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mind your own business. More importantly, are your injuries all right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -507,8 +507,8 @@
   "offset": 1479,
   "jp": "「あん？\nどういう風の吹き回しだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? What's gotten into you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -519,8 +519,8 @@
   "offset": 1519,
   "jp": "「別に……。\nただ、思ったより深く入った……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nothing... It's just, it went in deeper than I thought...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -531,8 +531,8 @@
   "offset": 1569,
   "jp": "「……じゃなくて！\n深い傷みたいだったから、大丈夫かな……って」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I mean! It looked like a deep wound, so I wondered... if you were all right...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -543,8 +543,8 @@
   "offset": 1637,
   "jp": "「お嬢……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Princess...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -555,8 +555,8 @@
   "offset": 1654,
   "jp": "心配してくれるのか？\nバカにしないのか？\n調子狂うぜ{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "You're worried about me?\\nNot gonna make fun of me?\\nYou're throwin' me off here",
+  "status": "done",
   "notes": ""
  }
 ]

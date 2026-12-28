@@ -27,8 +27,8 @@
   "offset": 9,
   "jp": "「カレーよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...curry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,8 +76,8 @@
   "offset": 59,
   "jp": "「犯人は……カレー？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The culprit is... curry?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "offset": 93,
   "jp": "「天満……一体どういう推理をしてしまったの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma... What kind of deduction did you just make?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "offset": 144,
   "jp": "「あのね、カレーがこの地球上をカレーだらけにしてし\nまおうと企んでるの！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You see, curry is plotting to cover the entire planet in curry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -143,8 +143,8 @@
   "offset": 231,
   "jp": "「……な、なに言ってるの？　このコは」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Wh-What is this girl talking about?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 283,
   "jp": "「烏丸が消えたショックが大きすぎたのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe the shock of losing Karasuma was too much for her.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -181,8 +181,8 @@
   "offset": 330,
   "jp": "「……で？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...And?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 347,
   "jp": "「烏丸君はその手先として誘拐されたのよ！\nなんたって、烏丸君は大のカレー好きだもんね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun was kidnapped to be its minion! After all, nobody loves curry more than Karasuma-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,8 +217,8 @@
   "offset": 450,
   "jp": "「カレーの陰謀に利用される前に、必ずわたしが捜し出\nしてみせるわ、烏丸君！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll find you before you're used in curry's evil plot, I promise, Karasuma-kun!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "offset": 532,
   "jp": "「で、その犯人のカレーはどうやれば\n捕まえられんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So how do we catch this curry culprit of yours?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -241,8 +241,8 @@
   "offset": 590,
   "jp": "「え？　それは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Well, that's...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -253,8 +253,8 @@
   "offset": 615,
   "jp": "「そうよ、犯人ったって『人』じゃなくて『カレー』な\nんでしょ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Exactly. This whodunit doesn't even have a \"who\". It only has \"curry\", right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,8 +265,8 @@
   "offset": 683,
   "jp": "「え、えとね、それはその……カレー星人てのがいてね\nその母船に行って……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Ummm, well, you see, that's... There are these Curry Aliens, and we go to their mother ship, and...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -277,8 +277,8 @@
   "offset": 761,
   "jp": "「姉さん、無理しないで……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san, please don't strain yourself...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -289,8 +289,8 @@
   "offset": 794,
   "jp": "「な、現実的じゃないだろ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "See? It's not exactly realistic, is it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,8 +301,8 @@
   "offset": 827,
   "jp": "「あ～あ、天満の変な妄想に付き合ってないでデートに\nでも行こうかしら」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, well. Maybe I'll go on a date instead of humoring Tenma's bizarre fantasies.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -313,8 +313,8 @@
   "offset": 901,
   "jp": "「あ～ん、待ってよ愛理ちゃーん！\nもうちょっとで犯人わかりそうなんだから～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Waaah, wait, Eri-chaaan! I'm this close to figuring out who the culprit iiis!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -325,8 +325,8 @@
   "offset": 983,
   "jp": "「そうでもなさそうだけど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It doesn't look that way.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -337,8 +337,8 @@
   "offset": 1014,
   "jp": "「ううん、もうちょっとなのよ！\nカレーがらみだってことは間違いないんだから！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, I'm really close! I just know this has something to do with curry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -349,8 +349,8 @@
   "offset": 1096,
   "jp": "「まぁ、そこだけは間違っていないみたいね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, you don't seem to be wrong about that part.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -361,8 +361,8 @@
   "offset": 1143,
   "jp": "「カレーがらみなら、カレー職人とかじゃーないのー？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If it's about curry, then isn't it a curry chef or sooomething?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -373,8 +373,8 @@
   "offset": 1200,
   "jp": "「それだあ～～～！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's iiiiit!!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "offset": 1227,
   "jp": "「え？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -397,8 +397,8 @@
   "offset": 1240,
   "jp": "「愛理ちゃん、でかした！！\n犯人はカレー職人よ！　間違いないわ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eri-chan, you're a genius!! The culprit is a curry chef! There's no doubt about it!!",
+  "status": "done",
   "notes": ""
  }
 ]

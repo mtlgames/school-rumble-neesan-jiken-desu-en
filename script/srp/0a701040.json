@@ -23,8 +23,8 @@
   "offset": 11,
   "jp": "「ああ～～～～～～っ！！\n恥ずかし～～～～～～～～いっ！！\nわたしってば何てコトをしちゃったんだろ～～っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aaaaaaah!! I'm so embarraaaaaassed!! Why did I have to go and do a thing like thaaat!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -35,8 +35,8 @@
   "offset": 124,
   "jp": "「烏丸君も、今鳥君も、播磨君も、花井君も……\nみんなみんな推理が外れまくって……\n女子高生探偵、失格だわ～～～～～～っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun, Imadori-kun, Harima-kun, Hanai-kun... My deductions were wrong about every single one of them... I'm a total failure as a schoolgirl detective!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 251,
   "jp": "「うう……みんな呆れてるだろうな……\n怒っている人もいたりして……\n{T:DC808080}烏丸君とか……烏丸君とか……烏丸君とか……\nああ……っ」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uuugh... Everybody must be so sick of me... Some of them might even be angry... {T:DC808080}Like Karasuma-kun... or Karasuma-kun... or Karasuma-kun... Ohhh...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 394,
   "jp": "「……誰ぇ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Who is iiit...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,8 +113,8 @@
   "offset": 426,
   "jp": "「姉さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "offset": 445,
   "jp": "「八雲……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,8 +137,8 @@
   "offset": 462,
   "jp": "「烏丸さんが、これを……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-san asked me to give you this...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 493,
   "jp": "「烏丸君の…スパイス……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun's... spice...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "offset": 526,
   "jp": "{T:DD808080}「このスパイスが完成したのは姉さんのおかげだって…\nありがとうって……言ってた」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:DD808080}He said he finished this spice because of you, Nee-san... and he said thank you...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 618,
   "jp": "「スパイスをくれるってことは、許してくれるのね……\nありがとう、烏丸君……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If he's giving me his spice, that means he forgives me... Thank you, Karasuma-kun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 698,
   "jp": "「八雲っ、このスパイスでカレーを作って」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo! Make me some curry with this spice!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,8 +197,8 @@
   "offset": 743,
   "jp": "{T:DE808080}「姉さん……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:DE808080}Nee-san...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,8 +209,8 @@
   "offset": 770,
   "jp": "「ねっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,8 +221,8 @@
   "offset": 785,
   "jp": "「うん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,8 +233,8 @@
   "offset": 798,
   "jp": "「よーし、材料買いに行かなきゃ！\n行こ、八雲！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right! We've got to go buy the ingredients! Let's go, Yakumo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,8 +245,8 @@
   "offset": 850,
   "jp": "「うんうん……美味しい、美味しい！\nさすが八雲だね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mmm, mmm... Yummy, yummy! That's my Yakumo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,8 +257,8 @@
   "offset": 908,
   "jp": "「烏丸さんのスパイスがとてもいいから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's because Karasuma-san's spice is so good...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,8 +269,8 @@
   "offset": 955,
   "jp": "「それは当然なんだけど、\nやっぱり作るヒトが上手だから美味しいのよ！\nわたしじゃこうはいかないよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, that goes without saying, but it's yummy because the person cooking it is good, too! I could never make it like this.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "offset": 1056,
   "jp": "「姉さんも作ってみない？\nまだ、スパイス残っているから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why don't you try making it too, Nee-san? There's still some spice left.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,8 +293,8 @@
   "offset": 1116,
   "jp": "「ホント？　やった～～っ！\nしばらくは烏丸君のカレーを食べられるのね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Really? Yaaay! I'll get to eat Karasuma-kun's curry for a while!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,8 +305,8 @@
   "offset": 1192,
   "jp": "「えっ、毎日カレー？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... curry every day?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,8 +317,8 @@
   "offset": 1219,
   "jp": "「うん、八雲よろしくねっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yep! I'm counting on you, Yakumo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,8 +329,8 @@
   "offset": 1252,
   "jp": "「烏丸君は一生懸命努力して\nこのカレーのスパイスを作ったのね……\nわたしももっとがんばらなきゃ！\nそして、いつか……烏丸君に……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun worked so, so hard to make this curry spice... I have to work harder, too! And then, someday... I'll tell Karasuma-kun...",
+  "status": "done",
   "notes": ""
  }
 ]

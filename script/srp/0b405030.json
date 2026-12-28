@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「アンタ、実はプロの編集者だろ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're really a pro editor, ain't you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 57,
   "jp": "「あっ……いえ……。\nフツーの高校生ですけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah... No... I'm just an ordinary high school student...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 111,
   "jp": "「そっか？\nそれにしちゃ、言うことがプロ並みだぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah? 'Cause you sure talk like a pro.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 165,
   "jp": "「ありがとうございます……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you very much...",
+  "status": "done",
   "notes": ""
  }
 ]

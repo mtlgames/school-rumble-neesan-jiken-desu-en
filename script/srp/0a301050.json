@@ -24,8 +24,8 @@
   "offset": 9,
   "jp": "「さーて、なにしようかな……あ、あれは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now then, what should I do...? Oh, is that...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -36,8 +36,8 @@
   "offset": 58,
   "jp": "「おーい、カレリンじゃない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heeey! If it isn't Karelin!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -62,8 +62,8 @@
   "offset": 102,
   "jp": "「あ、塚本さん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, Tsukamoto-san!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,8 +74,8 @@
   "offset": 125,
   "jp": "「カレリンも遊びに来たの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Did you come here to have fun too, Karelin?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "offset": 158,
   "jp": "「カレリンって呼ぶのは、ちょっと……\n私はトレーニングで、砂浜を走ろうと思って」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, I'd rather you didn't call me Karelin... I'm training. I thought I'd go for a run on the beach.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 242,
   "jp": "「まさか、学校から走ってここまで来たの！？\nすごーい！　わたしたち電車なのに！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't tell me you ran all the way here from school!? Wooow! And we took the train!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "offset": 326,
   "jp": "「そんな、いつものことだから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, no, I do it all the time...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 376,
   "jp": "「そうだ！　せっかく海で会ったんだから\n一緒に遊ばないって誘ってみようかな？\n今鳥君もいるし……\nでも、トレーニング忙しいかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I know! Since we ran into each other at the beach, why don't I ask her to hang out with us? Imadori-kun's here, too... But maybe she's busy training...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -146,8 +146,8 @@
   "offset": 510,
   "jp": "一緒に遊ばない？\n今鳥君、呼んであげる！\nトレーニングがんばって！{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Want to hang out with us?\\nI'll call Imadori-kun for you!\\nGood luck with your training!",
+  "status": "done",
   "notes": ""
  }
 ]

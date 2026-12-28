@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「これは計画的犯行ね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This was a premeditated crime!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "offset": 45,
   "jp": "「どうして分かるんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How can you tell?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
   "offset": 74,
   "jp": "「死因が毒殺なら、前もって毒を用意しなきゃならない\nもの。\nまさか、いつも毒を持ち歩いているような人はいないだ\nろうし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If he died of poisoning, they had to get the poison ready beforehand. I don't think anybody carries poison around with them all the time...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 200,
   "jp": "「なるほど、そうだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I get it. Yeah, makes sense.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 227,
   "jp": "「怪しい人間を見たって目撃証言もないし、きっと犯人\nはよっぽど綿密な計画を立てていたに違いないわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And nobody saw anyone suspicious, either. The culprit must have planned it all out down to the tiniest detail!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "offset": 329,
   "jp": "「てことは、犯人はかなり頭のいいヤツだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So our culprit's got a real good head on their shoulders.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "offset": 376,
   "jp": "「そうね。生徒の中にいるとしたら、きっと成績も優秀\nなはずだわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Right. If it's one of the students, they must have excellent grades, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "offset": 444,
   "jp": "「クラス委員の花井なんか怪しいんじゃねえか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ain't that class rep Hanai lookin' kinda suspicious?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 493,
   "jp": "「花井君は成績優秀だけど、他にも頭のいい人はいるし\n先生が犯人だって可能性もあるから、彼に断定するこ\nとはできないわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai-kun does have excellent grades, but other people are smart, too, and the culprit could be a teacher. We can't say for certain that it's him.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 614,
   "jp": "「確かに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "True enough...",
+  "status": "done",
   "notes": ""
  }
 ]

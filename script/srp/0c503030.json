@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「……ねえ。\n晶は今の、どー思う？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Say, Akira. What do you make of that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 56,
   "jp": "「ん、どうして私に訊くの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm. Why ask me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 89,
   "jp": "「どーしてって……そりゃー晶なら\n天満より冷静に分析できそうだなーって\n思ったから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why? Well... because you're Akira, and I thought you could analyze it more calmly than Tenma...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 191,
   "jp": "「……なんで私が答えてんのよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Why am I the one answering questions...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 230,
   "jp": "「それはそうかも知れないけど……\n少しでも情報を持ってる方が有利よ。\n私は何も知らないから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That may be true... But whoever has more information has the advantage. And I don't know anything...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 329,
   "jp": "「あぅ……そっか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urgh... I see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 356,
   "jp": "「今までの天満の推理、当たってないとは\n言い切れないし……部分部分では\n核心に迫ってるかも知れないわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I can't say for certain that Tenma's deductions so far have been wrong... Bits and pieces of them may be close to the heart of it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 461,
   "jp": "「……言われてみると……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Now that you mention it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 501,
   "jp": "「ホラそこ！　おしゃべりしない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, you two! No chatting!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 540,
   "jp": "「あっ……ごめん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... Sorry...",
+  "status": "done",
   "notes": ""
  }
 ]

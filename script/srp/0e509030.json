@@ -27,8 +27,8 @@
   "offset": 9,
   "jp": "「あの、ＹＡＧＡＭＩ銀座の方に行ってみませんか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, why don't we try going toward Yagami Ginza?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,8 +53,8 @@
   "offset": 73,
   "jp": "「おう、やっぱりここらじゃ一番の繁華街だもんな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, makes sense. It's the busiest part of town around here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,8 +65,8 @@
   "offset": 126,
   "jp": "「はい、そうなりますね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, I suppose so.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,8 +77,8 @@
   "offset": 155,
   "jp": "「よぉし、じゃあ出発だ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right, let's move out.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "offset": 195,
   "jp": "「……姉さんたち、どこに行ったんだろう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I wonder where Nee-san and the others went.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -117,8 +117,8 @@
   "offset": 240,
   "jp": "「待っててくれよ、塚本………」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait for me, Tsukamoto.........",
+  "status": "done",
   "notes": ""
  },
  {
@@ -129,8 +129,8 @@
   "offset": 275,
   "jp": "「……ふぅ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Phew.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -141,8 +141,8 @@
   "offset": 292,
   "jp": "「播磨さん、やっぱり歩くのが早いな……\n気をつけないと、どんどん先に行ってしまう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-san really does walk fast... If I'm not careful, he'll leave me far behind.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -165,8 +165,8 @@
   "offset": 389,
   "jp": "「あれぇ……八雲ぉ～っ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, is that... Yakumooo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "offset": 420,
   "jp": "「あっ……サラ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... Sarah.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -206,8 +206,8 @@
   "offset": 450,
   "jp": "「よかった……花井先輩から無事に逃げられたんだね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank goodness... You managed to get away from Hanai-senpai, didn't you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,8 +218,8 @@
   "offset": 505,
   "jp": "「うん、それが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, well...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -230,8 +230,8 @@
   "offset": 530,
   "jp": "「ん？　なにかあったの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? Did something happen?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "offset": 561,
   "jp": "「えっと、あれからいろいろあって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, a lot has happened since then...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -254,8 +254,8 @@
   "offset": 604,
   "jp": "「だいじょうぶ？　何か困っているなら、\n私でよければ力になるからね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Are you all right? If you're in any trouble, I'm here to help, okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,8 +266,8 @@
   "offset": 676,
   "jp": "「うん……ありがとう、サラ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes... Thank you, Sarah.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -278,8 +278,8 @@
   "offset": 709,
   "jp": "「ふふっ、八雲が落ち込んでいると、私まで\nさびしくなっちゃうもんね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heehee, when you're feeling down, Yakumo, it makes me feel lonely, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -290,8 +290,8 @@
   "offset": 781,
   "jp": "「あ……ごめんね。これからバイトなんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... I'm sorry. I have to go to my part-time job now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -302,8 +302,8 @@
   "offset": 826,
   "jp": "「うん。じゃあ、がんばってね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay. Do your best.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,8 +314,8 @@
   "offset": 861,
   "jp": "「じゃあね、八雲。また部活でね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Bye, Yakumo. See you at the club.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -326,8 +326,8 @@
   "offset": 898,
   "jp": "「うん。じゃあね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. Bye.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -338,8 +338,8 @@
   "offset": 921,
   "jp": "「えっと、播磨さんは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's see, Harima-san is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -350,8 +350,8 @@
   "offset": 952,
   "jp": "「……いない。見失ってしまったみたい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...He's not here. It looks like I lost sight of him.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -362,8 +362,8 @@
   "offset": 995,
   "jp": "「姉さんたちも見つからない……播磨さんとも\nはぐれてしまうなんて……困ったな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I can't find Nee-san and the others... and now I've been separated from Harima-san, too... What should I do?",
+  "status": "done",
   "notes": ""
  }
 ]

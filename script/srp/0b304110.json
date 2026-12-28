@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「一進一退が続いています！\n両者全くの互角！\n八雲サン、ここまでの流れ、いかがでしょうかっ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Back and forth, back and forth! These teams are dead even! Yakumo-san, what do you think of the match so far!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 115,
   "jp": "「ええと……がんばってください、みなさん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... Please do your best, everyone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 162,
   "jp": "「それだけ～？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's aaall?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 192,
   "jp": "「もちろんがんばるとも！\n見守っていてくれたまえ、八雲君！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But of course I shall do my best! Do watch over me, Yakumo-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 265,
   "jp": "「はっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 280,
   "jp": "「花井！　余所見してんな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai! Eyes on the ball!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 313,
   "jp": "「むっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hrm!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,8 +156,8 @@
   "offset": 337,
   "jp": "「チャンスよ、ヒゲ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now's our chance, Whiskers!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -180,8 +180,8 @@
   "offset": 373,
   "jp": "「うるせぇ！　分かってる！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Shaddup! I know, I know!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "offset": 419,
   "jp": "「ここは確実に得点を狙いたいところ……。\n天満ちゃんへの想いを乗せて、叩きつけてやる！\n狙うは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I wanna make sure we score here... I'll put all my love for Tenma-chan into this and slam it down! And I'm aimin' for...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "offset": 522,
   "jp": "右隅だ！\n左隅だ！\nど真ん中だ！{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "The right corner!\\nThe left corner!\\nDead center!",
+  "status": "done",
   "notes": ""
  }
 ]

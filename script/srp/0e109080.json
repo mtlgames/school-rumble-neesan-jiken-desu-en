@@ -28,8 +28,8 @@
   "offset": 7,
   "jp": "「……お待たせ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Thank you for waiting.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,8 +67,8 @@
   "offset": 37,
   "jp": "「ずいぶんと時間がかかったな……って、おい！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That took quite some time... Wait, what is this!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 97,
   "jp": "「ど、どうも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-Hello...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 129,
   "jp": "「はい、まだまだありますよぉ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Here you go! And there's plenty more where that came from!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 164,
   "jp": "「な、何なんだ、この茶碗の数は！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What is the meaning of all these teacups!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -146,8 +146,8 @@
   "offset": 203,
   "jp": "「二次試験はこの茶の中から、八雲のいれたお茶\nを選んで当ててもらう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "For your second test, tell me which of these cups of tea Yakumo brewed.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   "offset": 275,
   "jp": "「ぬ、ぬわにぃ～っ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-Whaaaaat!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,8 +170,8 @@
   "offset": 304,
   "jp": "「どうした花井君。乗り越える壁が高いほど、男は燃\nえるものじゃなかったのかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's wrong, Hanai-kun? I thought the bigger the challenge, the more fired up a man gets.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "offset": 388,
   "jp": "「ぐぬぬ……しかし、この数は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Grrr... Even so, this many cups...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -194,8 +194,8 @@
   "offset": 427,
   "jp": "「よかろう！　僕の八雲君への思いを遂げるためにも\nこの試練、見事乗り切ってみせる」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Very well! To win Yakumo-kun's heart, I shall face this trial and emerge victorious!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -206,8 +206,8 @@
   "offset": 513,
   "jp": "「……健闘を祈る」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I wish you luck.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,8 +218,8 @@
   "offset": 536,
   "jp": "「では行くぞ──！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then here I go!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -231,8 +231,8 @@
   "offset": 563,
   "jp": "「んぐ、んぐ、んぐ……ぷはーっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "*Glug, glug, glug*... Pwaaah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "offset": 613,
   "jp": "「あんなに勢いよく飲んで、味がわかるのかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Can he even taste it, drinking that fast?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -271,8 +271,8 @@
   "offset": 664,
   "jp": "「サラ君！　次！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sarah-kun! Next!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -283,8 +283,8 @@
   "offset": 687,
   "jp": "「えっ……は、はい！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...? Y-Yes!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -295,8 +295,8 @@
   "offset": 714,
   "jp": "「サラ君、どんどん持ってきたまえ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sarah-kun, keep them coming!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "offset": 755,
   "jp": "「わ、わかりましたぁ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Okay!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -319,8 +319,8 @@
   "offset": 784,
   "jp": "「まるでわんこそばだな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's just like a noodle-eating contest...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -331,8 +331,8 @@
   "offset": 817,
   "jp": "「んぐ、んぐ、んぐ、んぐ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "*Glug, glug, glug, glug*...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,8 +343,8 @@
   "offset": 852,
   "jp": "「ぷっふぁあああっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Pwaaaaaaah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -355,8 +355,8 @@
   "offset": 879,
   "jp": "「ほれぼれするような飲みっぷりですね、花井先輩！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The way you drink is a sight to behold, Hanai-senpai!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -367,8 +367,8 @@
   "offset": 934,
   "jp": "「ふははは、そうか！　理由はわからんが、なんだか\n無性に気分がいいのだ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Bwahahaha, is it now! I know not why, but I feel simply marvelous!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -379,8 +379,8 @@
   "offset": 1014,
   "jp": "「さあ、どんどん持ってきたまえ、サラ君！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now, keep them coming, Sarah-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -391,8 +391,8 @@
   "offset": 1061,
   "jp": "「はい！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -403,8 +403,8 @@
   "offset": 1076,
   "jp": "「……あれ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -415,8 +415,8 @@
   "offset": 1095,
   "jp": "「いやあ、何なのだろうな、このフワフワと宙に浮く\nような不思議な感覚は……あは、あははは～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "My, my, what could it be, this curious sensation of floating on air...? Aha, ahahahaaa!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,8 +427,8 @@
   "offset": 1191,
   "jp": "「なんだか花井先輩の様子がおかしい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Something seems wrong with Hanai-senpai...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -451,8 +451,8 @@
   "offset": 1251,
   "jp": "「高野先輩、お茶になにかいれたんですか……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Takano-senpai, did you put something in the tea...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "offset": 1302,
   "jp": "「安心しなさい。なにもいれてないから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Rest easy. I didn't put anything in it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -475,8 +475,8 @@
   "offset": 1345,
   "jp": "「よかった……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank goodness...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -487,8 +487,8 @@
   "offset": 1366,
   "jp": "「それにしても、インドベラマッチャ地方の幻の茶葉が\nこんなにも効くとは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Still, I didn't expect phantom tea leaves from India's Beramatcha region to work this well...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -499,8 +499,8 @@
   "offset": 1446,
   "jp": "「……えっ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...What?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -511,8 +511,8 @@
   "offset": 1465,
   "jp": "「どうやら人によってその効果はまちまちということ\nらしいな……奥が深い」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It seems the effects vary from person to person... Fascinating.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -523,8 +523,8 @@
   "offset": 1541,
   "jp": "「せ、先輩！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "S-Senpai!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -535,8 +535,8 @@
   "offset": 1562,
   "jp": "「あは、あはは、あはっ♪　意味もなく、楽しいなぁ～♪」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aha, ahaha, aha♪ Life is such fun, for no reason at aaall♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -547,8 +547,8 @@
   "offset": 1621,
   "jp": "「たいへん……早く止めないと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh no... I have to stop him, quickly...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -559,8 +559,8 @@
   "offset": 1660,
   "jp": "花井先輩を止める\nこのままにしておく{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Stop Hanai-senpai\\nLeave him as he is",
+  "status": "done",
   "notes": ""
  }
 ]

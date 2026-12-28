@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「ああ……。\nさっき、ＵＦＯを目撃しちまってな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah... I saw a UFO just now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 70,
   "jp": "「えっ……！？　どこですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...!? Where?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 105,
   "jp": "「そうだ、姉さんにも教えないと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, I should tell Nee-san, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 167,
   "jp": "「おいおい……\nマジで信じたのか、今のハナシ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa, whoa... You seriously believed me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 219,
   "jp": "「え……冗談だったんですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... Were you joking?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 254,
   "jp": "「いや……まさか妹さんが信じるとは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well... I never figured you'd actually buy it, Little Sis...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 299,
   "jp": "「すいません……\n不思議なことは信じるタチで……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sorry... I tend to believe in mysterious things...",
+  "status": "done",
   "notes": ""
  }
 ]

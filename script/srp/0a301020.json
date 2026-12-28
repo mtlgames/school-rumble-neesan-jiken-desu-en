@@ -24,8 +24,8 @@
   "offset": 9,
   "jp": "「えっと…播磨君、どうかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... What do you think, Harima-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,8 +52,8 @@
   "offset": 53,
   "jp": "「えっ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -64,8 +64,8 @@
   "offset": 68,
   "jp": "「だから、誰が一番カワイイと思う？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I mean, who do you think is the cutest?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,8 +76,8 @@
   "offset": 109,
   "jp": "「そりゃあ、おまえ……決まってんじゃねーかよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, c'mon... Ain't it obvious...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -88,8 +88,8 @@
   "offset": 164,
   "jp": "「え？　だれだれ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Who, who?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 189,
   "jp": "「ええっ！　いや、あのよ……こんな\nあらたまったカタチで言えっかよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa! Nah, I mean... How'm I supposed to say it all formal like this...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 265,
   "jp": "「言って、言って！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Say it, say it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 290,
   "jp": "{T:A0808080}「う……しまった、追いつめられている！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:A0808080}Urk... Damn, I'm cornered!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 343,
   "jp": "「播磨君、言ってよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun, say it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 370,
   "jp": "「が……該当者、ナシ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N... No qualifyin' candidates!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 401,
   "jp": "「なんだぁ～～残念～～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Awww, that's too baaad.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 439,
   "jp": "{T:A1808080}「さんざん引っぱってナシかよ～」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:A1808080}All that build-up, and it's nobody?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,8 +209,8 @@
   "offset": 491,
   "jp": "「播磨君、{T:A2808080}この短い間にとてつもない葛藤が\nあったみたいよ」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun {T:A2808080}seems to have gone through a tremendous inner struggle in that short time.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,8 +221,8 @@
   "offset": 561,
   "jp": "{T:A3808080}「まぁ別にいいけど。すでに水着チェックじゃ\nなくなってるし……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:A3808080}Eh, whatever. This stopped being a swimsuit check a while ago, anyway...{t}",
+  "status": "done",
   "notes": ""
  }
 ]

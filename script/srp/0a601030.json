@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「この学校の先生なのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A teacher at this school!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "offset": 49,
   "jp": "「やっぱりそうだったの！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I knew it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
   "offset": 80,
   "jp": "「愛理ちゃん、なにか心当たりがあるの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eri-chan, do you have somebody in mind?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 125,
   "jp": "「そんなことはないけど……先生なら\nかなり絞られるなぁと……例えば保健の先生とか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Not exactly, but... if it's a teacher, that narrows it down quite a bit... The school nurse, for example...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "offset": 224,
   "jp": "「お前、あのセンセ疑ってるのか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You suspectin' the nurse!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "offset": 265,
   "jp": "「例えばって言ったでしょ、例えばって！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I said \"for example,\" didn't I!? For example!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "offset": 310,
   "jp": "「落ち着いて、愛理ちゃん、播磨君……でもね、\n正確には先生じゃないの……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Calm down, Eri-chan, Harima-kun... You see, to be precise, it wasn't a teacher...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 388,
   "jp": "「え？　誰、誰？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What? Then who? Who?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 411,
   "jp": "「簡単よ、犯人は先生に変装していたのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Simple! The culprit was disguised as a teacher!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -159,8 +159,8 @@
   "offset": 458,
   "jp": "「なんなのよ～～早く犯人を言っちゃいなさいよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, for heaven's sake! Hurry up and tell us who the culprit is!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "offset": 509,
   "jp": "「落ち着いて、順番に話すから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Calm down. I'll explain it in order...",
+  "status": "done",
   "notes": ""
  }
 ]

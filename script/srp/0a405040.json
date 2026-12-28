@@ -26,8 +26,8 @@
   "offset": 11,
   "jp": "「おかしいな……\nまだちゃんと注文してないのに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's weird... I haven't even ordered properly yet...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -38,8 +38,8 @@
   "offset": 67,
   "jp": "「あ、そっか、お水用意しに行ったんだね、たぶん。\n座って待ってよーっと」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, right, she probably went to get me some water. I'll just sit down and wait!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 143,
   "jp": "「それにしても、姉ヶ崎先生ったらこんなとこでバイト\nして、ほんとに大丈夫なのかなぁ……\nここじゃあまりにも学校に近すぎるんじゃない……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But is it really okay for Anegasaki-sensei to work part-time in a place like this...? Isn't it way too close to school...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -62,8 +62,8 @@
   "offset": 284,
   "jp": "「まあでも、大人の事情があるんだよね、きっと」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh well. I'm sure grown-ups have their reasons.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,8 +74,8 @@
   "offset": 335,
   "jp": "「…………それにしても姉ヶ崎先生、遅いな。\n厨房の手伝いでもしてんのかな……\n仕方ないからメニューでも見てよ……。\nキャンペーンカレーの他にどんなのがあんのかな～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "......Anegasaki-sensei sure is taking a while. Is she helping in the kitchen...? Guess I'll look at the menu... I wonder what else they have besides the campaign curry?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "offset": 501,
   "jp": "「あれ？　メニューは？　言わなきゃもらえないの？\nなんか、みんな忙しそうで声かけづらい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Where's the menu? Do I have to ask for one? Everybody looks so busy, it's hard to call anyone over...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 597,
   "jp": "「それにこんな奥の席、誰も気に留めてくれてないみた\nい……よし、じゃあ次にあの通路を通った店員さんを呼\nぶぞ！　…………きた！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And I don't think anyone's noticed me way back here... Okay, I'll call the next waiter who comes down that aisle! ......Here comes one!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "offset": 737,
   "jp": "「すみませーん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Excuse meee!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "offset": 771,
   "jp": "「ハーイ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Coming!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "offset": 788,
   "jp": "「あれ？　まだカレー来てないの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Hasn't your curry come yet?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "offset": 827,
   "jp": "「え～！？　だって、まだちゃんと注文とってない\nもんー！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat!? But you haven't even taken my order yet!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "offset": 889,
   "jp": "「ん～？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "offset": 904,
   "jp": "「……あ、いっけない！\nお水取りに行ったらなんか厨房がバタバタしてて忘れち\nゃったー！　ごめんねー！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Ah, whoops! I went to get your water, and the kitchen was such a madhouse that I forgot all about it! I'm so sorry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "offset": 1009,
   "jp": "「すぐキャンペーンカレー用意するからね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll have your campaign curry ready in a jiffy!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "offset": 1056,
   "jp": "「生徒の事忘れちゃうなんて、ひどいよ姉ヶ崎先生…」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How could you forget your own student? That's so mean, Anegasaki-sensei...",
+  "status": "done",
   "notes": ""
  }
 ]

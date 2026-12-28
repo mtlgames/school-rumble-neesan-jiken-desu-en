@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「じゃ、私から発表するわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then I'll go first.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 49,
   "jp": "「う、ひらめいたのか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa, did you come up with something!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 89,
   "jp": "「待ってました！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We've been waiting for this!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 112,
   "jp": "「問題のスパイスなんだけど……\n現物を手に入れられないのかしら」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's about that spice... Isn't there some way for us to get hold of the real thing?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 180,
   "jp": "「ほほう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oho!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 197,
   "jp": "「今まで何だかんだで\nスパイスを押収し損なってるみたいだから……\nもし今度、何かあった時は\n忘れないように気を付けるの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It seems that one way or another, we've failed to seize the spice every time... So if anything happens again, let's be careful not to forget.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 319,
   "jp": "「言えてるぜ、沢近！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You said it, Sawachika!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 346,
   "jp": "「貴重な意見だわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What a valuable opinion!",
+  "status": "done",
   "notes": ""
  }
 ]

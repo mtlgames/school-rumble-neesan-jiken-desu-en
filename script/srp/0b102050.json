@@ -52,8 +52,8 @@
   "offset": 29,
   "jp": "「烏丸君！　しっかり！\nここで何があったの！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun! Hang in there! What happened here!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -64,8 +64,8 @@
   "offset": 81,
   "jp": "「待って、天満。\n現場保存が捜査の鉄則よ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait, Tenma. Preserve the scene. It's the iron rule of any investigation.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,8 +76,8 @@
   "offset": 127,
   "jp": "「現場保存……！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Preserve the scene...!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,8 +101,8 @@
   "offset": 163,
   "jp": "「むっ、いたのか、コイツ……。\nそういえば、高野が補習つけてくれんだっけな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? When did she get here...? Oh yeah, Takano's supposed to be runnin' our remedial class...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,8 +113,8 @@
   "offset": 247,
   "jp": "「……わかったわ、晶ちゃん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Okay, Akira-chan.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "offset": 280,
   "jp": "「烏丸君をこんな目に遭わせた犯人を……\nこのわたしが見つけ出してみせるわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The culprit who did this to Karasuma-kun... I'm going to find them myself!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 369,
   "jp": "「な、なにぃ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 392,
   "jp": "「女子高生探偵・塚本天満誕生、ね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And so a schoolgirl detective is born. Tenma Tsukamoto.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "offset": 431,
   "jp": "「ちょ、ちょっと待てよ、\n犯人捜しって簡単に言うが、\nその……危険じゃねぇか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-Hold on a sec! You make findin' the culprit sound easy, but, uh... ain't it dangerous!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,8 +188,8 @@
   "offset": 516,
   "jp": "「そうさ。\n天満ちゃんを危ねぇ目に遭わせるわけには……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's right. I can't let Tenma-chan get into any danger...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "offset": 576,
   "jp": "「大丈夫！\n播磨君がいてくれるもん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It'll be okay! I've got you, Harima-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,8 +212,8 @@
   "offset": 618,
   "jp": "「ん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,8 +224,8 @@
   "offset": 631,
   "jp": "「播磨拳児君！\nあなたをわたしの助手に任命します！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Kenji Harima-kun! I hereby appoint you as my assistant!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,8 +236,8 @@
   "offset": 687,
   "jp": "「な、なんだってぇ～！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "S-Say whaaat!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,8 +248,8 @@
   "offset": 718,
   "jp": "補習はどうするんだよ？\nチッ、仕方ねぇな……\nおおっ、任せとけ！{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "What about remedial class?\\nTch, guess I got no choice...\\nHell yeah, leave it to me!",
+  "status": "done",
   "notes": ""
  }
 ]

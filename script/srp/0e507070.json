@@ -25,8 +25,8 @@
   "offset": 9,
   "jp": "「今回の事件について、気になる人がいるんです」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's someone who bothers me when it comes to this case.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -54,8 +54,8 @@
   "offset": 69,
   "jp": "「おう、そりゃあ誰だ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah? Who's that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,8 +66,8 @@
   "offset": 98,
   "jp": "「……高野先輩、です」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...It's Takano-senpai.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,8 +78,8 @@
   "offset": 125,
   "jp": "「高野……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Takano...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,8 +90,8 @@
   "offset": 144,
   "jp": "「ああ。塚本たちといつもいっしょの、影の薄い、\n何考えているのかよくわからんアイツな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, her. The one who's always hangin' around with Tsukamoto. Barely notice she's there, and you never know what she's thinkin'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,8 +102,8 @@
   "offset": 234,
   "jp": "「は、播磨さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-Harima-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -114,8 +114,8 @@
   "offset": 259,
   "jp": "「その、高木がどうしたんだよ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So what about this Takagi?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "offset": 296,
   "jp": "「高野です……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's Takano...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "offset": 317,
   "jp": "「高野先輩、朝からちょっとヘンだったんです。\n部活に来る前に烏丸さんと会ったと言ってたのに、\n姉さんの前では会っていないって言っていたり……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Takano-senpai has been a little strange since this morning. She told me she met Karasuma-san before club, but then she told Nee-san she hadn't...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,8 +150,8 @@
   "offset": 462,
   "jp": "「あの女、塚本と違って妙にひねくれているからな。\nいつものことじゃないのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That girl's weirdly twisted, not like Tsukamoto. Ain't she always like that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "offset": 544,
   "jp": "「それ以外にも、何かとても思わせぶりなことを\n口にしていたり……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Besides that, she's been saying things that sound terribly suggestive...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,8 +174,8 @@
   "offset": 614,
   "jp": "「それも毎度のことだろ？\n別に気にするこたぁねぇんじゃねぇのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She does that every time, too, right? I wouldn't worry about it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,8 +186,8 @@
   "offset": 684,
   "jp": "「は、はあ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Oh, I see...",
+  "status": "done",
   "notes": ""
  }
 ]

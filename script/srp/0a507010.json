@@ -8,8 +8,8 @@
   "offset": 0,
   "jp": "花井君の尾行開始",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Tailing Hanai-kun",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "offset": 26,
   "jp": "「とりあえず、この矢神坂から尾行開始してみようよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's start tailing him here at Yagamizaka!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 90,
   "jp": "「夏休みだっていうのに地味に近所の散歩か……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's summer vacation, and we're taking a boring old walk around the neighborhood...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 150,
   "jp": "「デートだと思えばいいじゃん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Just think of it as a date, yeah?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 187,
   "jp": "「思わない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'd rather not.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "offset": 211,
   "jp": "「今鳥君にはハーレムデートね、\n女の子４人に囲まれて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "For Imadori-kun, it's a harem date. Surrounded by four girls.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 269,
   "jp": "「ハハッ、やっべ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Haha, oh man, this is awesome!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 303,
   "jp": "「まったく、幸せモノね～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Honestly, aren't you the lucky one?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -195,8 +195,8 @@
   "offset": 343,
   "jp": "「君たち、それはどうでもいいのだが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All of that is neither here nor there, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -207,8 +207,8 @@
   "offset": 388,
   "jp": "「ん？　どうしたの、花井君？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? What's wrong, Hanai-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -219,8 +219,8 @@
   "offset": 423,
   "jp": "「なんで八雲君がいないんだあ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why is Yakumo-kun not here!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -231,8 +231,8 @@
   "offset": 460,
   "jp": "「ついに気づいてしまったね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So he finally noticed.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -243,8 +243,8 @@
   "offset": 493,
   "jp": "「バレてないと思ったのにね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And here I thought we'd gotten away with it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "offset": 530,
   "jp": "「バレるに決まっているだろう！\n僕は可能な限り、八雲君を瞳の中に\nキャッチする事ばかりを考えて生きているのだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Of course I noticed! I live my life thinking only of how to capture Yakumo-kun in my eyes as much as I possibly can!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -267,8 +267,8 @@
   "offset": 645,
   "jp": "「けっこーつまんないことばかり考えて生きてるのね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What a dreary thing to live for.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -279,8 +279,8 @@
   "offset": 700,
   "jp": "「そんな気はしてたけどね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I had a feeling that was the case.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -291,8 +291,8 @@
   "offset": 731,
   "jp": "「これでは……\nこれでは僕がおとりをやる意味がないぞ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This means... This means there is no point in my being the decoy!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -303,8 +303,8 @@
   "offset": 791,
   "jp": "「犯人を締め上げる勇姿を\n八雲君に見てもらえないのでは……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If Yakumo-kun cannot behold my gallant figure as I throttle the culprit...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -315,8 +315,8 @@
   "offset": 857,
   "jp": "「それに、よく考えたら……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And come to think of it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -327,8 +327,8 @@
   "offset": 890,
   "jp": "「ン？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -339,8 +339,8 @@
   "offset": 903,
   "jp": "「家に二人きり……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "They're all alone in the house...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -351,8 +351,8 @@
   "offset": 928,
   "jp": "「そ、そうだあ！！　ダメだぁ、そんなのは！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-You are right!! No, no, this cannot be allowed!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -363,8 +363,8 @@
   "offset": 977,
   "jp": "「播磨君、気絶してるのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun is unconscious.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -375,8 +375,8 @@
   "offset": 1008,
   "jp": "「でも、じきに目覚めるわよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But he'll wake up before long.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -387,8 +387,8 @@
   "offset": 1041,
   "jp": "「すぐに引き返すぞ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We are turning back at once!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "offset": 1081,
   "jp": "「たいへん！\nなんとか花井君を静めて捜査を続けないと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uh-oh! I have to calm Hanai-kun down somehow so we can go on with the investigation...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -423,8 +423,8 @@
   "offset": 1143,
   "jp": "「花井君、心配しなくても大丈夫だよ！\n八雲は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai-kun, there's nothing to worry about! Yakumo said...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -435,8 +435,8 @@
   "offset": 1197,
   "jp": "期待してると言っていたよ\nすぐに来ると言っていたよ{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "She has high hopes for you\\nShe'll be here soon",
+  "status": "done",
   "notes": ""
  }
 ]

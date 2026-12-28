@@ -19,8 +19,8 @@
   "offset": 11,
   "jp": "「全力で打つべし！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gotta hit it with everythin' I've got!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 45,
   "jp": "「ハッ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 69,
   "jp": "「なんと！\n播磨君の強烈サーブを拾った！\n花井君、ナイスプレイです！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Incredible! He dug out Harima-kun's killer serve! Nice play, Hanai-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,8 +92,8 @@
   "offset": 151,
   "jp": "「クッ……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Grr...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,8 +104,8 @@
   "offset": 170,
   "jp": "「ツッ……手が……！\nやるな、播磨……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ngh... My hand...! Not bad, Harima...!",
+  "status": "done",
   "notes": ""
  }
 ]

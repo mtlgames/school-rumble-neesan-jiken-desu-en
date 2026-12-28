@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「しかしなあ、花井はウソがつけない男だぞ。\n何しろ不器用だからな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I dunno, Hanai's a guy who can't tell a lie. He's just too clumsy for it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 92,
   "jp": "「お前には言われたくないぞ、周防……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I do not wish to hear that from you, Suou...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 144,
   "jp": "「花井君、あなたはひどい人なのね！\n幼なじみの美コちゃんを、ずっと騙してきたんだから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai-kun, you're a terrible person! You've been deceiving Miko-chan, your very own childhood friend, all this time!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -81,8 +81,8 @@
   "offset": 234,
   "jp": "「騙してきた……って？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Deceiving me...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 263,
   "jp": "「ずっと正直者のふりをしてきたのよ！\nほら、よく言うじゃない？\nウソをついたことがないっていうのが\n最高の大ウソだって」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He's been pretending to be honest all along! You know what they say, right? \"I've never told a lie\" is the biggest lie of all!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -117,8 +117,8 @@
   "offset": 396,
   "jp": "「いや、こいつはホントに\nウソがつけないんだ……。\nそれはあたしが一番よく知ってるよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nah, this guy really can't tell a lie... I know that better than anybody...",
+  "status": "done",
   "notes": ""
  }
 ]

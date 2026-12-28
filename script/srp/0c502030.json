@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「そうなのよ。\nもう少しメルカドにいれば良かったわ。\nそしたら、もっと早く仲直りできたかも」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's just it. I should have stayed at Mercado a bit longer. Then perhaps we could have made up sooner.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 113,
   "jp": "「あ、そーよね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, that's right!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,8 +76,8 @@
   "offset": 145,
   "jp": "「って……ケンカしてたんだろ？\n話がつけばいーけど、こじれたら\n他のお客が迷惑するぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hang on... You two were fighting, right? Fine if you'd talked it out, but if it got ugly, you'd have bugged the other customers.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -88,8 +88,8 @@
   "offset": 234,
   "jp": "「え……あ、そっか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What...? Oh. I suppose so.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 259,
   "jp": "「こじれないよぉ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It wouldn't have gotten ugly!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 284,
   "jp": "「いや、だから……こじれたから\n今になって沢近が謝ってんじゃねーの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, see... Isn't Sawachika apologizing now because it did get ugly?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 358,
   "jp": "「あはは……そうでした」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ahaha... You've got me there.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 387,
   "jp": "「愛理ちゃん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eri-chan...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 410,
   "jp": "「あー、わりぃわりぃ！\n蒸し返しちまった！　今のナシ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, sorry, sorry! I went and dug it all up again! Forget I said that!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 470,
   "jp": "「ううん、美琴の言うとおりよ。\nとにかく私、これからは気をつけるわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, you're quite right, Mikoto. In any case, I'll be more careful from now on.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 542,
   "jp": "「愛理ちゃん、太っ腹ァ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eri-chan, that's really big of you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,8 +184,8 @@
   "offset": 573,
   "jp": "「太っ……え……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Big...? Me...?",
+  "status": "done",
   "notes": ""
  }
 ]

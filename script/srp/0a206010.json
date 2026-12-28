@@ -8,8 +8,8 @@
   "offset": 0,
   "jp": "晶ちゃんと今鳥君",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Akira-chan and Imadori-kun",
+  "status": "done",
   "notes": ""
  },
  {
@@ -38,8 +38,8 @@
   "offset": 26,
   "jp": "「じゃあ、美コちゃん。聞き込みを続けよっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, Miko-chan. Let's keep canvassing!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 99,
   "jp": "「美コちゃん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Miko-chan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 120,
   "jp": "「おい、塚本。\nあそこにいるのは……今鳥じゃないか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Tsukamoto. That guy over there... isn't that Imadori?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 178,
   "jp": "「えっ？　どこどこ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Where, where?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -118,8 +118,8 @@
   "offset": 203,
   "jp": "「ほら、あそこ。自動販売機の横で女の人と話してる\nヤツだよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Look, over there. The guy talking to a woman next to the vending machine.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -143,8 +143,8 @@
   "offset": 276,
   "jp": "「あ、本当だ。\nここまで来ると、何かもの凄い情熱を感じるね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, you're right! At this point, I'm starting to feel some kind of incredible passion from him.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -155,8 +155,8 @@
   "offset": 340,
   "jp": "「ちょっと待った。\n今鳥が声をかけてるのは……高野じゃないか！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hang on a sec. The one Imadori's hitting on... that's Takano!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -167,8 +167,8 @@
   "offset": 408,
   "jp": "「ええっ！　晶ちゃん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat!? Akira-chan!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -191,8 +191,8 @@
   "offset": 444,
   "jp": "「間違いないだろ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's her, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "offset": 469,
   "jp": "「うん、間違いないよ。あれ、晶ちゃんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, no doubt about it. That's Akira-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "offset": 514,
   "jp": "「珍しい組み合わせ、だよな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now there's a pair you don't see every day...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -227,8 +227,8 @@
   "offset": 551,
   "jp": "「うん。……あの二人、何を話してるのかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah. ...I wonder what those two are talking about?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -239,8 +239,8 @@
   "offset": 600,
   "jp": "今鳥君がナンパしている\n晶ちゃんがナンパしている{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Imadori-kun is hitting on her\\nAkira-chan is hitting on him",
+  "status": "done",
   "notes": ""
  }
 ]

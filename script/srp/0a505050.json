@@ -25,8 +25,8 @@
   "offset": 9,
   "jp": "「よくわかんないけど、やっぱり同一犯だ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I don't really get it, but it's got to be the same culprit!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "offset": 65,
   "jp": "「よくわかんないって、おまえ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You don't really get it? Seriously...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,8 +76,8 @@
   "offset": 113,
   "jp": "「全然じっくり考えてないわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You didn't think it through at all, did you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -88,8 +88,8 @@
   "offset": 148,
   "jp": "「だってさぁ～、やっぱりおかしいよ！\nみんなスパイスまみれにされちゃうんだよ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But I mean, it's just too weird! Everybody ends up covered in spice, you know?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 232,
   "jp": "「これは絶対スパイスにこだわってる誰かの犯行よ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This has to be the work of somebody who's obsessed with spice!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 296,
   "jp": "「スパイスにこだわってるといえば……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Speaking of people obsessed with spice...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 339,
   "jp": "「烏丸か？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You mean Karasuma?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 356,
   "jp": "「ハッ！　烏丸君！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gasp! Karasuma-kun!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 383,
   "jp": "「……なわけないじゃない！\n烏丸君は被害者なのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...As if! Karasuma-kun's a victim!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 439,
   "jp": "「きっと他にもいるのよ！　隠れスパイスマニアが！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's got to be somebody else! A secret spice maniac!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -196,8 +196,8 @@
   "offset": 503,
   "jp": "「スパイスマニアねぇ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A spice maniac, huh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -208,8 +208,8 @@
   "offset": 534,
   "jp": "「スパイスマニアかどうかは置いといて……\n同一犯の可能性は高いよな、確かに」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Spice maniac or not... yeah, chances are it's the same culprit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -220,8 +220,8 @@
   "offset": 614,
   "jp": "「そうね、この状況ではどー考えても\n同一犯と思うわよね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "True. Given the circumstances, anyone would think it was the same culprit...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -232,8 +232,8 @@
   "offset": 678,
   "jp": "「うん、どー考えても同一犯だよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yep, it's the same culprit any way you look at it!",
+  "status": "done",
   "notes": ""
  }
 ]

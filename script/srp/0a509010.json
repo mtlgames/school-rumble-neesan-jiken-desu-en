@@ -8,8 +8,8 @@
   "offset": 0,
   "jp": "花井君の尾行第３ステージ",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Tailing Hanai-kun: Stage Three",
+  "status": "done",
   "notes": ""
  },
  {
@@ -41,8 +41,8 @@
   "offset": 34,
   "jp": "「住宅街まで来ちゃったけど、\n花井君、見つからないね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We've come all the way to the houses, but there's no sign of Hanai-kun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,8 +67,8 @@
   "offset": 105,
   "jp": "「完全に見失っちまったみてーだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Looks like we totally lost him.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "offset": 144,
   "jp": "「どうしよう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What do I do...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "offset": 176,
   "jp": "「何か方法を考えたほうがいいんじゃない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Shouldn't we think of some kind of method?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -117,8 +117,8 @@
   "offset": 223,
   "jp": "「そうだよな、やみくもに歩いてても……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah. It's no good just walking around blindly...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -129,8 +129,8 @@
   "offset": 268,
   "jp": "「うん、そうだね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, you're right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -141,8 +141,8 @@
   "offset": 291,
   "jp": "「まずは捜査内容を見直そう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "First, let's review the facts of the investigation!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -153,8 +153,8 @@
   "offset": 326,
   "jp": "「まず被害者は……花井春樹！　男子高校生！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The victim is... Haruki Hanai! Male! High school student!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -165,8 +165,8 @@
   "offset": 375,
   "jp": "「特徴は……四角いめがね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Distinguishing features... square glasses!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "offset": 408,
   "jp": "「それから？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,8 +189,8 @@
   "offset": 427,
   "jp": "「事件現場は……このへん！　……のはず！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The crime scene is... around here! ...I think!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -201,8 +201,8 @@
   "offset": 474,
   "jp": "「まだ事件かどうかもわかんねーぞ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We don't even know if there is a case yet.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -213,8 +213,8 @@
   "offset": 515,
   "jp": "「花井君はいなくなったのよ！\nこれはもう充分に事件よ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai-kun disappeared! That's more than enough to make it a case!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -225,8 +225,8 @@
   "offset": 575,
   "jp": "「う～ん……\nこうなったら、捜査の基本から始めるしかないわね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm... In that case, we'll have to start with the basics of investigation!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "offset": 643,
   "jp": "「捜査の基本？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The basics of investigation?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -249,8 +249,8 @@
   "offset": 664,
   "jp": "「そう、捜査の基本は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes! The basics of investigation are...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -261,8 +261,8 @@
   "offset": 695,
   "jp": "聞き込みよ！\n張り込みよ！{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Asking around!\\nStakeouts!",
+  "status": "done",
   "notes": ""
  }
 ]

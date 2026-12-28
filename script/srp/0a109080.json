@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「どうやら、犯人は死体を持って、とんずらしちまった\nようだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Looks like the culprit took the body and hightailed it outta here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 84,
   "jp": "「じゃあ、すぐ追いかけなきゃ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then we have to go after them, right now!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 121,
   "jp": "「待った！\nただ闇雲に飛び出しても、犯人を見つけることは出来ね\nえよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hold it! We ain't gonna find the culprit by runnin' around blind.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 194,
   "jp": "「でも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 211,
   "jp": "「焦る気持ちは分かるが、まずは手掛かりを探そうぜ。\n急がば回れってやつだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I know you wanna hurry, but let's look for clues first. Slow and steady wins the race, like they say.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 289,
   "jp": "「うん。分かったよ、播磨君」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay. You're right, Harima-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 333,
   "jp": "「手掛かり手掛かりっと……何かないかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Clues, clues... Isn't there anything here...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 382,
   "jp": "「あ、そうだ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, I know...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 405,
   "jp": "ドアを調べる\n床を調べる{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Examine the door\\nExamine the floor",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「実は今鳥君、晶ちゃんにナンパされてるところだった\nりして……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What if it's actually Akira-chan who's trying to pick up Imadori-kun...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 86,
   "jp": "「逆だろ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Isn't that backwards?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 103,
   "jp": "「でも、今まで、今鳥君から晶ちゃんに声をかけてると\nころって、見たことないような気がするけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But I don't think I've ever once seen Imadori-kun try to chat up Akira-chan before...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 205,
   "jp": "「そう言われてみると、確かにないな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now that you mention it, yeah, me neither...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 250,
   "jp": "「でしょ。貴重なツーショットだわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "See? This is a rare shot of the two of them together!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 289,
   "jp": "「どうする？\nこのまま見なかったことにして、別のところに聞き込み\nしに行くか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So what do we do? Pretend we didn't see anything and go ask around someplace else?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 372,
   "jp": "「ううん。もしかしたら、晶ちゃんが烏丸君の新情報を\nどこかでキャッチしてきたかもしれないし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No. Akira-chan might have picked up some new information about Karasuma-kun somewhere.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 468,
   "jp": "「じゃあ……合流するか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, then... let's go join them.",
+  "status": "done",
   "notes": ""
  }
 ]

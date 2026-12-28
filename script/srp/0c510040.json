@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「美琴、くやしいのね……かわいそうに。\nきっと大丈夫よ、花井君は……。\n今、晶が看てくれてるわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You must be so frustrated, Mikoto... You poor thing. I'm sure Hanai-kun will be fine... Akira is looking after him right now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 117,
   "jp": "「……くっ……すまねぇ、気ィ遣わせて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Ngh... Sorry for making you worry about me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 160,
   "jp": "「私はいいのよ。\n事件が解決するまで、ずっと協力するからね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't mind me. I'll keep helping you right up until this case is solved.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 224,
   "jp": "「……サンキュ、沢近」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Thanks, Sawachika.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 258,
   "jp": "「二人とも安心して。花井君は生きてる」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You can both relax. Hanai-kun is alive.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 301,
   "jp": "「えっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 316,
   "jp": "「心臓は普通に動いてる……。\n何かのショックで気絶してるだけよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "His heart is beating normally... He's had some kind of shock and passed out. That's all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 384,
   "jp": "「良かった……良かったわね、美琴！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank goodness... Isn't that wonderful, Mikoto!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 425,
   "jp": "「あ、ああ。\nま、花井が死ぬワケねーけどな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah. I mean, it's not like Hanai would ever die on us.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 482,
   "jp": "「んー、物的証拠、物的証拠……\n見つからないものねー……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm, physical evidence, physical evidence... I'm not finding any...",
+  "status": "done",
   "notes": ""
  }
 ]

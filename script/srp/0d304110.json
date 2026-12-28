@@ -20,8 +20,8 @@
   "offset": 11,
   "jp": "「今鳥のヤツにまとわりつかれて\nマイッてるっていうのに、\n審判なんかやってられねーよ。\n誰か代わりにやってくれねーかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I've got my hands full with Imadori hanging all over me. I can't be playing referee on top of that. Isn't there somebody who'd do it for me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 144,
   "jp": "「どうした？　早く第２試合を始めないか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What is the matter? Will you not start the second match!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 202,
   "jp": "「そうだっ。花井、お前がいたんだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's it! Hanai, we've got you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 243,
   "jp": "「何の話だ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What are you talking about?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 262,
   "jp": "「次の試合、高野が出るから審判がいないんだ。\n代わりの審判をお前に頼みたいんだけど、いいかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Takano's playing in the next match, so we don't have a referee. I was hoping you'd fill in for her. Is that okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 362,
   "jp": "「むむっ、審判とな！\nということは、あの特等席とも言える審判台に座って、\n八雲君の水着姿を堪能できるわけだ！\n了解した！　僕が審判を引き受けよう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm, the referee, you say! Then I may sit in the referee's chair, the best seat in the house, and savor the sight of Yakumo-kun in her swimsuit! Understood! I shall take it on!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 512,
   "jp": "「しまった！　こいつに冷静なジャッジは\n期待できないかもしれない……\nああ、何だか不安になってきた……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, crap! We might not get any levelheaded calls out of this guy... Aah, now I'm getting nervous...",
+  "status": "done",
   "notes": ""
  }
 ]

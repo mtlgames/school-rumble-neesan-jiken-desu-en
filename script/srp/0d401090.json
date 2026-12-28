@@ -20,8 +20,8 @@
   "offset": 7,
   "jp": "「こんなこともあろうかと、カレー屋マップを持ってき\nたわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I thought this might happen, so I brought a map of the curry shops.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 78,
   "jp": "「さっすが、晶ちゃん。頼りになる～ぅ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's Akira-chan for you! You can always count on her!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 132,
   "jp": "「な、何で、そんなもの持ち歩いているんだ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-Why the heck does she carry something like that around!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 183,
   "jp": "「じゃあ、あっちは愛理ちゃん、そっちは美コちゃん。\nで、晶ちゃんはこっちで、八雲はあっち……。\n私はそっちの方をあたるわ。いい？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, Eri-chan takes that way, Miko-chan goes over there. Akira-chan's over here, and Yakumo goes that way... I'll cover over there. Got it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 325,
   "jp": "「お、おう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uh, right...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 346,
   "jp": "「問題のスパイスを見つけたら、すぐ連絡すること。\n諸君の健闘を祈るっ、解散！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If you find the spice in question, report in right away. I wish you all the best of luck! Dismissed!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -144,8 +144,8 @@
   "offset": 439,
   "jp": "「姉さん、待ってよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san, wait...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,8 +156,8 @@
   "offset": 468,
   "jp": "「あ……行っちゃった……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... There she goes...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -181,8 +181,8 @@
   "offset": 508,
   "jp": "「ときどき妙に行動的よね、あの子……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That girl can be oddly energetic at times...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 551,
   "jp": "「烏丸君が絡んでいるから必死なのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun is involved. She's desperate.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   "offset": 592,
   "jp": "「ふ～ん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,8 +217,8 @@
   "offset": 611,
   "jp": "「塚本のためだ。いっちょ、あたしらも頑張るか！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's for Tsukamoto. C'mon, let's give it our best shot too!",
+  "status": "done",
   "notes": ""
  }
 ]

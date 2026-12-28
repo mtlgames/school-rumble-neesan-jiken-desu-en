@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「絃子……\nここは黙って、塚本に任せてやってくれねーか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Itoko... Couldn't you keep quiet about this and leave it to Tsukamoto?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,8 +52,8 @@
   "offset": 78,
   "jp": "「なるほど……そういうことか。\n分かったよ、拳児君」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah... So that's what this is about. I understand, Kenji-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -64,8 +64,8 @@
   "offset": 134,
   "jp": "「絃子……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Itoko...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,8 +76,8 @@
   "offset": 151,
   "jp": "「捜査という名目で塚本君と二人きり、\nあわよくば、デート気分で急接近……\nといったところかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Alone with Tsukamoto-kun in the name of an investigation. And with any luck, it'll feel like a date and bring you closer together... Is that the plan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -88,8 +88,8 @@
   "offset": 250,
   "jp": "「まあ、机を並べて補習を受けるより、\nいろいろとチャンスは多い……\nってことは分かったよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, I can see it offers more opportunities than sitting side by side in a remedial class.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 343,
   "jp": "「そっちかよ！　いと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's what you understood!? Ito--",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 374,
   "jp": "「学校では先生と呼びたまえ。\nそれに、塚本君の前だよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "At school, you'll call me \"Sensei.\" Besides, you're in front of Tsukamoto-kun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 436,
   "jp": "「う……！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urk...!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 466,
   "jp": "「し、しまったぁーーーっ！\nいつもの癖で、ついエキサイトしちまったぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "C-Craaap! I got all worked up, same as I always do with her!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "offset": 540,
   "jp": "「ここは上手いこと誤魔化さねぇと。\nえっと、天満ちゃんは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I gotta cover this up somehow. Uh, where's Tenma-chan...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 615,
   "jp": "「あうぅ……。\nゴメンね……烏丸君。\nわたし、女子高生探偵失格だよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uuugh... I'm so sorry... Karasuma-kun. I'm a failure as a schoolgirl detective...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,8 +209,8 @@
   "offset": 707,
   "jp": "「よかったね、拳児君。\n誤魔化す必要はなさそうだよ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Lucky you, Kenji-kun. It seems there's no need to cover anything up.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,8 +221,8 @@
   "offset": 765,
   "jp": "「まあ、私も少し大人げなかったかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, I suppose I was being a little childish myself...",
+  "status": "done",
   "notes": ""
  }
 ]

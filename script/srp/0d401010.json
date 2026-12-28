@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "事件を整理しよう",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Sorting Out the Case",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "offset": 26,
   "jp": "「落ち着いて、一連の殺人事件を整理してみましょう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's all calm down and sort out this string of murders.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 90,
   "jp": "「事件も何も、今鳥は謎の吐血で気絶しただけなんじゃ\nないのか？　それを一連の殺人だなんて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What murders? Imadori just coughed up some mystery blood and fainted, right? And you're calling it a string of murders...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 188,
   "jp": "「甘いっ。甘すぎるわ、美コちゃん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Naive! That's a sweet, sugary way of thinking, Miko-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 236,
   "jp": "「カレーは辛い……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Curry is spicy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 261,
   "jp": "「いいえ、甘いのよ！　この事件には、もっと大きな企\nてが隠されているに違いないわっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, it's sweet! There has to be a much bigger scheme hidden behind this case!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 358,
   "jp": "「ちょっと大げさじゃない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Isn't that a bit of an exaggeration?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "offset": 400,
   "jp": "「姉さん。それ、考えすぎ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san. I think you're overthinking it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -183,8 +183,8 @@
   "offset": 435,
   "jp": "「単純に見えて、実は複雑な裏がある。それが事件とい\nうものよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It looks simple, but there's really something complicated going on behind it. That's what a case is all about!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -208,8 +208,8 @@
   "offset": 512,
   "jp": "「いったい、どんな裏が……！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What the heck could be going on behind this one...!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -220,8 +220,8 @@
   "offset": 549,
   "jp": "「烏丸君と今鳥君、二人を襲った犯人は同一人物だわ。\nなぜなら、発見されたときの二人の様子がそっくりだっ\nたから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun and Imadori-kun were both attacked by the same culprit. After all, they looked exactly the same when we found them!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -232,8 +232,8 @@
   "offset": 664,
   "jp": "「二人とも、血まみれで倒れていたようね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Apparently they were both lying there covered in blood.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -244,8 +244,8 @@
   "offset": 709,
   "jp": "「血まみれの死体……それこそ、犯人が巧妙に仕組んだ\n罠だったのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Two bloody corpses... That was the culprit's cunning trap!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -256,8 +256,8 @@
   "offset": 781,
   "jp": "「いや、だから死体じゃねーって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Like I said, they're not corpses...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "offset": 822,
   "jp": "「海から帰る電車の中で、わたしはある人物から重要な\n証言を得ることができたわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "On the train home from the beach, I obtained some vital testimony from a certain person!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -280,8 +280,8 @@
   "offset": 906,
   "jp": "「ある人物だって！？　何者なんだ、そいつは！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A certain person!? Who the heck is it!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,8 +292,8 @@
   "offset": 959,
   "jp": "「……私」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -304,8 +304,8 @@
   "offset": 974,
   "jp": "「な、何だ、高野か……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Oh, just you, Takano...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -316,8 +316,8 @@
   "offset": 1003,
   "jp": "「晶ちゃんの証言によると、あの、一見すると血のよう\nに思える赤い液体は、カレーに入れる特殊なスパイスが\nペースト状に溶けたものだということなのよ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "According to Akira-chan's testimony, that red liquid that looks just like blood is really a special spice you put in curry, dissolved into a paste!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -328,8 +328,8 @@
   "offset": 1156,
   "jp": "「ただのカレーのスパイス？\n何だか人騒がせっぽい話になってきたわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Just some curry spice? This is starting to sound like a lot of fuss over nothing.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -340,8 +340,8 @@
   "offset": 1228,
   "jp": "「ただのスパイスじゃないわ、特殊なスパイスよ！\nまだ解らないの？　この証言は、すでに犯人を特定して\nいるのよっ。\n事件の鍵は特殊なカレーのスパイス。つまり……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Not just some spice, a special spice! Don't you get it? This testimony already tells us who the culprit is! The key to the case is a special curry spice. In other words...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -352,8 +352,8 @@
   "offset": 1390,
   "jp": "「つまり？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In other words?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -364,8 +364,8 @@
   "offset": 1407,
   "jp": "「犯人は………………………」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The culprit is.........",
+  "status": "done",
   "notes": ""
  },
  {
@@ -376,8 +376,8 @@
   "offset": 1440,
   "jp": "「は、犯人は？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Th-The culprit is?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -388,8 +388,8 @@
   "offset": 1461,
   "jp": "「…………カレー職人よ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": ".........a curry chef!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -400,8 +400,8 @@
   "offset": 1494,
   "jp": "「はあっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Say what!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -412,8 +412,8 @@
   "offset": 1513,
   "jp": "意味が解らん\n誰だよ、それ？\nついて行けない{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "That makes no sense\\nAnd who would that be?\\nYou've lost me",
+  "status": "done",
   "notes": ""
  }
 ]

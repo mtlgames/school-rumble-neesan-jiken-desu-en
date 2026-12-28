@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「目打ち！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eye strike!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,8 +53,8 @@
   "offset": 37,
   "jp": "「きゃっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eek!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 65,
   "jp": "「今だ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 82,
   "jp": "「っ！　右手首を！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ngh! My right wrist!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 109,
   "jp": "「見ろっ、これが少林寺拳法！\n襟十字だあぁぁぁぁぁぁぁぁぁ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Check it out, this is Shorinji Kempo! Collar Crooooooss!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -131,8 +131,8 @@
   "offset": 186,
   "jp": "「解説しよう！　襟十字とは、目打ちを喰らわせて相手\nがひるんだところ、強引に手首を掴み大きく廻して肘を\n乗せ落とし、とどめに蹴りまでいれてしまうという恐ろ\nしい技である」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Allow me to explain! The Collar Cross is a fearsome technique: stun the foe with an eye strike, seize and swing the wrist, bring the elbow down on it, then even finish with a kick!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -143,8 +143,8 @@
   "offset": 358,
   "jp": "「きゃぁぁぁぁぁぁ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Kyaaaaaaah!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -155,8 +155,8 @@
   "offset": 387,
   "jp": "「とても危険な技であるから、道場に入門してきちんと\nした指導を受けてから使ってくれたまえ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It is an extremely dangerous technique, so kindly join a dojo and receive proper instruction before using it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -167,8 +167,8 @@
   "offset": 483,
   "jp": "「くっ……！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ngh...!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -179,8 +179,8 @@
   "offset": 504,
   "jp": "「いっけねー、つい正式な技を喰らわせちまった！\nご、ごめん……痛かったか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, crap, I went and used a real technique on her! S-Sorry... Did that hurt?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -191,8 +191,8 @@
   "offset": 584,
   "jp": "「ふっ……さすが少林寺の使い手です。\n恐れ入りました……しかし！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heh... I'd expect no less from a master of Shorinji. I'm very impressed... However!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "offset": 656,
   "jp": "「おいおい、まだやる気なのか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa, whoa, you still want to keep going!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "offset": 695,
   "jp": "「当然！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Of course!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -227,8 +227,8 @@
   "offset": 710,
   "jp": "「もう、やめようぜ、こんな無意味な戦い」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's just stop this already. It's a pointless fight.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -239,8 +239,8 @@
   "offset": 755,
   "jp": "「無意味？　無意味ですって！？\n冗談じゃない！　取り消してください、その言葉！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Pointless? Did you say pointless!? This isn't a joke! Please take that back!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -251,8 +251,8 @@
   "offset": 839,
   "jp": "「え、ちょ、ちょっと待て……興奮するな！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? W-Wait a sec... Don't get so worked up!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -263,8 +263,8 @@
   "offset": 888,
   "jp": "「私は冷静です！\n私は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm perfectly calm! I'm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -275,8 +275,8 @@
   "offset": 920,
   "jp": "「私はあなたを倒すまで戦い続けます！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm going to keep fighting until I defeat you!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -287,8 +287,8 @@
   "offset": 965,
   "jp": "「いい加減にしてくれよーーーっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gimme a breeeeak!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -299,8 +299,8 @@
   "offset": 1002,
   "jp": "攻撃をかわす\n攻撃をかわしきれない{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Dodge the attack\\nFail to dodge the attack",
+  "status": "done",
   "notes": ""
  }
 ]

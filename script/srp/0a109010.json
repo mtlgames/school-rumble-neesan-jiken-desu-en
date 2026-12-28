@@ -8,8 +8,8 @@
   "offset": 0,
   "jp": "新展開",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "A New Development",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "offset": 16,
   "jp": "「ちょっと待って、播磨君」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait a second, Harima-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 56,
   "jp": "「どうした、塚本？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's wrong, Tsukamoto?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 81,
   "jp": "「教室に入る前に心の準備をさせて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let me prepare myself before we go in.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 120,
   "jp": "「おう、わかったぜ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sure, got it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -118,8 +118,8 @@
   "offset": 160,
   "jp": "「変わり果てた烏丸君の姿を見るのは辛いけど……。\n耐えるのよ、天満。事件解決のためなんだから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It hurts to see what's become of Karasuma-kun... But be strong, Tenma. It's all to solve the case...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   "offset": 262,
   "jp": "「大丈夫か？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -142,8 +142,8 @@
   "offset": 281,
   "jp": "「……うん、準備オッケーよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Yeah, I'm ready!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,8 +154,8 @@
   "offset": 314,
   "jp": "{T:88808080}「じゃあ、開けるぜ」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:88808080}Okay, I'm openin' it.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -166,8 +166,8 @@
   "offset": 347,
   "jp": "「……あれ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -178,8 +178,8 @@
   "offset": 366,
   "jp": "「どうした？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's up?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "offset": 385,
   "jp": "{T:89808080}「ない！\n烏丸君が……烏丸君の死体がなくなってる！！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:89808080}He's gone! Karasuma-kun... Karasuma-kun's body is gone!!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,8 +202,8 @@
   "offset": 451,
   "jp": "「な、なに、そんなバカな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What? That's crazy...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -214,8 +214,8 @@
   "offset": 486,
   "jp": "「ほら見て……。\n烏丸君、ここに倒れてた筈なのに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Look... Karasuma-kun was lying right here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "offset": 544,
   "jp": "{T:8A808080}「ホントだ。\n消えちまってる……一体どうなってんだ？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:8A808080}You're right. He's vanished... What the hell's goin' on?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -238,8 +238,8 @@
   "offset": 610,
   "jp": "「教室、間違えてないよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We're not in the wrong classroom, are we?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,8 +250,8 @@
   "offset": 641,
   "jp": "「間違いねえよ。ここは俺達の……２－Ｃの教室だぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No mistake. This is our classroom... 2-C.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -262,8 +262,8 @@
   "offset": 696,
   "jp": "「これって……どういうこと？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then... what does this mean?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -274,8 +274,8 @@
   "offset": 731,
   "jp": "播磨君に聞く\n自ら推理する{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Ask Harima-kun\\nDeduce it myself",
+  "status": "done",
   "notes": ""
  }
 ]

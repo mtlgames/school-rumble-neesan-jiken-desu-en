@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「どう、先生。完璧な推理でしょ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, Sensei? Isn't it a perfect deduction?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 57,
   "jp": "「う～ん、でも、宿題を見せるの断わられたくらいで\n相手を襲うかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm, but would somebody really attack him just because he wouldn't let them copy his homework?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 129,
   "jp": "「襲わないですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "They wouldn't?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 154,
   "jp": "「ちょっと無理があるんじゃないかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Isn't that a teeny bit of a stretch?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 206,
   "jp": "「だよな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 221,
   "jp": "「それに他の人に知られたくないから早朝の教室に呼び\n出したっていうのもおかしいと思うの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And calling him to a classroom early in the morning so nobody else would find out? I think that's strange, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 313,
   "jp": "「そうかな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You think so?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 330,
   "jp": "「だって、それなら直接、烏丸くんの家に借りに行けば\nいいだけの話しだし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, they could've just gone straight to Karasuma-kun's house to borrow it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 406,
   "jp": "「あ、そっか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, right...",
+  "status": "done",
   "notes": ""
  }
 ]

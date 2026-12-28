@@ -19,8 +19,8 @@
   "offset": 9,
   "jp": "「だけど、今鳥事件のとき、播磨は塚本と\n一緒にいたんだろう？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But when the Imadori case happened, Harima was with you, right, Tsukamoto?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 84,
   "jp": "「そ、そーだ、そーだよな！\n塚本、思い出してくれよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah, that's right, I was! Tsukamoto, try and remember, will ya...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 153,
   "jp": "「播磨君、あなたは確かにわたしと一緒にいたわ！\nでも、それはアリバイを手に入れるためだったのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun, it's true that you were with me! But that was just so you'd have an alibi.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 253,
   "jp": "「そ、そんな……俺はずっとお前のそばに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-No way... I was by your side the whole...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 302,
   "jp": "「ジュース！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Juice!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 321,
   "jp": "「……あっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Oh!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 342,
   "jp": "「気がついたようね。\nジュースを取りに行くと言って、あなたは\n私の前から姿を消した。\nつまり、その間、播磨君のアリバイはないのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see you've noticed. You said you were going to get some juice, and you vanished from my sight. In other words, for all that time, you have no alibi, Harima-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 476,
   "jp": "「うううっ……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urrrgh...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,8 +156,8 @@
   "offset": 510,
   "jp": "「これまた、すごいこじつけだ。\nアンタも本気で悩むなよ、播磨……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now that's another whopper of a stretch. And don't you go agonizing over it for real, Harima...",
+  "status": "done",
   "notes": ""
  }
 ]

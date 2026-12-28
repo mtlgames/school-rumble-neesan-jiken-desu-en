@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「じゃあ、天満から訊こうかしら」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then I suppose I'll ask Tenma first.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "offset": 55,
   "jp": "「はーい。えっとねぇ……\n何軒目だったかな、花井君が来たの。\n八雲を捜してるみたいで、すぐ\n学校に行っちゃったけど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okaaay! Let's see... Which shop was it when Hanai-kun showed up? He was looking for Yakumo, and he ran right off to school.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,8 +77,8 @@
   "offset": 182,
   "jp": "「ああ、いたいた。\n私もちょっと学校に行く用事があってさ。\nまた、よけーなコトしでかしてくれて。\nトラブルメーカーだな、アイツは」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh yeah, he was there, all right. I had to stop by school, too, and he had to go stick his nose in again. That guy's a walking disaster.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "offset": 325,
   "jp": "「そっか……。\nじゃあ、私と会ったのはその後のことね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see... So it was after that when she ran into me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "offset": 383,
   "jp": "「で、しばらくしたら雨が降って来てー。\n慌ててメルカドに入ったら\n愛理ちゃんがいたんだよねー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And then after a while it started raining, so I rushed into Mercado, and there you were, Eri-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "offset": 480,
   "jp": "「そうだったわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "offset": 503,
   "jp": "「……そこで揉めちゃったんだわ。\nでも……もうそのことはいいわよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...And that's where we had our quarrel. But... we needn't dwell on that anymore.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "offset": 575,
   "jp": "「で、最後に行ったお店で、\nあのスパイスを使ったカレーに辿り着いたの！\nこれは大きな前進よ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And at the very last shop, I finally tracked down the curry made with that spice! This is a huge step forward!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "offset": 672,
   "jp": "「なにっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "offset": 691,
   "jp": "「た、確かなのね！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-You're certain of it!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "offset": 718,
   "jp": "「うん！　ついに核心に迫ったわ！\nもはや事件は解決したも同然！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah! At last I've closed in on the heart of the matter! The case is as good as solved!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "offset": 786,
   "jp": "「……だといいわ、ホント」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I do hope so. I really do.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "offset": 817,
   "jp": "「で、二人の収穫は？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So, what did you two come up with?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "offset": 844,
   "jp": "「えっと……私は、ごめんなさい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well... Nothing on my end, I'm sorry.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "offset": 881,
   "jp": "「わりィな。あたしもなんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sorry. Same here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,8 +247,8 @@
   "offset": 914,
   "jp": "「そっかー。\nでも二人ともありがとう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Awww. But thank you both!",
+  "status": "done",
   "notes": ""
  }
 ]

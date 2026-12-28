@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「大吉……みたい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It says... \"Great Luck.\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 41,
   "jp": "「わあ！　すごいよ、八雲！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wow! That's amazing, Yakumo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 74,
   "jp": "「えっと……『今日のあなたには、すべてにおいて天\nが味方してくれます。何もおそれることはありません』\nだって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... \"Today the heavens are on your side in all things. You have nothing whatsoever to fear,\" it says...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 191,
   "jp": "「やったね、八雲！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You did it, Yakumo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 216,
   "jp": "「う、うん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Okay...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 248,
   "jp": "「でも、一番運勢がいいということは、あとは下るだけ\nだから、あまり手放しでは喜べないな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But if this is the best fortune there is, things can only go downhill from here. I can't be too happy about it...",
+  "status": "done",
   "notes": ""
  }
 ]

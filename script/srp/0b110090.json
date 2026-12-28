@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「勝負だ、播磨！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "En garde, Harima!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 41,
   "jp": "「ったく……それどころじゃねぇんだがな……、\n仕方ねぇ……とっとと片づけて、\n先へ行かせてもらうぜ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sheesh... I really ain't got time for this... Fine... I'll clean this up quick, and then I'm outta here!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 146,
   "jp": "播拳龍襲\n播拳蹴\nリアル動物占い{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Harima Fist: Dragon Assault\\nHarima Fist: Kick\\nReal Animal Fortune-Telling",
+  "status": "done",
   "notes": ""
  }
 ]

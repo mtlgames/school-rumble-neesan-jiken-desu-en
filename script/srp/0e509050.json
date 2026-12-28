@@ -24,8 +24,8 @@
   "offset": 11,
   "jp": "「駅前まで戻ってきたけれど……やっぱり\n姉さんたちも播磨さんも見つからない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I came back to the station, but... I still can't find Nee-san and the others, or Harima-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -36,8 +36,8 @@
   "offset": 91,
   "jp": "「困ったな……両方とも早く捜さないと」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This is bad... I have to find them all quickly.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 134,
   "jp": "「もう一度、この辺りを捜してみよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll look around here one more time.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 175,
   "jp": "「どこに行こう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Where should I go...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 200,
   "jp": "矢神坂へ\nＹＡＧＡＭＩ銀座へ\n裏路地へ{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "To Yagamizaka\\nTo Yagami Ginza\\nTo the back alleys",
+  "status": "done",
   "notes": ""
  }
 ]

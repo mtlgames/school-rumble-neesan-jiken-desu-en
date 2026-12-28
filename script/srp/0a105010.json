@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "茶道部にて",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "At the Tea Club",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 20,
   "jp": "「こんにちわ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hellooo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,8 +77,8 @@
   "offset": 48,
   "jp": "「あら、天満。いらっしゃい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, Tenma. Welcome.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,8 +89,8 @@
   "offset": 81,
   "jp": "「晶ちゃん、心配したよ。\n途中でいなくなっちゃうんだもん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Akira-chan, I was so worried! You just disappeared on us!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,8 +101,8 @@
   "offset": 143,
   "jp": "「ごめん。\n部活に行くって播磨君に言っといたんだけど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sorry. I did tell Harima-kun I was going to my club.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -131,8 +131,8 @@
   "offset": 210,
   "jp": "「てめぇ、人のせいにすんな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, don't go pinnin' this on me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -143,8 +143,8 @@
   "offset": 243,
   "jp": "「聞き込み疲れたでしょ。今、お茶入れるね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You must be tired from all that legwork. I'll make tea.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -155,8 +155,8 @@
   "offset": 290,
   "jp": "「チッ、無視かよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tch. Now she's ignorin' me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -167,8 +167,8 @@
   "offset": 313,
   "jp": "「ねえ、晶ちゃん……八雲とサラちゃんは？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Akira-chan... where are Yakumo and Sarah-chan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -179,8 +179,8 @@
   "offset": 360,
   "jp": "「二人には買出しに行ってもらってる。\nそろそろ帰ってくるわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I sent them out shopping. They should be back soon.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -191,8 +191,8 @@
   "offset": 424,
   "jp": "「そっか。\nあ～、なんかいい匂い」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, okay. Mmm, something smells nice!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "offset": 462,
   "jp": "「紅茶よ。はい、どーぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's black tea. Here you are.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "offset": 491,
   "jp": "「ありがとう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -227,8 +227,8 @@
   "offset": 510,
   "jp": "「俺にはねえのかよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What, none for me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -239,8 +239,8 @@
   "offset": 535,
   "jp": "「あら、播磨君も飲むの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh? You want some too, Harima-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -251,8 +251,8 @@
   "offset": 566,
   "jp": "「なんだと」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Say what?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -263,8 +263,8 @@
   "offset": 583,
   "jp": "「というのは冗談。はい、どうぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm joking. Here you are.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -275,8 +275,8 @@
   "offset": 620,
   "jp": "「バカにしやがって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Quit makin' fun of me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -287,8 +287,8 @@
   "offset": 649,
   "jp": "「で、捜査の方はどうだった？\n犯人の目星はついたの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So, how is the investigation going? Any idea who the culprit is?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -299,8 +299,8 @@
   "offset": 707,
   "jp": "「それがね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, about that...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -325,8 +325,8 @@
   "offset": 737,
   "jp": "「あら、お客さまですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, do we have guests?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -351,8 +351,8 @@
   "offset": 777,
   "jp": "「あ、姉さん。それに播磨さんも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, Nee-san... And Harima-san, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -363,8 +363,8 @@
   "offset": 818,
   "jp": "「お邪魔してるよ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thanks for having us!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -375,8 +375,8 @@
   "offset": 843,
   "jp": "「聞きましたよ。\nお姉さんのクラスで事件があったんですって？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We heard all about it! There was an incident in your class, wasn't there, Onee-san?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -387,8 +387,8 @@
   "offset": 909,
   "jp": "「そうなのよ、今、播磨君と二人で捜査しているところ\nなの。二人とも何か手掛かりになるようなこと知らない\nかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's right! Harima-kun and I are investigating it together. Do you two know anything that might be a clue?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -399,8 +399,8 @@
   "offset": 1024,
   "jp": "「高野先輩にも聞かれたんだけど、私もサラも事件が起\nこったことすら知らなかったから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Takano-senpai asked us, too, but... Sarah and I didn't even know there'd been an incident...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "offset": 1116,
   "jp": "「そうなんです」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm afraid so.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -423,8 +423,8 @@
   "offset": 1137,
   "jp": "「そっか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, okay...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -435,8 +435,8 @@
   "offset": 1156,
   "jp": "「姉さん、あんまり危険なことはしないでね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san, please don't do anything too dangerous...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -447,8 +447,8 @@
   "offset": 1203,
   "jp": "「大丈夫だって、八雲は本当に心配性なんだから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll be fine! Yakumo, you're such a worrywart.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -459,8 +459,8 @@
   "offset": 1254,
   "jp": "「俺がついてるから、心配いらねえぜ、妹さん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She's got me with her, so there's nothin' to worry about, Little Sis.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -471,8 +471,8 @@
   "offset": 1303,
   "jp": "「それが心配」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's what worries me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -483,8 +483,8 @@
   "offset": 1322,
   "jp": "「何か言ったか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You say somethin'?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -495,8 +495,8 @@
   "offset": 1345,
   "jp": "「いえ、何も。\nで、話は戻るけど、捜査の方はどうなってるの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, nothing. Back to the subject. How is the investigation going?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -507,8 +507,8 @@
   "offset": 1411,
   "jp": "「それが事件解決につながりそうなことは何も……。\n唯一分かったことと言えば、朝早くから登校している烏\n丸君の姿が目撃されていることくらいかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We haven't found anything that'd help solve the case... All we know is that somebody saw Karasuma-kun coming to school early this morning...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -519,8 +519,8 @@
   "offset": 1560,
   "jp": "「これって、どういうことだと思う？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What do you think it means?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -531,8 +531,8 @@
   "offset": 1601,
   "jp": "晶ちゃんに意見を聞く\n八雲に意見を聞く\n播磨君に意見を聞く{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Ask Akira-chan's opinion\\nAsk Yakumo's opinion\\nAsk Harima-kun's opinion",
+  "status": "done",
   "notes": ""
  }
 ]

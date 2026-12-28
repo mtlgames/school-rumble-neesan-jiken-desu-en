@@ -32,8 +32,8 @@
   "offset": 11,
   "jp": "「よぉし、今度こそ犯人の店に！\n他にこの辺りでカレー屋さんはあるかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okaaay, this time I'll find the culprit's shop! Are there any other curry shops around here...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 89,
   "jp": "「次は辛くないカレーのお店がいいよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I want the next one to have curry that isn't spicy...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,8 +56,8 @@
   "offset": 134,
   "jp": "「あ、あれカレー屋さんかな？\nうん、そうみたい。行ってみよっと」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, is that a curry shop? Yep, looks like it. Let's go see!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 202,
   "jp": "「なんだか、チェーン店って感じの雰囲気だね……\nお水はセルフサービスで……か」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It kinda feels like one of those chain restaurants... The water is self-service... Okay.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 284,
   "jp": "「明るいお店……\nあんまり犯罪の臭いはしないけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's a cheerful place... I don't really smell any crime here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,8 +92,8 @@
   "offset": 342,
   "jp": "「いや、油断しちゃいけない！\n悪人ほど正体を隠すのがうまいんだから！\nええっと……注文はなんにしようかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, I can't let my guard down! The worse the villain, the better they hide it! Ummm... What should I order...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,8 +104,8 @@
   "offset": 455,
   "jp": "「あ、本日のカレーってのがある！\nまさにこの店の代名詞！　とりあえずそういうカレーを\n頼むのが一番よね。よし、決まり！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, they have a Curry of the Day! That's this shop's calling card! I guess something like that is the best thing to order. Okay, that's settled!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,8 +128,8 @@
   "offset": 587,
   "jp": "「本日のカレーをお願いします！　甘口で！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "One Curry of the Day, please! Mild!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,8 +140,8 @@
   "offset": 636,
   "jp": "「……どんなカレーが出てくるかな……\n今度こそ何か手がかりがつかめるといいんだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I wonder what kind of curry it'll be... I hope I get some kind of clue this time...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 728,
   "jp": "「わあ、おいしそう！　特別変わったカレーって感じが\nないけど……どうかな？\nでは、いただきま～す！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wow, it looks delicious! It doesn't seem like an unusual curry or anything... but we'll see. Okay, let's eeeat!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 831,
   "jp": "「うん、おいしい！！\nん～！　いくらでも入っちゃいそうだよ！\nこれなら一日三食カレーでも喜んじゃうね、きっと！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mm, it's good!! Mmmm! I feel like I could eat this forever! With this, I bet I'd be happy to have curry for all three meals a day!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "offset": 946,
   "jp": "「うん、うん……♪\n今度みんなにも教えてあげよ～っと！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mm, mm...♪ I'll have to tell everyone about this place!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,8 +188,8 @@
   "offset": 1006,
   "jp": "「あ～おいしかった！　あれ？\n何か忘れてるような……あっ！　スパイスは！？\nしまったぁ！！\n夢中で食べて、一番大事なことを忘れてたよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aaah, that was yummy! Huh? I feel like I'm forgetting something... Oh! What about the spice!? Oh, nooo!! I got so caught up in eating, I forgot the most important part!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "offset": 1144,
   "jp": "「う～ん、気付いたときは手遅れね……\n全部、食べちゃった……あーあ、わたしったら\nほんとバカ……どうしよう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm, I noticed too late... I ate it all up... Oh, I really am stupid... What do I do now...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,8 +212,8 @@
   "offset": 1259,
   "jp": "もう１皿食べる\nもう食べない{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Eat another plate\\nDon't eat any more",
+  "status": "done",
   "notes": ""
  }
 ]

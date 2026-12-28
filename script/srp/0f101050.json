@@ -22,8 +22,8 @@
   "offset": 11,
   "jp": "「よし、準備が整ったわ。\nこれで高野先輩がいつ来ても大丈夫ね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There, everything's ready. Now Takano-senpai can come any time she likes.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,8 +53,8 @@
   "offset": 84,
   "jp": "{T:E2828080}「おはよう」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:E2828080}Good morning.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -88,8 +88,8 @@
   "offset": 118,
   "jp": "「おはようございます」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good morning!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 145,
   "jp": "「グッドタイミングね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What good timing...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 176,
   "jp": "「どうしたの？　タイミングが良かったって顔して」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's the matter? You look as if you're thinking that was good timing.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 229,
   "jp": "「すごい、よくわかりましたね！　エスパーですね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wow, how did you know!? You must be psychic!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 284,
   "jp": "「ちょっと洞察力を働かせただけよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I only used a little insight.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -166,8 +166,8 @@
   "offset": 332,
   "jp": "「おはようございます、高野先輩」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good morning, Takano-senpai.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -178,8 +178,8 @@
   "offset": 369,
   "jp": "「おはよう。起こしちゃったかしら」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good morning. Did I wake you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "offset": 408,
   "jp": "「いいえ、大丈夫です」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, it's all right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,8 +202,8 @@
   "offset": 435,
   "jp": "「それじゃあ、お茶いれますね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well then, I'll make the tea!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -214,8 +214,8 @@
   "offset": 470,
   "jp": "「これを使って。インドから取り寄せたの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Use this. I ordered it from India.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "offset": 515,
   "jp": "「あ、ダージリン、セカンドフラッシュですね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, it's Darjeeling, second flush!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -238,8 +238,8 @@
   "offset": 564,
   "jp": "「私、いれます」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll make it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,8 +250,8 @@
   "offset": 585,
   "jp": "「さすが、高野先輩ですね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Takano-senpai, you're amazing!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -262,8 +262,8 @@
   "offset": 616,
   "jp": "「たまたまよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I just happened to have it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -290,8 +290,8 @@
   "offset": 644,
   "jp": "{T:E3828080}「お、みんなそろってるな」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:E3828080}Ah, I see everyone's here.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -302,8 +302,8 @@
   "offset": 683,
   "jp": "「刑部先生、おはようございます」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good morning, Osakabe-sensei!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,8 +314,8 @@
   "offset": 720,
   "jp": "「今、ちょうど八雲がダージリンをいれてます」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo is just making us some Darjeeling.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -326,8 +326,8 @@
   "offset": 769,
   "jp": "{T:E4828080}「そうか」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:E4828080}Is she now?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -338,8 +338,8 @@
   "offset": 792,
   "jp": "「お待たせしました……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you for waiting...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -350,8 +350,8 @@
   "offset": 821,
   "jp": "「いただきます……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you, Yakumo...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -362,8 +362,8 @@
   "offset": 846,
   "jp": "「美味しい……さすが高野先輩！\nそこらのダージリンとは違いますね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Delicious... That's Takano-senpai for you! It's nothing like your everyday Darjeeling.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -374,8 +374,8 @@
   "offset": 916,
   "jp": "「ホント……美味しい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It really is... delicious...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -386,8 +386,8 @@
   "offset": 947,
   "jp": "「この独特の渋みは……なかなかだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That distinctive astringency... Not bad at all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "offset": 988,
   "jp": "「八雲のいれかたも上手だわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo also made it well.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,8 +410,8 @@
   "offset": 1021,
   "jp": "「うん、美味しいよ八雲」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, it's delicious, Yakumo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -422,8 +422,8 @@
   "offset": 1050,
   "jp": "「そんな…」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, no...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -434,8 +434,8 @@
   "offset": 1067,
   "jp": "「インド紅茶といえば大きく分けて三種類だが……\n八雲君わかるか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Broadly speaking, there are three kinds of Indian tea... Can you name them, Yakumo-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -446,8 +446,8 @@
   "offset": 1137,
   "jp": "「はい、ダージリン、アッサム、ニルギリです…」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. Darjeeling, Assam and Nilgiri...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,8 +458,8 @@
   "offset": 1188,
   "jp": "「では、その名前の由来は？　サラ君」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And what are those names derived from? Sarah-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -470,8 +470,8 @@
   "offset": 1229,
   "jp": "「えっと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -482,8 +482,8 @@
   "offset": 1248,
   "jp": "生産地の名前からとった！\n開発者の名前からとった！\nカレーの名前からとった！{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "The places where they're grown!\\nThe people who developed them!\\nThe names of curries!",
+  "status": "done",
   "notes": ""
  }
 ]

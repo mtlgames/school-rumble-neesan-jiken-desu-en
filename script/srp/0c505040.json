@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「どーしよう……？\nそうよ、こういう時は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What do I do...? That's it, at a time like this...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 70,
   "jp": "「ああ～っ、播磨君が死んじゃったあ～！\nなぜ、どうして～ッ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aaaah, Harima-kun is dead! Why, oh, whyyy!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 136,
   "jp": "「……名演……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...A masterful performance...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -81,8 +81,8 @@
   "offset": 166,
   "jp": "「あわわ～、愛理ちゃーん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Waaah, Eri-chaaan...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "offset": 210,
   "jp": "「沢近、オマエそんなに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sawachika, I had no idea you were that...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -129,8 +129,8 @@
   "offset": 252,
   "jp": "「……どうしよう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...What should we do...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -153,8 +153,8 @@
   "offset": 288,
   "jp": "「く……播磨のバカヤロウ！\n残された者の気持ちを考えたコトはあるのか！\nいや、あるまい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ngh... Harima, you damned fool! Have you ever once thought of the feelings of those you leave behind!? No, surely you have not...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -165,8 +165,8 @@
   "offset": 383,
   "jp": "「え……？\nもしかして……やりすぎ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm...? Did I perhaps... overdo it?",
+  "status": "done",
   "notes": ""
  }
 ]

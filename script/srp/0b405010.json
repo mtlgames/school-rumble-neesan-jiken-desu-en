@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "烏丸の贈り物",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma's Gift",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 22,
   "jp": "「いや～、\nいつもこんなコトに付き合わせちまって、悪りィな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Man, sorry for always draggin' you into this kinda thing.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 86,
   "jp": "「でも、迷惑じゃなかったか？\n妹さんにだって、付き合いはあるだろーし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I ain't botherin' you, am I? You've got your own friends and stuff, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 169,
   "jp": "「あ……お気になさらないで下さい。\n今日はこのあと、\n夕食の支度をするくらいですから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... Please don't worry about it. The only thing I have left to do today is make dinner...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "offset": 262,
   "jp": "「そっか……。\nしっかりしてんだな、妹さんは」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh... You've really got it together, Little Sis.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -117,8 +117,8 @@
   "offset": 312,
   "jp": "{T:93818080}「いえ……そんなことは……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:93818080}No... Not at all...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -129,8 +129,8 @@
   "offset": 353,
   "jp": "「ま、原稿を見てもらう礼に、カレーでもおごるぜ。\nっても、ここにはカレーしかねーけどな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Anyway, curry's on me, as thanks for lookin' at my pages. Not that they've got anythin' but curry here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -141,8 +141,8 @@
   "offset": 445,
   "jp": "「この店はけっこうお薦めなんだよ。\nスパイスにこだわってるっつーか、\n料理人の気合いが感じられっからな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I really recommend this place. They're picky about their spices. You can feel the chef's fightin' spirit in it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -153,8 +153,8 @@
   "offset": 552,
   "jp": "「気合い……ですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Fighting spirit...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -165,8 +165,8 @@
   "offset": 579,
   "jp": "{T:94818080}「……料理に気合い？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:94818080}...Fighting spirit, in cooking?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "offset": 614,
   "jp": "「おーい、注文頼むぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, can we order over here?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   "offset": 650,
   "jp": "{T:95818080}「いらっしゃいませ」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:95818080}Welcome.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "offset": 694,
   "jp": "「烏丸っ……！\nコイツ、どうしてここに！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma...! What the hell is he doin' here!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,8 +247,8 @@
   "offset": 742,
   "jp": "「これを……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This is for you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "offset": 761,
   "jp": "「……それは、カレーのスパイスか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Is that curry spice?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -271,8 +271,8 @@
   "offset": 802,
   "jp": "「コクリ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "*Nod*",
+  "status": "done",
   "notes": ""
  },
  {
@@ -283,8 +283,8 @@
   "offset": 821,
   "jp": "「まさか、それを俺に……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't tell me you're givin' it to me...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -295,8 +295,8 @@
   "offset": 854,
   "jp": "「コックリ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "*Deep nod*",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "offset": 875,
   "jp": "「……コイツ、少しは悪気を感じてるのか？\n相変わらず、何考えてるかは分からねーが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Does he feel at least a little bit guilty? I still got no clue what goes on in that head of his...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -319,8 +319,8 @@
   "offset": 965,
   "jp": "{T:97818080}「ま、コイツに言いたいコトはいろいろあるが……\n今は漫画の感想を聞く方が大切だ」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:97818080}Well, there's plenty I wanna say to this guy... but right now, hearin' what she thinks of my manga comes first.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -331,8 +331,8 @@
   "offset": 1057,
   "jp": "「この店のスパイスには興味があったんだ。\nくれるっつーなら、遠慮なくもらっておくぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I've been curious about the spice they use here. If you're givin' it away, I ain't gonna say no.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,8 +343,8 @@
   "offset": 1145,
   "jp": "{T:96818080}「播磨さん……すごいですね。\nお店のスパイスをもらえるくらい常連なんですか？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:96818080}Harima-san... that's amazing. Are you such a regular that they give you the shop's own spice?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -355,8 +355,8 @@
   "offset": 1235,
   "jp": "「まあ、な……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, somethin' like that...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -367,8 +367,8 @@
   "offset": 1256,
   "jp": "「どうやら妹さんも、\n烏丸のコトには気づいてないようだしな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Looks like Little Sis hasn't noticed it's Karasuma, either.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -379,8 +379,8 @@
   "offset": 1320,
   "jp": "「では、ご注文を承ります」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "May I take your order.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -403,8 +403,8 @@
   "offset": 1372,
   "jp": "「で、どうだった……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So, what did you think...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -415,8 +415,8 @@
   "offset": 1401,
   "jp": "「そうですね……\nこういうお話、私は好きです」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well... I like this kind of story.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,8 +427,8 @@
   "offset": 1451,
   "jp": "「読んでて、もっと明るくした方がいいとか\n思わなかったかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Readin' it, you didn't feel like it oughta be more cheerful or anythin'?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -439,8 +439,8 @@
   "offset": 1517,
   "jp": "「それは……\n主人公の男のコの気持ちを考えると、\n難しいんじゃないかと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I think that would be... difficult, when you consider how the hero feels...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -451,8 +451,8 @@
   "offset": 1596,
   "jp": "「この男のコは……\n自分の想いが相手に伝わっていないことに\n悩んでますよね……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This boy is troubled... because his feelings aren't reaching the girl... isn't he?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "offset": 1681,
   "jp": "「そこは、すごく良く描けていると思います。\n胸に響いてくるというか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I think you've drawn that part very well. It really touches the heart...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -475,8 +475,8 @@
   "offset": 1757,
   "jp": "「まあ、そうだな……。\nその部分には、ちょっと自信があるんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, well... I'm kinda proud of that part.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -487,8 +487,8 @@
   "offset": 1823,
   "jp": "「なんたって、\n自分の気持ちをそのまま描いただけだからな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "After all, I just drew my own feelin's straight onto the page...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -499,8 +499,8 @@
   "offset": 1889,
   "jp": "「にしても、妹さんは相変わらず、\nいいトコを突いてくるぜ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Man, Little Sis always knows right where to hit...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -511,8 +511,8 @@
   "offset": 1955,
   "jp": "「この主人公は、\n好きな女の子が別の男のコのために\n頑張る姿を見て、ショックを受けてますけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The hero is shocked to see the girl he loves trying so hard for another boy...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -523,8 +523,8 @@
   "offset": 2056,
   "jp": "{T:98818080}「それはきっと、\n一瞬でも女の子に対する気持ちが揺らいでしまった、\n自分自身へのショックだったのではないでしょうか？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:98818080}But I wonder if what really shocked him was himself... because for just one moment, his feelings for her wavered.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -547,8 +547,8 @@
   "offset": 2206,
   "jp": "「妹さんっ……！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Little Sis...!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -559,8 +559,8 @@
   "offset": 2231,
   "jp": "よくぞ言ってくれた！\n実はプロの編集者だろ？\n原作者になってくれ！{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Damn, that was well said!\\nYou're really a pro editor, right?\\nWrite my stories for me!",
+  "status": "done",
   "notes": ""
  }
 ]

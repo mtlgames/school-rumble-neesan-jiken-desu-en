@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「誰にも言うんじゃねぇぞ……。\n彼女は、俺のお姉さんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't tell a soul... She's my big sister.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 78,
   "jp": "「お姉さん……？\nそれって、血が繋がってるってこと？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Your big sister...? As in, you're related by blood?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 136,
   "jp": "「ああ……。\nずっと生き別れになってたんだが、\n学校で運命の再会を果たしてな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah... We were separated when we were young, but fate brought us back together at school...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 221,
   "jp": "「だから、たまにああやって、\n過剰なコミュニケーションを求めてくるんだよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's why she gets a little too touchy-feely with me now and then.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 299,
   "jp": "「で、先生とはいくつ年が離れてるの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And how many years apart are you and Sensei?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 342,
   "jp": "「えーーーと……\nお姉さんは見た目より、\n意外と人生経験ありそうだから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uhhhh... Onee-san's probably seen a lot more of life than she looks, so...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 421,
   "jp": "「いいわ……本人に直接聞いてくるから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Fine... I'll go and ask her myself.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 464,
   "jp": "「ダァ～～～っ！\n待て！　今のはウソだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aaargh! Wait! That was a lie!",
+  "status": "done",
   "notes": ""
  }
 ]

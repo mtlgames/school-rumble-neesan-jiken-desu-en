@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「ああっ、もう！\n何がなんだか、ワケがわかんなくなってきたよぉ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aaargh! I don't understand what's going on anymooore!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 88,
   "jp": "「姉さん、落ち着いて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san, calm down.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 115,
   "jp": "「あう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Auu...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,8 +92,8 @@
   "offset": 143,
   "jp": "「たしかに、不可解なことが\nいろいろ立て続けに\n起きすぎるよね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's true, too many inexplicable things have been happening, one after another...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,8 +104,8 @@
   "offset": 214,
   "jp": "「一連の事件について、事情を知っている\n誰かがいるはず……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There must be someone who knows what's behind this string of incidents...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "offset": 278,
   "jp": "「うん？　どうしたの八雲ってば。\nわたしの顔をまじまじ見ちゃって」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? What's the matter, Yakumo? You're staring right at my face.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,8 +128,8 @@
   "offset": 348,
   "jp": "「……姉さんは違う」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...It isn't Nee-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 382,
   "jp": "「あーもう、あたしも頭が混乱してるよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Man, now my head's all mixed up, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 425,
   "jp": "「……周防先輩も、関わってないような気がする」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I don't feel like Suou-senpai is involved, either.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,8 +188,8 @@
   "offset": 485,
   "jp": "「……はあ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...*sigh*",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "offset": 502,
   "jp": "「沢近先輩も気になるけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sawachika-senpai does bother me, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,8 +224,8 @@
   "offset": 546,
   "jp": "「うーん……謎は深まるばかりか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm... The mystery only grows deeper.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,8 +236,8 @@
   "offset": 583,
   "jp": "「……花井先輩も違う」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...It isn't Hanai-senpai, either.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -260,8 +260,8 @@
   "offset": 619,
   "jp": "「ふあー、なんか飽きちまった。\n早くどっかに遊びに行こーぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "*yawn*, I'm kinda bored now. C'mooon, let's hurry up and go have some fun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,8 +272,8 @@
   "offset": 683,
   "jp": "「……今鳥先輩も、違う」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...It isn't Imadori-senpai, either.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,8 +284,8 @@
   "offset": 712,
   "jp": "「となると、残りは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That leaves...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -322,8 +322,8 @@
   "offset": 763,
   "jp": "「……この中で一番謎が多いのは、高野先輩だ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...The most mysterious person here is Takano-senpai...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -334,8 +334,8 @@
   "offset": 816,
   "jp": "「うん？　私の顔に何か付いてるかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? Is there something on my face?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "offset": 859,
   "jp": "「い、いえ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-No, it's fine...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -358,8 +358,8 @@
   "offset": 880,
   "jp": "「そうか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -370,8 +370,8 @@
   "offset": 899,
   "jp": "「何だろう、この胸騒ぎというか、\n違和感みたいなもの……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What is it, this uneasy feeling, like something's out of place...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -382,8 +382,8 @@
   "offset": 961,
   "jp": "高野先輩につっこむ\n高野先輩につっこまない{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Confront Takano-senpai\\nDon't confront Takano-senpai",
+  "status": "done",
   "notes": ""
  }
 ]

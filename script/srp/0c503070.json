@@ -19,8 +19,8 @@
   "offset": 11,
   "jp": "「……八雲にしては珍しく\n天満に意見しようとしたわね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...It isn't like Yakumo to try and tell Tenma what she thinks...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 82,
   "jp": "「ね、八雲。今の天満の推理、どう思う？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Say, Yakumo. What do you think of Tenma's deduction?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,8 +77,8 @@
   "offset": 136,
   "jp": "「え？\nえっと……姉さんらしいな……と」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Um... It's just like her... I think.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,8 +89,8 @@
   "offset": 180,
   "jp": "「それって……良い意味で？\n悪い意味で？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Do you mean that in a good way? Or a bad way?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,8 +101,8 @@
   "offset": 226,
   "jp": "「良い意味で、です……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In a good way...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,8 +113,8 @@
   "offset": 255,
   "jp": "「でも、何か言いたそうだったでしょ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But you looked as if you had something to say, didn't you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "offset": 298,
   "jp": "「え？　あ……それは……\n姉さんの話すペースに、みなさんが\n付いて行けないような気がして……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What? Oh... It's just... I had the feeling that everyone was having trouble keeping up with Nee-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,8 +137,8 @@
   "offset": 395,
   "jp": "「そう思うんなら早く言ってあげなさいよ。\nこのままじゃ天満の暴走は止まらないわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If that's what you think, then hurry up and tell her. At this rate, there'll be no stopping Tenma.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 479,
   "jp": "「でも……話の腰を折るのも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But... I wouldn't want to interrupt her...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 525,
   "jp": "「む、沢近君。何の話だ？\n八雲君を困らせると、この僕が黙ってないぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? Sawachika-kun, what are you discussing? If you trouble Yakumo-kun, I shall not stand idly by!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 597,
   "jp": "「え？　いやーね、困らせてないわよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What? Don't be silly, I'm not troubling her.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,8 +209,8 @@
   "offset": 647,
   "jp": "「ちょっと～！\nわたしが推理してるんだから、\nちゃんと聞いてくれなきゃダメよ～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heyyy! I'm making deductions here! You all have to listen properly!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,8 +221,8 @@
   "offset": 732,
   "jp": "「ご、ごめんなさい、姉さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-I'm sorry, Nee-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,8 +233,8 @@
   "offset": 769,
   "jp": "「あ……八雲、ごめんね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... Sorry, Yakumo...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,8 +245,8 @@
   "offset": 802,
   "jp": "「いえ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Not at all...",
+  "status": "done",
   "notes": ""
  }
 ]

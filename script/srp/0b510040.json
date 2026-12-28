@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「なんか調子狂うな……。\nオメーらしくないっつーか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're kinda throwin' me off here... This ain't like you at all...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 78,
   "jp": "「私らしくないって、どういう意味よ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And just what is that supposed to mean!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 121,
   "jp": "「おっ……！\nやっとオメーらしくなったじゃねーか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa...! Now that's more like you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 175,
   "jp": "「なによ……。\n私だって、いつも怒ってるワケじゃないんだから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Honestly... It's not as if I'm angry all the time, you know.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 241,
   "jp": "「そうか？\n俺にはいっつも怒ってるじゃねーか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah? You're always angry at me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 291,
   "jp": "「それは、たぶん……\n私を怒らせる何かが、アンタにあるのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's probably because... there's something about you that makes me angry.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 355,
   "jp": "「でも……もういいわ。\n怒るのにも疲れたし、今日のコトは許してあげる」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But... never mind. I'm tired of being angry, so I'll forgive you for today.",
+  "status": "done",
   "notes": ""
  }
 ]

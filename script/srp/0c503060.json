@@ -20,8 +20,8 @@
   "offset": 11,
   "jp": "「……花井君なら理論的に突っ込めそうね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Hanai-kun looks like he could pick it apart logically.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 65,
   "jp": "「ね、花井君？\nあなたから見て、今の推理に問題はないかしら」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Right, Hanai-kun? From where you stand, isn't there some problem with that deduction?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,8 +77,8 @@
   "offset": 138,
   "jp": "「うむ……最大の問題は\n犯人の目的が見えんことだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Indeed... The greatest problem is that we cannot see what the culprit is after.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "offset": 203,
   "jp": "「確かに、スパイスが欲しいにしちゃあ\nちと手が込み過ぎだよなー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, that's an awful lot of trouble to go to if all you want is some spice.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 280,
   "jp": "「犯人の目的はスパイスじゃないわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The culprit isn't after the spice.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -144,8 +144,8 @@
   "offset": 319,
   "jp": "「え！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,8 +156,8 @@
   "offset": 334,
   "jp": "「スパイスはほんの序の口……。\n犯人はいずれ世界の食文化を\n支配しようとしてるの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The spice is only the beginning... The culprit plans to one day rule the food culture of the entire world!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -168,8 +168,8 @@
   "offset": 419,
   "jp": "「世界ッ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The WORLD!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -180,8 +180,8 @@
   "offset": 438,
   "jp": "「お……大きく出たわねー……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You... You're certainly thinking big...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -192,8 +192,8 @@
   "offset": 473,
   "jp": "「……ちょっと待ってくれないか。\n世界支配を目論む野心家が……\n今ここにいると……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...One moment, please. An ambitious villain plotting to rule the world... is here in this very room...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "offset": 562,
   "jp": "「いるわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yep!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -230,8 +230,8 @@
   "offset": 586,
   "jp": "「パッと見、一番世界的なのは愛理よね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "At a glance, the most worldly one here is Eri.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "offset": 629,
   "jp": "「はあっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I beg your pardon!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -254,8 +254,8 @@
   "offset": 648,
   "jp": "「沢近君……君が！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sawachika-kun... It was you!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -278,8 +278,8 @@
   "offset": 684,
   "jp": "「……まさか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...It can't be...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -290,8 +290,8 @@
   "offset": 707,
   "jp": "「いや、あの……真に受けてるの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, um... Are you taking this seriously?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -302,8 +302,8 @@
   "offset": 746,
   "jp": "「ウソだろ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No way...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,8 +314,8 @@
   "offset": 769,
   "jp": "「あのねぇ……！\n私が烏丸君を脅したりすると思うの！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now, listen here...! Do you honestly think I'd go around threatening Karasuma-kun!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -327,8 +327,8 @@
   "offset": 829,
   "jp": "「うーん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -339,8 +339,8 @@
   "offset": 848,
   "jp": "「できなくはねーかも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I mean, you probably could...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -351,8 +351,8 @@
   "offset": 879,
   "jp": "「って……アンタたち\nそんなふうに思ってたの！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait... Is that how you've all been seeing me!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -363,8 +363,8 @@
   "offset": 933,
   "jp": "「なんてな、うそうそ。\nんなこと思ってねーよ。なぁ高野？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Just messing with you! We don't really think that. Right, Takano?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -375,8 +375,8 @@
   "offset": 995,
   "jp": "「……何か言えよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Hey, say something...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -387,8 +387,8 @@
   "offset": 1022,
   "jp": "「美コちゃんのゆーとおり、\nこの犯行は愛理ちゃんには無理ね。\nそれはわたしが保証しちゃう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Miko-chan's right. This crime would be impossible for Eri-chan. That, I can guarantee!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -399,8 +399,8 @@
   "offset": 1117,
   "jp": "「……あったりまえよ～。\nもう、どーしてこんな話に\nなっちゃったのかしら……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Well, naturally. Honestly, how did the conversation end up here...?",
+  "status": "done",
   "notes": ""
  }
 ]

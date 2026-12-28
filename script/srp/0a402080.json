@@ -24,8 +24,8 @@
   "offset": 11,
   "jp": "「仕方ない……自分が悪いんだもんね……\nもう１皿食べよ……でも注文するの恥ずかしいな……\nよし、勇気を出して……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I've got no choice... It's my own fault. I'll eat another plate... But it's embarrassing to order it... Okay, be brave...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 137,
   "jp": "「カレー、もう１皿くださーい！　甘口で～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "One more plate of curry, please! Miiild!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 186,
   "jp": "「露骨に驚いた様子だったな、あの店員さん……\nきっと、大食いな女の子が一人でやってきたって、\n厨房で噂してるよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That waitress looked really shocked... I bet they're all gossiping in the kitchen about the girl who came in alone and eats like a horse...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 301,
   "jp": "「くー！　なんか悔しい！\nわたしだって好きでおかわりしてるわけじゃ\nないのにー！　……って言ってもしょうがないか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Grrr! This is so frustrating! It's not like I'm having seconds because I want to! ...Oh, well, there's no use complaining...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 422,
   "jp": "「やっぱり相変わらずおいしそう！\nよし、今度は味を吟味しながらね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It looks just as delicious as before! Okay, this time I'll savor the flavor properly...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 496,
   "jp": "「いただきまーす！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's eeeat!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 521,
   "jp": "「ん？　なんだかこれ、それっぽい！？\nう～ん、でもちょっと違うかな……\nでもやっぱり……う～ん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? This kinda tastes like it could be it!? Hmmm, but maybe it's a little different... But then again... Hmmm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 624,
   "jp": "「あ、やっぱり違うみたい……。\nこのカレーは何だか少しシナモンみたいな臭いがするも\nん！　２皿も食べて損しちゃった……\nとりあえず急いで平らげてまた次のお店に行こう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, I guess it's not... This curry smells a little like cinnamon! I ate two whole plates for nothing... Anyway, I'll hurry and clean my plate, and then it's on to the next shop!",
+  "status": "done",
   "notes": ""
  }
 ]

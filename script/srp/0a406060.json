@@ -24,8 +24,8 @@
   "offset": 11,
   "jp": "「もしかして、カレーを全部食べる必要はなかったん\nじゃなの！？\nわたしの目的は、疑惑のスパイスを探し当てること\nそれさえ達成すればいいのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait... Did I even need to eat ALL the curry!? My goal is to find the suspicious spice! That's the only thing I have to do!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -36,8 +36,8 @@
   "offset": 153,
   "jp": "「スパイス……それは色のあるもの……\nスパイス……それは香り高きもの……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Spice... It is a thing of color... Spice... It is a thing of rich fragrance...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 231,
   "jp": "「てことは……カレーを食べる前にもっと色と香りを\n観察すれば、疑惑のスパイスかどうかわかったんだよ\nね……？\nわかんない時だけ食べてみればよかったのよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then... if I'd looked at the color and smelled it better before I ate, I could've told if it was the suspicious spice...? I only had to taste it when I wasn't sure...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 389,
   "jp": "「それに物によってはひとくち口に入れただけで明らか\nに違うとわかるものもあったじゃない！\nそれも全部食べちゃったし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And some of them were obviously wrong after just one bite! But I ate all of those, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 512,
   "jp": "「そりゃ過酷なはずよ！\nもう３日分くらいのカレーライスを食べてるんだから！\nわたしったら……わたしったらほんとに……\nばかみた～い！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No wonder it's been brutal! I've eaten about three days' worth of curry rice by now! I'm... I'm such... I'm such an idiooot!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 650,
   "jp": "「あ～あ……食べてしまった後になって気づいても遅い\nよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sigh... It's too late to figure that out after I've already eaten it all...",
+  "status": "done",
   "notes": ""
  }
 ]

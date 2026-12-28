@@ -19,8 +19,8 @@
   "offset": 9,
   "jp": "「今、カエルがつぶれるような声がしなかったか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Did you not hear a voice just now, like a frog being squashed?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "offset": 71,
   "jp": "「つーか、なにかドスンって落ちたよな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "More like, something went thud, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 127,
   "jp": "「あの声は……播磨さんに間違いない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That voice... I'm sure it was Harima-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 177,
   "jp": "「あれは……播磨の声じゃないか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wasn't that... Harima's voice?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -117,8 +117,8 @@
   "offset": 225,
   "jp": "「うん。たしか、わたしの部屋から聞こえたよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah. I'm pretty sure it came from my room!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -129,8 +129,8 @@
   "offset": 276,
   "jp": "「声は……姉さんの部屋から聞こえたわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The voice... It came from Nee-san's room.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -141,8 +141,8 @@
   "offset": 319,
   "jp": "「早く行かないと……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I have to hurry...!",
+  "status": "done",
   "notes": ""
  }
 ]

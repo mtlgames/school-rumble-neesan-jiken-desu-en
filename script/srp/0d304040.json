@@ -39,8 +39,8 @@
   "offset": 9,
   "jp": "「ちょっと聞いてくれたまえ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Lend me your ears, everyone!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 53,
   "jp": "「何だよ、花井。やぶからぼうに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What is it, Hanai? That's kinda sudden...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 94,
   "jp": "「実は、海の家のサービスチケットが\n紛失してしまったのだ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The truth is, our service tickets for the beach house have gone missing!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "offset": 160,
   "jp": "「何だって？　人数分、ちゃんとあったはずだろ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Say what? We had enough for everybody, didn't we!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "offset": 215,
   "jp": "「うむ、それがだなぁ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Indeed. As to that...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,8 +137,8 @@
   "offset": 255,
   "jp": "「ごめ～んっ。わたしがどこかでなくしたみたい～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sorryyy! I think I lost them somewheeere!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 308,
   "jp": "「……と、いうわけなのだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...And there you have it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "offset": 339,
   "jp": "「どうして、塚本が全員のチケットを\n持ち歩いていたんだよ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why were you carrying around everybody's tickets, Tsukamoto!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 405,
   "jp": "「だってぇ……なくしたら大変だから、\nまとめて預かっておこうと思って……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I meeean... It'd be terrible if somebody lost one, so I thought I'd hold on to all of them together...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 483,
   "jp": "「アンタがまとめてなくしたんじゃ、意味ねーよ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's no point if you go and lose all of them together!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,8 +197,8 @@
   "offset": 538,
   "jp": "「ご……ごめんなさい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I... I'm sorry...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,8 +224,8 @@
   "offset": 578,
   "jp": "「姉さん、そんなに落ち込まないで……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san, please don't be so down...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,8 +236,8 @@
   "offset": 621,
   "jp": "「安心したまえ！\nこんなこともあろうかと、この花井春樹っ、\n自分と八雲君の分は事前に確保しておいたのだぁ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You may rest assured! Foreseeing just such an event, I, Haruki Hanai, secured the tickets for myself and Yakumo-kun in advance!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -263,8 +263,8 @@
   "offset": 743,
   "jp": "「たまには、役に立つこともあるのね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So even you can be useful once in a while.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -275,8 +275,8 @@
   "offset": 784,
   "jp": "「あーーーーっ！！\nぼ、僕と八雲君の大切なチケットを……！\n返したまえっ、沢近君！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aaaaaah!! Th-The precious tickets belonging to Yakumo-kun and me...! Give them back, Sawachika-kun!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -287,8 +287,8 @@
   "offset": 873,
   "jp": "「だーめっ。\nこれはビーチバレー大会の賞品にするんだから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nooo. These are going to be the prize in our beach volleyball tournament.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -299,8 +299,8 @@
   "offset": 935,
   "jp": "「なるほど……海の家サービスチケット争奪戦か。\nそいつは、いい考えだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I get it... A battle for the beach house service tickets. Now that's a good idea.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -311,8 +311,8 @@
   "offset": 1011,
   "jp": "「よくないっ、ちっともよくない！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It is not good! It is not good in the least!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -323,8 +323,8 @@
   "offset": 1052,
   "jp": "「八雲だって、その方がいいと思うわよね？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You think it's better this way too, don't you, Yakumo?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -335,8 +335,8 @@
   "offset": 1099,
   "jp": "「あ……はい。そうしてもらえると、助かります……\n姉さんも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah... Yes. It would be a great help... for Nee-san, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -347,8 +347,8 @@
   "offset": 1167,
   "jp": "「では、これより、海の家サービスチケット争奪\nビーチバレー大会を開催する！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We shall now commence the Beach Volleyball Tournament for the Beach House Service Tickets!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "offset": 1249,
   "jp": "「花井のヤツ、すっかり機嫌が直ったらしいぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Looks like Hanai's all cheered up again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -371,8 +371,8 @@
   "offset": 1298,
   "jp": "「単純な男ね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What a simple man.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -383,8 +383,8 @@
   "offset": 1317,
   "jp": "「ああ、昔から分かりやすかったよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, he's always been easy to read.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -395,8 +395,8 @@
   "offset": 1356,
   "jp": "「高野君が作ってくれたクジを、\nまだ引いていない者はいないな！\nでは、第１試合は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There is no one who has yet to draw one of the lots Takano-kun made, is there!? Then the first match shall be...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -422,8 +422,8 @@
   "offset": 1452,
   "jp": "「Ｃチーム対Ｄチーム」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Team C versus Team D.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -434,8 +434,8 @@
   "offset": 1479,
   "jp": "「ちょっと待て！\n普通はＡとＢが先に試合するんじゃないか？\n何でＣとＤが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hold on a sec! Don't A and B usually play first? Why are C and D...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -446,8 +446,8 @@
   "offset": 1560,
   "jp": "「面白そうだから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Because it looks amusing.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,8 +458,8 @@
   "offset": 1583,
   "jp": "「それだけかい！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's your only reason!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -470,8 +470,8 @@
   "offset": 1608,
   "jp": "「そう、それだけ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. That's my only reason.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -482,8 +482,8 @@
   "offset": 1631,
   "jp": "「アンタね～っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, you...!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -494,8 +494,8 @@
   "offset": 1656,
   "jp": "「Ｃチームの僕は全く構わないのだが、\n何か不満でもあるのかな、周防？\nよもや、僕から逃げるなどということは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I am on Team C and I have no objection whatsoever, but have you some complaint, Suou? Surely you would not run away from me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -506,8 +506,8 @@
   "offset": 1771,
   "jp": "「んなことあるわけねーだろ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Like hell I would!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -518,8 +518,8 @@
   "offset": 1806,
   "jp": "「上等だ。褒美に最初のサーブ権を譲ろう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Splendid. As your reward, I shall yield you the first serve.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -530,8 +530,8 @@
   "offset": 1851,
   "jp": "「いいのか？　後悔するぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You sure? You're gonna regret it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -542,8 +542,8 @@
   "offset": 1882,
   "jp": "「気遣い無用！　我々は最強のチームなのだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Your concern is unnecessary! We are the mightiest team of all!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
   "offset": 1931,
   "jp": "「さあ、八雲君！\n力を合わせて２人のチケットを取り戻そう！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come, Yakumo-kun! Let us join forces and win back the tickets for the two of us!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -566,8 +566,8 @@
   "offset": 1997,
   "jp": "「花井先輩……私……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai-senpai... I'm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -578,8 +578,8 @@
   "offset": 2024,
   "jp": "「大丈夫だ！　僕を信じてくれたまえ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All will be well! Have faith in me!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -590,8 +590,8 @@
   "offset": 2069,
   "jp": "「い、いえ……あの……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-No... Um...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -602,8 +602,8 @@
   "offset": 2098,
   "jp": "「彼女は私と一緒にＢチーム」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She's on Team B, with me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -614,8 +614,8 @@
   "offset": 2131,
   "jp": "「な、なにぃ～！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-Whaaat!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -626,8 +626,8 @@
   "offset": 2156,
   "jp": "「そ、そんな……では、僕と組むのはいったい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-No... Then who in the world is paired with me...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -651,8 +651,8 @@
   "offset": 2218,
   "jp": "「俺だ！　文句あっか！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Me, that's who! Ya got a problem with that!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -663,8 +663,8 @@
   "offset": 2249,
   "jp": "「き、貴様か……貴様なのか！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-You... It is you, cur!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -675,8 +675,8 @@
   "offset": 2286,
   "jp": "「内輪もめしてないで、さっさと始めちまおうぜ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Quit your squabbling and let's get this thing started already!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -699,8 +699,8 @@
   "offset": 2350,
   "jp": "「美コちーん、かっちょいいっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Miko-chiiin, you're so cooool!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -711,8 +711,8 @@
   "offset": 2385,
   "jp": "「八雲君と僕のチケットのためだ！\nミスしたら許さんぞ、播磨！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This is for the tickets for Yakumo-kun and me! Make one mistake and I shall not forgive you, Harima!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -723,8 +723,8 @@
   "offset": 2453,
   "jp": "「るせーよ！　俺様のチケットだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Shaddap! Those tickets are mine!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -735,8 +735,8 @@
   "offset": 2492,
   "jp": "「何にしても、負けられん！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whatever the case may be, we cannot lose!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -760,8 +760,8 @@
   "offset": 2538,
   "jp": "「見事なまでに利害が相反しているのに、\n何であそこまで熱くなれるんだ、あの二人？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "They couldn't be at more cross-purposes if they tried. How can those two get so fired up?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -772,8 +772,8 @@
   "offset": 2624,
   "jp": "「さてと。ドサクサに紛れてサーブ権をもらったのは\nいいんだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now then. It's great that I got the first serve in all the confusion, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -784,8 +784,8 @@
   "offset": 2696,
   "jp": "今鳥が打つ\nあたしが打つ\n相談して決める{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Have Imadori serve\\nServe it myself\\nTalk it over and decide",
+  "status": "done",
   "notes": ""
  }
 ]

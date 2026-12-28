@@ -22,8 +22,8 @@
   "offset": 11,
   "jp": "「おそらく犯人はこのカレーを作ったカレー職人……\nそいつをここに呼び出すのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The culprit is probably the curry chef who made this curry... So I'll have them brought right here to me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "offset": 95,
   "jp": "「何も知らないふりをしてカレー職人から、このスパ\nイスについて聞き出す……\nさらには、事件についても何か聞き出せるかもしれな\nい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll pretend I don't know anything and get the curry chef talking about this spice... And maybe I'll even find out something about the case...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 231,
   "jp": "「いえ、絶対に聞き出さなきゃならないのよ！\nまずは店員さんに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, I absolutely HAVE to find out! First, I'll ask the waiter...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 310,
   "jp": "「あのー、すみませーん……\nこのカレーを作ったカレー職人をここに呼んでいただ\nけませんか……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, excuse meee... Could you please call the curry chef who made this curry...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 418,
   "jp": "「カレー職人ですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The curry chef, miss?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 445,
   "jp": "「いよいよこの時が来たのね……烏丸君、いま助けて\nあげるからね……あなたにこれ以上つらい思いはさせ\nない！　さあ犯人、覚悟しなさい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The moment has finally come... I'm going to save you now, Karasuma-kun... I won't let you suffer any more! All right, culprit, prepare yourself...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -131,8 +131,8 @@
   "offset": 593,
   "jp": "「カレー職人は僕ですが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm the curry chef...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -143,8 +143,8 @@
   "offset": 626,
   "jp": "「え……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...?",
+  "status": "done",
   "notes": ""
  }
 ]

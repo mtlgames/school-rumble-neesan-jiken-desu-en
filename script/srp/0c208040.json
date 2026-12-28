@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「静かなのがそんなに気になるなら、\n自分のことでも話せばいいじゃない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If the quiet bothers you that much, why don't you talk about yourself or something?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "offset": 92,
   "jp": "「む……それもそーだな。\nんー、何を話そーかな～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm... Yeah, good point. Lessee, what should I talk about?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,8 +76,8 @@
   "offset": 157,
   "jp": "「ご自由に……どうせ聞かないわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Suit yourself... I won't be listening anyway.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -88,8 +88,8 @@
   "offset": 194,
   "jp": "「まー……強いて言えばアレだ。\n俺はこーゆー話をしたことがねぇってこった」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well... if I had to say somethin', it's this. I've never had this kinda talk before.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 272,
   "jp": "「……ん……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Hm...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 293,
   "jp": "「つまり……\n自分のことを他人に話して聞かすっつーことがな\nまーまったくゼロじゃねーだろうが\n覚えがねェんだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What I mean is... me tellin' somebody else about myself... Well, maybe it ain't zero times, but I sure can't remember any.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 407,
   "jp": "「さみしい奴ね……友だちいないの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What a lonely person... Don't you have any friends?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 448,
   "jp": "「う……いるぞ。例えば」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urk... Sure I do. Like, for example...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 477,
   "jp": "「キリン以外でよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Other than giraffes.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 500,
   "jp": "「キ、キリン以外！？\nえーっと……じゃあ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Other than giraffes!? Uhh... Then...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 546,
   "jp": "「動物以外」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Other than animals.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,8 +184,8 @@
   "offset": 563,
   "jp": "「なっ！？　……ん～と……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!? ...Ummm...",
+  "status": "done",
   "notes": ""
  }
 ]

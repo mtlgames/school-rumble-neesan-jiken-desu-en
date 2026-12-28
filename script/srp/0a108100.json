@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「こういうとき、ＴＶのドラマだと大抵、動機は復讐っ\nていうのが定番なんだけどな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In TV dramas, the motive at times like this is almost always revenge.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "offset": 102,
   "jp": "「でも、復讐されなきゃいけねえような恨みを買うって\nことは、烏丸がよっぽどのことを犯人にしたってことに\nなるぜ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But for somebody to want revenge that bad, Karasuma would've had to do somethin' pretty terrible to the culprit, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
   "offset": 219,
   "jp": "「烏丸君に限ってそれはないよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun would never do anything like that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 256,
   "jp": "「ああ、人畜無害なタイプだったからな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, the guy wouldn't hurt a fly.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 299,
   "jp": "「そうだよね……。\nただ、犯人の一方的な思い込みってこともあるから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I know... But it could all be in the culprit's head.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "offset": 371,
   "jp": "「知らないうちに恨まれてるって事か……\nおっかねえ話だな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So people can have it in for ya and you'd never even know... That's a scary thought.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "offset": 433,
   "jp": "「世知辛い世の中だよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's a cold, hard world we live in...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "offset": 462,
   "jp": "「これからどうする？\nこう手掛かりが少ないと、推理のしようもねえぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So what now? With this few clues, we can't deduce a damn thing.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 534,
   "jp": "「もう一度、２－Ｃの教室に戻って、現場を徹底的に調\nべ直そう。そうすれば何か新しい手掛かりが見つかるか\nも」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's go back to classroom 2-C and search the scene again from top to bottom! We might find some new clue.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 645,
   "jp": "「そうだな……よし、教室に戻ろう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah... All right, back to the classroom.",
+  "status": "done",
   "notes": ""
  }
 ]

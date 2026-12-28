@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「いや、手を出したらダメだ。\nとにかく話し合わねーと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, I can't hit her. I've gotta get her to talk...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 82,
   "jp": "「たあぁぁぁぁぁぁ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Haaaaaaah!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 111,
   "jp": "「くっ！　タックルで倒そうってのか！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ngh! She's trying to take me down with a tackle!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 156,
   "jp": "かわす\n受け身を取る{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Dodge\\nBrace for the fall",
+  "status": "done",
   "notes": ""
  }
 ]

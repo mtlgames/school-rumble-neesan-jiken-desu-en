@@ -22,8 +22,8 @@
   "offset": 7,
   "jp": "「じゃあ、花井事件の犯人は？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then who is the culprit in the Hanai case?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 51,
   "jp": "「それは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Because of...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 70,
   "jp": "「花井君自身。つまり……これは自殺だったのよ。\nおそらく、クラスメートを手にかけてしまったことへの\n良心の呵責に耐えられなくなったのね。\n哀れだわ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai-kun himself. In other words... it was suicide. He must have been unable to bear the guilt of laying hands on his own classmates. How tragic...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 235,
   "jp": "「だから、死んでねーって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Like I said, nobody's dead...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 270,
   "jp": "「全然違うよ、天満……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're completely wrong, Tenma.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -131,8 +131,8 @@
   "offset": 308,
   "jp": "「うん、かなり激しく違うと思うぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, I'd say pretty spectacularly wrong.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -143,8 +143,8 @@
   "offset": 347,
   "jp": "「え～っ！？\nそんな……今度こそ完璧な推理だったのに……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat!? No way... And I was sure this deduction was perfect...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -167,8 +167,8 @@
   "offset": 420,
   "jp": "「この場合、{T:A7828080}被害者になった人から\n話を聞いてみた方がいいと思うよ、姉さん……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In this case, {T:A7828080}I think it might be better to ask the victims what happened, Nee-san...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -179,8 +179,8 @@
   "offset": 510,
   "jp": "「そ、それもそうねっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Th-That's a good point!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -191,8 +191,8 @@
   "offset": 537,
   "jp": "「今まで思いついてなかったのか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She never thought of that till now...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "offset": 578,
   "jp": "「烏丸君、今鳥君、播磨君、花井君。\nあなたたちを襲ったのは、いったい誰なの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun, Imadori-kun, Harima-kun, Hanai-kun. Who in the world attacked you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -274,8 +274,8 @@
   "offset": 712,
   "jp": "「…………それはだなぁ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "......Well, you see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -286,8 +286,8 @@
   "offset": 741,
   "jp": "「えっ、えっ、え～～～～～っ！！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Huh? Huuuuuh!?!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -298,8 +298,8 @@
   "offset": 782,
   "jp": "「どうして、みんな烏丸君を指さすの！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why are you all pointing at Karasuma-kun!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -322,8 +322,8 @@
   "offset": 836,
   "jp": "「彼が真犯人だからでしょ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Because he's the real culprit, obviously.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -334,8 +334,8 @@
   "offset": 867,
   "jp": "「何で何でぇ！！\n烏丸君は第一の被害者なのに……！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But why, whyyy!? Karasuma-kun was the first victim...!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -358,8 +358,8 @@
   "offset": 934,
   "jp": "{T:A8828080}「スパイスの味見をしたら気が遠くなったんだよ。\n思ったより刺激が強烈だったから……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:A8828080}I tasted the spice and blacked out. It was stronger than I expected...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -370,8 +370,8 @@
   "offset": 1030,
   "jp": "「オレ、烏丸からもらったスパイスを\nカレーにかけたのさ。\nで、食ったら、頭の中が燃え上がっちゃって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I put some spice I got from Karasuma on my curry. And when I ate it, the inside of my head, like, burst into flames...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -382,8 +382,8 @@
   "offset": 1137,
   "jp": "「カレー好きの俺としては、カレーの旨さを\n極限まで引き出すスパイスとか言われちゃ、\n味見しねー手はねぇからよぉ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm a curry lover, see? Tell me there's a spice that brings out every last bit of curry's flavor, and there ain't no way I'm not tastin' it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -394,8 +394,8 @@
   "offset": 1256,
   "jp": "「僕は、クラスメートの頼みを断れなかっただけだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I merely could not refuse a classmate's request.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -406,8 +406,8 @@
   "offset": 1309,
   "jp": "「何でみんな教えてくれなかったのよ～～～っ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why didn't anybody tell meeee!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -418,8 +418,8 @@
   "offset": 1362,
   "jp": "「スパイス舐めて倒れたくらいで、事件とか何とか、\nそんな騒ぎになってるって知らなかったもん、オレ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I mean, all I did was lick some spice and pass out. I had no idea it'd turned into, like, a big case and stuff.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -430,8 +430,8 @@
   "offset": 1464,
   "jp": "「僕が倒れた後、すぐに招集をかけられたので、\n話す機会を失ってしまったのだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Everyone was called together immediately after I collapsed, so I lost my chance to speak of it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,8 +442,8 @@
   "offset": 1544,
   "jp": "「……播磨君は？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...And you, Harima-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -454,8 +454,8 @@
   "offset": 1567,
   "jp": "「す、すまねぇ、塚本。俺、俺……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "S-Sorry, Tsukamoto. I... I...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -466,8 +466,8 @@
   "offset": 1606,
   "jp": "「スパイスごときに負けて倒れちまったなんて、\nカッコ悪くて言えなかったんだぁぁぁぁぁぁぁっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Lettin' a lousy spice knock me out was so uncool, I couldn't bring myself to tell yaaaaaa!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -478,8 +478,8 @@
   "offset": 1706,
   "jp": "「ひ、ひどい……みんな、ひどいよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Th-That's mean... You're all so mean...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,8 +490,8 @@
   "offset": 1749,
   "jp": "「ひどすぎるわぁぁぁ～～～～～っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're all just too meeeeeean!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,8 +502,8 @@
   "offset": 1792,
   "jp": "「て、てん……塚本！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "T-Ten-- Tsukamoto!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -514,8 +514,8 @@
   "offset": 1821,
   "jp": "「待ちたまえ、塚本君！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait, Tsukamoto-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -526,8 +526,8 @@
   "offset": 1850,
   "jp": "「あらら、行っちゃった。{T:A9828080}オレ、知らねーぞ」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uh-oh, there she goes. {T:A9828080}Don't look at me, man.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -538,8 +538,8 @@
   "offset": 1905,
   "jp": "「塚本のヤツ、泣いてたんじゃないのか！？\nこのまま放っておくのはマズイぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wasn't Tsukamoto crying just now!? We can't just leave her like that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -550,8 +550,8 @@
   "offset": 1983,
   "jp": "追いかけて慰める\n播磨に追いかけさせる\n烏丸に追いかけさせる{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Go after her and comfort her\\nGet Harima to go after her\\nGet Karasuma to go after her",
+  "status": "done",
   "notes": ""
  }
 ]

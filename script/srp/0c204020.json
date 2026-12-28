@@ -23,8 +23,8 @@
   "offset": 11,
   "jp": "「うん……せっかくだから私の\n思うように決めさせてもらおう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes... I may as well take the chance and decide it my own way.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "offset": 84,
   "jp": "「じゃあ私が決めるわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then I'll be the one to decide.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "offset": 122,
   "jp": "「おう、いいぜ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sure, go for it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "offset": 145,
   "jp": "「……心配なのは天満ね……。\n張り切りすぎて危なっかしいから、\n一人にさせたくない……\nってことは住宅街か……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...The one I'm worried about is Tenma... She's so fired up that she's a danger to herself. I'd rather not leave her alone... so, the residential area...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "offset": 259,
   "jp": "「誰と組ませよう……？\nまず私……。私は住宅街より、\nこの辺りを回った方がいいわ。\nきっと、みんなより詳しいものね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whom do I pair her with...? First, me... I'd be better off around here than in the residential area. I'm sure I know this place better than any of them.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "offset": 377,
   "jp": "「晶は……天満がムチャしそうな時\n押さえられるかしら……？\nそれより晶には、自分のペースで\nやってもらった方が良さそうね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "As for Akira... could she hold Tenma back if she tried something reckless...? No, it seems better to let Akira go at her own pace.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -141,8 +141,8 @@
   "offset": 510,
   "jp": "「……愛理ちゃん、すごーい。\n真剣に考えてるよ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Eri-chan's amazing! She's thinking about this so seriously!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -153,8 +153,8 @@
   "offset": 564,
   "jp": "「ああ。静かにしてろよ、塚本」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah. Keep it down, Tsukamoto.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -165,8 +165,8 @@
   "offset": 599,
   "jp": "「……そう、この感じよ！\n天満と組むのは美琴がベストね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Yes, that's it! Mikoto is the best one to pair with Tenma.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "offset": 659,
   "jp": "「じゃあ、まず学校周辺は晶に任せるわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then first, I'll leave the area around the school to Akira.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,8 +202,8 @@
   "offset": 709,
   "jp": "「学校ね、いいわよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The school. All right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -214,8 +214,8 @@
   "offset": 734,
   "jp": "「それから住宅街は美琴と天満！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And Mikoto and Tenma take the residential area!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "offset": 771,
   "jp": "「お、塚本とペアか！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, I'm paired up with Tsukamoto!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -238,8 +238,8 @@
   "offset": 798,
   "jp": "「よろしくね、美コちゃん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm counting on you, Miko-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,8 +250,8 @@
   "offset": 831,
   "jp": "「おう！　遅れねーように付いて来いよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah! Keep up and don't fall behind!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -262,8 +262,8 @@
   "offset": 876,
   "jp": "「そして私は、このＹＡＧＡＭＩ銀座を\n受け持つ。……それでいいかしら？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And I'll take charge of Yagami Ginza here. ...Is that all right with everyone?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -274,8 +274,8 @@
   "offset": 952,
   "jp": "「あんなに一生懸命、考えてくれたんだもん。\n大賛成に決まってるよ～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You put so much thought into it for us. Of course I'm totally for it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -286,8 +286,8 @@
   "offset": 1026,
   "jp": "「あたしもそー思う！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I think so, too!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -298,8 +298,8 @@
   "offset": 1053,
   "jp": "「さすがだわ、愛理」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Impressive, Eri.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -310,8 +310,8 @@
   "offset": 1078,
   "jp": "「ふふっ。ありがとう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heehee. Thank you.",
+  "status": "done",
   "notes": ""
  }
 ]

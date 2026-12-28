@@ -7,8 +7,8 @@
   "offset": 0,
   "jp": "ホントのことを",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "To Tell the Truth",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 24,
   "jp": "「……ヒゲ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Whiskers...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 54,
   "jp": "「ん？　何か言ったか、沢近？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? You say something, Sawachika?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 100,
   "jp": "「ここかな……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is he here...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -181,8 +181,8 @@
   "offset": 147,
   "jp": "「ん……お嬢じゃねェか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm... Ain't that you, Princess?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 178,
   "jp": "「えっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   "offset": 195,
   "jp": "「どーした、こんなとこで？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What're you doin' in a place like this?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,8 +217,8 @@
   "offset": 228,
   "jp": "「ヒゲ……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whiskers...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "offset": 247,
   "jp": "「……勇気を出して……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I have to be brave...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -241,8 +241,8 @@
   "offset": 276,
   "jp": "「あの……もう具合はいいの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... Are you feeling better now?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -253,8 +253,8 @@
   "offset": 311,
   "jp": "「あ？　ああ、スパイスのことか。\nお嬢、心配してくれてんのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Oh, you mean the spice. You worried about me, Princess?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,8 +265,8 @@
   "offset": 379,
   "jp": "「え……ちょっと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well... a little...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -277,8 +277,8 @@
   "offset": 406,
   "jp": "「……そうか。\nいやな、もうどってことねーんだが……\n何つーかな。すげー大事なこと忘れてるみてーで……\n少し気分わりィんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Huh. Nah, I'm pretty much fine now, but... how do I put it? Feels like I'm forgettin' somethin' really damn important... It's kinda buggin' me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -289,8 +289,8 @@
   "offset": 532,
   "jp": "「……記憶が完全に飛んじゃってるのね。これは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...He's lost the memory completely. Which means...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,8 +301,8 @@
   "offset": 587,
   "jp": "{T:89828080}「……ラッキー……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:89828080}...Lucky me...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -313,8 +313,8 @@
   "offset": 620,
   "jp": "「そう。スパイスがよっぽど効いたのね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see. That spice must have been awfully strong!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -325,8 +325,8 @@
   "offset": 665,
   "jp": "「そーらしいな。えっと……これだ、これ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Looks like it. Uh... Here it is, this stuff.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -337,8 +337,8 @@
   "offset": 710,
   "jp": "「あ。まだ持ってたのね、烏丸君のスパイス」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah. So he's still carrying Karasuma-kun's spice.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -349,8 +349,8 @@
   "offset": 757,
   "jp": "「試しに一口どーだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wanna try a bite?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -361,8 +361,8 @@
   "offset": 784,
   "jp": "「わ、私は遠慮しとくわ。\nその……頭にガーンと来るんでしょ、確か」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-No, thank you, I'll pass. I mean... it slams you right in the head, doesn't it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -373,8 +373,8 @@
   "offset": 854,
   "jp": "{T:8A828080}「来るぜー。なんせ俺自身、\n味見したかどうかすらハッキリ覚えてねーんだ。\nお嬢なんか木っ端微塵になっちまうかもな」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:8A828080}You bet it does. I can't even remember for sure if I tasted it or not. A princess like you might get blown to smithereens!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "offset": 979,
   "jp": "「へぇ。こわ～い」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "My, how scaaary.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -397,8 +397,8 @@
   "offset": 1002,
   "jp": "「物騒なスパイスだよなー。\n激辛っつっても、こんなもんどってコトねぇだろって\n油断しちまったぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hell of a dangerous spice, huh? I let my guard down. Figured, how bad can \"super spicy\" be?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -409,8 +409,8 @@
   "offset": 1101,
   "jp": "「ほんとねー。油断してると後ろからガスッ！\nなーんて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Isn't that the truth. Let your guard down and wham, right from behind! ...So to speak.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -421,8 +421,8 @@
   "offset": 1163,
   "jp": "「後ろからガス？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wham, from behind?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -433,8 +433,8 @@
   "offset": 1186,
   "jp": "「あ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -445,8 +445,8 @@
   "offset": 1201,
   "jp": "「口が滑っちゃった～っ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It just slipped ouuut!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -457,8 +457,8 @@
   "offset": 1232,
   "jp": "「んー……んー……。\nそーいや気を失う寸前……\n後ろに気配を感じたよーな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm... Hmm... Come to think of it, right before I blacked out... I kinda felt somebody behind me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -469,8 +469,8 @@
   "offset": 1313,
   "jp": "「あっ……あの……例えばの話よ。\nほら。アンタ敵が多そうだから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah... Um... I was only speaking hypothetically. You see, you seem like someone with a lot of enemies...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -481,8 +481,8 @@
   "offset": 1385,
   "jp": "「お、そーか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, gotcha.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -493,8 +493,8 @@
   "offset": 1404,
   "jp": "「ふうう……。えっと……。\n無理に思い出そうとすると健康に響くわ。\nまた耳の上のとこが痛むの、いやでしょ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Phew... Um... Forcing yourself to remember is bad for your health. You don't want that spot above your ear to start hurting again, do you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -505,8 +505,8 @@
   "offset": 1515,
   "jp": "「耳の上……よく知ってんな、お嬢」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Above my ear... You sure know a lot, Princess.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -517,8 +517,8 @@
   "offset": 1554,
   "jp": "「はぅ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eep!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -529,8 +529,8 @@
   "offset": 1571,
   "jp": "「そのとーりだ。俺、誰かに話したっけか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's right where it hurt. Did I tell somebody about that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
   "offset": 1618,
   "jp": "「……えっと……\nほら、教室で頭をさすってたじゃない？\nそれで……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Um... You know, you were rubbing your head back in the classroom, weren't you? So...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -553,8 +553,8 @@
   "offset": 1689,
   "jp": "「おお、そーかそーか。良く見てんだなー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, yeah, that's right. You've got a sharp eye.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -565,8 +565,8 @@
   "offset": 1734,
   "jp": "「そりゃそーよ！\nなんたって私のヒザがめり込んだ所……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, naturally! That is, after all, exactly where my knee sank in...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -577,8 +577,8 @@
   "offset": 1794,
   "jp": "「なぁぁッ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gaaah!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -589,8 +589,8 @@
   "offset": 1815,
   "jp": "「……なんつッた……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...What did you just say...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -601,8 +601,8 @@
   "offset": 1842,
   "jp": "「え……えっと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... Well...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -613,8 +613,8 @@
   "offset": 1867,
   "jp": "「私のヒザが……何だって？\nめり込んだ……だと？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Your knee... did what? Sank in... was it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -625,8 +625,8 @@
   "offset": 1921,
   "jp": "「き……聞き違いじゃ……ないかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "P-Perhaps... you misheard me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -637,8 +637,8 @@
   "offset": 1962,
   "jp": "「……まさかとは思ったが……\nそーか、そーゆーことだったのか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I didn't wanna believe it... but I get it now. So that's what happened...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -649,8 +649,8 @@
   "offset": 2032,
   "jp": "{T:8B828080}「あ……あはは……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:8B828080}Ah... Ahaha...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -661,8 +661,8 @@
   "offset": 2065,
   "jp": "「バレた……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He knows...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -673,8 +673,8 @@
   "offset": 2084,
   "jp": "「おかげで思い出してきたぜ。\nあぁ……確かに見えた。\n一瞬だったが……ありゃー女の足だった」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thanks to you, it's comin' back to me. Yeah... I saw it, all right. Just for a second... but that was a girl's leg.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -685,8 +685,8 @@
   "offset": 2179,
   "jp": "「うぅ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uuu...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -697,8 +697,8 @@
   "offset": 2196,
   "jp": "「俺は今、この夏最高にムカついてる。{T:8C828080}そーだろーが。\nこいつァ不意打ち……いや、闇討ちも同然だぜ」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Right now, I'm the most pissed off I've been all summer. {T:8C828080}And why not? That was a sneak attack... No, it was as good as an ambush in the dark!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -709,8 +709,8 @@
   "offset": 2304,
   "jp": "「しかもだ、お嬢……ダンマリ決め込むとは\nどーゆー了見だ、あ？\n本場仕込みのプライドがそーさせてんのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And on top of that, Princess... where do you get off keepin' your mouth shut about it, huh? Is it that genuine imported pride of yours?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -721,8 +721,8 @@
   "offset": 2413,
   "jp": "「な……何が本場仕込みよ！\nプライドなんてカンケーないわ！\nだいたい天満の部屋にいた\nアンタのほーが問題なんでしょーッ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh... What do you mean, \"imported\"!? This has nothing to do with pride! The real problem is what YOU were doing in Tenma's room, isn't it!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -733,8 +733,8 @@
   "offset": 2539,
   "jp": "「うっ！？　う……るせー！\nそーとは知らなかったんだ！\nワケも訊かねェでヒザ蹴り喰らわしといて\nなに開き直ってやがんだッ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urk!? Sh... Shaddap! I didn't know it was hers! You knee a guy without even askin' why he's there, and now you're actin' like you're in the right!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -745,8 +745,8 @@
   "offset": 2667,
   "jp": "{T:8D828080}「くうっ……！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:8D828080}Grrr...!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -757,8 +757,8 @@
   "offset": 2696,
   "jp": "「こ……このぉーーーーーーーっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why... Why, yoooooou!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -783,8 +783,8 @@
   "offset": 2746,
   "jp": "「あーっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aaah!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -808,8 +808,8 @@
   "offset": 2774,
   "jp": "「……沢近先輩？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Sawachika-senpai?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -834,8 +834,8 @@
   "offset": 2804,
   "jp": "「あれま」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh dear.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -846,8 +846,8 @@
   "offset": 2819,
   "jp": "「落ち着け、沢近！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Calm down, Sawachika!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -858,8 +858,8 @@
   "offset": 2846,
   "jp": "「……な……なぜ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Wh... Why...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -870,8 +870,8 @@
   "offset": 2873,
   "jp": "「いーかげんにしろって！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I said cut it out already!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -882,8 +882,8 @@
   "offset": 2904,
   "jp": "「は、離しなさいよーっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "L-Let go of meee!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -894,8 +894,8 @@
   "offset": 2937,
   "jp": "「あ、いい顔。いただき」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, nice face. I'll take that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -906,8 +906,8 @@
   "offset": 2966,
   "jp": "「ひええ～っ！\n新しい事件だァ～っ！！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eeeeek! It's a brand-new case!!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -918,8 +918,8 @@
   "offset": 3012,
   "jp": "「あの……播磨さん……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... Harima-san...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -930,8 +930,8 @@
   "offset": 3043,
   "jp": "「そんな男を心配する必要ないわ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's no need to worry about a man like that!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -942,8 +942,8 @@
   "offset": 3084,
   "jp": "「……そ……んな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Not... cool...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -954,8 +954,8 @@
   "offset": 3111,
   "jp": "「ちょ、ちょっと待ってよぉ～？\n播磨君がノビてるのは、いったいなぜ？\n犯人は誰ぇ～っ？？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-Hold on a minuuute! Why is Harima-kun out cold? Who's the culprit??",
+  "status": "done",
   "notes": ""
  },
  {
@@ -966,8 +966,8 @@
   "offset": 3204,
   "jp": "「んー、カメラは見た。かも」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm. The camera saw it all. Perhaps.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -978,8 +978,8 @@
   "offset": 3237,
   "jp": "「とどめを差すの！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm going to finish him off!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -990,8 +990,8 @@
   "offset": 3262,
   "jp": "「……お……じょ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Prin... cess...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1002,8 +1002,8 @@
   "offset": 3289,
   "jp": "「ったく～、どーしてこんなに怒ってんだ、沢近は？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, brother... What's got you so mad, Sawachika?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1014,8 +1014,8 @@
   "offset": 3344,
   "jp": "「そこにヒゲがいるからよっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The fact that Whiskers is there!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1026,8 +1026,8 @@
   "offset": 3379,
   "jp": "「……あぅ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Uuu...",
+  "status": "done",
   "notes": ""
  }
 ]

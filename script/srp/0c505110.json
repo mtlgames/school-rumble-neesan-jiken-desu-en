@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「そうすると……\nやっぱりヒゲが真犯人なのかしら？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In that case... would that make Whiskers the real culprit after all?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 74,
   "jp": "「そーそー、そーよ！\n忘れてた！\n播磨君が真犯人よ、やっぱり！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, yeah, that's right! I forgot! Harima-kun is the real culprit after all!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 150,
   "jp": "「ちょっと待った。\n真犯人が大事なスパイスなめて\n失神したっつーことか？\nんなドジ踏まねーぞ、フツー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hold on. You're saying the real culprit took a lick of his own precious spice and passed out? Nobody's that big a klutz.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 254,
   "jp": "「鴨南蛮かも知れないわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It might have been cauliflower.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 283,
   "jp": "「カモフラージュでしょ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You mean camouflage.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 312,
   "jp": "「そう、それそれ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, that! That's the one!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 335,
   "jp": "「カモフラージュ？\n播磨にそんな知恵あっかなー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Camouflage? Does Harima have the brains for that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 387,
   "jp": "「うーん……確かに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm... You have a point...",
+  "status": "done",
   "notes": ""
  }
 ]

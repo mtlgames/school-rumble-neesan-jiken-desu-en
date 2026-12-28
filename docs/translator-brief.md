@@ -47,6 +47,11 @@ for that sentence (the word means something else), rephrase so that it passes, o
 - No abbreviations of names or terms to save space.
 
 ## Mistakes found in earlier reviews
+- Calques: "the hotter a man burns" for 燃える (fired up), "your idea is adopted" for 採用 (We'll go with that),
+  "for the sake of my feelings" for 想いを遂げる (win her heart), "solve cases with their feet" (legwork).
+- Someone spoken to by name in Japanese is "you" in English: "I'd like to see you in a wedding dress, Tsukamoto-san."
+- "relationships are complicated" is not "there are too many": keep the actual point of the complaint.
+- Hesitant suggestions stay hesitant ("Maybe a movie?"), not "Of course?".
 
 ## Report (your final message, only this)
 Batches written and line counts; then any lines `NEW TERM: jp -> en`, `UNSURE: batch number - note`.

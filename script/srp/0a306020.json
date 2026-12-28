@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「海の家のサービスチケットはどこ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Where are the beach house service tickets?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 59,
   "jp": "「は？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Excuse me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -62,8 +62,8 @@
   "offset": 72,
   "jp": "「烏丸君の持っていたチケットよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The tickets Karasuma-kun had!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,8 +74,8 @@
   "offset": 111,
   "jp": "「使ったじゃない、ワリカンで」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We used them. When we split the bill, remember?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "offset": 146,
   "jp": "「あ、そーか……あれ？　そーだっけ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, right... Huh? Did we?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,8 +113,8 @@
   "offset": 198,
   "jp": "「塚本、大丈夫か？　気をしっかり持て！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto, you okay? Get a grip!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "offset": 243,
   "jp": "「そういうあんたは大丈夫なの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What about you? Are you okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,8 +137,8 @@
   "offset": 280,
   "jp": "「ああ、さっきはビックリして\n大声上げちゃったけど……\nもう、大丈夫だ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah. I was so surprised I yelled my head off, but... I'm fine now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 355,
   "jp": "「それにしても、美琴があんな声をだすなんて……\nどんな顔してたか見たかったわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Still, to think you would let out a scream like that, Mikoto... I wish I'd seen the look on your face.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "offset": 437,
   "jp": "「なんだよそれ……悪かったな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's that supposed to mean...? Well, sorry about that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 472,
   "jp": "「女の子っぽかったなって言ってるのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm saying you sounded rather girlish.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 515,
   "jp": "「それより塚本だよ。大丈夫か？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Never mind me, what about Tsukamoto? You okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,8 +197,8 @@
   "offset": 552,
   "jp": "「ああ……わたし、頭が混乱してる～～～～っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aaah... My head's all in a muuuuddle!!",
+  "status": "done",
   "notes": ""
  }
 ]

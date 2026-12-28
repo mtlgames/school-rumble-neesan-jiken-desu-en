@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「これは衝動的な犯行ね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This was a crime of passion!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 47,
   "jp": "「どうして分かるんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How can you tell?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 76,
   "jp": "「計画的な犯行だったら、事件の発覚しやすい教室なん\nかで襲ったりしないはず。\nきっと何かカッとするようなことがあって、思わずヤッ\nてしまったんだわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If it was premeditated, they'd never attack him in a classroom, where the incident was sure to be found out. Something made them snap, and they did it without thinking!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 226,
   "jp": "「でも、カッとして毒殺っておかしくねえか。\nそういう時は大抵、近くにあった花瓶かなんかで頭を殴\nりつけたりするもんだろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But who snaps and poisons a guy? Usually they'd grab a vase or whatever's nearby and whack him over the head with it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 349,
   "jp": "「確かにそうね。\n毒殺ってことは、毒をあらかじめ用意していたってこと\nだし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's true. If it was poison, they must have had it ready beforehand...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 432,
   "jp": "「それって、計画的犯行なんじゃねえか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't that make it a premeditated crime?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 475,
   "jp": "「そっか。前言撤回、これは計画的犯行よ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, right. I take it all back! This was a premeditated crime!",
+  "status": "done",
   "notes": ""
  }
 ]

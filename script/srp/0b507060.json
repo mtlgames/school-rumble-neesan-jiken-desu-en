@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「俺を襲ったヤツが、\n次に塚本を狙うかもしれないんだよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoever attacked me might go after Tsukamoto next!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "offset": 80,
   "jp": "「えっ！？　姉さんを……！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh!? After Nee-san...!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
   "offset": 115,
   "jp": "「ああ……。\nあの部屋にいた俺を、塚本と間違えて\n襲ってきたのが何よりの証拠さ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah... I was in her room, and they took me for Tsukamoto and attacked. That's all the proof you need.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 198,
   "jp": "「さっきは不覚を取っちまったが……\n塚本は必ず守ってみせるぜ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "They caught me off guard back there... but I'm gonna protect Tsukamoto, no matter what!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 266,
   "jp": "「播磨さん……。\nそこまで姉さんのことを……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-san... You care that much about Nee-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "offset": 316,
   "jp": "「でも……犯人が慌てていたとしても、\n播磨さんを姉さんと間違えるでしょうか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But... even if the culprit was in a panic, would anyone mistake you for Nee-san, Harima-san?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "offset": 398,
   "jp": "「うっ……！　たしかに、そう言われれば……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urk...! Well, now that you mention it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,8 +137,8 @@
   "offset": 458,
   "jp": "「痛いトコついてくるぜ……妹さん。\n鋭いのは、漫画を見る目だけじゃないんだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She's hittin' me where it hurts... So it ain't just manga that Little Sis has a sharp eye for.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 540,
   "jp": "「あ……でも、\n播磨さんは姉さんの助手をしていたから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah... But Harima-san, you were Nee-san's assistant...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "offset": 602,
   "jp": "「事件が解決するのを恐れた犯人が、\nまず播磨さんから狙ったってことも\n考えられますよね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So maybe the culprit was afraid the case would be solved, and went after you first, Harima-san... That's possible too, isn't it...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 697,
   "jp": "「そう、それだよ！\n俺もいま、そう言おうかな～って思ってたンだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, that's it! I was just about to say that!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 767,
   "jp": "「ふぅ……。\n妹さんの頭の回転が速くて、助かったぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Phew... Good thing Little Sis is so quick on the uptake.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,8 +197,8 @@
   "offset": 823,
   "jp": "「これで心おきなく、天満ちゃんを追うことができる」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now I can go after Tenma-chan with a clear conscience.",
+  "status": "done",
   "notes": ""
  }
 ]

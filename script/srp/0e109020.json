@@ -19,8 +19,8 @@
   "offset": 11,
   "jp": "「理由はどうであれ、ここまで熱心な人の気持ちを、\nむげには断れないよね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whatever his reasons, I can't just brush off someone who feels this strongly...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "offset": 100,
   "jp": "「わかりました。花井先輩にもう一度入部試験を受け\nさせてあげてください」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right. Please let Hanai-senpai take the entrance test one more time.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 185,
   "jp": "「や、八雲君……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yakumo-kun...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 219,
   "jp": "「八雲……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -118,8 +118,8 @@
   "offset": 243,
   "jp": "「八雲がそういうなら、いいだろう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If Yakumo says so, very well.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   "offset": 282,
   "jp": "「やった！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -142,8 +142,8 @@
   "offset": 299,
   "jp": "「その代わり……試験は一回きり。どんな結果が出て\nも一切文句なし、でいいな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In return... the test happens only once. Whatever the result, no complaints. Agreed?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,8 +154,8 @@
   "offset": 381,
   "jp": "「ああ、よかろう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, very well.",
+  "status": "done",
   "notes": ""
  }
 ]

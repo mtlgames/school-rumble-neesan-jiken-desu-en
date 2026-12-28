@@ -29,8 +29,8 @@
   "offset": 9,
   "jp": "「実はな、塚本……。\n先生は、俺の初恋の人だったんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Truth is, Tsukamoto... she was my first love.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 76,
   "jp": "「えっ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 95,
   "jp": "「おっと、勘違いしないでくれ。\n先生にはもう、付き合ってる人がいる……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey now, don't get the wrong idea. She's already seein' somebody...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -81,8 +81,8 @@
   "offset": 171,
   "jp": "「播磨君……それって、失恋してってこと？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun... You mean, she broke your heart?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 218,
   "jp": "「まあ、ガキの頃の話さ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eh, it was back when I was just a kid...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 262,
   "jp": "「ハリオ……来ちゃダメだって言ったのに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hario... I told you not to come...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 311,
   "jp": "「ズルいぜ……お姉さん！\n俺に内緒で、この街を旅立とうだなんてよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That ain't fair... Onee-san! You were gonna leave town without tellin' me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -144,8 +144,8 @@
   "offset": 383,
   "jp": "「俺は……俺はずっと前から……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I... For the longest time, I've...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,8 +156,8 @@
   "offset": 420,
   "jp": "「ごめんね……今のわたしには、\nキミの想いを受け止めることはできないの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sorry... I can't accept your feelings. Not the way I am now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -168,8 +168,8 @@
   "offset": 496,
   "jp": "「……わたしには日本一の保健医になるって\n夢があるから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...You see, I have a dream. I'm going to become the best school nurse in all of Japan...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -180,8 +180,8 @@
   "offset": 560,
   "jp": "「お姉さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Onee-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -192,8 +192,8 @@
   "offset": 581,
   "jp": "「それじゃあね、ハリオ……。\nわたしのコトは忘れて、素敵な恋をするんだゾ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Goodbye, Hario... Forget all about me and go find yourself a wonderful love, okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "offset": 659,
   "jp": "「それが、俺とお姉さんとの別れだった……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And that was how Onee-san and I parted ways...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "offset": 706,
   "jp": "「そして数年後……\n俺たちは生徒と保健医というかたちで\n再会することになる」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then, years later... we met again, as student and school nurse.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -228,8 +228,8 @@
   "offset": 785,
   "jp": "「……ってな話さ。\n今となっては、いい思い出だ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...And that's the story. It's just a fond memory now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -240,8 +240,8 @@
   "offset": 837,
   "jp": "「それに……\nいまから考えれば、あれは恋っつーより、\n憧れみてーなもんだったんだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Besides... lookin' back, I guess it wasn't so much love as it was admiration.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,8 +265,8 @@
   "offset": 935,
   "jp": "「天満ちゃん、すまねェ……。\n君にウソをつくなんて、俺は最低の男だぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Forgive me, Tenma-chan... Lyin' to you makes me the lowest man alive.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -277,8 +277,8 @@
   "offset": 1009,
   "jp": "「播磨君、いいっ！\nすっごくいいよ、それ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun, that's great! That is so, so great!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -289,8 +289,8 @@
   "offset": 1057,
   "jp": "「へ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,8 +301,8 @@
   "offset": 1074,
   "jp": "「そっかー、播磨君にそんな過去がね～。\nちょっぴり意外だけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wooow, so you've got a past like that, Harima-kun! It's a teeny bit surprising, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -313,8 +313,8 @@
   "offset": 1144,
   "jp": "「そういう甘酸っぱい思い出、わたしは好きだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I like bittersweet memories like that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -325,8 +325,8 @@
   "offset": 1195,
   "jp": "「うおっ！？\nなんだか分からんが、\n予想外の好印象をゲットしたみたいだぜ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa!? I dunno why, but looks like I just made a way better impression than I expected!",
+  "status": "done",
   "notes": ""
  }
 ]

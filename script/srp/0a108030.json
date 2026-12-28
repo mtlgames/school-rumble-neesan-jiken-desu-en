@@ -30,8 +30,8 @@
   "offset": 9,
   "jp": "「この絵の中に犯人のヒントが隠されてるに\n違いないわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There must be a clue to the culprit hidden in these drawings!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,8 +65,8 @@
   "offset": 78,
   "jp": "「よし、じゃあ、手分けして怪しげな絵をピックアップ\nしていこうぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right, let's split 'em up and pick out anythin' that looks fishy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,8 +77,8 @@
   "offset": 148,
   "jp": "「おっと、早速見つけたわよ。\n播磨君、この絵、ちょっとおかしいと思わない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ooh, I've found one already! Harima-kun, don't you think there's something a little odd about this drawing?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,8 +89,8 @@
   "offset": 228,
   "jp": "「どれどれ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Lemme see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,8 +101,8 @@
   "offset": 249,
   "jp": "「みんなが石膏像を描いてる中、一人だけ花瓶を描い\nてる」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Everybody else is drawing the statue, and this one person drew a vase!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,8 +113,8 @@
   "offset": 309,
   "jp": "「うーん、単に話を聞いてなかっただけじゃねえのか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm, maybe they just weren't listenin'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "offset": 364,
   "jp": "「あ、なるほど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, I see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,8 +137,8 @@
   "offset": 385,
   "jp": "「こっちには自作の四コマ漫画描いてる奴もいるぜ。\nしかも、面白くねえ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Somebody over here drew their own four-panel manga. And it ain't even funny.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 459,
   "jp": "「大体、展開が平凡なんだよな。\nそれにオチもありきたりだし……。\nもっとパンチの効いた作品じゃねえと俺のハートを震わ\nせることは出来ないぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "For starters, the story's bland. The punchline's nothin' new, either... If it don't pack more punch than that, it ain't gonna move this heart of mine.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "offset": 601,
   "jp": "「きゃっ、何この絵……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eek! What is this drawing...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 630,
   "jp": "「どうした！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What happened!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 649,
   "jp": "「石膏像のム、ムネが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The statue's ch-chest is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,8 +197,8 @@
   "offset": 680,
   "jp": "「胸と尻が異様にスケールアップされてるな……。\n作者は……今鳥か」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The chest and the butt've been scaled way, way up... And the artist is... Imadori, huh.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,8 +209,8 @@
   "offset": 750,
   "jp": "「き、気を取り直して、次の絵を調べましょう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "L-Let's pull ourselves together and look at the next drawing!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,8 +221,8 @@
   "offset": 799,
   "jp": "「あ、ああ……そうだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah... Good idea.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,8 +233,8 @@
   "offset": 828,
   "jp": "「あっ！　この絵は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah! This drawing is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,8 +245,8 @@
   "offset": 857,
   "jp": "「今度はなんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What is it this time?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,8 +257,8 @@
   "offset": 880,
   "jp": "「これは怪しい。怪しすぎるわ。\n何か尋常じゃない怪しいオーラが漂ってる気がする」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This is suspicious. It's way too suspicious! I can feel some kind of extraordinarily suspicious aura coming off it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,8 +269,8 @@
   "offset": 964,
   "jp": "「確かにデッサンも崩れまくってるし、ここまで酷い絵\nにはなかなかお目にかかれないな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The proportions're shot to hell, all right. You don't see a drawin' this awful every day...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "offset": 1056,
   "jp": "「この絵の作者は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And the artist of this picture is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,8 +293,8 @@
   "offset": 1083,
   "jp": "「誰だ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Who is it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,8 +305,8 @@
   "offset": 1098,
   "jp": "「わ、わたしだぁ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-It's meee!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,8 +317,8 @@
   "offset": 1123,
   "jp": "「あー、その、なんだ……。\nいくら絵を分析しても犯人のヒントにはならねえな。\nあははははっ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uhhh, I mean, y'know... I guess no amount of analyzin' pictures is gonna give us a clue to the culprit. Ahahahaha...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,8 +329,8 @@
   "offset": 1222,
   "jp": "「そ、そうだよね。あはははっ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah, you're right! Ahahaha...",
+  "status": "done",
   "notes": ""
  }
 ]

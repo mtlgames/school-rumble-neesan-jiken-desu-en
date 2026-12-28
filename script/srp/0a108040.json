@@ -35,8 +35,8 @@
   "offset": 9,
   "jp": "「ん？　これは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? This one's...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 43,
   "jp": "「どうしたの、播磨君？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's wrong, Harima-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 72,
   "jp": "「一つだけ異様にうまい絵が混じってるんだが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's one drawin' mixed in here that's freakishly good...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 125,
   "jp": "「本当だ。きっと笹倉先生の作品だね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're right! It must be one of Sasakura-sensei's.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 166,
   "jp": "「俺とは絵の質がだいぶ違うが……力強さはガンガンに\n伝わってくるぜぇ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's a whole different style from mine... but man, I can feel the raw power comin' off it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 240,
   "jp": "「え？　なになに？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? What was that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 265,
   "jp": "「い、いや、何でもねえぜ。\nそれにしても、さすが美術教師だな。他の絵とは段違い\nの完成度だ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-Nah, it's nothin'! Still, that's an art teacher for ya. It's on a whole other level from the rest.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 360,
   "jp": "「笹倉先生は芸術家だもんね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, Sasakura-sensei's a real artist!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 393,
   "jp": "「芸術家なら、鋭い勘と観察力でこんな事件なんかすぐ\n解決しちまうだろうな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "An artist'd probably have a case like this solved in no time, with those sharp instincts and that eye for detail.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 471,
   "jp": "「くじけちゃダメよ播磨君！\n諦めたら、事件はそこで迷宮入りしてしまうわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't lose heart, Harima-kun! The moment we give up is the moment this case goes cold!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -181,8 +181,8 @@
   "offset": 547,
   "jp": "「おお、そうだな。\nよし、もう一度初めから事件を整理してみようぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, you're right. Okay, let's go over the case one more time from the top.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 617,
   "jp": "「うん。まず最初はわたしと播磨君、\nそして晶ちゃんが補習を受けるため、\n２－Ｃの教室へやってきた」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay! First, you and I and Akira-chan came to classroom 2-C for our remedial classes, Harima-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   "offset": 718,
   "jp": "「そこで血まみれで倒れている烏丸君を発見する……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There we found Karasuma-kun lying on the floor, covered in blood...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,8 +217,8 @@
   "offset": 773,
   "jp": "「ああ、そうだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, that's right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "offset": 794,
   "jp": "「ここで第一の謎」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And here we have mystery number one!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -241,8 +241,8 @@
   "offset": 817,
   "jp": "「死因だな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The cause of death.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -253,8 +253,8 @@
   "offset": 834,
   "jp": "「そう。烏丸君の死因は一体何なのか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Right. What on earth did Karasuma-kun die of...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,8 +265,8 @@
   "offset": 879,
   "jp": "「目立った外傷もなく、口から血を吐いてるところをみる\nと、やっぱ毒殺ってセンが固いよな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No wounds to speak of, and he coughed up blood... Poison's gotta be the safest bet.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -277,8 +277,8 @@
   "offset": 971,
   "jp": "「仮に毒殺だったと仮定すると、当然問題になってくる\nのは第二の謎……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If we assume it was poison, that naturally brings us to mystery number two...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -289,8 +289,8 @@
   "offset": 1045,
   "jp": "「なんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,8 +301,8 @@
   "offset": 1062,
   "jp": "「誰が毒を盛ったのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Who gave him the poison?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -313,8 +313,8 @@
   "offset": 1091,
   "jp": "「つまり、烏丸をヤッた犯人だな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In other words, the culprit who did Karasuma in.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -325,8 +325,8 @@
   "offset": 1128,
   "jp": "「相手に怪しまれずに毒を飲ませるとなると、顔見知り\nの犯行の可能性が高くなってくるわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "To make him drink poison without getting suspicious, it was most likely someone he knew.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -337,8 +337,8 @@
   "offset": 1218,
   "jp": "「確かに見ず知らずの相手から貰った物を口に入れるの\nは勇気がいるからな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, takes guts to put somethin' in your mouth when you got it from a total stranger.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -349,8 +349,8 @@
   "offset": 1294,
   "jp": "「ただ、烏丸君の場合は知らない人から貰った物でも\n喜んで食べちゃうかも……。\nでも、その可能性は一旦置いておきましょう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Except Karasuma-kun might happily eat something even if a stranger gave it to him... But let's set that possibility aside for now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -361,8 +361,8 @@
   "offset": 1417,
   "jp": "「犯人は烏丸の顔見知りか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So the culprit's somebody Karasuma knew...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -373,8 +373,8 @@
   "offset": 1452,
   "jp": "「そして、現場が２－Ｃの教室であることから、犯人は\n２－Ｃの関係者である可能性が高い」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And since the scene of the crime was classroom 2-C, there's a strong chance that the culprit is connected to 2-C!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "offset": 1542,
   "jp": "「つまり……クラスメートか、うちを受け持ってる教師\n連中が怪しくなってくるわけだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Meanin'... it's lookin' bad for our classmates, or the teachers who take our class.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -397,8 +397,8 @@
   "offset": 1630,
   "jp": "「その通り」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Exactly!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -409,8 +409,8 @@
   "offset": 1647,
   "jp": "「やっぱり……計画的犯行なのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So was it... a premeditated crime?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -433,8 +433,8 @@
   "offset": 1697,
   "jp": "「これは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This was...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -445,8 +445,8 @@
   "offset": 1716,
   "jp": "計画的犯行\n衝動的犯行\n偶然の犯行{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "A premeditated crime\\nA crime of passion\\nAn accidental crime",
+  "status": "done",
   "notes": ""
  }
 ]

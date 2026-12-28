@@ -27,8 +27,8 @@
   "offset": 11,
   "jp": "「まさか……晶ちゃん、\n単独で捜査をする気なんじゃ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh no... Is Akira-chan planning to investigate all by herself...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "offset": 71,
   "jp": "「ダメよ、危ないわ……。\nもし、途中で犯人に遭遇したりしたら……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She can't! It's too dangerous... What if she runs into the culprit on the way...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "offset": 141,
   "jp": "「無人の校舎を歩き回る晶ちゃん……。\nその背後に迫る黒い影、手には肉切り包丁が……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Akira-chan, wandering the empty school building... A dark shadow creeps up behind her, a butcher knife in its hand...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
   "offset": 229,
   "jp": "「そして……気配に気づき、振り返る晶ちゃんの顔を目\n掛けて、犯人が凶器を振り下ろす！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And then... Akira-chan senses something and turns around, and the culprit brings the weapon down, right at her face!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 328,
   "jp": "「イヤ～～～ッ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nooooooo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -131,8 +131,8 @@
   "offset": 360,
   "jp": "「ど、どうした、塚本！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What's wrong, Tsukamoto!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -143,8 +143,8 @@
   "offset": 389,
   "jp": "「早くしないと、晶ちゃんが、晶ちゃんが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If we don't hurry, Akira-chan's... Akira-chan's gonna...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -155,8 +155,8 @@
   "offset": 438,
   "jp": "「なんだか分からねえが、とにかく落ち着けって……。\n深呼吸しろ、深呼吸」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I dunno what's goin' on, but just calm down... Deep breaths. Take deep breaths.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -168,8 +168,8 @@
   "offset": 514,
   "jp": "「す～～～は～～～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hooooo... haaaaah...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -180,8 +180,8 @@
   "offset": 539,
   "jp": "「落ち着いたか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You calm now?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -192,8 +192,8 @@
   "offset": 562,
   "jp": "「は、早く晶ちゃんを捜さないと！\n次の犠牲者になっちゃうかもしれないよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "W-We have to find Akira-chan, quick! She might be the next victim!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "offset": 638,
   "jp": "「だぁ～、全然落ち着いてねえ～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gaaah, you ain't calm at aaall!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "offset": 677,
   "jp": "「もしかしたら……もしかしたら、もう手遅れかも」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What if... What if we're already too late...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -228,8 +228,8 @@
   "offset": 730,
   "jp": "「きっと、犯人はすぐ近くに潜んでいるに違いないわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The culprit must be hiding somewhere close by...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -240,8 +240,8 @@
   "offset": 785,
   "jp": "「そして、邪魔になる相手を一人ずつ消していくつもり\nなんだ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "They're planning to get rid of everybody who gets in their way, one by one...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -252,8 +252,8 @@
   "offset": 853,
   "jp": "「最初の犠牲者が烏丸君……次が晶ちゃん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The first victim was Karasuma-kun... and next was Akira-chan...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -264,8 +264,8 @@
   "offset": 902,
   "jp": "「となると、犯人の次のターゲットはわたしか播磨君か\nもしれない……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Which means the culprit's next target could be me or Harima-kun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -276,8 +276,8 @@
   "offset": 974,
   "jp": "「おい、塚本？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Tsukamoto?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -288,8 +288,8 @@
   "offset": 995,
   "jp": "「播磨君、気をつけて……。\n烏丸君と晶ちゃんを襲った犯人は近くにいるわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun, be careful... The culprit who attacked Karasuma-kun and Akira-chan is nearby.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -300,8 +300,8 @@
   "offset": 1071,
   "jp": "「何の話だ？　烏丸はともかく、あの女なら部活がどう\nとか言ってたぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What're you talkin' about? Karasuma, sure, but that woman said somethin' about goin' to her club.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -312,8 +312,8 @@
   "offset": 1143,
   "jp": "「えっ、ほんと？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Really?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -324,8 +324,8 @@
   "offset": 1166,
   "jp": "「ああ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -336,8 +336,8 @@
   "offset": 1179,
   "jp": "「なんだ……部活か、よかった。\n晶ちゃんまで犯人に襲われたのかと思ったよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... her club. Thank goodness. I thought the culprit had gotten Akira-chan, too!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -348,8 +348,8 @@
   "offset": 1257,
   "jp": "「そいつは考えすぎだぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're thinkin' way too hard.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -360,8 +360,8 @@
   "offset": 1286,
   "jp": "「……そうだ！\n部活やってる所なら、夏休みでも人がいるよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...That's it! Clubs! There'll be people at the clubs, even during summer vacation!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "offset": 1348,
   "jp": "「なるほど！\n聞き込みするなら、そこだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I get it! If we're gonna question anybody, that's the place!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -384,8 +384,8 @@
   "offset": 1394,
   "jp": "「どこかに活動してる部活はないのかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I wonder if any clubs are meeting right now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -396,8 +396,8 @@
   "offset": 1439,
   "jp": "「そうだな……。\n体育館に行けば、誰かいるんじゃねえか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's see... There's probably somebody in the gym, don't ya think?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -408,8 +408,8 @@
   "offset": 1501,
   "jp": "「そっか！\nじゃあ、今すぐ体育館にレッツ・ゴー！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's it! Then to the gym, right this minute! Let's go!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -420,8 +420,8 @@
   "offset": 1555,
   "jp": "「おうっ！　聞き込み再開だ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You got it! Back to the legwork!",
+  "status": "done",
   "notes": ""
  }
 ]

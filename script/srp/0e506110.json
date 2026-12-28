@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「とにかくここは一度落ち着こう、みんな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Anyway, everybody, let's just calm down for a minute.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,8 +52,8 @@
   "offset": 63,
   "jp": "「ああ、周防の言うとおり、今回の一連の事件を\nもう一度整理してみよう。\n新たな発見があるかもしれん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, Suou is right. Let us go over this whole string of incidents once more. We may discover something new.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "offset": 177,
   "jp": "「その通りだ。こういうときは原点に戻って、\n全体を見直す必要があるよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's right. At times like this, we need to go back to the beginning and look at the whole picture again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 262,
   "jp": "「えっとじゃあ、これまで被害に遭ったのは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, okay, so the victims up till now were...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 322,
   "jp": "「烏丸君、今鳥君、それにヒゲ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun, Imadori-kun, and Whiskers...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -159,8 +159,8 @@
   "offset": 361,
   "jp": "「この三人に何か共通することは？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is there something these three have in common?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "offset": 400,
   "jp": "「三人とも男……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All three of them are boys...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -183,8 +183,8 @@
   "offset": 423,
   "jp": "「……そうよ！　それよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Yes! That's it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -195,8 +195,8 @@
   "offset": 454,
   "jp": "「な、なによ天満、いきなり」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What is it, Tenma, all of a sudden?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -207,8 +207,8 @@
   "offset": 487,
   "jp": "「三人の共通点は同じクラスの男子……ということは」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What those three have in common is that they're all boys from the same class... and that means...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "offset": 551,
   "jp": "「ということは……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That means...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,8 +247,8 @@
   "offset": 578,
   "jp": "「この次襲われるのは、わたしたちのクラスの\n男子だってことよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The next one to be attacked will be a boy from our class!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "offset": 646,
   "jp": "「うっ……なんかいきなり説得力ある意見が出たわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ugh... That was a surprisingly convincing theory, out of nowhere.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -271,8 +271,8 @@
   "offset": 701,
   "jp": "「そ、そうかな……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-Is it really...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -283,8 +283,8 @@
   "offset": 728,
   "jp": "「そして、この中で\nいまだに襲われていない男子は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And the only boy here who still hasn't been attacked is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -295,8 +295,8 @@
   "offset": 786,
   "jp": "「ま、まさか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-You don't mean...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "offset": 809,
   "jp": "「……そう、花井君、あなたなのよ──！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...That's right! Hanai-kun, it's you!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -319,8 +319,8 @@
   "offset": 856,
   "jp": "「な、なんだってぇぇぇ──っ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-Whaaaaat!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,8 +343,8 @@
   "offset": 904,
   "jp": "「しっかりしろ、花井！　傷は浅いぞ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hang in there, Hanai! It's only a scratch!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -355,8 +355,8 @@
   "offset": 947,
   "jp": "「……となれば、わたしたちの取るべき作戦は、\nただひとつ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...In that case, there's only one plan of action for us to take.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -367,8 +367,8 @@
   "offset": 1009,
   "jp": "「そ、それはいったいなんだと言うんだ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A-And what in the world might that be!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -379,8 +379,8 @@
   "offset": 1056,
   "jp": "「つまり……花井君をおとりにして、\n犯行現場を抑えるのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In other words... we use Hanai-kun as a decoy and catch the culprit in the act!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -391,8 +391,8 @@
   "offset": 1120,
   "jp": "「おおっ！　冴えてるじゃん、塚本！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa! You're sharp today, Tsukamoto!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -403,8 +403,8 @@
   "offset": 1161,
   "jp": "「ふっふっふ……ここで汚名挽回よ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh heh... Now's my chance to win back my bad name!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -415,8 +415,8 @@
   "offset": 1200,
   "jp": "「姉さん。それは『汚名返上』だよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san. You mean \"win back your good name.\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,8 +427,8 @@
   "offset": 1239,
   "jp": "「というわけで花井君、おとりになってね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So, Hanai-kun, you're going to be our decoy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -439,8 +439,8 @@
   "offset": 1284,
   "jp": "「断る！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I refuse!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -451,8 +451,8 @@
   "offset": 1299,
   "jp": "「早っ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That was quick!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "offset": 1316,
   "jp": "「この花井春樹、おめおめと\nおとりになるなど\n末代までの恥を自ら進んで受けたくない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I, Haruki Hanai, have no desire to meekly play the decoy and willingly bring shame upon my house for generations!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -475,8 +475,8 @@
   "offset": 1405,
   "jp": "「えーっ、そんなぁ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat? Aww, come ooon!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -487,8 +487,8 @@
   "offset": 1432,
   "jp": "「そんなにおとりが必要なら、他の男子を\n呼べばいいではないか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If you need a decoy so badly, you have only to call some other boy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -499,8 +499,8 @@
   "offset": 1498,
   "jp": "「でも、でも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -511,8 +511,8 @@
   "offset": 1521,
   "jp": "「着眼点はよかったんだけどねぇ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She was onto something there, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -523,8 +523,8 @@
   "offset": 1562,
   "jp": "「たしかに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's true...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -535,8 +535,8 @@
   "offset": 1583,
   "jp": "「ねぇねぇ、八雲、八雲」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, hey, Yakumo, Yakumo.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -547,8 +547,8 @@
   "offset": 1612,
   "jp": "「はい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -559,8 +559,8 @@
   "offset": 1625,
   "jp": "「ねぇ、八雲からも花井君にお願いしてみてよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Listen, Yakumo, you try asking Hanai-kun, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -571,8 +571,8 @@
   "offset": 1674,
   "jp": "「わ、私が？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "M-Me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -583,8 +583,8 @@
   "offset": 1693,
   "jp": "「きっと八雲のお願いなら、花井君だって\nウンって言ってくれると思うんだ。だから……ね？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I bet if you ask him, Yakumo, even Hanai-kun will say yes. So... please?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -595,8 +595,8 @@
   "offset": 1785,
   "jp": "「でも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -607,8 +607,8 @@
   "offset": 1802,
   "jp": "「困っているお姉ちゃんを助けて……お願いっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Help your poor big sister out... Pretty please!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "offset": 1851,
   "jp": "「姉さんからのお願い……どうしよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san is asking me for a favor... What should I do?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -631,8 +631,8 @@
   "offset": 1892,
   "jp": "お願いする\nお願いしない{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Ask him\\nDon't ask him",
+  "status": "done",
   "notes": ""
  }
 ]

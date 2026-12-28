@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "天満ちゃんを追って",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Chasing Tenma-chan",
+  "status": "done",
   "notes": ""
  },
  {
@@ -38,8 +38,8 @@
   "offset": 28,
   "jp": "「天満ちゃんはどこだ？\nチッ、見失ったか……。\nったく、こういう時だけは\n妙に足速ええんだからな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Where'd Tenma-chan go? Tch, I lost her... Sheesh, she's weirdly fast on her feet at times like this...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 132,
   "jp": "「ま、この血の痕を辿っていけば、\nすぐに追いつけ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eh, long as I follow this trail of blood, I'll catch up with her in no ti--",
+  "status": "done",
   "notes": ""
  },
  {
@@ -62,8 +62,8 @@
   "offset": 190,
   "jp": "「うおっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 218,
   "jp": "「っ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "offset": 261,
   "jp": "「……えーと、この子は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Uhh, this girl is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 294,
   "jp": "「あ、塚本の妹さんか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, you're Tsukamoto's little sister.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 321,
   "jp": "「…………は、はい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "......Y-Yes.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -159,8 +159,8 @@
   "offset": 346,
   "jp": "「とりあえず……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "First things first...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "offset": 369,
   "jp": "前方不注意だぜ\n怪我はないか？\n塚本、見なかったか？{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Watch where you're goin'!\\nYou hurt?\\nSeen Tsukamoto around?",
+  "status": "done",
   "notes": ""
  }
 ]

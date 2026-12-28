@@ -19,8 +19,8 @@
   "offset": 9,
   "jp": "「播磨くーーーん！\n次はキミが鬼だよーーー！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kuuuuun! You're it neeeeext!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 70,
   "jp": "「……って、\nなに鬼ごっこしてんだよ、俺！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Wait, what am I doin', playin' tag!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 120,
   "jp": "「もっと他にあんだろ！\nめくるめく、夢のような展開が！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's gotta be somethin' better than that! Somethin' dizzyin' and dreamy!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 180,
   "jp": "「そう、たとえば……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, for example...",
+  "status": "done",
   "notes": ""
  }
 ]

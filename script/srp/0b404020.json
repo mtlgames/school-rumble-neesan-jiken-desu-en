@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「ああ……。\nちょっと、嫌なヤツと会っちまってな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah... I ran into somebody I can't stand.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 72,
   "jp": "「もしかして……ケンカになったんですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Did it... turn into a fight?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 119,
   "jp": "「まあ、そうだな……。\n決着は付かず仕舞いだったけどよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, guess you could say that... We never did settle it, though.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 200,
   "jp": "「あ……違うって。\n口げんかだから……そう怖がるなよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah... No, it ain't like that. It was just an argument... so don't look so scared.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 258,
   "jp": "「はい……すいません」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay... I'm sorry.",
+  "status": "done",
   "notes": ""
  }
 ]

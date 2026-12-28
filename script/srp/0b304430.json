@@ -20,8 +20,8 @@
   "offset": 11,
   "jp": "「試合終了――」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Game over...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 41,
   "jp": "「やった～！\n晶ちゃん、わたしたちの勝ちだよっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yaaay! Akira-chan, we won!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 102,
   "jp": "「これで心置きなく\n海の家でくつろげるわね。\n私はまだバイト残ってるけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now you can relax at the beach house to your heart's content. I still have work to do, though...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 183,
   "jp": "「決勝戦\n愛理・播磨ペア　敗退」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Final: Eri & Harima eliminated",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   "offset": 260,
   "jp": "「よかった……よかったな、天満ちゃん。\nこれで俺も本望だぜ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm so glad... I'm so glad for ya, Tenma-chan. I got no regrets...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -155,8 +155,8 @@
   "offset": 337,
   "jp": "「……どーゆーことよ、ヒゲ。\nあんたが手を抜くから、負けたのよ！\nへらへらしてんじゃないわよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Explain yourself, Whiskers. We lost because you were slacking off! Wipe that silly grin off your face!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -167,8 +167,8 @@
   "offset": 436,
   "jp": "「う、うう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Ugh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -179,8 +179,8 @@
   "offset": 457,
   "jp": "「後でドリンク奢りなさいよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're buying me a drink later.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -191,8 +191,8 @@
   "offset": 490,
   "jp": "「……はい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Yes, ma'am.",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -25,8 +25,8 @@
   "offset": 9,
   "jp": "「例えば……そのロッカーの中とか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "For example... inside that locker!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,8 +56,8 @@
   "offset": 57,
   "jp": "「な、なんだと！\nこの掃除用具入れの中に犯人がいるって言うのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What!? You're sayin' the culprit's in this broom closet?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 127,
   "jp": "「調べてみよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's find out!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 148,
   "jp": "「待ちな……そいつは俺の仕事だぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hold it... That's my job.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,8 +92,8 @@
   "offset": 187,
   "jp": "「……播磨君」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Harima-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,8 +104,8 @@
   "offset": 206,
   "jp": "「塚本は俺の後ろに下がってろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Get behind me, Tsukamoto.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "offset": 241,
   "jp": "「うん、わかった。……播磨君、気をつけてね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, I will. ...Be careful, Harima-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,8 +128,8 @@
   "offset": 290,
   "jp": "「なーに、心配はいらねえ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aw, there's nothin' to worry about.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,8 +140,8 @@
   "offset": 321,
   "jp": "「……それじゃ、開けるぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...All right, I'm openin' it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 352,
   "jp": "「ぐわっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gwah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 369,
   "jp": "「ど、どうしたの播磨君！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What happened, Harima-kun!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "offset": 400,
   "jp": "「いててててっ……ロッカーの中に立てかけてあった\nモップの柄が、デコに当たりやがったぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ow, ow, ow... There was a mop standin' in the locker, and the handle got me right in the forehead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,8 +188,8 @@
   "offset": 492,
   "jp": "「びっくりした。\n隠れてた犯人に襲われたのかと思ったよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You scared me! I thought the culprit was hiding in there and attacked you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "offset": 552,
   "jp": "「ワリイワリイ。\nこの中には誰もいねえな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "My bad, my bad. There's nobody in here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,8 +212,8 @@
   "offset": 598,
   "jp": "「そっか。\n絶好の隠れ場所だと思ったんだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, okay. I thought it was the perfect hiding place...",
+  "status": "done",
   "notes": ""
  }
 ]

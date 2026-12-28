@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「わかったわ。手伝ってくれたら、美コちゃんとの一日\nデートを約束するね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, deal! If you help us, I promise you a whole day's date with Miko-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 94,
   "jp": "「ホント、やったね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "For real? Sweet!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 128,
   "jp": "「ちょ、ちょっと待った。あたしヤだよ、こんなのと\nデートなんて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "W-Wait a minute! No way am I going on a date with this guy...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 200,
   "jp": "「美コちゃん、\nここは捜査のために涙を呑んで協力して、お願い」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Miko-chan, swallow your tears and cooperate, for the sake of the investigation. Please!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "offset": 266,
   "jp": "「そうそう、協力して」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, yeah, cooperate!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "offset": 293,
   "jp": "「絶対にヤだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Absolutely not!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "offset": 314,
   "jp": "「美コちゃーん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Miko-chaaan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 335,
   "jp": "「いくら頼まれても、ダメなものはダメ。\nそれに今鳥が真面目に手伝うとも思えないし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You can beg all you want, but no means no. Besides, I can't see Imadori taking the job seriously, anyway...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 425,
   "jp": "「それは……確かにそうかも」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well... you may have a point there.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -159,8 +159,8 @@
   "offset": 458,
   "jp": "「え～っ、そんなことないよ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aww, c'mooon, that's not true!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "offset": 493,
   "jp": "「とにかく、デートは却下だ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Anyway, the date's off the table.",
+  "status": "done",
   "notes": ""
  }
 ]

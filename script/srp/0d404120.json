@@ -20,8 +20,8 @@
   "offset": 11,
   "jp": "「くっ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ngh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 37,
   "jp": "「私のタックルを体で受け止めるとは……！\nですが、そこからどうしますか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You stopped my tackle with your whole body...! But what will you do from there!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,8 +56,8 @@
   "offset": 117,
   "jp": "一旦離れる\n攻撃に転じる{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Break away for now\\nGo on the attack",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「八雲、ターゲットは播磨君よ！\n彼を攻めて攻めて攻めまくるのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo, your target is Harima-kun! Attack him, attack him, and attack him some more!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 88,
   "jp": "「うん、わかった」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, I will.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 111,
   "jp": "「はっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "offset": 135,
   "jp": "「来た、俺だ！\nええぃ！　ゴチャゴチャ考えるな！\n打ち返しゃいいんだよ、打ち返しゃ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Here it comes, right at me! Aaargh! Quit overthinkin' it! Just hit it back, that's all, just hit it back!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 224,
   "jp": "「オラッ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Take that!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 250,
   "jp": "「よし、行くぞ！　…………ってオイ！\n直接返してどーすんだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Very well, here I go! ...Now see here! Why did you send it straight back to them!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 316,
   "jp": "「八雲、チャンスよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo, here's our chance!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 343,
   "jp": "「はいっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 360,
   "jp": "「八雲君……ビーチに舞う一輪の花……美しい……\nあぁ、しまった！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo-kun... A single flower, dancing upon the beach... How beautiful... Aah, blast it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,8 +184,8 @@
   "offset": 439,
   "jp": "「塚本・八雲ペア、ポイント！　やるじゃない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Point to Tsukamoto and Yakumo! Not bad!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -208,8 +208,8 @@
   "offset": 499,
   "jp": "「ホント、やっとバレーしてるって感じね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Really. It's finally starting to look like volleyball.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -220,8 +220,8 @@
   "offset": 544,
   "jp": "「しまった……八雲君の美しさに\nつい、見とれてしまった」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Blast... I was so captivated by Yakumo-kun's beauty that I forgot myself.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -232,8 +232,8 @@
   "offset": 604,
   "jp": "「今回ばかりは\nコイツを責める気にはなれねぇな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Just this once, I can't bring myself to blame the guy...",
+  "status": "done",
   "notes": ""
  }
 ]

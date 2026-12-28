@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「ねえ、天満！\nどこでもいいから、旅行に行こうよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Listen, Tenma! Let's go on a trip! Anywhere you like!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 74,
   "jp": "「……旅行？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...A trip?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -62,8 +62,8 @@
   "offset": 93,
   "jp": "「そう！\nやっぱり夏だから泳ごうよ。海とか！\n……ハッ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes! It's summer, so we simply have to go swimming. At the beach, maybe! ...Ah!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,8 +74,8 @@
   "offset": 156,
   "jp": "「……海はしばらくいい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I've had enough of the beach for a while...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 198,
   "jp": "「沢近……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sawachika...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 215,
   "jp": "「山にしよーか、それがいーよね！\nテント張ってカレーライス作って……はっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The mountains, then? Yes, that's much better! We'll pitch a tent and make some curry and rice... Ah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 295,
   "jp": "「……カレーライスもしばらくいい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I've had enough curry and rice for a while, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 338,
   "jp": "「旅行はやめて、またお泊まり会しようか。\n今度は天満の部屋で……ハッ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Never mind the trip, let's have another sleepover. This time in your room, Tenma... Ah!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 416,
   "jp": "「……あぅ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Uuu...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 444,
   "jp": "「わざと？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is this on purpose?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,8 +184,8 @@
   "offset": 461,
   "jp": "「ち、違うのよ～！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-No, it isn't!!",
+  "status": "done",
   "notes": ""
  }
 ]

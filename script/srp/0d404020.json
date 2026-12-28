@@ -23,8 +23,8 @@
   "offset": 11,
   "jp": "「あのアマレス技に捕まったら厄介だっ。\n一条を落ち着かせるためにも、こっちから一撃を喰らわ\nせる必要がありそうだぞ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If she gets me in one of those wrestling holds, I'm in trouble. Looks like I'll have to land one on Ichijo first, if only to calm her down!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 143,
   "jp": "「やあぁぁぁぁぁぁっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hyaaaaaaah!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 174,
   "jp": "「は、速いっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sh-She's fast!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 195,
   "jp": "「あぶねー……。\n本気を出すと、こんなに素早いのか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That was close... So this is how quick she is when she gets serious...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 255,
   "jp": "「どうしたの、周防さん？\n私に勝つつもりはないんですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's wrong, Suou-san? Don't you intend to beat me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 317,
   "jp": "「くっ、言ってくれるじゃんか……。\nあんまり気が進まないんだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ugh, listen to her talk... I'm not really in the mood for this, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 391,
   "jp": "闘志に火がついた\n平和的に話し合いたい{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Now I'm fired up\\nTalk it out peacefully",
+  "status": "done",
   "notes": ""
  }
 ]

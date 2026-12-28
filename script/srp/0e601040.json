@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「だ、だいたいだな……僕が倒れたのは\nカレーのスパイスの、あまりに強烈な{T:D2828080}味に\n前後不覚になってしまったのが原因だ」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-In the first place... I collapsed because the spice in that curry was so terribly powerful that {T:D2828080}its flavor knocked me senseless!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -62,8 +62,8 @@
   "offset": 143,
   "jp": "「え……ええーっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...? Whaaat!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -88,8 +88,8 @@
   "offset": 179,
   "jp": "「ばかっ、お前！\nなんでそんな大事なことを話さないんだよ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You idiot! Why didn't you tell us something that important!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 245,
   "jp": "「僕はこの教室に来る直前まで、倒れていたのだぞ。\n今の今まで話を切り出すタイミングがなかったんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I was unconscious until just before we arrived in this classroom! There has been no chance to bring it up until this very moment.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 347,
   "jp": "「えっと……\nカレーのスパイスで倒れたっていうことは……\nえ～～と、う～～んと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... So if you collapsed because of the spice in the curry, that means... Ummm, hmmmm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "offset": 443,
   "jp": "「あの……ちょっといいかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uh... Can I say something?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,8 +150,8 @@
   "offset": 478,
   "jp": "「ちょっと待って……考えてるから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait a minute... I'm thinking...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "offset": 521,
   "jp": "「いや、実はオレも……\nカレーを食ってぶっ倒れたんだよねぇ…今思えば\nスパイスが{T:D3828080}すっげえ強烈だったなぁ……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, the thing is, I ate some curry and passed out, too... Now that I think about it, that spice {T:D3828080}was, like, crazy strong...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,8 +174,8 @@
   "offset": 640,
   "jp": "「な、何ですって──！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What did you say!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,8 +186,8 @@
   "offset": 671,
   "jp": "「お、おまえまでどうしてそんな大事なことを……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-You too!? Why didn't you tell us something that important...!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -198,8 +198,8 @@
   "offset": 726,
   "jp": "「だってよ、まさかこんなに\nオオゴトになっているなんて、\nさっきまで全っ然知らなかったもんだから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I mean, up till a minute ago I had, like, totally no idea it'd turned into such a big deal...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -225,8 +225,8 @@
   "offset": 842,
   "jp": "「となると、まさか播磨さんも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then don't tell me Harima-san also...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "offset": 881,
   "jp": "{T:D4828080}「それじゃあ…まさか、播磨君も……？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:D4828080}Then... you can't mean that Harima-kun, too...?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "offset": 941,
   "jp": "「塚本ぉ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamotooo...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -318,8 +318,8 @@
   "offset": 969,
   "jp": "{T:D5828080}「播磨さん、しっかりしてください」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:D5828080}Harima-san, please pull yourself together.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,8 +330,8 @@
   "offset": 1016,
   "jp": "{T:D6828080}「違うんだよ、塚本ぉ……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:D6828080}You got it all wrong, Tsukamotooo...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -357,8 +357,8 @@
   "offset": 1062,
   "jp": "「任せて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Leave this to me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -369,8 +369,8 @@
   "offset": 1077,
   "jp": "「高野先輩……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Takano-senpai...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -381,8 +381,8 @@
   "offset": 1100,
   "jp": "「こういうときは……ふんっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "At times like this... Hnh!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -393,8 +393,8 @@
   "offset": 1135,
   "jp": "「ぐげぎゃがががががぁぁぁぁっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gyageggagagagagaaah!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -405,8 +405,8 @@
   "offset": 1176,
   "jp": "「こんなもんかな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That should do.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -417,8 +417,8 @@
   "offset": 1199,
   "jp": "「はあはあはあ……し、{T:D7828080}死ぬかと思った……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "*pant*, *pant*, *pant*... {T:D7828080}Th-Thought I was gonna die...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -429,8 +429,8 @@
   "offset": 1254,
   "jp": "「あ、あの、播磨さん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Um, Harima-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -441,8 +441,8 @@
   "offset": 1281,
   "jp": "「お、おう。どうしたんだ、妹さん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah? What is it, Little Sis?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -453,8 +453,8 @@
   "offset": 1320,
   "jp": "「播磨さん……播磨さんが\n姉さんの部屋で倒れていたのは、\nあの小瓶に入ったスパイスを\n口にしたからですね……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-san... The reason you had collapsed in Nee-san's room was that you tasted the spice in that little bottle... wasn't it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -466,8 +466,8 @@
   "offset": 1434,
   "jp": "「そ、それは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "W-Well, uh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -478,8 +478,8 @@
   "offset": 1457,
   "jp": "「あのとき、姉さんを\n自分の力で目覚めさせることが\n出来なかった播磨さんは、\nひどく落ち込んで居間から出て行きました」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Back then, you couldn't wake Nee-san up by yourself, Harima-san, so you were terribly depressed when you left the living room.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,8 +490,8 @@
   "offset": 1577,
   "jp": "「そして……フラフラしているうちに\n姉さんの部屋へ迷い込んでしまったのでしょう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And then... as you were wandering around, I think you strayed into Nee-san's room.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,8 +502,8 @@
   "offset": 1661,
   "jp": "「そこで、気分を落ち着かせるつもりで、\nあのスパイスの香りを嗅ごうとして、そして……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There, you meant to calm yourself down by smelling that spice, and then...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -514,8 +514,8 @@
   "offset": 1751,
   "jp": "「ああ、そうだよ。妹さん、ご明察だ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, that's right. You nailed it, Little Sis.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -526,8 +526,8 @@
   "offset": 1792,
   "jp": "「でも、なんでそのことを黙っていたの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But why did you keep quiet about it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -538,8 +538,8 @@
   "offset": 1837,
   "jp": "「きっと姉さんの部屋につい入ってしまったことと、\nスパイスの香りを嗅いで倒れてしまったのが\n恥ずかしかった……ですよね、播磨さん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sure he was embarrassed that he'd gone into Nee-san's room, and that he collapsed from smelling the spice... Isn't that right, Harima-san?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -550,8 +550,8 @@
   "offset": 1972,
   "jp": "「ああ、そうだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, that's right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -562,8 +562,8 @@
   "offset": 1993,
   "jp": "「じゃあ、あの側頭部のケガは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then the injury on the side of his head was...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -600,8 +600,8 @@
   "offset": 2056,
   "jp": "「それは、つまり……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, that was, uh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -612,8 +612,8 @@
   "offset": 2083,
   "jp": "「たぶん、倒れたときにタンスの角かどこかに\n頭をぶつけたんでしょう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He probably hit his head on the corner of the dresser or something when he fell.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -624,8 +624,8 @@
   "offset": 2155,
   "jp": "「あ、ああ。多分そうだろうな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah. That's probably it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -636,8 +636,8 @@
   "offset": 2194,
   "jp": "「……ほっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...*phew*",
+  "status": "done",
   "notes": ""
  },
  {
@@ -648,8 +648,8 @@
   "offset": 2211,
   "jp": "「ということは、僕も今鳥も、それに播磨も\nみな同じスパイスにやられて\n倒れたということになるのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then Imadori and Harima and I were all felled by the very same spice?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -660,8 +660,8 @@
   "offset": 2314,
   "jp": "「だな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Guess so...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -672,8 +672,8 @@
   "offset": 2331,
   "jp": "「みんなスパイスが原因なのね……\nそのスパイスって、どうしたの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So the spice was behind it all... Where did that spice come from?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -684,8 +684,8 @@
   "offset": 2401,
   "jp": "「もらった」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Somebody gave it to me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -696,8 +696,8 @@
   "offset": 2418,
   "jp": "「もらった？\nということは、スパイスをみんなにあげた者が\n犯人ってことじゃない！？\nねえ、誰なの！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gave it to you? Then whoever gave everybody the spice is the culprit, right!? Come on, who is it!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -708,8 +708,8 @@
   "offset": 2522,
   "jp": "「それは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -732,8 +732,8 @@
   "offset": 2550,
   "jp": "「コイツ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This guy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -744,8 +744,8 @@
   "offset": 2565,
   "jp": "「え～～～～～～～～っ！？\n{T:D8828080}そんなぁ～～～～～～～～っ！！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaaaaaaaat!? {T:D8828080}No waaaaaaaaay!!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -756,8 +756,8 @@
   "offset": 2637,
   "jp": "「か……烏丸君！？　いつからそこに……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "K... Karasuma-kun!? How long have you been there...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -768,8 +768,8 @@
   "offset": 2684,
   "jp": "「花井先輩が倒れたところからずっと一緒だったの……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He's been with us ever since the place where Hanai-senpai collapsed...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -780,8 +780,8 @@
   "offset": 2741,
   "jp": "「気付いてなかったんだ…」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She hadn't noticed...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -792,8 +792,8 @@
   "offset": 2772,
   "jp": "「な、なんで烏丸君が犯人なの！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-Why is Karasuma-kun the culprit!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -804,8 +804,8 @@
   "offset": 2811,
   "jp": "{T:D9828080}「あのスパイスは烏丸が作ったモノなんだ」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:D9828080}Karasuma's the one who made that spice.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -816,8 +816,8 @@
   "offset": 2864,
   "jp": "「そんなぁ……じゃあ、わたしが今まで\nがんばってきたことは何だったのぉ～～～～っ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No way... Then what was all my hard work fooooor!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -828,8 +828,8 @@
   "offset": 2950,
   "jp": "「塚本……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -840,8 +840,8 @@
   "offset": 2967,
   "jp": "「姉さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -852,8 +852,8 @@
   "offset": 2986,
   "jp": "「私がもっと……早く……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If only I had... sooner...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -864,8 +864,8 @@
   "offset": 3017,
   "jp": "「ま、まぁ……いろいろと偶然が重なって、\nこうなっちまったわけだから、\nそんなに落ち込むなよ、塚本」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "C-C'mon... It was a whole bunch of coincidences that piled up into this mess, so don't be so down, Tsukamoto.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -876,8 +876,8 @@
   "offset": 3120,
   "jp": "「あ、あうう～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Au, auuu...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -888,8 +888,8 @@
   "offset": 3141,
   "jp": "「そ、そうよ。長い人生、時には\nこんな日もあるってことよ、天満。元気出して」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Th-That's right. Life is long, and now and then there are days like this, Tenma. Cheer up.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -900,8 +900,8 @@
   "offset": 3221,
   "jp": "「ううっ……でも、でも、\nこんな勘違いばっかりしている娘、\n烏丸君はきっと軽蔑するよね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uuu... But, but, I keep getting everything wrong. Karasuma-kun must despise a girl like me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -912,8 +912,8 @@
   "offset": 3316,
   "jp": "「い、いや、そんなことはないぞ塚本君！\nそうだろう、播磨？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-No, that is not so, Tsukamoto-kun! Is it, Harima?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -924,8 +924,8 @@
   "offset": 3380,
   "jp": "「あ、ああ、そうだ。そうだとも塚本！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah, that's right. You bet it ain't, Tsukamoto!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -936,8 +936,8 @@
   "offset": 3423,
   "jp": "「もし烏丸の野郎が、塚本を軽蔑するようなら、\nこの俺がこの拳で修正してやる──！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If that damn Karasuma despises you, Tsukamoto, I'm gonna straighten him out with this fist of mine!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -948,8 +948,8 @@
   "offset": 3511,
   "jp": "「で、その烏丸はどこ行きやがった！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So where the hell'd that Karasuma go!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -960,8 +960,8 @@
   "offset": 3554,
   "jp": "「あ、あの……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Um...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -972,8 +972,8 @@
   "offset": 3575,
   "jp": "「ん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -984,8 +984,8 @@
   "offset": 3588,
   "jp": "「向こうで、高野先輩とカレーを食べています……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He's over there, eating curry with Takano-senpai...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1008,8 +1008,8 @@
   "offset": 3650,
   "jp": "「……おいしい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...It's delicious.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1020,8 +1020,8 @@
   "offset": 3671,
   "jp": "「うん。スパイスの調合はこれでカンペキね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. The spice blend is now perfect.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1032,8 +1032,8 @@
   "offset": 3718,
   "jp": "「ううっ……やっぱりわたしなんか、\n{T:DA828080}どうでもいい娘だったんだぁぁぁぁ～っ！！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uuu... I knew it! {T:DA828080}I'm just some girl nobody cares abouuuuut!!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1044,8 +1044,8 @@
   "offset": 3808,
   "jp": "「あっ……姉さん！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... Nee-san!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1056,8 +1056,8 @@
   "offset": 3835,
   "jp": "「てん……塚本ぉっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ten-- Tsukamotooo!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1068,8 +1068,8 @@
   "offset": 3864,
   "jp": "「どうしよう……姉さんを追いかけないと」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What should I do...? I have to go after Nee-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1080,8 +1080,8 @@
   "offset": 3909,
   "jp": "姉さんを追いかけない\n姉さんを追いかける{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Don't go after Nee-san\\nGo after Nee-san",
+  "status": "done",
   "notes": ""
  }
 ]

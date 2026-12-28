@@ -7,8 +7,8 @@
   "offset": 0,
   "jp": "一条との和解",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Making Up with Ichijo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -36,8 +36,8 @@
   "offset": 24,
   "jp": "「しかし、まぁ、人騒がせな事件だったな。\n結局、塚本の独り相撲のようなものだったけど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Man, what a lot of fuss over nothing that case was. In the end, it was pretty much just Tsukamoto chasing her own tail.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 114,
   "jp": "「そう言えば、一条のヤツが\nやたらと突っかかってきたのは、どうしてなんだろう？\nうーん……思い出したら、無性に気になってきたぞっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come to think of it, why was Ichijo so set on picking a fight with me? Hmm... Now that I remember it, it's seriously bugging me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "offset": 256,
   "jp": "「あ、あの……周防さん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Um... Suou-san?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 296,
   "jp": "「うわっ！　ビックリしたぁ！！\nい、一条じゃねーか。まだトレーニングしてたのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa! You scared me!! I-Ichijo, it's you. You're still training?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 382,
   "jp": "「今、ちょうど一条のことを考えていたんだよな。\nすごいタイミングだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I was just this second thinking about Ichijo. What timing!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 456,
   "jp": "{T:AD828080}「え……と、ちょっといい？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:AD828080}Um... Do you have a moment?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 497,
   "jp": "「何だよ、スパーリングの続きでもやろうってのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What, you wanna pick up where we left off sparring?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 552,
   "jp": "「い、いえ……その……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-No... Um...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -181,8 +181,8 @@
   "offset": 581,
   "jp": "「違うのか？　じゃあ、何だ……？\nあ、いいバイトでも紹介してくれるとか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's not it? Then what...? Oh, did you find me a good part-time job or something?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 659,
   "jp": "{T:AE828080}「そうじゃなくって……え～と……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:AE828080}It's not that... Um...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   "offset": 706,
   "jp": "「はっきりしろよ……。\nアマレス強いくせに、どうしてそう気弱かなぁ？\nさっきのアンタとは別人みたいだ。\n話がないなら帰るぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Spit it out... How can you be so good at wrestling and still be this timid? You're like a whole different person from before. If there's nothing you wanna say, I'm going home.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,8 +217,8 @@
   "offset": 832,
   "jp": "「ま、待って！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "W-Wait!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "offset": 853,
   "jp": "「だから、何なんだよ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So what is it already?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -241,8 +241,8 @@
   "offset": 882,
   "jp": "「あのぉ………………ご、ごめんなさいっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ummm...... I-I'm sorry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -253,8 +253,8 @@
   "offset": 927,
   "jp": "「は？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,8 +265,8 @@
   "offset": 940,
   "jp": "「わ、私、周防さんのこと、誤解してたみたいです。\n海辺で今鳥さんをひどい目に遭わせたのは\n周防さんだとばかり……。\nだから、敵討ちのつもりで……その……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-I think I misunderstood you, Suou-san. I was so sure you were the one who did that horrible thing to Imadori-san at the beach... So I wanted to avenge him, and... um...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -277,8 +277,8 @@
   "offset": 1096,
   "jp": "「それで、あたしと果たし合い……{T:AF828080}いや、\nスパーリングをしようと？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So you challenged me to a duel... {T:AF828080}I mean, a sparring match?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -289,8 +289,8 @@
   "offset": 1174,
   "jp": "「はい……。\n事情も知らないくせに失礼なことして、\n申し訳ありませんでした！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes... I didn't even know what had happened, and I was so rude to you. I'm very sorry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,8 +314,8 @@
   "offset": 1280,
   "jp": "「許して……くれませんよね？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You won't... forgive me, will you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -326,8 +326,8 @@
   "offset": 1315,
   "jp": "「周防さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Suou-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -350,8 +350,8 @@
   "offset": 1363,
   "jp": "「んーと、どうも話がつながらねーぞ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm, something still doesn't add up here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -362,8 +362,8 @@
   "offset": 1410,
   "jp": "「あのさ、ひとつ訊いてもいいか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, can I ask you one thing?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -374,8 +374,8 @@
   "offset": 1449,
   "jp": "「はい？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -386,8 +386,8 @@
   "offset": 1464,
   "jp": "「今鳥なんかのことで、どうして\n一条が熱くなる必要があるんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why would you get so fired up over a guy like Imadori, Ichijo?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "offset": 1532,
   "jp": "「え……そ、それは……その……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...? W-Well, that's... um...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,8 +410,8 @@
   "offset": 1569,
   "jp": "{T:B0828080}「何、赤くなってんだ？　おかしなヤツだな……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:B0828080}What's she turning red for? She's a funny one...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -422,8 +422,8 @@
   "offset": 1628,
   "jp": "「ま、話したくないなら、いいや！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eh, if you don't wanna talk about it, that's fine!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -434,8 +434,8 @@
   "offset": 1667,
   "jp": "「す、すみません……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-I'm sorry...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -446,8 +446,8 @@
   "offset": 1694,
   "jp": "「なあ、一条。もう一度、手合わせ願えねーかな？\n今度は純粋にスポーツとして」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Ichijo. How about another round with me? Purely as a sport this time.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,8 +458,8 @@
   "offset": 1774,
   "jp": "「ええ、喜んで！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, I'd love to!",
+  "status": "done",
   "notes": ""
  }
 ]

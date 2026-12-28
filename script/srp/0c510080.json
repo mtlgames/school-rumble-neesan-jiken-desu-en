@@ -24,8 +24,8 @@
   "offset": 9,
   "jp": "「みんな、落ち着いて！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Everyone, calm down!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 47,
   "jp": "「うえ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Bwuh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 71,
   "jp": "「ん……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,8 +101,8 @@
   "offset": 97,
   "jp": "「ナンだ……俺はいつも冷静だぜ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What...? I'm always calm.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,8 +113,8 @@
   "offset": 136,
   "jp": "「よくゆーわね！\nえっと～……私たち、\nこんなに気持ちがバラバラになったら、\nいけないと思うの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You've got some nerve! Um, well... I don't think we should let ourselves get so divided like this.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "offset": 234,
   "jp": "「そーよね、愛理ちゃん！\nそこでわたしの推理を……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're so right, Eri-chan! And that's where my deductions come...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,8 +137,8 @@
   "offset": 290,
   "jp": "「え、いや、それは後程……。\nえー……一度みんなの意思統一を図って、\n物証捜しに取り組むというのは、どーかしら？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Er, no, we'll save those for later... Ahem... What if we all got on the same page first, and then went to work searching for evidence?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "offset": 414,
   "jp": "「あ、物証捜しは私が……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, I can handle the evidence...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,8 +174,8 @@
   "offset": 445,
   "jp": "「それをみんなでやるのよ。\nみんな今、気持ちが高ぶってるわ。\nそーゆー地道な作業に打ち込むことで、\n少し自分を取り戻せるんじゃないかしら」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We'll do it together. Everyone's worked up right now. If we throw ourselves into something slow and steady, maybe we'll start to feel like ourselves again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,8 +186,8 @@
   "offset": 585,
   "jp": "「なるほどな。しかし俺にはお嬢の方が\nよっぽど高ぶってるよーに見えるが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Makes sense. But if ya ask me, Princess, you look way more worked up than any of us...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "offset": 676,
   "jp": "「ええ～っ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "offset": 699,
   "jp": "「えっと……その物証捜しと一緒に\n今鳥君も捜しましょうよ。\n今いないでしょ、彼？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... And while we search for evidence, let's look for Imadori-kun, too. He isn't here, is he?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "offset": 784,
   "jp": "「そーなんだよ！\nでもまーそのうち、帰って来るだろ。\n播磨もいるし、当面、男手には困らねーよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tell me about it! But eh, he'll turn up sooner or later. We've got Harima here, so we're not short on muscle for now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,8 +247,8 @@
   "offset": 881,
   "jp": "「おう、頼りにしろや」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, you can count on me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "offset": 908,
   "jp": "「な……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wha...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -271,8 +271,8 @@
   "offset": 923,
   "jp": "「で、どーする？\n物証捜し、するのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So, what'll it be? Are we searching for evidence?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -283,8 +283,8 @@
   "offset": 967,
   "jp": "「やりたい人、集まれ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All those who want to, gather round.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -295,8 +295,8 @@
   "offset": 994,
   "jp": "「……言わなきゃ良かったかも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Maybe I should have kept my mouth shut...",
+  "status": "done",
   "notes": ""
  }
 ]

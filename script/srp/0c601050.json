@@ -33,8 +33,8 @@
   "offset": 9,
   "jp": "「では始めるわ……。\n今朝この場所で烏丸君が倒れていた。その犯人は！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then let us begin... This morning, Karasuma-kun was found collapsed on this very spot. And the culprit is!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 92,
   "jp": "「犯人は……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The culprit is...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 113,
   "jp": "「今鳥君！！　あなたよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Imadori-kun!! It was you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 153,
   "jp": "「おあ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whuh...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 172,
   "jp": "「えええっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 202,
   "jp": "「おいおい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, c'mon...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 223,
   "jp": "「その動機はスパイス欲しさ。\nでも今鳥君はスパイスだと知らなかった！\nスタミナドリンクと勘違いしてたのね！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Your motive was to get the spice. But you didn't know it was spice, Imadori-kun! You mistook it for an energy drink, didn't you!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 336,
   "jp": "「へ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 349,
   "jp": "「そのうちシラを切れなくなるわ……。\nさて、スタミナドリンクを手に入れたつもりの\n今鳥君は、海に行けると聞いて大喜び。\n遊び疲れたからスパイスをガブリと飲んだわけ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You can't play dumb forever... Now, thinking he had an energy drink, Imadori-kun was thrilled to go to the beach. Then he got tired out from playing and gulped the spice down!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -181,8 +181,8 @@
   "offset": 515,
   "jp": "「もちろん今鳥君はイチコロ。自業自得よね。\nしかし！　そのスパイスを盗んだ者がいたの。\n火事場泥棒とは正にこのこと！\nそれは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Of course, it knocked Imadori-kun flat. Serves him right. However! Someone then stole that spice! Talk about robbing a burning house! And that someone...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 647,
   "jp": "「播磨君！！　あなたよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun!! It was you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -219,8 +219,8 @@
   "offset": 687,
   "jp": "「えーーーーーーーーっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaaaaaat!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -231,8 +231,8 @@
   "offset": 720,
   "jp": "「はあ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Excuse me!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "offset": 744,
   "jp": "「わあ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "My.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -267,8 +267,8 @@
   "offset": 757,
   "jp": "「盗品を盗めば立派な犯罪なのよ、播磨君。\nだから天罰が下ったのね。……ただし！\n播磨君はスパイスのせいで気絶したんじゃないわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Stealing stolen goods is still a crime, Harima-kun. That's why heaven punished you. ...But! It wasn't the spice that knocked you out.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -279,8 +279,8 @@
   "offset": 886,
   "jp": "「……え……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Huh...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -291,8 +291,8 @@
   "offset": 907,
   "jp": "「スパイスを欲しがっている人物が\n播磨君以外にもう一人いたのよ。\nわたしの部屋に隠れた播磨君の背後に\nその人物は忍び寄ったわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There was one other person who wanted that spice. And as Harima-kun hid in my room, that person crept up behind him!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -316,8 +316,8 @@
   "offset": 1048,
   "jp": "「……半分当たってるわよ～、天満……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...You're half right, Tenma...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -328,8 +328,8 @@
   "offset": 1091,
   "jp": "{T:80828080}「そしておもむろに回し蹴りを喰らわせた！\nそんなことができるのは一人だけ！{t}\nそう……花井君よ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:80828080}And then, without further ado, they hit him with a roundhouse kick! Only one person could do such a thing!{t} Yes... Hanai-kun, you!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -354,8 +354,8 @@
   "offset": 1209,
   "jp": "{T:81828080}「むっ？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:81828080}Hm?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -366,8 +366,8 @@
   "offset": 1232,
   "jp": "「……ええっと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Um, well...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -378,8 +378,8 @@
   "offset": 1257,
   "jp": "{T:82828080}「はーっ！？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:82828080}Huuuh!?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -390,8 +390,8 @@
   "offset": 1284,
   "jp": "「僕が……犯人……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I am... the culprit...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -402,8 +402,8 @@
   "offset": 1311,
   "jp": "「言いたいことは分かってるわ。\n自分だって被害者だ……でしょ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I know what you're going to say. You're a victim too... right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -414,8 +414,8 @@
   "offset": 1379,
   "jp": "「花井君を倒したのは誰でもない……\n花井君自身なのよ！\n平たく言えば自殺！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The one who took down Hanai-kun was none other than... Hanai-kun himself! To put it plainly, suicide!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -426,8 +426,8 @@
   "offset": 1458,
   "jp": "「この僕が自決か……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I took my own life...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -438,8 +438,8 @@
   "offset": 1487,
   "jp": "「播磨君に対する申し訳なさがつのって\nわたしたちの尾行の隙をついて逃走！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Overcome with guilt about Harima-kun, he waited for an opening while we were tailing him, and fled!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   "offset": 1565,
   "jp": "「その後どうなったかは、みんなが見たままよ。\nみんな。これが事件の真相なの！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You all saw for yourselves what happened to him after that. Everybody, that is the truth behind this case!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -462,8 +462,8 @@
   "offset": 1647,
   "jp": "{T:83828080}「……静寂が訪れたわね……\n何か……言うべきなのかしら……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:83828080}...And silence falls... Am I supposed to... say something...?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -474,8 +474,8 @@
   "offset": 1719,
   "jp": "みんなでなるべく褒める\n心を鬼にして突っ込む\n成り行きに任せる{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Get everyone to praise her\\nHarden my heart and pick it apart\\nLet things take their course",
+  "status": "done",
   "notes": ""
  }
 ]

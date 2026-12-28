@@ -31,8 +31,8 @@
   "offset": 9,
   "jp": "「あ～あ、こんなことになるんだったら、\n烏丸君捜しなんて手伝うんじゃなかった……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Haah... If I'd known it would come to this, I'd never have agreed to help look for Karasuma-kun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,8 +67,8 @@
   "offset": 104,
   "jp": "「なにっ！？　烏丸だとっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!? Did ya say Karasuma!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "offset": 139,
   "jp": "「おい、お嬢！\nいま、烏丸を捜してるって……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Princess! Did you just say you're lookin' for Karasuma...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "offset": 191,
   "jp": "「ええ、そうよ。\n天満に頼まれて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, that's right. Tenma asked me to...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "offset": 233,
   "jp": "「塚本に……！？\nってことは、この近くに塚本がいるのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto did...!? Then Tsukamoto's somewhere near here?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "offset": 295,
   "jp": "「ついさっき、手分けして捜そうって\n別れたばかりだから……\nまだ遠くには行ってないでしょうね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We split up to search only a moment ago... so I don't suppose she's gone far yet.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "offset": 392,
   "jp": "「そうか……。\nだったら話は早ぇ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see... That makes things easy...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "offset": 434,
   "jp": "「ちょっと、一人で納得しないでよ。\nそっちの事情も説明してもらえる……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Excuse me, don't go settling things all by yourself. Would you mind explaining your side of it, too...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "offset": 512,
   "jp": "「チッ……面倒くせぇなぁ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tch... What a pain in the neck...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "offset": 547,
   "jp": "「俺は塚本と一緒に学校中歩き回って、\n烏丸の事件を捜査してたんだよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Me and Tsukamoto were walkin' all over the school together, investigatin' Karasuma's case!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "offset": 621,
   "jp": "「その話は天満から聞いたわよ。\n教室に戻ったら、烏丸君が消えてたんでしょ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I heard that part from Tenma. When you got back to the classroom, Karasuma-kun had vanished, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "offset": 701,
   "jp": "「ああ。\n俺は塚本が血痕を追って教室を飛び出したのを\n追って……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah. Tsukamoto went flyin' outta the classroom after the bloodstains, and I went after her...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "offset": 770,
   "jp": "「まあ、その後なんだかんだあった末、\n塚本を見失っちまったというワケだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, then one thing led to another, and I ended up losin' sight of Tsukamoto.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "offset": 846,
   "jp": "「そういうことだったのね……。\nまったく、あの子は……後先考えずに行動するから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So that's what happened... Honestly, that girl... She never thinks before she acts.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "offset": 930,
   "jp": "「つーことで、俺は先を急ぐんでな。\nあばよ、お嬢」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So anyway, I gotta get goin'. See ya, Princess.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "offset": 984,
   "jp": "「ちょっと待ちなさいよ。\nアンタ、天満の居場所が分かるの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now, wait just a minute. Do you even know where Tenma is?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,8 +247,8 @@
   "offset": 1048,
   "jp": "「いや……。\nそれはピョートルが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nah... But Pyotr does...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "offset": 1090,
   "jp": "「……って、ピョートルがいねぇ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Wait, where the hell's Pyotr!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -271,8 +271,8 @@
   "offset": 1131,
   "jp": "「あのキリンなら、\nついさっき、どっかに走っていったけど？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If you mean that giraffe, he went running off somewhere just now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -283,8 +283,8 @@
   "offset": 1195,
   "jp": "「なんてこった！！\nあとは足を使って捜すしか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You've gotta be kiddin' me!! Then I got no choice but to look for her on foot...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -295,8 +295,8 @@
   "offset": 1249,
   "jp": "「しょうがないわね……。\n私もそろそろ、\n天満に合流したいと思ってたところだし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I suppose it can't be helped... I was just thinking it was about time I met up with Tenma, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "offset": 1336,
   "jp": "「いま連絡を取るから、そこで待ってなさい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll get in touch with her now, so wait right there.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -319,8 +319,8 @@
   "offset": 1383,
   "jp": "「お、おう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "R-Right...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -331,8 +331,8 @@
   "offset": 1404,
   "jp": "「あ、天満？　いまどこにいるの……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, Tenma? Where are you right now...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -361,8 +361,8 @@
   "offset": 1458,
   "jp": "「コイツに会って、嫌な思いはしたが……\n結果としてはよかったぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Runnin' into her was no fun at all... but looks like it worked out in the end.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -373,8 +373,8 @@
   "offset": 1526,
   "jp": "「このあと、天満ちゃんと二人っきりって線は\nなくなったにしても……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Even if it means me and Tenma-chan bein' alone together after this is off the table...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "offset": 1598,
   "jp": "「コイツの姿を視覚神経でシャットアウトすればいい。\n愛の力があれば、奇跡は起こるぜ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll just have my optic nerves shut her outta the picture. With the power of love, miracles can happen!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -397,8 +397,8 @@
   "offset": 1688,
   "jp": "「うん……分かった。\nすぐにそっちへ向かうから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes... All right. We'll be right there.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -409,8 +409,8 @@
   "offset": 1740,
   "jp": "「駅前で合流よ、ヒゲ。\nボサッとしてないで、付いてきて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We're meeting them in front of the station, Whiskers. Don't just stand there gawking, come along.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -421,8 +421,8 @@
   "offset": 1800,
   "jp": "「この金髪が……\n最後の最後まで偉そうに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Damn Blondie... Actin' all high and mighty to the bitter end...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -433,8 +433,8 @@
   "offset": 1850,
   "jp": "「だがいいさ。\nお前の役目はもう終わった……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But that's fine. Your part in this is over...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -445,8 +445,8 @@
   "offset": 1900,
   "jp": "「あとは天満ちゃんと俺との、\n筋書きのないラブストーリーが始まるのさ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And now the unscripted love story of Tenma-chan and me begins!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -457,8 +457,8 @@
   "offset": 1976,
   "jp": "「待っててくれよ、天満ちゃん！\nすぐに会いにいくからな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait for me, Tenma-chan! I'm comin' to see you right now!",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -12,8 +12,8 @@
   "offset": 0,
   "jp": "天満ちゃんはいずこ？",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Wherefore Art Thou, Tenma-chan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 30,
   "jp": "「はっ、はっ、はっ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hah, hah, hah...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 59,
   "jp": "「むっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mm!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 76,
   "jp": "「烏丸の血痕がここで途切れてる……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma's bloodstains stop right here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 117,
   "jp": "「クソッ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Damn it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 145,
   "jp": "「……あのメガネが邪魔しなけりゃ、\n今ごろは天満ちゃんと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...If that Four-Eyes hadn't gotten in my way, right about now me and Tenma-chan would be...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 220,
   "jp": "「播磨君、見て見て、あのお店！\nショーウィンドーにウェディングドレスが\n飾ってあるよ！　ステキだね～……\nわたしもいつか着たいな～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun, look, look at that shop! There's a wedding dress in the show window! It's so pretty... I hope I get to wear one someday, too!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 354,
   "jp": "「可愛い夢、持ってるじゃねぇか。\nいいぜ、俺が今すぐその夢、叶えてやる」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's one cute dream ya got there. All right, I'll make it come true for ya right this minute.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 430,
   "jp": "「えっ、それってまさか――」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? You don't mean--",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 463,
   "jp": "「塚本、俺と――」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto, you and me--",
+  "status": "done",
   "notes": ""
  },
  {
@@ -198,8 +198,8 @@
   "offset": 495,
   "jp": "「ケッコンがどうしたって？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's this about a bridal train?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -210,8 +210,8 @@
   "offset": 528,
   "jp": "「うおっ！？　絃子っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa!? Itoko!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -222,8 +222,8 @@
   "offset": 559,
   "jp": "「ななな、なんでもねぇ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-N-N-Nothin'! It's nothin'!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,8 +234,8 @@
   "offset": 590,
   "jp": "「なんでもない？\n坂道のど真ん中でニヤケた顔でボーッとしているから、\n私はまたお前が妄想でも繰り広げているのかと\n思ったぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nothing? You were standing in the middle of a hill road with a big sloppy grin on your face. I assumed you were off in one of your fantasies again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -246,8 +246,8 @@
   "offset": 716,
   "jp": "「く、くだらねーこと言ってんじゃねーよ！\nテメーこそ、なんでこんなとこにいるんだよ？\n学校にいたハズじゃ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Qu-Quit talkin' nonsense! What're you doin' here, anyway? I thought you were at school...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -258,8 +258,8 @@
   "offset": 829,
   "jp": "「なに、ちょっと野暮用さ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, just a little errand.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,8 +270,8 @@
   "offset": 860,
   "jp": "「それより、事件の捜査は進んでるのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "More to the point, how is your murder case coming along?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,8 +282,8 @@
   "offset": 905,
   "jp": "「！　そうだ、そうだった！\nなぁ、塚本を見なかったか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh! Yeah, that's right! Hey, have ya seen Tsukamoto?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "offset": 965,
   "jp": "「いや、学校で会って以来、見かけないが……。\nどうした？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, not since we met at school... Why?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -306,8 +306,8 @@
   "offset": 1027,
   "jp": "「ちょっとはぐれちまってな。\n見てねーんなら、それでいい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We kinda got separated. If ya haven't seen her, never mind.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -318,8 +318,8 @@
   "offset": 1089,
   "jp": "「そうか。……なにか困ったことがあったら、\nいつでも職員室に来るといい。じゃあな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see. ...If you're ever in trouble, come by the staff room any time. See you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,8 +330,8 @@
   "offset": 1175,
   "jp": "「さてと……これからどうする？\n闇雲に捜し回っても、\n天満ちゃんを見つけられるかどうか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay... Now what? If I just run around blind, who knows if I'll ever find Tenma-chan...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -342,8 +342,8 @@
   "offset": 1270,
   "jp": "「……そうだ！　こういう時は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...That's it! At times like this...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -354,8 +354,8 @@
   "offset": 1309,
   "jp": "烏丸の血痕を探そう\nとりあえず聞き込みだ\nひとまず休憩するか{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Look for Karasuma's bloodstains\\nStart by asking around\\nTake a break for now",
+  "status": "done",
   "notes": ""
  },
  {
@@ -366,8 +366,8 @@
   "offset": 1372,
   "jp": "とりあえず聞き込みだ\nひとまず休憩するか{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Start by asking around\\nTake a break for now",
+  "status": "done",
   "notes": ""
  },
  {
@@ -378,8 +378,8 @@
   "offset": 1416,
   "jp": "烏丸の血痕を探そう\nひとまず休憩するか{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Look for Karasuma's bloodstains\\nTake a break for now",
+  "status": "done",
   "notes": ""
  },
  {
@@ -390,8 +390,8 @@
   "offset": 1458,
   "jp": "烏丸の血痕を探そう\nとりあえず聞き込みだ{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Look for Karasuma's bloodstains\\nStart by asking around",
+  "status": "done",
   "notes": ""
  },
  {
@@ -402,8 +402,8 @@
   "offset": 1502,
   "jp": "ひとまず休憩するか{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Take a break for now",
+  "status": "done",
   "notes": ""
  },
  {
@@ -414,8 +414,8 @@
   "offset": 1525,
   "jp": "とりあえず聞き込みだ{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Start by asking around",
+  "status": "done",
   "notes": ""
  },
  {
@@ -426,8 +426,8 @@
   "offset": 1550,
   "jp": "烏丸の血痕を探そう{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Look for Karasuma's bloodstains",
+  "status": "done",
   "notes": ""
  }
 ]

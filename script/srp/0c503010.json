@@ -7,8 +7,8 @@
   "offset": 0,
   "jp": "大捜査会議",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "The Grand Investigation Meeting",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,8 +33,8 @@
   "offset": 20,
   "jp": "「さーて、みんな揃ったところで\n大捜査会議を始めるわよ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Allll right, now that everyone's here, let the grand investigation meeting begin!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 93,
   "jp": "「捜査会議とゆーことは、この事件に関して\n大きな進展があった……そういうコトかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "An investigation meeting, you say. Might that mean there has been great progress in this case?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 181,
   "jp": "「イエース！　問題のスパイスを使ってる\nカレー屋さんを発見したの！\nこれから詳しく話すわね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yesss! I've found the curry shop that uses the spice in question! Allow me to explain in detail!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 289,
   "jp": "「天満、ずいぶん自信あるみたいね。\nでも……なおさら不安……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You sound awfully sure of yourself, Tenma. Though... that only worries me more...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 355,
   "jp": "「まずは結論から言うわよ。\n真犯人は、この中にいる！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll start with my conclusion. The real culprit is... someone in this room!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -131,8 +131,8 @@
   "offset": 424,
   "jp": "「なにっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -143,8 +143,8 @@
   "offset": 443,
   "jp": "「……やはりな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...As I suspected!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -167,8 +167,8 @@
   "offset": 473,
   "jp": "「おやまぁ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "My, my.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -191,8 +191,8 @@
   "offset": 499,
   "jp": "「ナンだ？　……真犯人？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Say what? ...Real culprit?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "offset": 539,
   "jp": "「……姉さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Nee-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -239,8 +239,8 @@
   "offset": 571,
   "jp": "「ええ～！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -251,8 +251,8 @@
   "offset": 590,
   "jp": "「……ちょっとちょっと、\nいきなり過ぎるわよ、天満～！\n話がこじれない内に何か言っておいた方が\nいいわね……。ん～と……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Wait, wait, that's far too sudden, Tenma! I'd better say something before this turns into a mess... Let me think...",
+  "status": "done",
   "notes": ""
  }
 ]

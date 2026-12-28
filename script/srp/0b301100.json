@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「塚本、腹減ってねーか？\nダイビングの前に、腹ごしらえといこうぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto, ain't you hungry? Let's fill our bellies before we go divin'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 90,
   "jp": "「さすがの天満ちゃんでも、\n腹一杯の状態でダイビングするほど\n無謀じゃないだろ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Even Tenma-chan ain't reckless enough to go divin' on a full stomach...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 177,
   "jp": "「ま、既成事実ってヤツだ。\nメシを食わせちまえば、\nいくらでも危険を訴えられるからな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y'know, a done deal. Once I get some food in her, I can go on about the dangers all I want.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 266,
   "jp": "「そういや、高野がバイトしてる海の家が、\nこの辺にあるはずだよな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come to think of it, the beach house where Takano's workin' oughta be around here somewhere, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 338,
   "jp": "「なんでもおごってやるから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll treat ya to anythin' ya want, so...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "offset": 384,
   "jp": "「えっ、おごってくれるの？\nやったぁ！　播磨君って太っ腹だねぇ♪」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Really, your treat? Yaaay! You're so generous, Harima-kun♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 454,
   "jp": "「そうと決まれば……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then it's settled. Let's go...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 481,
   "jp": "「さっそく、ダイビングにゴー！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...diving, right away! Gooo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -146,8 +146,8 @@
   "offset": 518,
   "jp": "「いや～、播磨君のおかげで、\nダイビングのあとの楽しみができたよ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wow, thanks to you, Harima-kun, I've got something to look forward to after the dive!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   "offset": 590,
   "jp": "「あの……塚本サン。\nお話、聞いてました……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... Tsukamoto-san? Were ya listenin' to a word I said...?",
+  "status": "done",
   "notes": ""
  }
 ]

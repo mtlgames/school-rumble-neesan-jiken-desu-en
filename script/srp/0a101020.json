@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「播磨君も補習を受けに来たんでしょ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're here for remedial class too, aren't you, Harima-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 61,
   "jp": "「そ、そうなんだよ、俺もこれから補習なんだ。いや～\n偶然だな。よろしく頼むぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah, that's right, I got remedial class now, too. Man, what a coincidence. Guess we're in it together, huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -62,8 +62,8 @@
   "offset": 143,
   "jp": "「よかった～、教室にわたし一人だったら、どうしよう\nかと思ったけど、播磨君が一緒なら心強いよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank goodness! I didn't know what I'd do if I was all alone in the classroom, but with you there, Harima-kun, I feel so much braver!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,8 +74,8 @@
   "offset": 241,
   "jp": "「わ～っはっはっは……{T:81808080}任せてくれ。補習なら何度も受\nけてるからな、留年しかけたこともある{t}{T:82808080}俺の実力を見せ\nてやるぜ！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Bwahahaha! {T:81808080}Leave it to me. I've had more remedial classes than I can count, nearly got held back, too!{t} {T:82808080}I'll show ya what I'm made of!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "offset": 376,
   "jp": "「{T:83808080}なんだか分からないけど、凄いよ、播磨君！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:83808080}I don't really get it, but you're amazing, Harima-kun!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 433,
   "jp": "「わっはっはっは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wahahaha...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "offset": 460,
   "jp": "「バカでよかったぜ、俺！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Damn, I'm glad I'm an idiot!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 491,
   "jp": "「なにか言った？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Did you say something?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 514,
   "jp": "「い、いや！　はっはっはっはっ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-No! Nothin'! Hahahahaha...",
+  "status": "done",
   "notes": ""
  }
 ]

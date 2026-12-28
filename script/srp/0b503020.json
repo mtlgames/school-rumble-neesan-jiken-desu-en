@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「まあ……俺にあるっていえば、そうだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well... guess you could say it's my fault, yeah.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 63,
   "jp": "「ヒゲ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whiskers...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 93,
   "jp": "「駅前じゃカッとなっちまったが、\n天満ちゃんと間違えて、\nコイツを抱き締めたのはたしかだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I lost my temper back at the station, but it's a fact that I took her for Tenma-chan and hugged her.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 186,
   "jp": "「それに関しちゃ１００％、俺に非があるからな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "When it comes to that, I'm one hundred percent in the wrong.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 237,
   "jp": "「そうだろ、お嬢？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ain't that right, Princess?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 262,
   "jp": "「何よ……みんなの前だからって、\nカッコつけちゃって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What is this...? Acting so cool just because everyone's watching...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 324,
   "jp": "「まあ、素直に認めたことに免じて、\nここは引いてあげるわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, since you've honestly admitted it, I'll let you off for now.",
+  "status": "done",
   "notes": ""
  }
 ]

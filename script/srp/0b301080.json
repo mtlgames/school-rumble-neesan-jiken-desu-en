@@ -19,8 +19,8 @@
   "offset": 9,
   "jp": "「なあ、塚本……。\n二人きりじゃ、ダメなのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Tsukamoto... Can't it be just the two of us?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 70,
   "jp": "「うん、ダメなの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nope, it can't.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 104,
   "jp": "「そ、即答かよっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Th-That was fast!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 131,
   "jp": "「わたしと八雲だけで一緒になったら、\nいつもと同じでしょ？\nやっぱり、播磨君もいないと」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If it's just me and Yakumo, it'll be the same as always, right? We've got to have you there too, Harima-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 222,
   "jp": "「八雲って、人見知りなトコがあるから。\n姉としては、心配だったりするのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo's kind of shy with people. As her big sister, I do worry about her, you know.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 300,
   "jp": "「なんだ……脅かすなよ、天満ちゃん。\n危うく大海原へ旅立っちまうトコだったぜ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, that's what ya meant... Don't scare me like that, Tenma-chan. I almost set sail for the wide open sea...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -131,8 +131,8 @@
   "offset": 395,
   "jp": "「姉さん、私は本当に一人で大丈夫だから。\nできればここで、海を見ていたいの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san, I really will be fine by myself. If I can, I'd like to stay here and watch the sea.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -143,8 +143,8 @@
   "offset": 475,
   "jp": "「八雲はそういう時間の過ごし方、好きだよねぇ……。\nまたこれが、絵になるんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You do love spending your time like that, Yakumo... And the thing is, you look pretty as a picture doing it.",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「まあまあ、もう少し調べてみようぜ。なっ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now, now, let's look around some more. Okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 67,
   "jp": "「調べるっていっても……、\n肝心の烏丸君がいないのに、\nどうやって？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Look around...? How, when Karasuma-kun himself isn't even here?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 140,
   "jp": "「そ、それは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "W-Well, uh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 163,
   "jp": "「現場百辺だって思って戻って来たのに、\nこれじゃあお手上げじゃない……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "They say to visit the scene a hundred times, so I came back here... but now I'm completely stuck...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 250,
   "jp": "「い、いかん、余計に落ち込ませちまったか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-Not good! Did I just make her feel even worse!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 301,
   "jp": "「どこに行っちゃったんだろ、烏丸君……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Where could you have gone, Karasuma-kun...?",
+  "status": "done",
   "notes": ""
  }
 ]

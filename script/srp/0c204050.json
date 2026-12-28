@@ -25,8 +25,8 @@
   "offset": 9,
   "jp": "「これで振り分けは決まりだな。\nんじゃ早速、取り掛かるとすっか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That settles who goes where. Okay, let's get right to it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -54,8 +54,8 @@
   "offset": 86,
   "jp": "「さーて、烏丸君は果たして\n見つかるのでしょうか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now then, will they manage to find Karasuma-kun!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 151,
   "jp": "「見つからない方に５０００点」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "5,000 points on not finding him.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 186,
   "jp": "「そ、そんなぁ～っ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, nooo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 213,
   "jp": "「さらに倍！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And double it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 232,
   "jp": "「どへーーーーーっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gwaaaaaah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 268,
   "jp": "「何よ、５０００点って……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What do you mean, 5,000 points...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -159,8 +159,8 @@
   "offset": 301,
   "jp": "「いやー。冗談抜きで、本気でやらねーとな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nah, but no joke, we've gotta get serious about this.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "offset": 348,
   "jp": "「確かにね。\nそれにこう言うと何だけど……烏丸君って\n人込みに紛れて分かんないような気がして」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Quite true. And I hate to say it, but... I get the feeling Karasuma-kun could blend into a crowd and we'd never notice him.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -183,8 +183,8 @@
   "offset": 445,
   "jp": "「わたしには分かるわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'd notice him!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -195,8 +195,8 @@
   "offset": 474,
   "jp": "「塚本はそーだろうけどさ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sure, you would, Tsukamoto, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -207,8 +207,8 @@
   "offset": 505,
   "jp": "「じゃ、天満先生の『なるほど烏丸君講座・初級編』を\n聞く？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then would you like to hear Tenma-sensei's \"All About Karasuma-kun: Beginner's Course\"?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -219,8 +219,8 @@
   "offset": 569,
   "jp": "「……え？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Excuse me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -231,8 +231,8 @@
   "offset": 586,
   "jp": "「いーね！　それ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ooh, yes! Let's!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -243,8 +243,8 @@
   "offset": 611,
   "jp": "「できれば『実践編』までこなすと完璧」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ideally, you'd go on to complete the \"Practical Course.\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "offset": 654,
   "jp": "「ははっ。今度にしよ、今度に。\nっつーか、そんな講座あんのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Haha. Some other time, okay? Some other time. Wait, there's actually a course like that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -267,8 +267,8 @@
   "offset": 722,
   "jp": "「ほらほら。遊んでないで\n早く始めないと、手掛かりも何も\n見つけられないわよ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come, now. If we don't stop playing around and get started soon, we won't find a clue or anything else, you know.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -279,8 +279,8 @@
   "offset": 805,
   "jp": "「あっ、ホントだ！　みんな、捜査開始よ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, you're right! Everybody, begin the investigation!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -291,8 +291,8 @@
   "offset": 852,
   "jp": "「よし、行くぞ、塚本！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, let's go, Tsukamoto!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -303,8 +303,8 @@
   "offset": 881,
   "jp": "「愛理……しっかりね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eri... Do it properly.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -315,8 +315,8 @@
   "offset": 908,
   "jp": "「任せなさい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Leave it to me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -327,8 +327,8 @@
   "offset": 927,
   "jp": "「うん。……じゃ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. ...Bye.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,8 +353,8 @@
   "offset": 961,
   "jp": "「さてと……ＹＡＧＡＭＩ銀座か。\nよく知ってるとこでも\n聞き込み捜査となると、\nどう歩けばいいのか迷うわね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now then... Yagami Ginza. I know the place well, but when it comes to legwork, I'm at a loss as to where to begin...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -365,8 +365,8 @@
   "offset": 1075,
   "jp": "「どこかで区切ると分かりやすいわ。\nまずはここ、表通り。それと裏通り。\nメルカドから向こう側もあるわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It would be easier to divide it up. First, here, the main street. Then the back streets. And there's the part beyond Mercado, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,8 +377,8 @@
   "offset": 1182,
   "jp": "「うーん、\nどこから行ってみようかしら？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm, where should I start?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -389,8 +389,8 @@
   "offset": 1228,
   "jp": "裏通りから捜す\n表通りから捜す\nメルカド近辺から捜す{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Search from the back streets\\nSearch from the main street\\nSearch from around Mercado",
+  "status": "done",
   "notes": ""
  }
 ]

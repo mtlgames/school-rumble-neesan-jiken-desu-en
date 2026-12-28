@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「もしかすると私……\nトランポリンの上にいるんじゃ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Could it be that I'm... on top of a trampoline...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,8 +33,8 @@
   "offset": 71,
   "jp": "「って、じゃあどーして\nいつまでも浮いたままなのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, please. Then why would I still be up in the air?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 127,
   "jp": "「だいたい足元に\nそんなもの見えないし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Besides, I don't see any such thing under my feet...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 184,
   "jp": "「ダメ……暑さのせいかしら。\n発想が変だわ。変すぎる……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's no use... Is it the heat? My ideas are strange. Far too strange...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 246,
   "jp": "「だけど空に浮いてるのは事実じゃない！\nもうっ、何なのよ、いったい！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But I really am floating in the air! Oh, honestly, what is going on!?",
+  "status": "done",
   "notes": ""
  }
 ]

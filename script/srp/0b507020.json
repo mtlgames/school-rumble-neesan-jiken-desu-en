@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「まさか……お嬢か……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't tell me... Is that Princess...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,8 +33,8 @@
   "offset": 42,
   "jp": "「いや、そんなハズはねェ……。\nあいつなら、こんな優しい言葉はかけてこないだろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nah, no way in hell... She'd never say anythin' that sweet to me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 135,
   "jp": "「誰かに襲われたですって？\nホンット、間が抜けてるわよねぇ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Someone attacked you? Honestly, how dense can you be?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 199,
   "jp": "「ハッキリいって、自業自得。\n思い当たる節は、\n両手じゃ数え切れないほどあるんでしょ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Frankly, it serves you right. I'm sure you can think of more people with a reason than you can count on both hands, can't you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 290,
   "jp": "「ま、私としては、アンタを襲った犯人に\n感謝状を贈りたいくらいだわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Personally, I'd like to send the culprit a letter of thanks.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 362,
   "jp": "「うっ……！？\n想像のアンニャローにムカッ腹立てたら、\n傷が痛み出してきやがった！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urk...!? I got so pissed off at the her in my head that my wounds started hurtin'!",
+  "status": "done",
   "notes": ""
  }
 ]

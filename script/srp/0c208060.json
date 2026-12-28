@@ -23,8 +23,8 @@
   "offset": 11,
   "jp": "「うーん……。\n美琴に誤解されると困るわね……。\n仕方ない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm... I can't have Mikoto getting the wrong idea... I've got no choice!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,8 +52,8 @@
   "offset": 85,
   "jp": "「美琴、ちょっと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mikoto, a word...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -81,8 +81,8 @@
   "offset": 121,
   "jp": "「なんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's up?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 138,
   "jp": "「実はね……\nヒゲがまたワケ分かんない病気にかかって\n私を誰かと勘違いしたみたいなのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The truth is... Whiskers came down with another one of his bizarre illnesses, and he seems to have mistaken me for someone else.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "offset": 229,
   "jp": "「誰かって……誰だ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Someone else...? Who?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -117,8 +117,8 @@
   "offset": 256,
   "jp": "「それは……う～ん……烏丸君かな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well... Ummm... Karasuma-kun, maybe?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -129,8 +129,8 @@
   "offset": 297,
   "jp": "「何だそりゃ？\n人違いにも程があるぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What the heck? That's one hell of a mix-up.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -141,8 +141,8 @@
   "offset": 339,
   "jp": "「私に言ったってー。\nヒゲが捜してたのは烏丸君なんだから、\nそー考えるのが自然でしょ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't tell me that! Karasuma-kun is the one Whiskers was looking for, so it's only natural to think so, isn't it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -153,8 +153,8 @@
   "offset": 430,
   "jp": "「……ん～……\nまー仮にそうだとして、どんなふうに間違えたんだ？\n『よっ烏丸！』って声掛けられたとか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Hmm... Okay, let's say you're right. How did he mix you up? Did he call out, \"Yo, Karasuma!\" or something?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -165,8 +165,8 @@
   "offset": 537,
   "jp": "「あ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "offset": 552,
   "jp": "「とてもそんな感じじゃなかったわよね。\nでも……こんなこと言えないし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It wasn't anything like that at all. But... I can't very well tell her...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,8 +189,8 @@
   "offset": 630,
   "jp": "「そーなの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, exactly.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -201,8 +201,8 @@
   "offset": 647,
   "jp": "「ああ……ウソついちゃった……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ahh... I told a lie...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -213,8 +213,8 @@
   "offset": 684,
   "jp": "「しょーがねー奴だな！\nよし、一言注意してやる！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Man, that guy's hopeless! All right, I'll go give him a piece of my mind!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -225,8 +225,8 @@
   "offset": 738,
   "jp": "「えっ！？　い、いいのいいの！\n反省してるみたいだから、ホントに」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh!? N-No, no, it's fine! He seems to be sorry about it, really.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "offset": 808,
   "jp": "「ん……そっか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm... Yeah?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -249,8 +249,8 @@
   "offset": 831,
   "jp": "「……どーしてこんなに\nヒヤヒヤしなきゃいけないのよ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Why do I have to be the one in a cold sweat over this!?",
+  "status": "done",
   "notes": ""
  }
 ]

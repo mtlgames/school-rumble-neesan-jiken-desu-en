@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「ま……何はともあれ、\n元のサヤに収まったみてーだな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well... Anyway, looks like you two have kissed and made up!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 78,
   "jp": "「収まった収まったー！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Made up! All made uuup!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 107,
   "jp": "「ところでさ、せっかく集まったんだから\nみんなの捜査結果をいっぺん\nまとめといたらどーかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "By the way, since we're all here, how about we put together what everybody's found so far?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 204,
   "jp": "「グッ！！　美コちゃん、それグッ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good!! Miko-chan, that is so good!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 256,
   "jp": "「うん。いいわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. That's a fine idea.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 279,
   "jp": "「誰から発表する？\nま、結局みんな言うんだけど\n沢近、決めなよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Who goes first? I mean, we'll all end up talking anyway, but you pick, Sawachika.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 346,
   "jp": "「そーね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let me see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 365,
   "jp": "天満の行動を訊く\n美琴の行動を訊く\n自分の行動から話す{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Ask Tenma what she did\\nAsk Mikoto what she did\\nStart with what I did",
+  "status": "done",
   "notes": ""
  }
 ]

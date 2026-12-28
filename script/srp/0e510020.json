@@ -19,8 +19,8 @@
   "offset": 11,
   "jp": "「やっぱり正直に見たことを話そう。そして……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I should be honest and tell them what I saw. And then...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 71,
   "jp": "「参ったね……またしても犯行の現場を\n抑えられなかったよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, great... We missed our chance to catch the culprit in the act again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 142,
   "jp": "「それが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She's...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "offset": 170,
   "jp": "「あら、でも物証はあるじゃない。\n花井君が食べたらしいカレーとこのスパイスが」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, but we do have physical evidence. The curry that Hanai-kun seems to have eaten, and this spice.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "offset": 252,
   "jp": "「そ、それは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "W-Well...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "offset": 275,
   "jp": "「ん？　スパイスが入っていたビンに\n何か書いてあるぞ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? There's something written on the bottle that spice was in.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "offset": 335,
   "jp": "「どれどれ……２－Ｃ、だって」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let me see... It says \"2-C\".",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "offset": 370,
   "jp": "「２－Ｃって、なんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "2-C? What's that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "offset": 408,
   "jp": "「気温２度？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's 2 degrees C out?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,8 +202,8 @@
   "offset": 436,
   "jp": "「２－Ｃ……にーしー……西？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "2-C... Two C... To sea?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -214,8 +214,8 @@
   "offset": 471,
   "jp": "「ですから、それは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "As I was saying, that's...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -243,8 +243,8 @@
   "offset": 509,
   "jp": "「……わかった。謎はすべて解けたわ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I've got it. I've solved the whole mystery!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "offset": 554,
   "jp": "「ね、姉さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-Nee-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -267,8 +267,8 @@
   "offset": 577,
   "jp": "「おおっ！　出るのか、天満ちゃんの迷推理が！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ooh! Is it coming!? One of Tenma-chan's famous mis-deductions!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -279,8 +279,8 @@
   "offset": 630,
   "jp": "「つ、塚本、何がわかったんだ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ts-Tsukamoto, what'd you figure out!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -291,8 +291,8 @@
   "offset": 669,
   "jp": "「ふっふっふ……それはもちろん、『２－Ｃ』が\n何を表しているかについてよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh heh... Why, what \"2-C\" stands for, of course!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -303,8 +303,8 @@
   "offset": 747,
   "jp": "「だから姉さん、これは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san, I'm telling you, this is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -315,8 +315,8 @@
   "offset": 780,
   "jp": "「そ、それはいったい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What in the world is it...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -327,8 +327,8 @@
   "offset": 811,
   "jp": "「それはズバリ……２年Ｃ組のことよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Simply put... it's Class 2-C!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -339,8 +339,8 @@
   "offset": 854,
   "jp": "「……はあ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Excuse me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -351,8 +351,8 @@
   "offset": 873,
   "jp": "「その文字こそ、犯人からわたしたちへの\n挑戦状なのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Those letters are a challenge to us, straight from the culprit!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -363,8 +363,8 @@
   "offset": 933,
   "jp": "「ど、どういうことだよ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What do you mean?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -375,8 +375,8 @@
   "offset": 964,
   "jp": "「犯人は、学校の２年Ｃ組の教室で\nわたしたちを待つと予告してきたに違いないわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The culprit is giving us notice! \"I'll be waiting for you at school, in the Class 2-C classroom.\" It has to be!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -387,8 +387,8 @@
   "offset": 1046,
   "jp": "「ど、どうしてそんなことがわかるんだ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-How can you tell!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -399,8 +399,8 @@
   "offset": 1093,
   "jp": "「それは……事件の犯人は、必ず\n現場に舞い戻るという習性があるからよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's because... the culprit in a case always has a habit of returning to the scene of the crime!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "offset": 1169,
   "jp": "「た、たしかにそんな話を聞いた覚えがあるわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-Now that you mention it, I do recall hearing something like that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -423,8 +423,8 @@
   "offset": 1218,
   "jp": "「姉さん、それはちょっと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san, that's a little...",
+  "status": "done",
   "notes": ""
  }
 ]

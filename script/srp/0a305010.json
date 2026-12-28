@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "ほっと一息",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "A Little Breather",
+  "status": "done",
   "notes": ""
  },
  {
@@ -36,8 +36,8 @@
   "offset": 22,
   "jp": "「ふぅ～～～～っ\nほっと一息って感じね。\nまさかビーチバレーが\nあんなに楽しいものだとは思わなかったわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Pheeeew! Time for a little breather. I never thought beach volleyball could be so much fun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 128,
   "jp": "「スポーツが全然ダメなわたしが\nまさかあんなにスーパープレイを連発させるなんて……\nはっ！　もしかしたらわたしの才能は\nビーチバレーなのかな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And me, who's hopeless at sports, making one super play after another... Hah! Could beach volleyball be my one true talent!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 274,
   "jp": "「どんなヒトでもなにかしらの才能があるというわ……\nわたしの場合、スプーン曲げかなって\n思ったりもしたけど……\nビーチバレーだったとは！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "They say everybody's got a talent for something... I used to think mine might be bending spoons... but it was beach volleyball all along!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 416,
   "jp": "「なーんてね、そんなわけないか。\n八雲とペアを組んだから\nちょっとお姉ちゃんパワーが炸裂しただけね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Just kidding. Of course it isn't! I was paired with Yakumo, so my big-sister power just kinda exploded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 528,
   "jp": "「天満、ちょっといい？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma, do you have a moment?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "offset": 566,
   "jp": "「愛理ちゃん、なに？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What is it, Eri-chan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,8 +137,8 @@
   "offset": 593,
   "jp": "「晶がね、ビーチバレーの賞品だった\n海の家のサービスチケットなんだけど、\nワリカンにしないかって言うのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's about our beach volleyball prize, the beach house service tickets. Akira wants to know if we should split the bill instead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 702,
   "jp": "「ワリカン？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Split the bill?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 728,
   "jp": "「優勝したペアには悪いんだけど、\nみんなの飲み物の合計金額から\nチケットの割引金額を引いて８で割れば\n不公平感はないわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I feel bad for the winning pair, but we take the total for everyone's drinks, subtract the ticket discount, and divide by eight. Then nobody can complain.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 850,
   "jp": "「うーん、何言ってるのか全然わかんないけど\nみんな一緒にするってことね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm, I have no idea what you're talking about, but it means everybody's in it together, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,8 +197,8 @@
   "offset": 926,
   "jp": "「そうよ。私はそんなこと\nやめた方がいいと思うんだけど……\n天満はどう思う？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. Personally, I think we should do no such thing... What do you think, Tenma?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,8 +209,8 @@
   "offset": 1007,
   "jp": "「そうねぇ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let me see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,8 +221,8 @@
   "offset": 1028,
   "jp": "ワリカン賛成！\nワリカン反対！\nバナナは含まれるの？{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, split the bill!\\nNo, don't split the bill!\\nAre bananas included?",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -36,8 +36,8 @@
   "offset": 9,
   "jp": "「播磨君！　ここに居るなら出てらっしゃい！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun! If you're in here, come out this minute!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 77,
   "jp": "「ここじゃ、ないのかな……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is it... not here...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 112,
   "jp": "「でも一応、何か証拠品がないか調べてみよ～っと」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But I might as well check for evidence, just in case!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 165,
   "jp": "「今回の事件のポイントはスパイス……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The key to this case is spice...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 208,
   "jp": "「てことは、怪しいのは洗面台かな。\nスパイスを捨てた形跡があるかもしれない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So the sink is the suspicious part. There might be traces of him dumping spice down it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 288,
   "jp": "「一粒の粉末も見逃しちゃだめよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I mustn't miss a single grain of powder...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 329,
   "jp": "「播磨君は、ああ見えて意外と几帳面に\n作業をする人って気がするのよね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I get the feeling Harima-kun's surprisingly methodical when he works, even if he doesn't look it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 407,
   "jp": "「慎重に調べなきゃね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I've got to check very carefully...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -144,8 +144,8 @@
   "offset": 438,
   "jp": "「歯ブラシ立ての後ろもね……\n鏡の裏もね……ン？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Behind the toothbrush stand... Behind the mirror, too... Hm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,8 +156,8 @@
   "offset": 492,
   "jp": "「やだ！　わたしったら髪ボサボサじゃない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh no! My hair's a total mess!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -168,8 +168,8 @@
   "offset": 541,
   "jp": "「え～？\nいったいいつからこんなにボサボサなの～？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat? How long has it been a mess like thiiis?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -180,8 +180,8 @@
   "offset": 597,
   "jp": "「倒れて寝かされてたからかなぁ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe it's from lying down after I collapsed...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -192,8 +192,8 @@
   "offset": 638,
   "jp": "「ハッ！　もしかして！\n烏丸君のカレーショップに行った時、\nすでにボサボサだったのかな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gasp! Wait! Was it already a mess when I went to Karasuma-kun's curry shop!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "offset": 731,
   "jp": "「烏丸君に見られたかも！？\nどうしよぅ～～～！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun might have seen it!? What do I dooo!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "offset": 785,
   "jp": "「それにしたって、みんな教えてくれたら\nいいのにさぁ～、誰もなんにも言わないんだもんな～。\nひどいよぉ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And somebody could've told me, you know! But nooo, nobody said a word. That's so meeean!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -228,8 +228,8 @@
   "offset": 894,
   "jp": "「これでよし、と」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And that's that!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -240,8 +240,8 @@
   "offset": 917,
   "jp": "「……って、こんなことしてる場合じゃないんだった！\n播磨君を捜しに行かなきゃ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Wait, this is no time for that! I've got to go and find Harima-kun!",
+  "status": "done",
   "notes": ""
  }
 ]

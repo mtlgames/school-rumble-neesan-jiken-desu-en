@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「姉さんのことも心配ですけど……\n播磨さんだって、病み上がりですし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm worried about Nee-san, but... Harima-san, you've only just recovered yourself...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 94,
   "jp": "「ありがとよ、妹さん。\nそうやって心配されるのは、久しぶりだぜ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thanks, Little Sis. It's been a while since anybody worried about me like that...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 166,
   "jp": "「ま、ヤバいことに足を突っ込んで、\n周りをヒヤヒヤさせるのは、しょっちゅうだけどな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Though I'm always stickin' my neck into trouble and givin' everybody around me a heart attack.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 275,
   "jp": "「おいおい……そんな顔すんなって。\n塚本を連れて、戻ってくるからよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, hey... Don't make that face. I'll be back, and I'll bring Tsukamoto with me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 347,
   "jp": "「それに、俺のことなら心配いらないぜ。\nあの漫画を描き上げるまでは、\nくたばっちゃいられねーからな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And you don't gotta worry about me. I can't go and croak before I finish drawin' that manga.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 450,
   "jp": "「そうですね……。\n私、楽しみにしていますから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's right... I'm looking forward to it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 506,
   "jp": "「ご無事をお祈りしています……播磨さん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll be praying for your safety... Harima-san.",
+  "status": "done",
   "notes": ""
  }
 ]

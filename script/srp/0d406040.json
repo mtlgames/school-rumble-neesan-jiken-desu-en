@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「一条がケンカを売ってくるから……つい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ichijo picked a fight with me, so... I just kinda...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 67,
   "jp": "「つい？　それだけで決闘か？\nお前なぁ、軽はずみな行動は慎めよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You just \"kinda\"? And that alone led to a duel? Honestly, Suou, do refrain from such rash behavior.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -62,8 +62,8 @@
   "offset": 135,
   "jp": "「で……でも……一条の方から突っかかって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "B-But... Ichijo's the one who came after me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,8 +74,8 @@
   "offset": 186,
   "jp": "「お前、一条君に恨まれるようなことでもやらかしたの\nか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Did you do something to make Ichijo-kun resent you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "offset": 248,
   "jp": "「知らねーよ。\n理由が知りたければ勝ってみろって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Beats me. She said if I wanted to know why, I'd have to beat her...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 306,
   "jp": "「それで、あんなところで異種格闘戦か……。\n周防も周防なら、一条君も一条君だ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And so you held a mixed martial arts bout in a place like that... Suou is as bad as Ichijo-kun, and Ichijo-kun is as bad as Suou.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "offset": 388,
   "jp": "「ご……ごめん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "S-Sorry...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 413,
   "jp": "「まぁ、お前に怪我がなくて良かった。\nあまり心配かけるんじゃないぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, I am glad you were not hurt. Do not make me worry so much.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 485,
   "jp": "「お……おう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah...",
+  "status": "done",
   "notes": ""
  }
 ]

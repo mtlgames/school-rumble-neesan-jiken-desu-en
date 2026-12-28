@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「犯人は……刑部先生……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The culprit is... Osakabe-sensei...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 53,
   "jp": "「そんな……まさか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No... It can't be...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -62,8 +62,8 @@
   "offset": 82,
   "jp": "「刑部先生って、謎めいた感じはするけど、\n犯罪を犯すような人とは思えない……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Osakabe-sensei does have an air of mystery, but I can't see her committing a crime...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,8 +74,8 @@
   "offset": 164,
   "jp": "「そうだよ、冗談に決まってるよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's right. She's got to be joking!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "offset": 203,
   "jp": "「もー、先生ったら変な冗談言って～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, Sensei! You and your weird jokes!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 253,
   "jp": "「フフッ、悪い冗談だったかな……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh... Was it in poor taste?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 303,
   "jp": "「天満、珍しく引っかからなかったわね～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's not like you not to fall for it, Tenma.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 348,
   "jp": "「当然だよ！\n先生を疑うはずないじゃない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Of course I didn't! I'd never suspect Sensei!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 396,
   "jp": "「ふぅ……あぶない、あぶない。\n引っかかりそうになったよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Phew... That was close. I almost fell for it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 462,
   "jp": "「でも世の中には悪い先生もいる。\n先生だからと信用するのは気をつけたほうがいいね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There are bad teachers in this world, however. Do be careful about trusting someone just because they teach.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,8 +184,8 @@
   "offset": 548,
   "jp": "「え？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -196,8 +196,8 @@
   "offset": 561,
   "jp": "「どういうこと！？\nまさか先生の誰かが犯人だってことなの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What does she mean!? Is she saying the culprit's one of the teachers?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -208,8 +208,8 @@
   "offset": 625,
   "jp": "「まぁでも、私を信じてくれてありがとう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Still, thank you for believing in me.",
+  "status": "done",
   "notes": ""
  }
 ]

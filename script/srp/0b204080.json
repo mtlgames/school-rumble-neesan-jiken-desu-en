@@ -19,8 +19,8 @@
   "offset": 11,
   "jp": "「……仕方ねぇ。\nあまりこの手は使いたくなかったが……\nこうなったら話は別だ。\nアイツに協力してもらうしかない……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I got no choice. I didn't wanna play this card if I could help it... but this is an emergency. I've gotta get my buddy to help me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 138,
   "jp": "「よし。アイツを呼ぼう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right. I'm callin' him.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 167,
   "jp": "「来てくれたか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You came for me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 192,
   "jp": "「ピョートル！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Pyotr!",
+  "status": "done",
   "notes": ""
  }
 ]

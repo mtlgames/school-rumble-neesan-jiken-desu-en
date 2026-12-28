@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「な、なぁ、塚本。\nどうして俺が犯人だと思うんだ？\n俺は塚本の助手じゃないか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-Hey, Tsukamoto. What makes you think I'm the culprit? I'm your assistant, ain't I?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,8 +56,8 @@
   "offset": 99,
   "jp": "「そこが盲点だったのよ。\n播磨君に限ってそんなことはないって\n頭から信じていたから……。\nすっかり騙されたわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That was my blind spot. I believed from the bottom of my heart that you'd never do such a thing, Harima-kun... You had me completely fooled.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 222,
   "jp": "「てゆーか、騙してないし！\n俺は潔白！　真っ白け！\nいや、むしろ透明！　スケスケ！\nまさにぬれぎぬだよ、天満ちゃん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I never fooled nobody! I'm clean! White as snow! No, I'm transparent! See-through! It's a bum rap, Tenma-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "offset": 351,
   "jp": "「で……播磨が怪しいと睨んだ、その理由は？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So... what makes you think Harima's the one?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "offset": 400,
   "jp": "「うん。播磨君と今鳥君って\n仲良しなのかどうかよく分からないのよね。\nわたしたちみたいに普段、\n仲良くお喋りしてるところとかって見ないし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, I can't really tell if Harima-kun and Imadori-kun are friends or not. You never see them having a nice chat, the way we always do.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 540,
   "jp": "「そりゃそうだろ、\n別に話すことなんかねーしよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "'Course you don't. I got nothin' to talk to him about.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 592,
   "jp": "「だけど、今日、その二人が揃って\nわたしたちと一緒に海へ来たじゃない！\nそれで確信したの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But today, the two of them came to the beach with us, together! That's when I was sure of it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -159,8 +159,8 @@
   "offset": 685,
   "jp": "「二人には接点がないようにみえるけど……\n実は見えないところで\nドロドロでグチャグチャな確執があったのよ！\nそう、そうに違いないわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "They look like they've got nothing to do with each other... but deep down, where no one could see, there was an ugly, messy feud! Yes, that has to be it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,8 +184,8 @@
   "offset": 842,
   "jp": "「え……そ、それだけ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...? Th-That's it!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -196,8 +196,8 @@
   "offset": 873,
   "jp": "「そして、ついに今日、播磨君は\n日頃の積もり積もった怨みを晴らした……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And today, at long last, Harima-kun took revenge for the grudge that had been piling up day after day...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -208,8 +208,8 @@
   "offset": 949,
   "jp": "「これが第二の事件の真相よ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That is the truth behind the second case.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -232,8 +232,8 @@
   "offset": 989,
   "jp": "「はぁ……天満ちゃんの想像力には感服するぜ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Haah... You gotta admire that imagination of yours, Tenma-chan...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -244,8 +244,8 @@
   "offset": 1042,
   "jp": "「だけどさ、塚本……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, but Tsukamoto...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -256,8 +256,8 @@
   "offset": 1069,
   "jp": "「ストーップ。……話にはまだ続きがあるわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Stooop! ...There's still more to my story.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -280,8 +280,8 @@
   "offset": 1133,
   "jp": "「第三の事件は、よりによって\nわたしの家で起こりました」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The third case took place in, of all places, my own house.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,8 +292,8 @@
   "offset": 1193,
   "jp": "「被害者は、第二の事件の犯人、播磨君……。\nそして、彼をあんな目に遭わせた\n不届き千万な犯人……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The victim was the culprit of the second case, Harima-kun... And the outrageous, insolent culprit who did such a thing to him...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -304,8 +304,8 @@
   "offset": 1294,
   "jp": "「それは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Because of...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -316,8 +316,8 @@
   "offset": 1313,
   "jp": "「そ、それは……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-Is...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -352,8 +352,8 @@
   "offset": 1364,
   "jp": "「花井君！　あなたよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai-kun! It was you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -376,8 +376,8 @@
   "offset": 1402,
   "jp": "「僕が？　馬鹿な！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Me? Preposterous!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -388,8 +388,8 @@
   "offset": 1427,
   "jp": "「なにぃ！？\nあ、あの時、俺の後頭部を殴りやがった不審者は……\n花井だったのかよ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat!? Th-The creep who clobbered me on the back of the head... was Hanai!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -400,8 +400,8 @@
   "offset": 1516,
   "jp": "て、天満ちゃん…\n信ぴょう性はあるな\nそんな卑怯者じゃない{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "T-Tenma-chan...\\nShe could be onto somethin'\\nHe ain't that kinda coward",
+  "status": "done",
   "notes": ""
  }
 ]

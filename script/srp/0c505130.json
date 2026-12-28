@@ -25,8 +25,8 @@
   "offset": 9,
   "jp": "「……あれ？　花井と今鳥は？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Huh? Where'd Hanai and Imadori go?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "offset": 51,
   "jp": "{T:F4818080}「下でテレビ見てたわ」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:F4818080}They were downstairs watching TV.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
   "offset": 86,
   "jp": "「よく飽きねーなー、アイツら！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't those two ever get sick of it!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,8 +92,8 @@
   "offset": 132,
   "jp": "「じゃあ、わたしたちも降りよう。\n作戦会議したいから！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then let's go downstairs, too. I want to hold a strategy meeting!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 201,
   "jp": "「作戦会議って、さっきの続き？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "By a strategy meeting, do you mean more of what we were doing earlier?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 238,
   "jp": "「播磨君があんなことになっちゃったってことは\n播磨君は真犯人じゃなかったのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If something like that happened to Harima-kun, then Harima-kun wasn't the real culprit!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -144,8 +144,8 @@
   "offset": 322,
   "jp": "「そりゃそーだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, yeah, obviously.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,8 +156,8 @@
   "offset": 345,
   "jp": "「だから新しい作戦で真犯人をいぶり出すの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So we'll use a new strategy to smoke out the real culprit!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -168,8 +168,8 @@
   "offset": 392,
   "jp": "「いぶり出すって……どんな作戦よ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Smoke them out...? With what sort of strategy?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -180,8 +180,8 @@
   "offset": 433,
   "jp": "「それをみんなに考えてもらうの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's what I want everybody to think up!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -192,8 +192,8 @@
   "offset": 470,
   "jp": "「……人任せかよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...So you're dumping it on us.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "offset": 493,
   "jp": "「……まあいいわ、降りましょうよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Oh, very well. Let's go downstairs.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "offset": 532,
   "jp": "「とりあえず……男子ばっか狙われてるから、\n次があるとすれば花井じゃねーかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "For starters... only guys have been getting hit, so if there's a next one, wouldn't it be Hanai?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -246,8 +246,8 @@
   "offset": 625,
   "jp": "「なにぃ？　物騒なことを言うな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!? Do not say such ominous things!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -258,8 +258,8 @@
   "offset": 664,
   "jp": "「いっそ\nおとりになってもらうか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How about we go ahead and make you the decoy?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,8 +270,8 @@
   "offset": 704,
   "jp": "「おとりか……なるほどね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A decoy... I see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,8 +282,8 @@
   "offset": 735,
   "jp": "「沢近君まで……。\n僕に万一のことがあったらどーするんだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Not you too, Sawachika-kun... What if something should happen to me!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "offset": 799,
   "jp": "「私たちがあとを付けるし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We'll be following behind you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -306,8 +306,8 @@
   "offset": 834,
   "jp": "「何かあったって、花井君なら\n真犯人をコテンパンにできるよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And even if something does happen, you can beat the real culprit to a pulp, Hanai-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -318,8 +318,8 @@
   "offset": 900,
   "jp": "「ふん！　おだててもダメだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmph! Flattery will get you nowhere!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -344,8 +344,8 @@
   "offset": 944,
   "jp": "「じゃあ……どうすれば……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then... what should we do...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,8 +356,8 @@
   "offset": 977,
   "jp": "「う……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urk...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -382,8 +382,8 @@
   "offset": 1005,
   "jp": "「あ……花井君、動揺してる」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... Hanai-kun's wavering.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -394,8 +394,8 @@
   "offset": 1038,
   "jp": "「くくっ……やむを得んか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Kh... It seems I have no choice...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -406,8 +406,8 @@
   "offset": 1073,
   "jp": "「え……？　賛成して下さるんですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh...? You'll agree to it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -418,8 +418,8 @@
   "offset": 1116,
   "jp": "「……うむ。そんな哀しげな八雲君を\nこれ以上、見たくはないからね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Indeed. I cannot bear to see you look so sorrowful a moment longer, Yakumo-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -430,8 +430,8 @@
   "offset": 1188,
   "jp": "{T:F5818080}「……えっと……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:F5818080}...Um...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,8 +442,8 @@
   "offset": 1219,
   "jp": "「何か……うまく行ったみたいね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Somehow or other... that seems to have worked.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -454,8 +454,8 @@
   "offset": 1256,
   "jp": "「決まり！\n花井君をおとりにして真犯人を誘い出す！\nよろしくね、花井君！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's settled! We'll use Hanai-kun as a decoy to lure out the real culprit! We're counting on you, Hanai-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -466,8 +466,8 @@
   "offset": 1333,
   "jp": "「おうさ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Leave it to me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -478,8 +478,8 @@
   "offset": 1350,
   "jp": "「はは……ノリやすいヤツ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Haha... What a pushover...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,8 +490,8 @@
   "offset": 1385,
   "jp": "「愛理、そういうことになったけど\n大丈夫？　私たちが花井君の尾行役よ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eri, that's how things stand. Are you all right with that? We'll be the ones tailing Hanai-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,8 +502,8 @@
   "offset": 1459,
   "jp": "「ええ。心配してくれてありがとう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. Thank you for worrying about me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -514,8 +514,8 @@
   "offset": 1498,
   "jp": "{T:F6818080}「おとり作戦か……成功すればいいけど」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:F6818080}Operation Decoy, hm... I do hope it works.{t}",
+  "status": "done",
   "notes": ""
  }
 ]

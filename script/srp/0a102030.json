@@ -20,8 +20,8 @@
   "offset": 11,
   "jp": "「お、落ち着くのよ、天満……。\n烏丸君が死ぬなんてことあるわけないじゃない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "C-Calm down, Tenma... There's no way Karasuma-kun could ever die!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,8 +32,8 @@
   "offset": 91,
   "jp": "「これは何かの間違いよ。でなきゃ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This has to be some kind of mistake. Because if it isn't...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 143,
   "jp": "「……分かった！\nこれはドッキリね。もう烏丸君たら、みんなを驚かせよ\nうとしてもダメなんだから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I get it! This is a prank! Oh, Karasuma-kun, you can't fool us that easily!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 251,
   "jp": "「塚本……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 268,
   "jp": "「ほら、烏丸君、起きて起きて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come on, Karasuma-kun, up you get, up you get!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "offset": 310,
   "jp": "「天満、これはドッキリじゃない。これは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma, this isn't a prank. This is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 359,
   "jp": "「殺人事件だな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Murder...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 384,
   "jp": "「うそ、うそ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No... No...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -159,8 +159,8 @@
   "offset": 407,
   "jp": "「残念だけど……烏丸君は誰かに殺されたのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sorry... but someone has killed Karasuma-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "offset": 456,
   "jp": "「そんな……誰が烏丸君をこんな姿に……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It can't be... Who could have done this to Karasuma-kun...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -195,8 +195,8 @@
   "offset": 514,
   "jp": "「こりゃあ、補習どころの騒ぎじゃねえな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Damn. Guess remedial class is the least of our problems now.",
+  "status": "done",
   "notes": ""
  }
 ]

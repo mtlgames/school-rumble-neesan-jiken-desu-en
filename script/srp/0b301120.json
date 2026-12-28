@@ -37,8 +37,8 @@
   "offset": 9,
   "jp": "「おっ、あれ見てみろよ。\nボディボードをレンタルできるみたいだぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, hey, check that out. Looks like ya can rent bodyboards.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 88,
   "jp": "「ボディボード？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Bodyboards?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 111,
   "jp": "「ああ、あそこでやってるだろ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, see, they're doin' it over there.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 148,
   "jp": "「わぁ、面白そう♪\nなんか、サーフィンよりも簡単そうだね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wow, that looks like fun♪ It seems easier than surfing, too!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 210,
   "jp": "「ああ、ボードに乗ってるだけでいいからな。\nどうする、塚本？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, all ya gotta do is ride the board. What d'ya say, Tsukamoto?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 276,
   "jp": "「うん、やってみたい♪\nせっかく海に来たんだし、\nいろいろ挑戦してみたいよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, I want to try it♪ We came all the way to the sea, so I want to try all kinds of things!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 357,
   "jp": "「よし、いま借りにいってやるよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right, I'll go rent one for ya.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 394,
   "jp": "「ありがとう、播磨君♪」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you, Harima-kun♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "offset": 434,
   "jp": "「ふぅ……。\nとりあえず、ダイビングだけは回避できたな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Phew... At least I managed to dodge the whole divin' thing.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "offset": 494,
   "jp": "「まあ、ボディボードなら大丈夫だろ。\n俺がそばについてやればいいんだからな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eh, bodyboardin' oughta be fine. I just gotta stick right by her side.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -228,8 +228,8 @@
   "offset": 574,
   "jp": "「早くいい波、来ないかな～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I hope a good wave comes sooon!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -240,8 +240,8 @@
   "offset": 607,
   "jp": "「ああ、そうだな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, guess so...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -252,8 +252,8 @@
   "offset": 634,
   "jp": "「いまは天満ちゃんと二人きり。\nいわば、プライベートレッスンよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Right now I'm all alone with Tenma-chan. It's what ya'd call a private lesson!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -264,8 +264,8 @@
   "offset": 704,
   "jp": "「あっ、波が来たっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, here comes a wave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -276,8 +276,8 @@
   "offset": 731,
   "jp": "「よーし、いっくぞー！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okaaay, here I gooo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -288,8 +288,8 @@
   "offset": 760,
   "jp": "「ほぉ、泳ぐ姿も\nなかなか様になってきたじゃねーか。\nま、ボードはビート板みてーなモンだからな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh, she's startin' to look pretty good out there. Well, that board's basically a kickboard, after all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -300,8 +300,8 @@
   "offset": 859,
   "jp": "「おっ、波が近づいてきた……。\nさーて、お手並み拝見といくか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, the wave's gettin' close... All right, let's see what she can do.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -312,8 +312,8 @@
   "offset": 925,
   "jp": "「ま、失敗したとしても、\n俺がソッコーで助けてやるからな、天満ちゃん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Even if ya mess up, I'll be there to save ya in a flash, Tenma-chan.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -324,8 +324,8 @@
   "offset": 999,
   "jp": "「え～～～いっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heeere goes!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -336,8 +336,8 @@
   "offset": 1024,
   "jp": "「おおっ！　いい感じじゃねぇか！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa! Lookin' good!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -348,8 +348,8 @@
   "offset": 1065,
   "jp": "「きゃ～～～っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eeeeeek!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -360,8 +360,8 @@
   "offset": 1090,
   "jp": "「ああっ！？　つ、塚本ーーーーーーっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aaah!? Ts-Tsukamotooooo!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "offset": 1137,
   "jp": "「ヤバイ！　落っこちた！\nあれじゃ、自力で復活するのはムリだ！！\n天満ちゃん、無事でいてくれ、すぐに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Crap! She fell off! No way she's gettin' back up on her own!! Tenma-chan, please be okay, I'll be right...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -384,8 +384,8 @@
   "offset": 1246,
   "jp": "「すぐに助けるぞ！　天満ちゃ～～～～ん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll be right there to save ya! Tenma-chaaaaan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -396,8 +396,8 @@
   "offset": 1293,
   "jp": "「へ…………？？？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh......???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -408,8 +408,8 @@
   "offset": 1318,
   "jp": "「ぐはっ……！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gwah...!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -420,8 +420,8 @@
   "offset": 1341,
   "jp": "「な、なにが起きたってんだ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What the hell just happened...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -432,8 +432,8 @@
   "offset": 1378,
   "jp": "「グッ……！！\nあ、頭が割れるみてーに痛ェ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Guh...!! M-My head hurts like it's splittin' in two...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -444,8 +444,8 @@
   "offset": 1430,
   "jp": "「は、播磨君……大丈夫っ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-Harima-kun... Are you okay!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -456,8 +456,8 @@
   "offset": 1465,
   "jp": "「うあぁ……。\nわたしったら、とんでもないことしちゃったよ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aaah... What have I dooone!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -468,8 +468,8 @@
   "offset": 1531,
   "jp": "「この声は……天満ちゃん？\nいったい、どうしたってんだ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That voice... Tenma-chan? What in the world's the matter...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -480,8 +480,8 @@
   "offset": 1597,
   "jp": "「近くにいるはずなのに……声が……遠い……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She oughta be right near me... but her voice... sounds so far away...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -492,8 +492,8 @@
   "offset": 1646,
   "jp": "「まさか、俺の方が事故っちまうとはな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Never thought I'd be the one who ends up in an accident...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -504,8 +504,8 @@
   "offset": 1693,
   "jp": "「情けねェ……。\n天満ちゃんの前で、こんな無様な姿を\n晒すとはよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How pathetic... Lettin' Tenma-chan see me in such a sorry state...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -516,8 +516,8 @@
   "offset": 1766,
   "jp": "「これじゃ、天満ちゃんに会わせる顔が……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll never be able to look Tenma-chan in the face again...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,8 +528,8 @@
   "offset": 1813,
   "jp": "「播磨君……起きてよ、播磨君……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun... Wake up, Harima-kun...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -540,8 +540,8 @@
   "offset": 1854,
   "jp": "「どうしたんだ、天満ちゃん……。\nそんな悲しそうな声で……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's wrong, Tenma-chan...? Why d'ya sound so sad...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -552,8 +552,8 @@
   "offset": 1918,
   "jp": "「それに……起きろって、俺に言ってるのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And... \"wake up\"? Is she talkin' to me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -564,8 +564,8 @@
   "offset": 1967,
   "jp": "「……って、俺、寝てるのか……！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Wait, am I asleep...!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -576,8 +576,8 @@
   "offset": 2008,
   "jp": "「どうしよう……。\n播磨君、目を覚ましてくれないよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What do I do...? Harima-kun won't wake up...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -588,8 +588,8 @@
   "offset": 2068,
   "jp": "「そんな悲しそうな声、キミには似合わないぜ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A sad voice like that doesn't suit you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -600,8 +600,8 @@
   "offset": 2121,
   "jp": "「いま目を覚ますからな……天満ちゃん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm wakin' up right now... Tenma-chan...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -612,8 +612,8 @@
   "offset": 2168,
   "jp": "「う、うぅ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ngh, uugh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -624,8 +624,8 @@
   "offset": 2189,
   "jp": "「あっ、播磨君っ！\n気がついたんだねっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, Harima-kun! You're awake!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -636,8 +636,8 @@
   "offset": 2237,
   "jp": "「怪我の方は大丈夫……？\nボードで頭を打ったみたいだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Are you hurt...? It looks like the board hit you on the head...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -648,8 +648,8 @@
   "offset": 2303,
   "jp": "「そうだ…天満ちゃんのボディボードがスッ飛んで\n俺の頭に激突したんだった……チッ、情けねぇ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's right... Tenma-chan's bodyboard went flyin' and smashed into my head... Tch, how pathetic...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -660,8 +660,8 @@
   "offset": 2403,
   "jp": "「ッ……ィテテ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ngh... Oww...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -672,8 +672,8 @@
   "offset": 2428,
   "jp": "「播磨君っ！？\nやっぱり痛むんだね……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun!? It does hurt, doesn't it...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -684,8 +684,8 @@
   "offset": 2474,
   "jp": "「どうってことねーよ\nそんな心配するなって、塚本」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nah, this ain't nothin'. Don't look so worried, Tsukamoto.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -696,8 +696,8 @@
   "offset": 2528,
   "jp": "「でも……でもっ……！\n私のせいで、播磨君がヒドい目に……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But... But...! It's all my fault something so awful happened to you, Harima-kun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -708,8 +708,8 @@
   "offset": 2592,
   "jp": "「本当にゴメンなさい……。\nわたしがドジなばっかりに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm really, really sorry... It's all because I'm such a klutz...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -720,8 +720,8 @@
   "offset": 2654,
   "jp": "「だから、大丈夫だって言ってるだろ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm tellin' ya, I'm fine!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -732,8 +732,8 @@
   "offset": 2697,
   "jp": "「は、播磨君……！？\n急に起きあがって、大丈夫なの！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-Harima-kun...!? Should you be getting up so suddenly!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -744,8 +744,8 @@
   "offset": 2757,
   "jp": "「ふんっ！　ふんっ！\nどうだ？　これでもまだ心配か？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hup! Hup! How's that? Still worried?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -756,8 +756,8 @@
   "offset": 2815,
   "jp": "「播磨君……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -768,8 +768,8 @@
   "offset": 2834,
   "jp": "「あれしきのことでどーこーなるほど、\nヤワにできちゃいねーのよ、俺は！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I ain't built so flimsy that a little thing like that's gonna do me in!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -780,8 +780,8 @@
   "offset": 2910,
   "jp": "「だから、塚本は責任感じることなんかねーから。\n浜辺に戻って、遊びの続きといこうぜ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So there's nothin' for ya to feel responsible for, Tsukamoto. Let's go back to the beach and have some more fun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -792,8 +792,8 @@
   "offset": 3000,
   "jp": "「わたしのために、気を遣ってくれて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're saying that so I won't feel bad...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -804,8 +804,8 @@
   "offset": 3045,
   "jp": "「播磨君って、優しいんだね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're so kind, Harima-kun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -816,8 +816,8 @@
   "offset": 3082,
   "jp": "「おいおい……。\n不良の俺に、優しいはねーだろ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, now... I'm a delinquent. \"Kind\" ain't the word for me, is it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -828,8 +828,8 @@
   "offset": 3136,
   "jp": "「異議は認めませーん。\nわたしの中で、播磨君は優しい男子に\nけってーい！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Objection overruled! In my book, you're officially a kind boy, Harima-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -840,8 +840,8 @@
   "offset": 3213,
   "jp": "「はぁ……しょーがねーなぁ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Haah... Whatever you say...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -852,8 +852,8 @@
   "offset": 3250,
   "jp": "「じゃ、みんなのトコに戻ろっか？\n美コちゃんたちも元気になってると思うし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then shall we go back to everybody? I bet Miko-chan and the others are feeling better by now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -864,8 +864,8 @@
   "offset": 3328,
   "jp": "「八雲も心配してるかもしれないしね。\nあ！　愛理ちゃんはどうしてるかな……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And Yakumo might be worried about us, too. Oh! I wonder how Eri-chan's doing...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -876,8 +876,8 @@
   "offset": 3410,
   "jp": "「あ、ああ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -888,8 +888,8 @@
   "offset": 3431,
   "jp": "「これで、天満ちゃんと二人きりの時間は終わりか…」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So that's the end of my time alone with Tenma-chan...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -900,8 +900,8 @@
   "offset": 3486,
   "jp": "「ま、いろいろあったが……。\nダイビングを阻止できただけでも良しとしないとな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eh, a lot of stuff happened... but I kept her from divin', and that alone oughta count as a win.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -912,8 +912,8 @@
   "offset": 3568,
   "jp": "「天満ちゃんとの距離も、確実に縮められたし。\nまだチャンスはある……焦る必要はないぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And I closed the distance between me and Tenma-chan, no doubt about it. I'll get another chance... No need to rush.",
+  "status": "done",
   "notes": ""
  }
 ]

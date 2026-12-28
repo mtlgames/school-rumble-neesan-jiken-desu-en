@@ -30,8 +30,8 @@
   "offset": 9,
   "jp": "「まずは被害者である烏丸君を調べよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "First, let's examine the victim, Karasuma-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,8 +66,8 @@
   "offset": 59,
   "jp": "「身体に触っちゃダメよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't touch the body.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,8 +78,8 @@
   "offset": 88,
   "jp": "「うん、分かってる」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Right, I know.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,8 +102,8 @@
   "offset": 124,
   "jp": "「烏丸君……こんな姿になっても、あなたはやっぱりス\nテキだわ。……犯人はわたしが必ず捕まえるから安らか\nに眠ってね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun... Even like this, you're still wonderful. ...I'll catch the culprit, I promise, so rest in peace...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 256,
   "jp": "「それにしても……一体どんな手口でやられたんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Still... how the hell did they get him?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,8 +148,8 @@
   "offset": 309,
   "jp": "「う～ん、鈍器で頭を殴られたとか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm, maybe he was hit on the head with a blunt instrument...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "offset": 352,
   "jp": "「その場合は頭が血だらけのはず」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then his head would be covered in blood.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 389,
   "jp": "「鋭利な刃物で刺されたとか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe he was stabbed with something sharp...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,8 +184,8 @@
   "offset": 426,
   "jp": "「にしては外傷が見当たらないわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I don't see any wounds.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -196,8 +196,8 @@
   "offset": 465,
   "jp": "「じゃあ、どうやって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then how...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -208,8 +208,8 @@
   "offset": 496,
   "jp": "「口から血を吐いているってことは、強烈なボディブロー\nでも食らったんじゃねえのか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He's coughed up blood, so maybe he took one hell of a body blow.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -220,8 +220,8 @@
   "offset": 582,
   "jp": "「ということは、犯人はかなりの腕力の持ち主というこ\nとになるわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Which would mean the culprit has very strong arms.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -232,8 +232,8 @@
   "offset": 652,
   "jp": "「ああ、そうだな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, guess so...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -244,8 +244,8 @@
   "offset": 679,
   "jp": "「この学校で腕力が強い人間といったら、\n播磨君……あなたよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And if we're talking about strong arms at this school, Harima-kun... that would be you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -256,8 +256,8 @@
   "offset": 745,
   "jp": "「まあ、俺も弱い方じゃねえな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heh, well, I ain't exactly a weaklin'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "offset": 780,
   "jp": "「犯人は播磨君ね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun is the culprit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -280,8 +280,8 @@
   "offset": 805,
   "jp": "「なっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wha--!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,8 +292,8 @@
   "offset": 820,
   "jp": "「えーっ！　播磨君が！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat!? Harima-kun did it!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -304,8 +304,8 @@
   "offset": 849,
   "jp": "「お、俺じゃねえよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-It wasn't me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -316,8 +316,8 @@
   "offset": 874,
   "jp": "「本当に？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Really?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -328,8 +328,8 @@
   "offset": 891,
   "jp": "「ずっと一緒にいたじゃねえか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I've been with you two the whole time!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -340,8 +340,8 @@
   "offset": 926,
   "jp": "「私たちと会う前に犯行を犯したのかもしれない……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You could have committed the crime before you met us...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -352,8 +352,8 @@
   "offset": 981,
   "jp": "「そして、何食わぬ顔で探偵役として、事件を調べる側\nにまわる……よく考えられたトリックだわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And then, with a perfectly straight face, you play detective and help investigate the case... A very clever trick.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -364,8 +364,8 @@
   "offset": 1077,
   "jp": "「播磨君、そうなの？\nわたしたちをアリバイ作りの道具にしたの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is that true, Harima-kun? Did you use us to build your alibi?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -376,8 +376,8 @@
   "offset": 1145,
   "jp": "「だぁー、俺はやってねえ！\n無実だぁ！　信じてくれ、塚本！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gaaah, I didn't do it! I'm innocent! You gotta believe me, Tsukamoto!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -388,8 +388,8 @@
   "offset": 1209,
   "jp": "「晶ちゃん、播磨君は犯人じゃないよ。\nだって……こんなに真剣に否定してるもん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Akira-chan, Harima-kun isn't the culprit. I mean... look how seriously he's denying it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -400,8 +400,8 @@
   "offset": 1291,
   "jp": "「分かってる、冗談よ。ちょっと遊んだだけ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I know. It was a joke. I was just playing with him.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -412,8 +412,8 @@
   "offset": 1338,
   "jp": "「えっ、冗談だったの？　なんだ、びっくりした～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? You were joking? Phew, you scared me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "offset": 1391,
   "jp": "「ちょ、ちょっと待て……てめぇ、冗談で俺を犯人扱い\nしやがったのか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-Hold it... You called me the culprit for a damn joke!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -436,8 +436,8 @@
   "offset": 1463,
   "jp": "「まあまあ、落ち着いて……犯人は分からないけど、犯\n行の手口は見当がついたわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now, now, calm down... I don't know who the culprit is, but I have an idea how it was done.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -448,8 +448,8 @@
   "offset": 1545,
   "jp": "「なにぃ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Say what?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -460,8 +460,8 @@
   "offset": 1562,
   "jp": "「本当？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Really?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -472,8 +472,8 @@
   "offset": 1577,
   "jp": "「ええ、これは恐らく毒殺よ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. This was most likely a poisoning.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -484,8 +484,8 @@
   "offset": 1610,
   "jp": "「毒殺！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Poison!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -496,8 +496,8 @@
   "offset": 1627,
   "jp": "「それで外傷がねえのか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So that's why there ain't any wounds...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -508,8 +508,8 @@
   "offset": 1660,
   "jp": "「でも、誰が烏丸君に毒を盛ったの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But who poisoned Karasuma-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -520,8 +520,8 @@
   "offset": 1701,
   "jp": "「そこまでは分からないわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That much I don't know.",
+  "status": "done",
   "notes": ""
  }
 ]

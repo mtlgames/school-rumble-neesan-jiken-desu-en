@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「ほら、口数が少なくって、行動が意味不明で、ちょっ\nとぼんやりしてる感じの……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You know, he doesn't talk much, and nothing he does makes any sense, and he's kind of spacey...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 102,
   "jp": "「何を考えているか分からない、ぬぼーっとした\nヤツいるだろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That blank-faced guy who just stands there, and you've got no idea what he's thinking. Remember?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 166,
   "jp": "「美コちゃん、それは言いすぎだよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Miko-chan, that's going too far!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 205,
   "jp": "「人のこと言えないだろう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're one to talk!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 245,
   "jp": "「そんなヤツ、うちのクラスにいたか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Do we even have a guy like that in our class?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 288,
   "jp": "「いるよぉ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, we do!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 305,
   "jp": "「お前、女しか見てないだろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You only ever look at the girls, don't you?",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -31,8 +31,8 @@
   "offset": 7,
   "jp": "「まあ、落ち着いて。\n怨恨っていうのはね、\n本人の言動に向けられるばかりじゃないのよ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's stay calm. A vendetta isn't always about something the victim said or did.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 107,
   "jp": "「それって……どういうコト？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... what do you mean?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 142,
   "jp": "「たとえば……。\n烏丸君のことを好きな女性がいたとする……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "For example... suppose there were a girl who was in love with Karasuma-kun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "offset": 206,
   "jp": "「えっ……！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,8 +128,8 @@
   "offset": 238,
   "jp": "「はぁ？　なに寝ぼけたコト言ってんだ？\nあんな影の薄いヤツ、誰が好きになるかよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? What's she babblin' about? Who the hell would fall for a guy who barely even exists?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,8 +140,8 @@
   "offset": 322,
   "jp": "「どうしたの、天満？\n何か心当たりでもあるかしら？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is something wrong, Tenma? Does that ring a bell?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 378,
   "jp": "「え、いや……そんな……。\n全然！　まったく！　心の底からなんにもナシ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? N-No... Of course not... Not at all! Not one bit! From the bottom of my heart, absolutely nothing!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 456,
   "jp": "「ほれ見ろ。\n天満ちゃんだって、\n烏丸がモテないなんて言えずに困ってるじゃねーか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "See? Even Tenma-chan's stuck, 'cause she can't bring herself to say Karasuma's got no luck with girls.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "offset": 541,
   "jp": "「あいつに惚れる女なんて、\n天然記念物モンだぜ。\nいたらぜひ、お目に掛かりたいもんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Any girl who'd fall for that guy oughta be a protected species. If there is one, I'd sure like to meet her.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,8 +188,8 @@
   "offset": 630,
   "jp": "「なるほど、そうか。\n天満なら知っていると思ったんだけど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see. And here I thought you might know, Tenma.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,8 +217,8 @@
   "offset": 701,
   "jp": "「先を急いでるんだ。\nあまりもったいぶらないでくんねーかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We're in a hurry here. Could ya quit beatin' around the bush?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "offset": 767,
   "jp": "「まあ、そんなに慌てないで。\nお茶が来るまでの時間潰しだから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's no rush. I'm only killing time until the tea arrives.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -241,8 +241,8 @@
   "offset": 833,
   "jp": "「つまりはこういうこと。\n烏丸君のことが好きな女性を、\nさらに好きな男性がいたとして……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What I mean is this. Suppose there were also a boy who was in love with the girl who was in love with Karasuma-kun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -253,8 +253,8 @@
   "offset": 926,
   "jp": "「その男性にとって、\n烏丸君はいわば、目の上のこぶだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "To that boy, Karasuma-kun would be a thorn in his side.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,8 +265,8 @@
   "offset": 984,
   "jp": "「排除したいと願っても、不自然ではない……\nということなんだけど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It would only be natural for him to want that thorn removed... That's all I'm saying.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -277,8 +277,8 @@
   "offset": 1054,
   "jp": "「何か心当たりはない、播磨君？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Does that ring a bell, Harima-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -289,8 +289,8 @@
   "offset": 1091,
   "jp": "「あるわけねーだろ。\nつーか、どうして俺に聞く？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "'Course it doesn't. Why the hell are you askin' me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,8 +301,8 @@
   "offset": 1145,
   "jp": "「いや、気にしないで。\n個人的に、ちょっとおもしろかっただけ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Never mind. I just found it a little amusing. Personally.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -313,8 +313,8 @@
   "offset": 1211,
   "jp": "「チッ……ワケ分かんねー。\n塚本、今のハナシ参考になったか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tch... I don't get you at all. Tsukamoto, was any of that useful?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -325,8 +325,8 @@
   "offset": 1277,
   "jp": "「うあぁ～～～。ダメ……。\n晶ちゃんの話、人間関係が複雑すぎて、\nわたしの頭じゃ処理できないよ～～～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Waaah... It's no use... Who likes who in Akira-chan's story is way too complicated for my poor little braaain!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -337,8 +337,8 @@
   "offset": 1382,
   "jp": "「こっちもこっちで、\nなかなかおもしろい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This one is quite amusing, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -349,8 +349,8 @@
   "offset": 1428,
   "jp": "「天満ちゃん……。\nホントに探偵役を任せて大丈夫なのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma-chan... Is it really okay to leave the detective work to you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -374,8 +374,8 @@
   "offset": 1499,
   "jp": "「お待たせしました。\n茶道部特製、ミルクティーと\nフランボワーズのパイです」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sorry to keep you waiting! Here's the Tea Club's special milk tea and raspberry pie.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -386,8 +386,8 @@
   "offset": 1578,
   "jp": "「やった♪　待ってました！\nこういう楽しみがあるのが、\n聞き込みの醍醐味だよね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yay♪ I've been waiting for this! Little treats like these are the best part of asking around!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -412,8 +412,8 @@
   "offset": 1672,
   "jp": "「姉さん……。\nそれ、なにかが違うと思う」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san... I think there's something wrong with that...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "offset": 1718,
   "jp": "「それじゃ、遠慮なく……\nいっただきまーす♪」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well then, don't mind if I do... Let's eat♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -436,8 +436,8 @@
   "offset": 1768,
   "jp": "「あ～～～っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aaaaah!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -448,8 +448,8 @@
   "offset": 1791,
   "jp": "「どうしたの、姉さん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's wrong, Nee-san?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -460,8 +460,8 @@
   "offset": 1820,
   "jp": "「わたし……事件を解決しちゃった……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I... I've just solved the case...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -472,8 +472,8 @@
   "offset": 1863,
   "jp": "「マジかよ！？\nでも、どうしてイキナリ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Seriously!? But how, all of a sudden...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -484,8 +484,8 @@
   "offset": 1913,
   "jp": "「ヒントは……\nこの、フランボワーズのパイがくれたのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The hint came from... this very raspberry pie!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -496,8 +496,8 @@
   "offset": 1975,
   "jp": "「私たちが焼いたパイが……ですか？\n事件とはあまり関係ないような……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "From the pie we baked...? I don't see what it has to do with the case...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -508,8 +508,8 @@
   "offset": 2049,
   "jp": "「いいえ、関係大アリ！\nなぜなら、烏丸君があんな目に遭ったのは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, but it has everything to do with it! Because the reason that awful thing happened to Karasuma-kun was...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -520,8 +520,8 @@
   "offset": 2121,
   "jp": "「甘い誘惑のせいなのっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sweet, sweet temptation!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -532,8 +532,8 @@
   "offset": 2152,
   "jp": "「姉さん……ごめん。\nそれ、ちょっと恥ずかしい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san... I'm sorry. That's a little embarrassing...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -544,8 +544,8 @@
   "offset": 2208,
   "jp": "「妹さんの言うとおりだ。\n盛り上がってるトコ悪いが、意味がわからん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What Little Sis said. Hate to interrupt when you're on a roll, but you ain't makin' any sense.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -556,8 +556,8 @@
   "offset": 2280,
   "jp": "「それでは、解説しよう……。\nこの、世にも恐ろしい事件の真相を……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then allow me to explain... the truth behind this most terrifying case...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -568,8 +568,8 @@
   "offset": 2352,
   "jp": "「昨日、一学期の終業式が終わったあと、\n烏丸君は何らかの事情で\n教室に閉じこめられてしまったの……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yesterday, after the end-of-term ceremony, Karasuma-kun somehow ended up locked inside the classroom...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -580,8 +580,8 @@
   "offset": 2455,
   "jp": "「それから丸一日、\n飲まず食わずで教室をさまよう烏丸君……\nそう……まるで砂漠に迷い込んだ旅人のように」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "For one whole day, without food or drink, Karasuma-kun wandered that classroom... Yes... like a traveler lost in the desert.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -592,8 +592,8 @@
   "offset": 2562,
   "jp": "「彼は必死に耐えたわ……。\nいつの日にか、救いが来ると信じて！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He held on with all his might... believing that someday, help would come!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -604,8 +604,8 @@
   "offset": 2630,
   "jp": "「でも、烏丸君だって育ち盛りの男の子。\n空腹が、徐々に精神をむしばんでいく……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But even Karasuma-kun is a growing boy. Little by little, hunger ate away at his mind...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -616,8 +616,8 @@
   "offset": 2714,
   "jp": "「そこに、茶道部から漂ってきた甘い香り……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And then, drifting over from the Tea Club, came a sweet, sweet smell...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -628,8 +628,8 @@
   "offset": 2763,
   "jp": "「ああ！　この香りは、フランボワーズのパイ！\nこれぞまさに、甘い誘惑！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aah! That aroma! It's raspberry pie! Truly, this is what they call sweet temptation!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -640,8 +640,8 @@
   "offset": 2839,
   "jp": "「それが、トドメだったわ……。\nギリギリで張りつめていた精神の糸が、\nその瞬間、ぷっつり切れてしまったの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That was the final blow... The thread of his sanity, already stretched to the limit, snapped clean in two...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -652,8 +652,8 @@
   "offset": 2948,
   "jp": "「ごめんね……烏丸君。\nわたしたちがもう少し早く、教室に入っていれば……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm so sorry... Karasuma-kun. If only we'd come into the classroom a little sooner...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -664,8 +664,8 @@
   "offset": 3026,
   "jp": "「あんなことになる前に、助けられたのに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We could've saved you before it came to that...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -676,8 +676,8 @@
   "offset": 3075,
   "jp": "「天満ちゃん……。\n烏丸ごときのためにそこまで悲しむとは、\n君の体の半分は、優しさでできてるのかい？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma-chan... To grieve that much over the likes of Karasuma... Is half your body made of pure kindness?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -688,8 +688,8 @@
   "offset": 3180,
   "jp": "「だが、君にそんな悲しい顔は似合わない。\nああ、そうさ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But such a sad face doesn't suit you. No, not one bit...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -700,8 +700,8 @@
   "offset": 3244,
   "jp": "「塚本……。\n悪いのはお前じゃない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto... It ain't you who's to blame.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -712,8 +712,8 @@
   "offset": 3284,
   "jp": "烏丸自身だ\n見回りの教師だ\n俺だ{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "It's Karasuma himself\\nIt's the teacher on patrol\\nIt's me",
+  "status": "done",
   "notes": ""
  }
 ]

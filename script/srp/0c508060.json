@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「ここは……花井君のことをよく知ってる\n美琴の直感に賭けてみたらどうかしら」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mikoto, you know Hanai-kun well. Why don't we bet on your intuition here?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 98,
   "jp": "「直感って？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Her intuition?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "offset": 126,
   "jp": "「おい。ちょっと責任、重すぎるぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey. That's kinda a lot of responsibility.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "offset": 165,
   "jp": "「でもね。花井君が事件に巻き込まれたとは\n限らないし、どんな理由でどこに消えたか\n色んな原因が考えられると思うの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But, you see, Hanai-kun isn't necessarily mixed up in the case. There could be all sorts of reasons why he disappeared, and where to.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "offset": 282,
   "jp": "「そっかー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, I seee.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "offset": 299,
   "jp": "「美琴なら、花井君の性格が分かってるから\n推測もできるんじゃないかと思うんだけど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You understand Hanai-kun's personality, Mikoto. So I thought you might be able to make a guess.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "offset": 385,
   "jp": "「そ、そーは言ってもさー……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Th-That's easy for you to say...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 427,
   "jp": "「愛理の言うとおりかもね。\n幸い人手は多いんだし、可能性があるなら\n当たってみた方がいいわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eri may be right. Fortunately, we have plenty of people. If there's a chance, we should look into it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 522,
   "jp": "「……分かった、ちょっと考えてみる」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Okay, lemme think a sec.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,8 +189,8 @@
   "offset": 572,
   "jp": "「美コちん、オレがオーエンしてるぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Miko-chin, I'm cheerin' for you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -201,8 +201,8 @@
   "offset": 613,
   "jp": "「せんでいい！　うーん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, don't! Hmmm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -213,8 +213,8 @@
   "offset": 646,
   "jp": "「よし……無駄足になるかもしんねーけど\n花井のロードワークコースを辿ってみるか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right... It might be a wild goose chase, but how about we follow the route Hanai takes for his roadwork?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -225,8 +225,8 @@
   "offset": 730,
   "jp": "「近いの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is it close?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "offset": 747,
   "jp": "「近いけど、裏通りで複雑なんだ。\n手間は掛かるだろうな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's close, but it's a maze of back streets. It's gonna take some doing...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -249,8 +249,8 @@
   "offset": 811,
   "jp": "「美コちんのためにオレひとはだ脱ぐよー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "For Miko-chin, I'd give the shirt off my back!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -261,8 +261,8 @@
   "offset": 856,
   "jp": "「わたしもわたしも～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Me too, me too!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -273,8 +273,8 @@
   "offset": 885,
   "jp": "「だったら、私はここに残るわ。\nまだ捜し足りない所もあるし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In that case, I'll stay here. There are still places I haven't searched enough...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -285,8 +285,8 @@
   "offset": 953,
   "jp": "「そーね、お願い！\nじゃあ美コちゃん、案内して」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, please do! Miko-chan, lead the way!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -297,8 +297,8 @@
   "offset": 1005,
   "jp": "「よし、こっちだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Right, it's over here.",
+  "status": "done",
   "notes": ""
  }
 ]

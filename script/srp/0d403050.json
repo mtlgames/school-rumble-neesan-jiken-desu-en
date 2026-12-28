@@ -24,8 +24,8 @@
   "offset": 9,
   "jp": "「カレー屋さんを廻ることが、\nそんなに大切なんですか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is going around to curry shops really that important!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "offset": 80,
   "jp": "「いや、だから、これには事情が……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, look, there's a reason for this...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
   "offset": 121,
   "jp": "「事情って何です？\n私には、周防さんが、ただ逃げているようにしか\n見えません！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What reason would that be? To me, it only looks like you're running away, Suou-san!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 204,
   "jp": "「何だと……このあたしが逃げてるって！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What did you say...? Me, running away!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 251,
   "jp": "「違うとでも言いたいんですか？\nまぁ、逃げたいのも無理ないですけど。\nカレーの食べ歩きなんかして遊び呆けている周防さんに\nは、これっぽっちも勝ち目はないですから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Are you telling me I'm wrong? Well, I can't blame you for wanting to run. A Suou-san who's out playing around and eating curry doesn't stand the slightest chance against me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "offset": 426,
   "jp": "「こ……こいつ……！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-Why, you little...!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "offset": 455,
   "jp": "「アンタ、あたしにケンカ売ってるね？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're picking a fight with me, aren't you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 498,
   "jp": "「よく分かりましたね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm glad you noticed!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 527,
   "jp": "「上等じゃねーか！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Fine by me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -159,8 +159,8 @@
   "offset": 552,
   "jp": "相手になってやる\n挑発に乗ったらダメだ\nそれよりカレー屋だ{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Take her on\\nDon't let her provoke me\\nThe curry shops come first",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -22,8 +22,8 @@
   "offset": 11,
   "jp": "「犯人のカレー職人、見つかんないな……怪しげなお店\nはいろいろあったけど、このＹＡＧＡＭＩ銀座の\nカレー屋さんではないみたいだね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I can't find the curry chef who did it... There were plenty of fishy places, but it doesn't look like it's any of these curry shops in Yagami Ginza...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "offset": 148,
   "jp": "「烏丸君。いったいどこに誘拐されちゃったの！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun, where in the world did they take you!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 210,
   "jp": "「早く助けて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Please hurry and save me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 229,
   "jp": "「そうよ、こうしている間にも、烏丸君に何が起こるか\nわからない！\n早く捜し出さなくちゃ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's right, who knows what could be happening to Karasuma-kun while I'm standing here! I have to find him, and fast!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 322,
   "jp": "「じゃあ次は……そうだ！　あの店！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then next is... I know! That place!",
+  "status": "done",
   "notes": ""
  }
 ]

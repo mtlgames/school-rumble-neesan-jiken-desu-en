@@ -27,8 +27,8 @@
   "offset": 9,
   "jp": "「ぬおおおおおおーっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Rrraaaaaaaagh!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   "offset": 49,
   "jp": "「……この声は！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...That voice!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,8 +67,8 @@
   "offset": 74,
   "jp": "「塚本ッ！　どーしたァ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto! What's wrong!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "offset": 107,
   "jp": "「ヒゲ……！\n{T:FA818080}良かった……意識が戻ったのね……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whiskers...! {T:FA818080}Thank goodness... You've come to...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 176,
   "jp": "「あ、播磨君。なに？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, Harima-kun. What's up?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 203,
   "jp": "「おろっ……な、何ともネーのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...? Y-You're okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -131,8 +131,8 @@
   "offset": 242,
   "jp": "「え、別に？\n播磨君こそ、もう平気なの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? I'm fine. What about you, Harima-kun? Are you feeling better already?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -143,8 +143,8 @@
   "offset": 288,
   "jp": "「お、俺はピンピンしてるぜ。\nこれでも健康には気を遣ってるからな……。\n{T:FB818080}じゃなくて、今の悲鳴は何事だッ！？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "M-Me? I'm fit as a fiddle. I look after my health, believe it or not... {T:FB818080}Wait, forget that! What was all that screamin' about!?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -155,8 +155,8 @@
   "offset": 407,
   "jp": "「あっ！　……実は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah! ...Well, you see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -167,8 +167,8 @@
   "offset": 436,
   "jp": "「ん……うおッ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm...? Whoa!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -179,8 +179,8 @@
   "offset": 461,
   "jp": "「メガネ！\nチィ……まさかオメーまで\n犠牲になるとはな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Four-Eyes! Tch... Never figured they'd get you, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -191,8 +191,8 @@
   "offset": 524,
   "jp": "「ヒゲったら……憎まれ口ばかり叩いてるクセに、\nそんなに花井君を……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, Whiskers... You never have a kind word for Hanai-kun, and yet you care about him that much...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "offset": 607,
   "jp": "「姉さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -228,8 +228,8 @@
   "offset": 626,
   "jp": "「あっ、八雲～。たいへんなの～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, Yakumo! It's just terrible!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -240,8 +240,8 @@
   "offset": 665,
   "jp": "「八雲……そっか、ヒゲが目を覚ましたから\n二人で私たちを追って来たのね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo... I see. Whiskers woke up, so the two of them came after us...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -252,8 +252,8 @@
   "offset": 741,
   "jp": "「花井先輩……！？\nそ、そのことなんだけど、あの……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai-senpai...!? U-Um, about that... You see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -264,8 +264,8 @@
   "offset": 799,
   "jp": "「やはりここはわたしの推理パワーを\nフルスロットルにするしかなさそうね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It looks like I have no choice but to put my powers of deduction into full throttle!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -288,8 +288,8 @@
   "offset": 886,
   "jp": "{T:FC818080}「あっ！　また今鳥がいねー！\nアンニャロー！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:FC818080}Hey! Imadori's gone again! That little jerk!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -300,8 +300,8 @@
   "offset": 944,
   "jp": "「メガネ……あとのコトは俺に任せろや」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Four-Eyes... You just leave the rest to me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -324,8 +324,8 @@
   "offset": 994,
   "jp": "「さて物証捜しの続きを……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now, back to searching for evidence...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -336,8 +336,8 @@
   "offset": 1027,
   "jp": "「や、ややこしくなって来たわ～。\nでも……どーすればいいのかしら？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Th-This is getting complicated... But what am I supposed to do about it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -348,8 +348,8 @@
   "offset": 1099,
   "jp": "花井君は生きてると説明\n天満の推理を訊いてあげる\n今鳥君と物証、両方を捜す{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Explain that Hanai-kun is alive\\nAsk to hear Tenma's deductions\\nLook for Imadori-kun and evidence",
+  "status": "done",
   "notes": ""
  }
 ]

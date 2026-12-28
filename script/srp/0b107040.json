@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「このっ！　このっ！\nフックを押さえるなんて、いけない手め！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Take that! And that! Holdin' down the phone hook? Bad hand!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,8 +33,8 @@
   "offset": 75,
   "jp": "「あー、すんません。\nとっとと電話してくださいな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, sorry about that. Go right ahead and make your call.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 138,
   "jp": "「ふっ……。\nいつもそれくらい素直なら、可愛いのにね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heh... If only you were always this obedient. You'd be quite adorable.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 207,
   "jp": "「ちくしょー！\n家に帰ったら覚えてろよ、絃子！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Damn it! Just you wait till we get home, Itoko!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 259,
   "jp": "「っつても、今月の家賃まだ払ってねーから、\nあまり強く出られねーんだよなぁ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then again, I still ain't paid this month's rent, so I can't exactly get tough with her...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 343,
   "jp": "「塚本、すまねぇ……。\n力になってやれなくてよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sorry, Tsukamoto... I wasn't any help to you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 404,
   "jp": "「あ、ううん……。\n気にしないで、わたしが悪いんだから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, no, no... Don't worry about it. It's my own fault...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 468,
   "jp": "「なんてこった！！\n天満ちゃんの顔、明らかにガッカリしてるぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, man!! It's written all over Tenma-chan's face. She's totally crushed!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 534,
   "jp": "「俺の大バカ野郎！\n好きな女のために命を張れないようじゃ、\n男とは呼べないぜ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You goddamn idiot! If you can't lay your life on the line for the woman you love, you ain't got the right to call yourself a man...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 619,
   "jp": "「しょうがないな……。\n二人をそんな暗い顔で\n帰すわけにはいかないからね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, very well... I can't send you two home with such gloomy faces.",
+  "status": "done",
   "notes": ""
  }
 ]

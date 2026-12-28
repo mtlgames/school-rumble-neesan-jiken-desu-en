@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「早く、花井先輩を止めないと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I have to stop Hanai-senpai, quickly...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,8 +33,8 @@
   "offset": 50,
   "jp": "「でも、どうしたら止めてもらえるか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But how can I get him to stop...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -62,8 +62,8 @@
   "offset": 104,
   "jp": "「うは、うははは！　どうだ八雲君、キミもいっしょ\nに飲まないか、この美味なる茶を！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uhaha, uhahaha! What do you say, Yakumo-kun? Will you not join me in this most delectable tea!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,8 +90,8 @@
   "offset": 203,
   "jp": "「え、えっと、ですからそれを……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, as I was saying, please stop...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,8 +102,8 @@
   "offset": 242,
   "jp": "「この、身体の奥底からふつふつと沸き起こる\nパッション！！　思わず叫びたくなってきたよ、\n八雲君！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This passion, bubbling up from the very depths of my being!! It makes me want to shout, Yakumo-kun!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -114,8 +114,8 @@
   "offset": 347,
   "jp": "「え……ええっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...? Whaaat!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -141,8 +141,8 @@
   "offset": 381,
   "jp": "「は、花井先輩！　そんなに窓から身を乗り出したら\n危ないですよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-Hanai-senpai! It's dangerous to lean out of the window like that!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -153,8 +153,8 @@
   "offset": 451,
   "jp": "「八雲君、好きだぁぁぁ──っ！！　だだだ、大好き\nだぁぁぁぁ──っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo-kun, I love yooouuu!! I l-l-love you sooo muuuch!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -165,8 +165,8 @@
   "offset": 527,
   "jp": "「せ、先輩……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "S-Senpai...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "offset": 550,
   "jp": "「さあ、八雲君！！　僕のこのあふれんばかりの愛を\nその身体で受け止めてくれぇぇぇ～っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now, Yakumo-kun!! Catch this overflowing love of mine with that body of yooouuurs!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,8 +189,8 @@
   "offset": 644,
   "jp": "「──きゃっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eek!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -201,8 +201,8 @@
   "offset": 667,
   "jp": "「もう、いい加減にしてくださ──いっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, that is ENOUGH, Senpaaai!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -213,8 +213,8 @@
   "offset": 714,
   "jp": "「ぐぎゃっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gyack!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -225,8 +225,8 @@
   "offset": 735,
   "jp": "「あ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "offset": 750,
   "jp": "「せ、先輩！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "S-Senpai!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -249,8 +249,8 @@
   "offset": 771,
   "jp": "「む～ん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mmmgh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -273,8 +273,8 @@
   "offset": 797,
   "jp": "「お見事……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well done...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -285,8 +285,8 @@
   "offset": 816,
   "jp": "「す、すごい……錯乱しているとはいえ、合気道の有\n段者の花井先輩を、一撃でノックアウトするなんて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A-Amazing... He may be out of his mind, but Hanai-senpai is a black belt in aikido, and she knocked him out in one blow...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -297,8 +297,8 @@
   "offset": 918,
   "jp": "「やっちゃった……はあ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now I've done it... *Sigh*.",
+  "status": "done",
   "notes": ""
  }
 ]

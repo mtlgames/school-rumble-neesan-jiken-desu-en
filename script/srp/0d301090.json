@@ -31,8 +31,8 @@
   "offset": 9,
   "jp": "「まったく、もう！　何考えてんだ、今鳥のヤツ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Honestly! What the heck goes on in that head of Imadori's!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 71,
   "jp": "「えっちなこと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Dirty things...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 96,
   "jp": "「なにぃ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 115,
   "jp": "「それはそうと、天満たち、どこまで行ったのかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That aside, how far did Tenma and the others go?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,8 +113,8 @@
   "offset": 179,
   "jp": "「何だか知らないけど、ヒゲと二人で\n盛り上がっていたわよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I have no idea what it's about, but she and Whiskers were having a grand old time together.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "offset": 241,
   "jp": "「そ、そうなの…？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Th-They were...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -153,8 +153,8 @@
   "offset": 277,
   "jp": "「どーゆー盛り上がり方をしてんだろ？\nイマイチ不安だ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What kind of grand old time are we talking about here? I've got kind of a bad feeling...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -165,8 +165,8 @@
   "offset": 339,
   "jp": "「そんなことより、\nせっかくみんなで海に来たんだから、\n大勢で楽しめることしない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Never mind that. We all came to the beach together, so why don't we do something fun as a group?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "offset": 426,
   "jp": "「塚本たちはどうする？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What about Tsukamoto and Harima?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,8 +189,8 @@
   "offset": 455,
   "jp": "「放っておきなさい。どうせ、そのうち現れるわよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Leave them be. They'll turn up sooner or later.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -201,8 +201,8 @@
   "offset": 508,
   "jp": "「それもそうだな。だいたい、何で塚本の心配と\n今鳥の相手ばっかしなきゃいけねーんだ？\nわざわざ海まで来ておいて、\nそれだけで帰ったりしたらバカみたいじゃん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good point. Why do I have to spend all my time worrying about Tsukamoto and babysitting Imadori, anyway? I'd feel like an idiot if I came all this way and went home with just that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -213,8 +213,8 @@
   "offset": 666,
   "jp": "「よし、乗った。で、大勢で楽しめることって？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right, I'm in. So what's fun for a whole group?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -225,8 +225,8 @@
   "offset": 717,
   "jp": "「そうねぇ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let me think...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "offset": 738,
   "jp": "「バレー……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Volleyball...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -249,8 +249,8 @@
   "offset": 757,
   "jp": "「そう、それよ！\n夏と言ったら海、海と言ったらビーチバレー！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, that's it! Summer means the beach, and the beach means beach volleyball!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -276,8 +276,8 @@
   "offset": 834,
   "jp": "「何、ビーチバレーとな！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What? Beach volleyball, you say!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -288,8 +288,8 @@
   "offset": 867,
   "jp": "「何だ、花井。急にやる気が出てきたな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's with you, Hanai? You sure perked up all of a sudden...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -300,8 +300,8 @@
   "offset": 914,
   "jp": "「ビーチバレーをやるならば、\nメンバーを集めて来なければならないな。\n君たちはバレーコートの\n借用申請をしておいてくれたまえ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If we are to play beach volleyball, I must go and gather the players. You ladies see to reserving a court!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -312,8 +312,8 @@
   "offset": 1044,
   "jp": "「あ、そ、そうか。頼むよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, y-yeah? Okay, thanks.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -324,8 +324,8 @@
   "offset": 1075,
   "jp": "「いつでもどこでも、やたら仕切りたがる男よね、\n花井君って」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai-kun just has to take charge of everything, anytime, anywhere, doesn't he?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -336,8 +336,8 @@
   "offset": 1139,
   "jp": "「自分が一番張り切っているだけだろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He's just more into it than anybody else.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -348,8 +348,8 @@
   "offset": 1180,
   "jp": "「よく分かるわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You know him so well.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -360,8 +360,8 @@
   "offset": 1203,
   "jp": "「長い付き合いだからな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, we go way back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "offset": 1232,
   "jp": "「ふ～ん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -384,8 +384,8 @@
   "offset": 1247,
   "jp": "「お待たせした。八雲君たちを連れてきたぞ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you for waiting. I have brought Yakumo-kun and the others!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -408,8 +408,8 @@
   "offset": 1305,
   "jp": "「あの……私は見ているだけでも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... I'd be happy just to watch...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -432,8 +432,8 @@
   "offset": 1355,
   "jp": "「美コちん、美コちん。\nみんなでビーチバレーやるの？\nじゃ、オレは美コちんのチームねっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Miko-chin, Miko-chin. We're all playing beach volleyball? Then I'm on your team, Miko-chin!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -444,8 +444,8 @@
   "offset": 1446,
   "jp": "「僕は当然、八雲君チームだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I, naturally, am on Team Yakumo-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -456,8 +456,8 @@
   "offset": 1481,
   "jp": "「うるさいぞっ、てめーら！\nくじで決めるから文句言うな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Pipe down, both of you! We're drawing lots, so no complaining!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -468,8 +468,8 @@
   "offset": 1543,
   "jp": "「あ、天満たちだ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, it's Tenma and Harima-kun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -480,8 +480,8 @@
   "offset": 1570,
   "jp": "「あいつら、今までどこで何を、\nどう盛り上げていたんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Where have those two been having their grand old time, anyway? And what the heck were they doing?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -507,8 +507,8 @@
   "offset": 1641,
   "jp": "「ふえ～んっ。わたしも仲間に入れて～！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Waaaah! Let me play tooo!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -519,8 +519,8 @@
   "offset": 1688,
   "jp": "「おーい！！　塚本ぉ！\nビーチバレーやるぞ～っ。\n早く来いよ～～～っ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heeey!! Tsukamoto! We're playing beach volleyball! Get over heeere!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -531,8 +531,8 @@
   "offset": 1761,
   "jp": "「仲間はずれにされるかと思ったよー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I thought you guys were gonna leave me out!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -543,8 +543,8 @@
   "offset": 1802,
   "jp": "「んなわけ、ねーだろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No way we'd do that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -555,8 +555,8 @@
   "offset": 1829,
   "jp": "「そうだよねっ。友達だもん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Of course not! We're friends!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
   "offset": 1864,
   "jp": "「そうそう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, exactly.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -579,8 +579,8 @@
   "offset": 1881,
   "jp": "「放っておくことにしてたなんて、言えねーな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I can't exactly tell her we'd decided to leave her be...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -605,8 +605,8 @@
   "offset": 1939,
   "jp": "「俺もメンツに入ってんだろーな！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm in on this too, right!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -617,8 +617,8 @@
   "offset": 1980,
   "jp": "「あ、そこにいたんだ、播磨君」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, you were there, Harima-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -629,8 +629,8 @@
   "offset": 2015,
   "jp": "「お、俺の存在って……！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What am I, invisible...!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -641,8 +641,8 @@
   "offset": 2048,
   "jp": "「くそ～っ。\nこうなったら、意地でも同じチームになってやるぜ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Damn it! That does it, I'm gettin' on the same team as her if it kills me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -653,8 +653,8 @@
   "offset": 2116,
   "jp": "「播磨のヤツ、何、ひとりでテンション上げてんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's Harima getting so worked up about all by himself?",
+  "status": "done",
   "notes": ""
  }
 ]

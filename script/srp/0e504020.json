@@ -22,8 +22,8 @@
   "offset": 11,
   "jp": "「そうだ……さっき途中だったお茶をいれ直そう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's right... I was in the middle of making tea. I'll start over...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "offset": 66,
   "jp": "「あ……やっぱりもう一度、お湯を沸かし直さないと\nダメみたい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... It looks like I'll have to boil the water all over again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 132,
   "jp": "「えっと、今のうちにお茶菓子も用意して……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's see, I'll get the tea snacks ready in the meantime...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 181,
   "jp": "「うん。そろそろお湯も沸くかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good. The water should be boiling soon.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 231,
   "jp": "「……ぐはああっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Gwahaaah!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 267,
   "jp": "「……？　こ、この声は……まさか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...? Th-That voice... It can't be...",
+  "status": "done",
   "notes": ""
  }
 ]

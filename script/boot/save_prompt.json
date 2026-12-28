@@ -10,8 +10,8 @@
   "max": 99,
   "jp": "セーブデータを調べています。\nメモリースティック〒を抜いたり、\n本体の電源を切ったりしないで下さい。",
   "box": "save_prompt",
-  "en": "",
-  "status": "todo",
+  "en": "Checking save data.\\nDo not remove the Memory Stick\\nor turn off the system.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -25,8 +25,8 @@
   "max": 39,
   "jp": "メモリースティック〒が見つかりません。",
   "box": "save_prompt",
-  "en": "",
-  "status": "todo",
+  "en": "No Memory Stick found.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -40,8 +40,8 @@
   "max": 27,
   "jp": "セーブデータがありません。",
   "box": "save_prompt",
-  "en": "",
-  "status": "todo",
+  "en": "No save data found.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   "max": 35,
   "jp": "セ－ブを終了してよろしいですか？",
   "box": "save_prompt",
-  "en": "",
-  "status": "todo",
+  "en": "Quit saving?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "max": 35,
   "jp": "ロ－ドを終了してよろしいですか？",
   "box": "save_prompt",
-  "en": "",
-  "status": "todo",
+  "en": "Quit loading?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "max": 19,
   "jp": "ロードしますか？",
   "box": "save_prompt",
-  "en": "",
-  "status": "todo",
+  "en": "Load this data?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "max": 35,
   "jp": "ここまでの内容をセーブしますか？",
   "box": "save_prompt",
-  "en": "",
-  "status": "todo",
+  "en": "Save your progress so far?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "max": 31,
   "jp": "システム情報をセーブしますか？",
   "box": "save_prompt",
-  "en": "",
-  "status": "todo",
+  "en": "Save system data?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   "max": 51,
   "jp": "システム情報をセーブせずに\n終了してよろしいですか？",
   "box": "save_prompt",
-  "en": "",
-  "status": "todo",
+  "en": "Exit without saving\\nsystem data?",
+  "status": "done",
   "notes": ""
  }
 ]

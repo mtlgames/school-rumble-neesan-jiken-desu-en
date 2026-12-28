@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「さぁ、次は播磨ペアの攻撃だ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And now it is Team Harima's turn to attack!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 55,
   "jp": "「さぁ、かかって来い！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, bring it on!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 117,
   "jp": "「思いっきり行きなさいよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't hold anything back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -117,8 +117,8 @@
   "offset": 157,
   "jp": "「お、おう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "R-Right...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -129,8 +129,8 @@
   "offset": 178,
   "jp": "まずは様子見だ\n全力で打つべし！\nここはフェイントで{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "First, feel 'em out\\nHit it with everythin' I've got!\\nTime for a feint",
+  "status": "done",
   "notes": ""
  }
 ]

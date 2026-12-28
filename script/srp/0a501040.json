@@ -30,8 +30,8 @@
   "offset": 9,
   "jp": "「もー、一気に家に逃げ込んじゃえ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's it! I'm going to run straight home and hide!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -42,8 +42,8 @@
   "offset": 50,
   "jp": "「助けて八雲～～～！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Help me, Yakumooo!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -54,8 +54,8 @@
   "offset": 79,
   "jp": "「ふっふっふ……、まいたわ！\nなんてったって、カレーライスには\n手がないもんね～！\n玄関入れるもんならここまでお～いで～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh heh... I lost them! After all, curry rice doesn't have any hands! Come on in, if you can open the front dooor!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,8 +66,8 @@
   "offset": 203,
   "jp": "「……っと。\n八雲～。お姉ちゃんのお帰りだぞー！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Anyway. Yakumooo! Your big sister's home!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,8 +78,8 @@
   "offset": 257,
   "jp": "「や～くもっ！　……あれ、いないのー？\n台所かなあ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yaaakumo! ...Huh, isn't she here? Maybe she's in the kitchen.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,8 +90,8 @@
   "offset": 315,
   "jp": "「や～くも～！　いるー？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yaaakumooo! Are you there?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,8 +102,8 @@
   "offset": 346,
   "jp": "「かっ、烏丸君！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "K-Karasuma-kun!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -114,8 +114,8 @@
   "offset": 371,
   "jp": "「な、なんでここにいるの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What are you doing here?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,8 +140,8 @@
   "offset": 413,
   "jp": "「それより、あれはなに？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Never mind that. What are those?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 444,
   "jp": "「きゃああっ！！\nどうやって家まで入ってきたの！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eeeek!! How did you get into the house!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 500,
   "jp": "「烏丸君、助けて！！\nわたし、カレーライスに追われてるの！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun, help me!! I'm being chased by curry rice!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "offset": 566,
   "jp": "「カレー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Curry.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,8 +188,8 @@
   "offset": 581,
   "jp": "「食べてあげる」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll eat it for you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "offset": 602,
   "jp": "「ほんと！？　烏丸君！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Really!? Oh, Karasuma-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,8 +212,8 @@
   "offset": 631,
   "jp": "「ありがと～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you sooo much!",
+  "status": "done",
   "notes": ""
  }
 ]

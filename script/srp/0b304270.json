@@ -19,8 +19,8 @@
   "offset": 11,
   "jp": "「迷うことなんかねぇ！\n全力で打つべし！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's there to think about!? Hit it with everythin' I've got!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "offset": 66,
   "jp": "「ハッ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 90,
   "jp": "「なんと！\n播磨君の強烈サーブを拾った！\nだけど、大きく打ち上げてしまった～！\n美コちゃん、追いつくか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Incredible! He dug out Harima-kun's killer serve! But it's gone way up hiiigh! Can Miko-chan get to it!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 209,
   "jp": "「あっ……！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah...!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 230,
   "jp": "「ああっ、砂に足を取られた！\n播磨君ペアの得点です！\n美コちゃん、大丈夫～！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aaah, the sand got her! That's a point for Harima-kun's team! Miko-chan, are you okaaay!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -118,8 +118,8 @@
   "offset": 313,
   "jp": "「った～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Owww!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   "offset": 330,
   "jp": "「……やられた」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...They got us.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,8 +154,8 @@
   "offset": 360,
   "jp": "「Ｙｅｓ！　やるじゃない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes! Not bad at all!",
+  "status": "done",
   "notes": ""
  }
 ]

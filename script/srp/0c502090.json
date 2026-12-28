@@ -26,8 +26,8 @@
   "offset": 9,
   "jp": "「あ、そーいや高野はどーなんだろうな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, come to think of it, how'd Takano make out?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 63,
   "jp": "「そうね。別の収穫とかあったのかなー？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good question. Maybe she came up with something else?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 115,
   "jp": "「呼んだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You called?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 141,
   "jp": "「あっ？　晶、いつの間に？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh!? Akira, how long have you been there?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 174,
   "jp": "「ちょーどいいわ。\n今、みんなの捜査結果をまとめてたの！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Perfect timing! We were just putting together what everybody's found!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 236,
   "jp": "「そう……でも私の方は\nめぼしい手掛かりはなかったわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see... I found no clues worth mentioning, though.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 294,
   "jp": "「まー、腹が膨れただけってコトだな。\nあたしたちに関しては」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So all we got out of it was full stomachs. The three of us, anyway.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 358,
   "jp": "「ううっ……ごめんね、みんな。\nせめてカレーを食べまくった、\nこのかぐわしい思い出を、\n日記の１ページに残しておいて～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sniffle... I'm sorry, everyone. At least save a page in your diaries for this fragrant memory of the day we stuffed ourselves with curry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 480,
   "jp": "「いや……あんまし残したくねーから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uh... I'd kinda rather not.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -181,8 +181,8 @@
   "offset": 521,
   "jp": "「さあ、今の報告を元に、今度は\nどんなデータが必要かを考えるのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now, based on these reports, we need to think about what data we need next!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 591,
   "jp": "「ん、本格的だなー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh, sounds like the real deal.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   "offset": 616,
   "jp": "「でも、いきなり言われても……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But you can't just spring that on us...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,8 +217,8 @@
   "offset": 653,
   "jp": "「パズルはゆっくりと組み上がりつつあるわ。\nでも肝心のピースが抜けている……。\nすべてのピースを揃えなくてもいいの。\nこれっていう一番大事なピースは何なのか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The puzzle is slowly coming together. But a vital piece is missing... We don't need every single piece. Just the one that matters most! What is it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "offset": 813,
   "jp": "「それを先に考えればスピード解決！\n警視総監賞ゲット！　万々歳よ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Figure that out first, and we'll solve this in no time! We'll win the Police Commissioner's Award! Hip hip hooray!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -241,8 +241,8 @@
   "offset": 885,
   "jp": "「なんだそりゃ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What the heck is that...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -253,8 +253,8 @@
   "offset": 910,
   "jp": "「さーみんな、考えなさい。\n制限時間は約３０秒よ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right, everybody, think! You have approximately thirty seconds.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,8 +265,8 @@
   "offset": 964,
   "jp": "「短！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's nothing!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -277,8 +277,8 @@
   "offset": 977,
   "jp": "「私も考えるの？　えっとー……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I have to think, too? Ummm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -289,8 +289,8 @@
   "offset": 1014,
   "jp": "「さあ、時間よ！\n誰から発表してもらおっかなー。\n愛理ちゃん、誰がいい？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Time's up! Now, who should go first? Who do you want, Eri-chan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,8 +301,8 @@
   "offset": 1091,
   "jp": "「んー、そーねぇ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm, let me see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -313,8 +313,8 @@
   "offset": 1118,
   "jp": "天満の考えを訊く\n美琴の考えを訊く\n自分の考えを発表{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Ask Tenma what she thinks\\nAsk Mikoto what she thinks\\nShare my own idea",
+  "status": "done",
   "notes": ""
  }
 ]

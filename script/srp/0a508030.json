@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「そーだよね！　得した、得した♪」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It sure is! Lucky, lucky us♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -35,8 +35,8 @@
   "offset": 48,
   "jp": "「先生ったらおっちょこちょいだね～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sensei can be so scatterbrained!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 100,
   "jp": "「いい先生じゃん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What a great teacher.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 132,
   "jp": "「でもほんと助かったよ！\nあの先生のプリントは多い上に難しいからな～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Seriously though, what a relief! The worksheets in that class are hard, and there's always tons of 'em.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 215,
   "jp": "「あんなのまともにやってたら\n夏休みが台無しよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If you did them all properly, there'd go your summer vacation.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 276,
   "jp": "「先生、そろそろ気づく頃だと思うけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I expect the teacher is about to notice, though...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -146,8 +146,8 @@
   "offset": 323,
   "jp": "「もし誰かが先生に言ったら、今から\nプリント増やされたりすんのかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If somebody told the teacher, do you think we'd get more worksheets now...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   "offset": 399,
   "jp": "「まさか！　今さら無理でしょ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't be silly! It's far too late for that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,8 +170,8 @@
   "offset": 434,
   "jp": "「学校に取りに来いとか言われても、\n絶対行かないわよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Even if they told us to come pick them up at school, I'd never go.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "offset": 492,
   "jp": "「うん、わたしも行かない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, I wouldn't go, either!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -194,8 +194,8 @@
   "offset": 525,
   "jp": "「代わりに天満の補習用プリントにされたりして」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "They might become Tenma's remedial worksheets instead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -206,8 +206,8 @@
   "offset": 576,
   "jp": "「え！？　それだけはやだ～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!? Anything but thaaat!",
+  "status": "done",
   "notes": ""
  }
 ]

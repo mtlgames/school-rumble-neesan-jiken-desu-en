@@ -24,8 +24,8 @@
   "offset": 9,
   "jp": "「今鳥君は頼りにならないな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Imadori-kun is no help at all...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "offset": 55,
   "jp": "「これからどうする？　他を当たるか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So what now? Try somebody else?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
   "offset": 98,
   "jp": "「そうだね……。\nあっ、こっちに向かって歩いてくる女の人……。\n姉ヶ崎先生じゃない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I guess so... Ah, that woman walking this way... Isn't that Anegasaki-sensei?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 185,
   "jp": "「どこ？　あ、本当だ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Where? Oh, you're right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 212,
   "jp": "「あれ？　先生の隣にいるの今鳥君じゃない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Isn't that Imadori-kun next to her?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "offset": 261,
   "jp": "「アイツ……いつの間に」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That guy... When did he get over there?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "offset": 290,
   "jp": "「さっきまで横にいたのに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He was right beside us a second ago...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "offset": 325,
   "jp": "「全く。\nアイツの頭の中にはナンパのことしかないのか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Honestly. Is picking up women the only thing in that guy's head...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 387,
   "jp": "「ホント、今鳥君って……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Imadori-kun really is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 418,
   "jp": "アグレッシブだよね\nおサルさんだよね{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Aggressive\\nA monkey",
+  "status": "done",
   "notes": ""
  }
 ]

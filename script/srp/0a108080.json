@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「顔見知りによる計画的な毒殺事件というわけか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So it's a premeditated poisonin' case, by somebody he knew.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 69,
   "jp": "「今のところその可能性が高いわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's the most likely possibility for now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 106,
   "jp": "「そして、第三の謎……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And then there's mystery number three...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 135,
   "jp": "「……ゴクリ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...*gulp*",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 154,
   "jp": "「犯人は何故、烏丸君を襲ったのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why did the culprit attack Karasuma-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 195,
   "jp": "「犯行の動機か……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The motive, huh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 231,
   "jp": "「烏丸君が狙われた訳……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The reason Karasuma-kun was targeted...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 262,
   "jp": "播磨君の推理を聞く\n自分の推理を披露する{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Hear Harima-kun's deduction\\nPresent my own deduction",
+  "status": "done",
   "notes": ""
  }
 ]

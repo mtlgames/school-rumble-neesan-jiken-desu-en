@@ -28,8 +28,8 @@
   "offset": 9,
   "jp": "「ん……こ、ここは……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mmm... Wh-Where am I...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,8 +56,8 @@
   "offset": 49,
   "jp": "「気がついたか、花井」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You awake, Hanai?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 76,
   "jp": "「周防……？　あれ？　僕は何をして……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Suou...? Huh? What was I doing...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 123,
   "jp": "「なっ！　なぜ、僕は周防の背中にいるのだ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wha...! Why am I on your back, Suou!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,8 +92,8 @@
   "offset": 174,
   "jp": "「アンタ、気絶したまま動かなかったからさ。\n放っておくわけにもいかねーだろ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You were out cold and wouldn't budge. I couldn't just leave you there, could I?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,8 +104,8 @@
   "offset": 256,
   "jp": "「あ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "offset": 271,
   "jp": "「あの場合、やっぱ、あたしが連れて帰るのがスジって\nモンだろ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In that situation, it's only right that I'm the one who takes you home, y'know?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,8 +128,8 @@
   "offset": 339,
   "jp": "「す、すまないな……。\nその……重くはないか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-I am sorry about this... Um... Am I not heavy?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,8 +140,8 @@
   "offset": 391,
   "jp": "「そりゃ、重いけど……しゃーねぇよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "'Course you're heavy... but whatcha gonna do?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 436,
   "jp": "「かたじけない……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I am much obliged...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 461,
   "jp": "「いや、その……あたしの身代わりになっちまったよう\nなものだし……な」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nah, I mean... You pretty much took that hit for me, so...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "offset": 535,
   "jp": "「……も、もういいぞ、降ろしてくれ。自分で歩ける」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Th-That is far enough. Put me down. I can walk on my own.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,8 +188,8 @@
   "offset": 590,
   "jp": "「しかし、なぜ一条君と果たし合いなど？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But why were you dueling with Ichijo-kun, of all people?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "offset": 635,
   "jp": "訳が解らない\nただケンカを買っただけ\nあれはスパーリングだ{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "I don't get it either\\nShe wanted a fight, so I took it\\nWe were just sparring",
+  "status": "done",
   "notes": ""
  }
 ]

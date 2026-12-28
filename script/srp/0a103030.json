@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「買い物なんてどうかな……。\n二人並んでウインドウショッピング……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How about shopping...? The two of us, window-shopping side by side...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,8 +33,8 @@
   "offset": 83,
   "jp": "「ふと足を止めた店先……。\nディスプレイされたウェディングドレスをじっと見つめ\nるわたし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I stop in front of a store... and gaze at the wedding dress on display.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 176,
   "jp": "「すると、烏丸君がいうの……。\n見てみたいな……塚本さんのウェディングドレス姿。\nなんちゃって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And then Karasuma-kun says... \"I'd like to see you in a wedding dress, Tsukamoto-san.\" Just kidding...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 288,
   "jp": "「いやだ～、もうどうしよう～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, stooop! What am I gonna dooo?",
+  "status": "done",
   "notes": ""
  }
 ]

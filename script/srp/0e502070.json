@@ -23,8 +23,8 @@
   "offset": 11,
   "jp": "「……そう、お茶菓子のことが心配だな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Yes, I'm worried about the tea snacks.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -35,8 +35,8 @@
   "offset": 54,
   "jp": "「お客さんがいっぱいで……お茶菓子、足りるかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There are so many guests... Will we have enough snacks?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 109,
   "jp": "「えっと、たしか頂き物のおかきが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's see, I think someone gave us some rice crackers...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 152,
   "jp": "「……あった。これなら足りるかな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Here they are. These should be enough.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 191,
   "jp": "「さてと、まずはお湯を沸かして……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now then, first I'll boil some water...",
+  "status": "done",
   "notes": ""
  }
 ]

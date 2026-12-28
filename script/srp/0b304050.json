@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「さぁ、がぜん盛り上がってまいりました！\n２回戦に進出するのは\n果たしてどちらのペアなのでしょうか！？\nみんながんばれーっ！　さあ、八雲サンもご一緒に！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now things are really heating up! Which team will make it to round two!? Go for it, everybody! Come on, Yakumo-san, you too!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 174,
   "jp": "「えっ？　えっと……がんばって」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Um, well... Good luck.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 220,
   "jp": "「花井！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 244,
   "jp": "「よし！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Right!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -117,8 +117,8 @@
   "offset": 268,
   "jp": "「来る……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Here it comes...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -153,8 +153,8 @@
   "offset": 311,
   "jp": "お嬢、任せた！\n俺に任せろ！\nブロックだ！{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "All yours, Princess!\\nLeave it to me!\\nGo for the block!",
+  "status": "done",
   "notes": ""
  }
 ]

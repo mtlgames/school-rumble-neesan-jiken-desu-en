@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「な、なるほど……さすが塚本、ブッ飛んだ推理だぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-I see... That's Tsukamoto for ya. That deduction's outta this world.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "offset": 73,
   "jp": "「ねっ、完璧でしょ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's perfect, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
   "offset": 100,
   "jp": "「ただよ……。\nうちの学校、ラジオ体操はやってねえんじゃねえのか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Only thing is... I don't think our school does radio calisthenics.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 170,
   "jp": "「えっ、やってないの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? It doesn't?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 199,
   "jp": "「万が一、やっていたとしてもだ。\nそれなら校庭でやるはずだろ。\nけど、烏丸が襲われたのは教室だぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And even if it did, they'd do it out on the sports field, right? But Karasuma got attacked in the classroom.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "offset": 300,
   "jp": "「あっ……そうだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... You're right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "offset": 323,
   "jp": "「ていうかよ、\nラジオ体操なんてやるのは小学生までだろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Besides, ain't radio calisthenics just for grade school kids?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "offset": 383,
   "jp": "「烏丸君ならラジオ体操に参加すると貰えるシールを\n密かに集めてるかもって、思ったんだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I thought Karasuma-kun might be secretly collecting the stickers you get for radio calisthenics...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 481,
   "jp": "「その推理には無理があるな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That deduction's a bit of a stretch.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 514,
   "jp": "「が～～～ん。完璧だと思ったのに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nooooo! And I thought it was perfect...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "offset": 566,
   "jp": "「塚本さん、元気出して」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Cheer up, Tsukamoto-san.",
+  "status": "done",
   "notes": ""
  }
 ]

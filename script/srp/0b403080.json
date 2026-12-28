@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「俺たちはな、ひと言じゃ説明できない、\n複雑な関係なんだよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's a complicated relationship, okay!? I can't explain it in one sentence!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 84,
   "jp": "「へぇ……そうなんだ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... Is that so...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 115,
   "jp": "「それに考えてみりゃ、\n他人のオメーに、いちいち説明する義理はないしな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And come to think of it, you've got nothin' to do with it. I don't owe you any explanations.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 191,
   "jp": "「そうよね……。\n別に私だって、別に興味ないし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, I suppose not... It's not as if I'm interested, anyway...",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -20,8 +20,8 @@
   "offset": 11,
   "jp": "「だったら、しょーがねぇな……。\nオメーの気持ちが一番大切だ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then I guess that's that... What matters most is how you feel.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 90,
   "jp": "「ゴメンなさい……\nわたしが思わせぶりだったせいで……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sorry... It's my fault for leading you on...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 150,
   "jp": "「気にすんなよ、ベイベ。\nアイツとハッピーになるんだぜ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't sweat it, babe. You go be happy with him...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 214,
   "jp": "「ありがとう……。\nあなたのことも、ずっと好きでいるから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you... I'll always love you, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 287,
   "jp": "「これだ……これだよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's it... That's the one!",
+  "status": "done",
   "notes": ""
  }
 ]

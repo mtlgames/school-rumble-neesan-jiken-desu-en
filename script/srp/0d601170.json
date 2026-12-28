@@ -24,8 +24,8 @@
   "offset": 9,
   "jp": "「大丈夫かな、塚本……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You think Tsukamoto's gonna be okay...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "offset": 49,
   "jp": "「はい……烏丸さんがついていてくれれば、\n大丈夫だと思います」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes... I think she'll be fine, as long as Karasuma-san is with her.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,8 +76,8 @@
   "offset": 124,
   "jp": "「そうね。烏丸君って、とらえどころがないけど、\n妙にしっかりしているし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "True. Karasuma-kun may be impossible to figure out, but he's strangely dependable...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 211,
   "jp": "「たぶん、問題はない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's probably not a problem.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 238,
   "jp": "{T:AA828080}「そうだな」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:AA828080}Yeah, you're right.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "offset": 272,
   "jp": "「ねぇねぇ、美コちん。もう帰ってもいい？\nオレ、疲れちゃったよー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, hey, Miko-chin. Can I go home now? I'm totally beat...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,8 +150,8 @@
   "offset": 342,
   "jp": "「……どこ触ろうとしながら喋ってんだ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...And just what are you trying to touch while you're talking!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "offset": 389,
   "jp": "「決まってんじゃん、美コちんのＤ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Isn't it obvious? Your D, Miko-chin...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,8 +174,8 @@
   "offset": 432,
   "jp": "「とっとと帰らんか～～いっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Get your butt hoooome!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,8 +186,8 @@
   "offset": 469,
   "jp": "{T:AB828080}「２学期になったら、会おうね～～っ」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:AB828080}See you next semesterrr!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -198,8 +198,8 @@
   "offset": 518,
   "jp": "「会いたくねーわ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I don't wanna see you!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "offset": 554,
   "jp": "「俺……天満ちゃんを……傷つけちまった……のか……\nくそっ、何てこった！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Did I... hurt... Tenma-chan...? Dammit, what have I done!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "offset": 632,
   "jp": "「播磨さん、そんなに気にしなくても……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-san, you don't have to be so hard on yourself...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -260,8 +260,8 @@
   "offset": 686,
   "jp": "「放っておきたまえ、八雲君っ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Leave him be, Yakumo-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,8 +272,8 @@
   "offset": 721,
   "jp": "「でも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,8 +284,8 @@
   "offset": 738,
   "jp": "「心配することないわ。\nそのうち、勝手に立ち直るから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's no need to worry. He'll get over it on his own sooner or later.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -296,8 +296,8 @@
   "offset": 796,
   "jp": "「そ、そうですか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Oh, I see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -308,8 +308,8 @@
   "offset": 823,
   "jp": "「いつまでも教室にいても意味ないし、\nそろそろ帰るとするか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No point hanging around the classroom forever. Guess it's about time we headed home.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "offset": 887,
   "jp": "「うむっ、それがよかろう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Indeed! That would be best!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -332,8 +332,8 @@
   "offset": 920,
   "jp": "「くぅっ……{T:AC828080}俺ってヤツは……ひどすぎるぜぇ……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ngh... {T:AC828080}I'm the worst... The absolute worst...{t}",
+  "status": "done",
   "notes": ""
  }
 ]

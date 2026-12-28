@@ -22,8 +22,8 @@
   "offset": 11,
   "jp": "「天満は言ったわ、ケリをつけるって。\nよっぽど自信があるんでしょうね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma said it herself: she's going to settle this. She must be terribly sure of herself...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "offset": 89,
   "jp": "「でも……この強引な推理はちょっとねー。\n悪いけど、あなたのために突っ込ませてもらうわよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But... these deductions are a bit of a stretch. Sorry, but I'm going to pick them apart for your own good.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 192,
   "jp": "「ちょっといいかしら、天満」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "May I say something, Tenma?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 234,
   "jp": "「なぁに、愛理ちゃん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What is it, Eri-chan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 263,
   "jp": "「最初の烏丸君の事件はどうして学校で起きたの？\nそもそも、なぜ烏丸君は学校にいたの？\nそれを今鳥君は、どうやって知ったの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why did the first case, Karasuma-kun's, happen at school? Why was he even at school to begin with? And how did Imadori-kun find out he was there?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 390,
   "jp": "「あわわ、そんなにたくさん答えるの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eeep! I have to answer all of that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 442,
   "jp": "「ちと待てコラ。塚本が困ってるじゃねぇか。\n友だち甲斐のない女だぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hold it right there. Can't ya see you're givin' Tsukamoto a hard time? Some friend you are.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 514,
   "jp": "「……じゃあ何？　アンタは\n今鳥君の事件の犯人だって認めるの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Oh? Then do you admit that you're a culprit in Imadori-kun's case?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "offset": 582,
   "jp": "「それとこれとは話が別だろーが」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's got nothin' to do with this!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,8 +188,8 @@
   "offset": 619,
   "jp": "「別じゃないわよ。全部の事件が繋がってるんでしょ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It has everything to do with it. All the cases are connected, aren't they?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "offset": 674,
   "jp": "「うっ！　うーむ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urk! Hmmm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,8 +212,8 @@
   "offset": 701,
   "jp": "「なんなのよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What is his problem...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,8 +224,8 @@
   "offset": 724,
   "jp": "「まだあるわ。\n人数分のサービスチケットは何だったの？\nどうして６枚なくなったの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm not finished. What about those service tickets, exactly enough for all of us? Why did 6 of them go missing?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,8 +236,8 @@
   "offset": 811,
   "jp": "「ええっと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ummm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,8 +248,8 @@
   "offset": 832,
   "jp": "「それにヒゲは、今鳥君が飲んだものが\nスパイスだと知ってたの？\nドリンクだと思ってたの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And did Whiskers know that what Imadori-kun drank was spice? Or did he think it was an energy drink?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,8 +272,8 @@
   "offset": 934,
   "jp": "「おいおい……かわいそーだぞ、塚本が」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, c'mon... Poor Tsukamoto.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,8 +284,8 @@
   "offset": 977,
   "jp": "「あわわわわ～っ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Awawawawaaa...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -296,8 +296,8 @@
   "offset": 1004,
   "jp": "「……私は別に責めてるんじゃないのよ。\n今まで一生懸命推理してきた天満のこと、\n立派だと思ってるくらい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I'm not trying to attack you. You've worked so hard on your deductions, Tenma. If anything, I admire you for it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -308,8 +308,8 @@
   "offset": 1111,
   "jp": "「なっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wha--!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "offset": 1126,
   "jp": "「じゃ、どうして……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then why...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -332,8 +332,8 @@
   "offset": 1153,
   "jp": "「簡単なことよ……。ウラを取ってほしいの！\nそれがなければ推理は推理のまま。\n永遠に真実とは呼べないわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's quite simple... I want you to back it up with proof! Without that, a deduction is only a deduction. You can never call it the truth!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -344,8 +344,8 @@
   "offset": 1262,
   "jp": "「はわわわわわわ～っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hawawawawawaaa!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,8 +356,8 @@
   "offset": 1293,
   "jp": "「うっ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urk...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -368,8 +368,8 @@
   "offset": 1310,
   "jp": "「……ごめんなさい。\n言おうかどうか迷ったんだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I'm sorry. I wasn't sure whether I should say it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,8 +380,8 @@
   "offset": 1370,
   "jp": "「……ありがと、愛理ちゃん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Thank you, Eri-chan.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -392,8 +392,8 @@
   "offset": 1403,
   "jp": "「えっ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -404,8 +404,8 @@
   "offset": 1418,
   "jp": "「そんなにわたしのコト\n考えてくれてたなんて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I had no idea you cared about me that much...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -416,8 +416,8 @@
   "offset": 1472,
   "jp": "「……分かってくれたみたいね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...It looks like she understands.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -428,8 +428,8 @@
   "offset": 1507,
   "jp": "「愛理ちゃんも立派な女子高生探偵ね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're a fine schoolgirl detective yourself, Eri-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -440,8 +440,8 @@
   "offset": 1550,
   "jp": "「……え？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Excuse me?",
+  "status": "done",
   "notes": ""
  }
 ]

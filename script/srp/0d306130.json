@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「美琴、晶。さっさと帰るわよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mikoto, Akira. Come along, we're going home.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 53,
   "jp": "「うん。そうだな……でも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah. I guess so... But...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 88,
   "jp": "「何よ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But what?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 103,
   "jp": "「今鳥はともかく、あっちの方で\n真っ白に燃え尽きている男どもはどうするんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Forget Imadori. What do we do about those guys over there, the ones who've burned out to pure white ash?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 192,
   "jp": "「天満が烏丸君のことを思い出して\nショックを受けた播磨君と、\n八雲が天満のことばかり懸命に気遣っているのが\nショックの花井君のことね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You mean Harima-kun, in shock because Tenma remembered Karasuma-kun, and Hanai-kun, in shock because Yakumo is busy caring only for Tenma.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 339,
   "jp": "「高野のくせに、セリフ長いよ。\nしかも、思いっ切り説明セリフ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's a long line for you, Takano. And it's pure exposition, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -131,8 +131,8 @@
   "offset": 409,
   "jp": "「どっちも面倒くさいわ。置いていきましょう。\n天満たちは、とっくに帰っちゃったみたいだし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "They're both too much trouble. Let's leave them here. Tenma and Yakumo seem to have gone home ages ago.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -143,8 +143,8 @@
   "offset": 503,
   "jp": "「それがいい、か……よし、帰ろう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe that's for the best... Okay, let's go.",
+  "status": "done",
   "notes": ""
  }
 ]

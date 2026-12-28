@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「今鳥に電話……だけは絶対にイヤだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Call Imadori...? That's the one thing I'm never, ever doing!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 61,
   "jp": "「そんなに力強く拒否せんでも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There is no need to refuse quite so forcefully...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 100,
   "jp": "「だって、とことんイヤなんだもん！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But I really, really, REALLY don't want to!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 143,
   "jp": "「分かった、分かった。今鳥には僕が連絡しよう。\nお前は沢近君にでも連絡しろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Very well, very well. I shall contact Imadori. You may contact Sawachika-kun or someone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 232,
   "jp": "「姉さんのケータイに番号が登録してあると思いま\nすから……高野先輩には私が連絡します」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I think the number is saved in my sister's phone... so I'll contact Takano-senpai.",
+  "status": "done",
   "notes": ""
  }
 ]

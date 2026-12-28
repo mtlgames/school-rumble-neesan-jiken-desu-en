@@ -30,8 +30,8 @@
   "offset": 11,
   "jp": "「おーい、塚本さーん。\nわたしに何か聞きたいことがあったんだよね？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yoo-hoo, Tsukamoto-saaan. Wasn't there something you wanted to ask me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 92,
   "jp": "「あっ……そうでした。\nちょっと、聞き込みしたいんですけど、いいですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... That's right! I'd like to ask you a few questions. Is that okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 170,
   "jp": "「うわー、聞き込みって、ちょっとドキドキ♪\nなんだかドラマみたいだねー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ooh, being questioned makes my heart race a little♪ It's just like a TV drama!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 246,
   "jp": "「それでは……えー、ゴホン……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now then... Er, ahem...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 283,
   "jp": "「あのー、姉ヶ崎先生……\n２－Ｃの烏丸君はご存知ですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ummm, Anegasaki-sensei... Do you know Karasuma-kun from 2-C?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -118,8 +118,8 @@
   "offset": 345,
   "jp": "「烏丸君？　うん、知ってるよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun? Mm-hmm, I know him!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   "offset": 380,
   "jp": "「今日、朝いちのお客さんだから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He was my very first customer this morning.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -142,8 +142,8 @@
   "offset": 417,
   "jp": "「えっ！？\n烏丸君、保健室に来たんですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh!? Karasuma-kun came to the nurse's office?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,8 +174,8 @@
   "offset": 474,
   "jp": "「おね……じゃなくて、先生。\n詳しい話を聞かせてもらえないッスか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Onee... I mean, Sensei. Could you give us the details?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,8 +186,8 @@
   "offset": 546,
   "jp": "「うーんとねー。\n正確に言えば、保健室に来たんじゃなくて、\n来てたっていうか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's seee... To be exact, he didn't so much come to the nurse's office as he was already here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -198,8 +198,8 @@
   "offset": 631,
   "jp": "「そこのベッドに寝てたんだよねー。\nたぶん、わたしが来る前から、ずっと」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He was asleep in that bed over there. I think he'd been there since long before I came in.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -210,8 +210,8 @@
   "offset": 707,
   "jp": "「あいつ……学校に寝泊まりしてたのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What, was he sleepin' over at school or somethin'?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -222,8 +222,8 @@
   "offset": 752,
   "jp": "「うん、そうみたい。\nそれでわたし、驚いちゃって……。\nほら、学校ってよく、出るっていうじゃない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mm, it looks that way. It gave me such a fright... You know how they always say schools are, well, haunted?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,8 +234,8 @@
   "offset": 855,
   "jp": "「出るって、幽霊ッスか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Haunted? You mean, like, ghosts?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -260,8 +260,8 @@
   "offset": 897,
   "jp": "「ま、あいつならそう見えなくはないな。\n教室でも、いるかいないか分からねーし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, I can see how you'd take that guy for one. Even in class, ya can't tell if he's there or not.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,8 +272,8 @@
   "offset": 979,
   "jp": "「うん。\n考えてみれば、朝から幽霊もないんだけどね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mm-hmm. Though when you think about it, you don't really get ghosts in the morning.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,8 +284,8 @@
   "offset": 1035,
   "jp": "「でも、その時は思わず聞いちゃったの。\nあなた、幽霊じゃありませんか……って」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But right then, I just couldn't help asking him. \"You wouldn't happen to be a ghost, would you?\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -296,8 +296,8 @@
   "offset": 1117,
   "jp": "「そしたら、彼……\nいきなりムクって起きあがって、\nそのまま出て行っちゃった」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And then he... popped right up out of bed and walked straight out the door.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -308,8 +308,8 @@
   "offset": 1198,
   "jp": "「なるほど……。\nとりあえず、足取りだけは掴めたぜ。\nなあ、塚本……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see... Well, at least we know where he's been now. Right, Tsukamoto...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "offset": 1273,
   "jp": "「播磨君、事件解決よ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun, the case is solved...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -332,8 +332,8 @@
   "offset": 1304,
   "jp": "「なにぃーーーっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Say whaaat!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -344,8 +344,8 @@
   "offset": 1331,
   "jp": "「おい、塚本……。\n今の話だけで、何が分かったっていうんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hold on, Tsukamoto... What the heck could you figure out from just that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,8 +356,8 @@
   "offset": 1397,
   "jp": "「真実が思わぬところに潜んでいる……。\nそう……\n姉ヶ崎先生のなにげない会話の中にも」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The truth lurks where you least expect it... Yes... even in Anegasaki-sensei's casual conversation!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -368,8 +368,8 @@
   "offset": 1486,
   "jp": "「今の話で重要なポイント……。\nそれはズバリ、家に帰らなかったということよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The key point in her story... is precisely the fact that he didn't go home!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,8 +380,8 @@
   "offset": 1568,
   "jp": "「烏丸君にはおそらく、\n学校に泊まらざるを得ない事情があった。\nそれは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun must have had a reason why he had no choice but to stay at school. And that reason was...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -392,8 +392,8 @@
   "offset": 1647,
   "jp": "「それは……なんだ？\nまさか、あいつの家族が、\nどっかの組織に狙われていたとか……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Was... what? Don't tell me his family was bein' hunted by some kinda organization...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -404,8 +404,8 @@
   "offset": 1736,
   "jp": "「チッチッチ！\nそんな現実離れしたことじゃなくて、\nもっと身近な問題……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsk, tsk, tsk! Nothing so far-fetched as that! It was a much more everyday problem...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -416,8 +416,8 @@
   "offset": 1813,
   "jp": "「出るのよ、おうちにお化けが！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "His house is haunted!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -428,8 +428,8 @@
   "offset": 1850,
   "jp": "「身近な問題なのか……それ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's an everyday problem...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -440,8 +440,8 @@
   "offset": 1885,
   "jp": "「季節は夏……。\n烏丸家にはお化け屋敷から抜け出したように、\nどこからかウジャウジャと妖怪が……\nヒュ～～～、ドロドロドロ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The season is summer... Like something out of a haunted house, swarms of ghouls come creeping into the Karasuma home... Whooooosh... Oooooh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -452,8 +452,8 @@
   "offset": 2015,
   "jp": "「なんだかゴキブリみてぇだな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You make 'em sound like cockroaches...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -464,8 +464,8 @@
   "offset": 2054,
   "jp": "「烏丸君はきっと、夏休みの間は\n誰もいない学校で寝泊まりするつもりだったのね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sure Karasuma-kun meant to spend his whole summer vacation sleeping at school, where there's nobody around.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "offset": 2136,
   "jp": "「でも、姉ヶ崎先生のひと言で、\n彼は気づいてしまったの……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But one little remark from Anegasaki-sensei made him realize...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -488,8 +488,8 @@
   "offset": 2200,
   "jp": "「学校にも、幽霊がいるってことに！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That there are ghosts at school, too!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -500,8 +500,8 @@
   "offset": 2241,
   "jp": "「ひとりでに鳴り出す、音楽室のピアノ。\nカタカタと動き出す、理科室の骨格標本。\n学校といえば、怪談の宝庫じゃない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The music room piano that plays by itself! The science room skeleton that goes clickety-clack! Schools are a treasure trove of ghost stories!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,8 +512,8 @@
   "offset": 2360,
   "jp": "「繊細な心を持つ烏丸君は、\nショックのあまり、心臓発作を起こして……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And poor, sensitive Karasuma-kun got such a shock that his heart gave out...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -524,8 +524,8 @@
   "offset": 2434,
   "jp": "「教室で息絶えたの……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And he breathed his last in the classroom...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -536,8 +536,8 @@
   "offset": 2463,
   "jp": "「天満ちゃん、相変わらず飛ばしてるぜ。\n俺もついてくのがやっとだ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma-chan's off to the races, as usual. It's all I can do to keep up...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -548,8 +548,8 @@
   "offset": 2537,
   "jp": "「ここは助手として、何を言うべきか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "As her assistant, what oughta be my next line here...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -560,8 +560,8 @@
   "offset": 2582,
   "jp": "烏丸は繊細じゃないだろ\n先生に聞く\n幽霊怖ぇー{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma ain't that sensitive\\nAsk the nurse\\nGhosts are scary, man",
+  "status": "done",
   "notes": ""
  }
 ]

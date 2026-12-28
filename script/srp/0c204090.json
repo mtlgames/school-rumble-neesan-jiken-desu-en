@@ -23,8 +23,8 @@
   "offset": 11,
   "jp": "「……いない……残念だわ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...He's not here... What a pity...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -35,8 +35,8 @@
   "offset": 46,
   "jp": "「入ってそのまま出て行くわけにもいかないし\n仕方ないわ。ティータイムにしましょう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I can't very well walk in and walk straight back out. It can't be helped. I'll make it teatime.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 132,
   "jp": "「窓の向こうを人々が行ったり来たり……\n学校で見たような子も、ちらほら」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "People coming and going on the other side of the window... and here and there, a face I think I've seen at school.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 217,
   "jp": "「こうしていると……張り込みみたいね？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sitting here like this... it's just like a stakeout, isn't it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 262,
   "jp": "「うん、これはこれで立派な捜査だわ。\nしばらくここで粘ってみよう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, this is a perfectly respectable investigation in its own right. I'll stick it out here for a while...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 336,
   "jp": "「サボってないわよね、私……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm not slacking off, am I...?",
+  "status": "done",
   "notes": ""
  }
 ]

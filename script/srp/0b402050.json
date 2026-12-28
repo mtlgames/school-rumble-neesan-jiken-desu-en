@@ -19,8 +19,8 @@
   "offset": 11,
   "jp": "「じゃ、これは返しておくから。\nもう一度、じっくり推敲するんだね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, here are your pages back. Go over it one more time, nice and slow.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 90,
   "jp": "「はい……ありがとうッス……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Right... Thank you, sir...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,8 +56,8 @@
   "offset": 125,
   "jp": "「で……これ、どうするよ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So... what do I do with this thing?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -81,8 +81,8 @@
   "offset": 169,
   "jp": "「心境としちゃ、この場で破り捨てたいが……\n時間を取ってくれた編集さんに失礼だしな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I feel like rippin' it up right here... but that'd be rude to my editor after he made time for me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 257,
   "jp": "「とりあえず、いったん外で頭を冷やそう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Guess I'll go outside and cool my head first.",
+  "status": "done",
   "notes": ""
  }
 ]

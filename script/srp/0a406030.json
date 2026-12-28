@@ -25,8 +25,8 @@
   "offset": 11,
   "jp": "「今日いちばんおいしかったカレーといえば…いろんな\nのがあって、どれもおいしかったけど……\nなぜかわたしには、メルカドのカレーがいちばんなんだ\nよなぁ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The yummiest curry I had today... There were all kinds, and they were all good, but... for some reason, Mercado's is always number one for me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -37,8 +37,8 @@
   "offset": 169,
   "jp": "「あの田舎っぽい懐かしい感じの味がいいんだよね。\n懐かしいって言っても、何が懐かしいんだかよくわかん\nないんだけど……素朴な感じってゆーのかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I love that homey taste that takes you back. I don't really know what it takes me back TO, but... it's simple and down-to-earth, I guess?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 318,
   "jp": "「……てことは、わたしって、田舎っぽい素朴な感じの\n味が好きなのかな？　美コちゃんや愛理ちゃんもよく食\nべてるけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...So does that mean I like homey, simple flavors? Miko-chan and Eri-chan eat there a lot, too, though...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 441,
   "jp": "「……てことは\nみんな素朴な感じの味が好きなのかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...So does everybody like simple flavors?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 499,
   "jp": "「よくわかんないや。\n家に帰ったら八雲に聞いてみよー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I don't really get it. I'll ask Yakumo when I get home!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 557,
   "jp": "「そういえば、メルカドで愛理ちゃんとけんかしちゃっ\nたけど、愛理ちゃんどうしてるかな……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Speaking of Mercado, that's where I had that fight with Eri-chan... I wonder what she's doing now...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 653,
   "jp": "「まだ怒ってるのかな……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is she still mad...?",
+  "status": "done",
   "notes": ""
  }
 ]

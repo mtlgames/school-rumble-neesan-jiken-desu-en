@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「でも……烏丸君の次の被害者は\n今鳥君だったわよね？\nそれはどう説明するの、天満？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But... the next victim after Karasuma-kun was Imadori-kun, wasn't it? How do you explain that, Tenma?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 105,
   "jp": "「それは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Because of...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 124,
   "jp": "「烏丸君を手にかけた人とは別に犯人がいるのよ。\n烏丸君の事件と同一犯と思わせるのが犯人の目的。\nそのために同じ手口を使ったんだわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's another culprit, besides the one who got Karasuma-kun! They wanted us to think it was the same person as in Karasuma-kun's case. That's why they did it the same way.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 257,
   "jp": "「じゃあ、この事件の犯人は誰なの！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then who's the culprit in this case!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 300,
   "jp": "「今鳥君を倒した犯人は……あなたよ！\n播磨君っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The culprit who took down Imadori-kun... is you! Harima-kun!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 365,
   "jp": "「俺か！　俺なのか！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Me!? It was me!!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 394,
   "jp": "「そうよ！\nあなたは、倒れている烏丸君の姿を見ている。\nつまり、犯行の手口を熟知していたんだわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's right! You saw Karasuma-kun lying there. In other words, you knew exactly how the crime was done!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 506,
   "jp": "「ま、また、無理な推理を……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Th-There she goes, stretching it again...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 541,
   "jp": "簡単に手口が分かるか？\n播磨は塚本と一緒にいた\n面白いから続けさせよう{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Is it that easy to tell how?\\nHarima was with Tsukamoto\\nThis is fun, so let her go on",
+  "status": "done",
   "notes": ""
  }
 ]

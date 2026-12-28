@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「塚本、目を覚ませ！　妹さんが心配してるぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wake up, Tsukamoto! Your little sister's worried about you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 67,
   "jp": "「播磨さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 88,
   "jp": "「まったく……\nしっかりモノの妹さんに、苦労かけちゃダメだろ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Jeez... You can't make trouble for your sister when she's such a good kid, y'know?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 156,
   "jp": "「違うよ、姉さん……。\n私、苦労だなんて思ってないから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's not true, Nee-san... I don't think of you as trouble...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 216,
   "jp": "「おいおい……真に受けてどーするよ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa, whoa... You weren't supposed to take that seriously.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 259,
   "jp": "「あ……すいません……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... I'm sorry...",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「それじゃあ、烏丸君の捜索開始よ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay! Let the search for Karasuma-kun begin!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 57,
   "jp": "「じゃあ、後でね。何かあったら、携帯に連絡して」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll see you later, then. Call my cell if anything happens.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 117,
   "jp": "「私も行くわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll be going, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,8 +92,8 @@
   "offset": 145,
   "jp": "「よし、あたしたちも行くか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right, shall we get going, too?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,8 +104,8 @@
   "offset": 178,
   "jp": "「うん、行こっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, let's go!",
+  "status": "done",
   "notes": ""
  }
 ]

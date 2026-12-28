@@ -19,8 +19,8 @@
   "offset": 11,
   "jp": "「ここは優しくフェイントで……。\nほっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A nice, gentle feint oughta do it... Hup!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "offset": 66,
   "jp": "「とおっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Toooh!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,8 +92,8 @@
   "offset": 114,
   "jp": "「えっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "offset": 140,
   "jp": "「おっと、時間差だ！\n播磨ペアの裏をかいた、素晴らしい攻撃！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oho, a delayed attack! A splendid play that caught Team Harima completely off guard!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,8 +128,8 @@
   "offset": 206,
   "jp": "「……やるわね、晶」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Not bad, Akira.",
+  "status": "done",
   "notes": ""
  }
 ]

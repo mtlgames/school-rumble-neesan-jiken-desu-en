@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「苦しい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm so full...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,8 +33,8 @@
   "offset": 30,
   "jp": "「全部食べたいと思うけど……\nやっぱり無理かも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'd like to eat it all, but... I don't think I can...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,8 +65,8 @@
   "offset": 97,
   "jp": "「ンン？　なんだなんだ、全然減ってないじゃない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm? What's this, what's this? You've hardly touched it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,8 +77,8 @@
   "offset": 152,
   "jp": "「若いんだからもりもり食べて元気つけなきゃ、恋もで\nきないぞー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're young! If you don't eat up and get your strength, you'll never find love!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,8 +104,8 @@
   "offset": 229,
   "jp": "「あの……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "offset": 246,
   "jp": "「なあに？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,8 +128,8 @@
   "offset": 263,
   "jp": "「お腹が苦しくなっちゃって……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "My stomach's so full it hurts...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,8 +140,8 @@
   "offset": 300,
   "jp": "「ええ！？　半分しか食べてないのに？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!? But you've only eaten half!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 343,
   "jp": "「実はここに来るまでにもうカレーを何皿も……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Actually, I've already had a whole lot of plates of curry before I got here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 394,
   "jp": "「なにそれ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What on earth!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "offset": 415,
   "jp": "「どーしてそんなことやってんのか\n分かんないけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I have no idea why you'd do such a thing, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,8 +188,8 @@
   "offset": 473,
   "jp": "「お腹いっぱいだと分かってるならお店に来るもんじゃ\nないわねー。\n自分が注文したんだから、ちゃんと食べなさい！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If you know you're full, you shouldn't come to a restaurant! You ordered it, so eat it properly!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "offset": 588,
   "jp": "「ど、どうしよう……\n姉ヶ崎先生ってこんな厳しい時もあるんだ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What do I do...? I didn't know Anegasaki-sensei could be this strict...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,8 +212,8 @@
   "offset": 658,
   "jp": "「ちょっと厳しく言いすぎたかナ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Was I a little too hard on you...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,8 +224,8 @@
   "offset": 699,
   "jp": "「カレーがかわいそうだから、ガンバって食べてあげて\nね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Think of the poor curry, and do your best to eat it up, okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,8 +236,8 @@
   "offset": 761,
   "jp": "「はい、ごめんなさい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, Sensei. I'm sorry...",
+  "status": "done",
   "notes": ""
  }
 ]

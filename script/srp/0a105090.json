@@ -24,8 +24,8 @@
   "offset": 7,
   "jp": "「さて、食べながらでいいから聞いてくれるかな。\n今後の捜査の方針なんだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now then. Keep eating, but listen. About the direction of our investigation from here on...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,8 +52,8 @@
   "offset": 100,
   "jp": "「何、晶ちゃん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What is it, Akira-chan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -64,8 +64,8 @@
   "offset": 121,
   "jp": "「捜査対象を生徒だけじゃなく教師まで広げた方がいい\nと思う」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I think we should look beyond the students. We should include the teachers.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,8 +76,8 @@
   "offset": 185,
   "jp": "「それって……先生の中に犯人がいるってこと？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You mean... one of the teachers is the culprit?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,8 +101,8 @@
   "offset": 245,
   "jp": "「まさか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It can't be!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,8 +113,8 @@
   "offset": 260,
   "jp": "「犯人とは得てして意外な人物なのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The culprit is often the last person you'd expect.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "offset": 310,
   "jp": "「ドラマじゃないんですから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This isn't a TV drama...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,8 +150,8 @@
   "offset": 347,
   "jp": "「いくらなんでもそれは有り得ないよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come on, there's no way that could happen.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "offset": 388,
   "jp": "「そうかな……。\nあらゆる可能性を排除して、最後に残った選択肢がどん\nなに有り得ないと思われることでも、それこそが真実で\nあるという言葉もあるよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I wonder... \"When you have eliminated the impossible, whatever remains, however improbable, must be the truth.\" So the saying goes.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,8 +174,8 @@
   "offset": 536,
   "jp": "「ホームズの台詞ですね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's a line from Holmes, isn't it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,8 +186,8 @@
   "offset": 565,
   "jp": "「なるほど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ohhh, I see!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -198,8 +198,8 @@
   "offset": 582,
   "jp": "「ちょっと強引なんじゃ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Isn't that a bit of a leap...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -222,8 +222,8 @@
   "offset": 624,
   "jp": "「なら、教師連中にも話を聞きに行ってみるか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then how about we go talk to the teachers, too?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,8 +234,8 @@
   "offset": 673,
   "jp": "「そうだね。\nじゃあ、まずは誰から話を聞こうかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good idea! Then who should we talk to first...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -246,8 +246,8 @@
   "offset": 731,
   "jp": "刑部先生\n姉ヶ崎先生\n谷先生{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Osakabe-sensei\\nAnegasaki-sensei\\nTani-sensei",
+  "status": "done",
   "notes": ""
  }
 ]

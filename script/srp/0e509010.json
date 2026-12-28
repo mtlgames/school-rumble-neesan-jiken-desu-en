@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "捜索開始",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "The Search Begins",
+  "status": "done",
   "notes": ""
  },
  {
@@ -36,8 +36,8 @@
   "offset": 18,
   "jp": "「塚本たち、どこへ行くかは言ってなかったのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Didn't Tsukamoto and the others say where they were goin'?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
   "offset": 80,
   "jp": "「はい。行き先は告げずに出て行きました」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No. They left without telling me where.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 125,
   "jp": "「となると、行きそうな場所を片っ端から当たるしか\n捜し出す方法はねぇな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then the only way to find 'em is to hit every place they might go, one after another.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 201,
   "jp": "「はい、そうなりますね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, I suppose so.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "offset": 230,
   "jp": "「とは言っても、俺には皆目\n見当が付かねぇんだよな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thing is, I ain't got the slightest idea where to look.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "offset": 286,
   "jp": "「妹さん、アンタが行き先を決めてくれ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Little Sis, you decide where we're goin'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "offset": 329,
   "jp": "「わ、私がですか……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "M-Me...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 358,
   "jp": "「そうですね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let me see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 381,
   "jp": "矢神坂へ\nＹＡＧＡＭＩ銀座へ\n裏路地へ{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "To Yagamizaka\\nTo Yagami Ginza\\nTo the back alleys",
+  "status": "done",
   "notes": ""
  }
 ]

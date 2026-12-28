@@ -25,8 +25,8 @@
   "offset": 9,
   "jp": "「晶、私に何か手伝えることない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Akira, is there anything I can do to help?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,8 +53,8 @@
   "offset": 55,
   "jp": "「ん……そうね……。\nじゃあ花井君の鼓動を確認できる？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm... Let's see... Could you check Hanai-kun for a heartbeat?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,8 +65,8 @@
   "offset": 115,
   "jp": "「分かったわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 143,
   "jp": "「……くっ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Damn it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -117,8 +117,8 @@
   "offset": 175,
   "jp": "「美琴を安心させてあげなきゃ……。\n花井君の心臓、まさかとは思うけど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I have to put Mikoto's mind at ease... Hanai-kun's heart can't really have stopped, but still...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -129,8 +129,8 @@
   "offset": 249,
   "jp": "「あっ！　間違いない、動いてる！\n美琴、晶。\n花井君の心臓、ちゃんと動いてるわよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah! There's no mistake, it's beating! Mikoto, Akira, Hanai-kun's heart is beating just fine!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -141,8 +141,8 @@
   "offset": 334,
   "jp": "「えっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -153,8 +153,8 @@
   "offset": 349,
   "jp": "「良かった」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's good.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -165,8 +165,8 @@
   "offset": 366,
   "jp": "「……わ、分かってるって……。\nだ、誰も花井が死んだなんて思ってねーよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I-I knew that... N-Nobody thought Hanai was dead or anything.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "offset": 442,
   "jp": "「もう一ついい？\n花井君の口の中、見てほしいんだけど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "One more thing. Would you look inside Hanai-kun's mouth?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,8 +189,8 @@
   "offset": 500,
   "jp": "「口の中？　ええ、いいわ。\nえっと、どれどれ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "His mouth? Yes, all right. Now then, let's have a look...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -201,8 +201,8 @@
   "offset": 556,
   "jp": "「わわーっ！！\nな、ナニ、この匂い～！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ugh, eww!! Wh-What is that smell!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -213,8 +213,8 @@
   "offset": 602,
   "jp": "「ど、どーした、沢近？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What's wrong, Sawachika?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -225,8 +225,8 @@
   "offset": 631,
   "jp": "「ももも物凄い匂いが……\nコホッ、コホッ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It r-r-really reeks... Koff, koff...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "offset": 681,
   "jp": "「やっぱり……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I thought so...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -249,8 +249,8 @@
   "offset": 702,
   "jp": "「え……高野、分かってたのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? You knew about this, Takano?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -261,8 +261,8 @@
   "offset": 739,
   "jp": "「ううん。でも今鳥君の時と同じね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No. But it's the same as it was with Imadori-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -273,8 +273,8 @@
   "offset": 778,
   "jp": "「んもー、先に言ってよ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Honestly! You could have told me that first!",
+  "status": "done",
   "notes": ""
  }
 ]

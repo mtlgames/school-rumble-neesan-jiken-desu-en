@@ -26,8 +26,8 @@
   "offset": 9,
   "jp": "「もしかして、あたしを本気で怒らせようとしてる？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Are you seriously trying to make me mad?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,8 +56,8 @@
   "offset": 73,
   "jp": "「べーつにー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Not reallyyy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 92,
   "jp": "「ったく……何考えてんだよ……アンタ、\nたまには真面目にやってみようとか思わないのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Jeez... What goes on in that head of yours...? Don't you ever feel like getting serious for once?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 184,
   "jp": "「オレはいつだって真面目だぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm always serious.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "offset": 230,
   "jp": "「な、何だよ、こいつ。開き直ったのか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What's with this guy? Now he's not even trying to hide it!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -117,8 +117,8 @@
   "offset": 277,
   "jp": "「いつだってオレの頭は美コちんのＤのことで一杯さ。\nどうやって拝もうか、どうやって触ろうかって」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "My head is always full of your D, Miko-chin. Like, how do I get a look at it, how do I get a feel of it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -129,8 +129,8 @@
   "offset": 377,
   "jp": "「一瞬でも、こいつに悪いことをしたなんて思った\nあたしがバカだったよ……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I was an idiot to feel bad about this guy for even one second...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -141,8 +141,8 @@
   "offset": 457,
   "jp": "「だから～、もうちょっと、美コちんのそばに\n寄ってもいいだろう？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sooo, it's cool if I get a little closer to you, right, Miko-chin?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -153,8 +153,8 @@
   "offset": 527,
   "jp": "「よくないっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, it will!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -165,8 +165,8 @@
   "offset": 550,
   "jp": "「つれないこと言うなよな～。\nオレと美コちんの仲じゃんかよ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't be so cooold. After everything we are to each other, Miko-chin?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "offset": 616,
   "jp": "「どんな仲だ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And what exactly are we!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,8 +189,8 @@
   "offset": 639,
   "jp": "「親密な仲」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Super close.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -201,8 +201,8 @@
   "offset": 656,
   "jp": "「アンタと親密になった憶えはない！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I don't remember ever getting close to you!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -213,8 +213,8 @@
   "offset": 699,
   "jp": "「じゃ、今から親密になろーぜー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then let's get close right nooow!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -225,8 +225,8 @@
   "offset": 736,
   "jp": "「ええぃ！　寄るなっ、カレー臭いっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Grr! Don't come any closer, you reek of curry!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "offset": 781,
   "jp": "逃げつづける\n思い切り殴る\n無視する{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Keep running away\\nHit him as hard as I can\\nIgnore him",
+  "status": "done",
   "notes": ""
  }
 ]

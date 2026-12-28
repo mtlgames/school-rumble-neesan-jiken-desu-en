@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「怪我はないか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You hurt?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 41,
   "jp": "「は、はい……大丈夫です」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-No... I'm all right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 72,
   "jp": "「そいつは良かった。\n立てるか？　手を貸すぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good to hear. Can ya stand? Here, gimme your hand.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 122,
   "jp": "「あ、ありがとう……ございます」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Th-Thank you... very much.",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「ねぇ、播磨君はどう思う？\nこの２－Ｃのビン……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Harima-kun, what do you think? About this 2-C bottle...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 72,
   "jp": "「う～む……\n２－Ｃのために用意してあった入れ物……かな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm... Maybe it's a container somebody set aside for 2-C...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 138,
   "jp": "「つまり、化学の実験とかで使う物だ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y'know, the kinda thing they use for chemistry experiments and stuff.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 179,
   "jp": "「あ～なるほどね！\nそっかぁ、授業用のってクラス名書いてあるよね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ohhh, I get it! Right, the ones for class have the class name written on them!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 251,
   "jp": "「播磨君、かしこい！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun, you're so smart!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 289,
   "jp": "「でも……そうだとすると……\n犯人は先生かもしれないってこと！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But... if that's true... does that mean the culprit could be a teacher!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 359,
   "jp": "「そんな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh no...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -146,8 +146,8 @@
   "offset": 387,
   "jp": "「でも、ビンにはスパイスが入ってたのよ。\nやっぱり化学の実験用じゃないんじゃない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But there was spice in that bottle. It can't really be for chemistry experiments, can it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   "offset": 475,
   "jp": "「ん～、それもそうだよねー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm, that's true, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "offset": 517,
   "jp": "「スパイスなら調理実習用だ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If it's spice, then it's for cooking class!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -206,8 +206,8 @@
   "offset": 559,
   "jp": "「単純な発想ね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What a simple mind.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -230,8 +230,8 @@
   "offset": 589,
   "jp": "「なんにしても、学校行ってみたら\nいーんじゃねーか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Either way, why don't we just go to school and see?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "offset": 647,
   "jp": "「そうね、２－Ｃの教室に行けば\n何かわかるかもしれないわよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good idea. If we go to classroom 2-C, we may find something out.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -254,8 +254,8 @@
   "offset": 711,
   "jp": "「うん、そうだね！\nじゃあ、矢神高校に移動しよう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, you're right! Okay, let's head for Yagami High!",
+  "status": "done",
   "notes": ""
  }
 ]

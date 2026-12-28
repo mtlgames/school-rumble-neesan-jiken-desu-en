@@ -27,8 +27,8 @@
   "offset": 9,
   "jp": "「へ～、そりゃまたどうして？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ohhh? And how do ya figure that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 53,
   "jp": "「あなた……今日、色んな女の人たちに\n声をかけてたでしょう？\n{T:AF818080}それがなによりの証拠よ！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You... were calling out to all sorts of women today, weren't you? {T:AF818080}That's all the proof I need!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 167,
   "jp": "「あなたは……烏丸君に弱みを握られていると\n思い込んでいたの。\nいつかその弱みをみんなにバラされるかもしれない、\nそんな恐怖を一人勝手に抱いていた……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You... were convinced that Karasuma-kun had some dirt on you. You were scared, all by yourself, that he might spill it to everyone someday...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 321,
   "jp": "「ふんふん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uh-huh, uh-huh.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 338,
   "jp": "「そして、今日、あなたは学校に\n烏丸君を呼び出して、犯行に及んだ……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And so, today, you called Karasuma-kun to the school and did the deed...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 414,
   "jp": "「犯行後、目の上のタンコブがなくなって\nすっかりご機嫌になったあなたは、\n調子に乗って色んな女の人に声をかけた……\nというわけよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "With that thorn in your side gone, you were in such a good mood that you got carried away and called out to all sorts of women... And that's what happened.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,8 +156,8 @@
   "offset": 582,
   "jp": "「天満ちゃん……今鳥のアレは\n別に昨日今日始まったことじゃねぇ。\nありゃ病気だ。\nま、ピュアな君は知らなくていいことだが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma-chan... Imadori didn't just start doin' that yesterday or today. It's a disease. Well, a pure girl like you don't need to know about that...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -168,8 +168,8 @@
   "offset": 710,
   "jp": "「ふーん……。だけどさぁ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm... Yeah, but, like...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -180,8 +180,8 @@
   "offset": 745,
   "jp": "「シッ。……言い分は後で聞きます。\n今はわたしの話を聞いて。続きはまだあるの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Shh. ...I'll hear your excuses later. Listen to my story now. There's still more to come.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -192,8 +192,8 @@
   "offset": 827,
   "jp": "{T:B0818080}「……ま、いっか。\nなんか知んねーけど面白そうだし」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:B0818080}...Eh, whatever. Dunno what's goin' on, but it sounds kinda fun.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "offset": 891,
   "jp": "「コホン。\n次に、第二の事件は、海で起こりました」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ahem. Next, the second case took place at the beach.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "offset": 945,
   "jp": "「その時の被害者は、今鳥君……。\n第一の事件の犯人です」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The victim that time was Imadori-kun... The culprit of the first case.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -228,8 +228,8 @@
   "offset": 1005,
   "jp": "「あの時は\nひでー目にあったぜ。\n目が覚めたら、みんな帰っちゃって\n誰もいねーし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yo, that was totally brutal. When I woke up, everybody'd gone home without me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -252,8 +252,8 @@
   "offset": 1098,
   "jp": "「ははっ、ごめんって」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Haha, I said I was sorry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -264,8 +264,8 @@
   "offset": 1125,
   "jp": "「今鳥君をあんな目に遭わせた言語道断な犯人……\nそれは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The unspeakable, unforgivable culprit who did such a thing to Imadori-kun... is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -290,8 +290,8 @@
   "offset": 1198,
   "jp": "「それは……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That was...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -302,8 +302,8 @@
   "offset": 1219,
   "jp": "「播磨君！　あなたよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun! It was you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -326,8 +326,8 @@
   "offset": 1309,
   "jp": "「…………俺？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "............Me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -338,8 +338,8 @@
   "offset": 1330,
   "jp": "{T:B2818080}「俺かよぉぉぉぉ！？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:B2818080}MEEEEEEEE!?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -350,8 +350,8 @@
   "offset": 1365,
   "jp": "て、天満ちゃん…\n記憶にございません\nアリバイあるんですけど{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "T-Tenma-chan...\\nI have no recollection of that\\nBut I've got an alibi",
+  "status": "done",
   "notes": ""
  }
 ]

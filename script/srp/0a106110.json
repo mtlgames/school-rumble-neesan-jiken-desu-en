@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「ということは……やっぱり、烏丸君は何者かに襲われ\nたんだわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Which means... somebody really did attack Karasuma-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "offset": 75,
   "jp": "「でも、犯人にたどり着くにはまだ情報が足りないよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But we still don't have enough information to find the culprit!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 139,
   "jp": "「さらに聞き込みを続けるしかないな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then we got no choice but to keep on canvassin'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 180,
   "jp": "「うん、次は職員室よ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Right! Next stop, the staff room!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 209,
   "jp": "「よし、行くか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right, let's go.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 230,
   "jp": "「先生、それじゃ、失礼します」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you, Sensei! We'll be going now!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 276,
   "jp": "「二人とも気をつけてね。\nケガしたら、いつでもいらっしゃい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Be careful, you two. If you get hurt, come and see me anytime.",
+  "status": "done",
   "notes": ""
  }
 ]

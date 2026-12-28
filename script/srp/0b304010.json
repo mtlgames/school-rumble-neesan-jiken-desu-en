@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "悪戯な神様",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "The Prankster God",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 20,
   "jp": "「次は何して遊ぼうかな～。\nダイビングは制覇したから……、\nみんなで一緒に遊べるようなものがいいな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What should we play neeext? I've conquered diving, so... I want something we can all play together!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "offset": 136,
   "jp": "「……二人きりの時間もこれまで、か」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...So much for our time alone, huh.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 177,
   "jp": "「あっ、よかったー、\nみんな戻って来てるよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, good! Everybody's back!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "offset": 236,
   "jp": "「ええっ！？　無くした！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat!? You lost them!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 278,
   "jp": "「ちょ、ちょっと、もっと良く捜しなさいよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "W-Wait, look for them more carefully!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 327,
   "jp": "「……あれ？　どうしたんだろ？\nおーい！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Huh? What's going on? Heeey!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -194,8 +194,8 @@
   "offset": 382,
   "jp": "「あ、姉さん。\nおかえりなさい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, Nee-san. Welcome back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -206,8 +206,8 @@
   "offset": 418,
   "jp": "「なに騒いでるの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's all the fuss about?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "offset": 450,
   "jp": "「……海の家のサービスチケットが、\n足りないの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...We're short on service tickets for the beach house.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -249,8 +249,8 @@
   "offset": 502,
   "jp": "「ない！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "They're gone!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -261,8 +261,8 @@
   "offset": 519,
   "jp": "「さっきまでは確かに８枚あったのに、\n今見たら……２枚しかなくて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There were definitely eight of them until a while ago. When I looked just now... there were only two.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -291,8 +291,8 @@
   "offset": 598,
   "jp": "「そりゃどーゆーことだ？\n風にでも飛ばされちまったか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How's that work? Did the wind blow 'em away or somethin'?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -303,8 +303,8 @@
   "offset": 658,
   "jp": "「そんなぁ～！\nアテにしてたのにぃ～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, nooo! And I was counting on them!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -315,8 +315,8 @@
   "offset": 702,
   "jp": "「それはみんな同じよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So were we all!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -327,8 +327,8 @@
   "offset": 731,
   "jp": "「どーする？\n誰がこの２枚を使うか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What do we do? Who gets to use these two...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -339,8 +339,8 @@
   "offset": 775,
   "jp": "「間違いなくモメるな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's gonna be a fight, guaranteed.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -351,8 +351,8 @@
   "offset": 802,
   "jp": "「うーん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,8 +380,8 @@
   "offset": 830,
   "jp": "「……争奪戦、だな。\nこうなってしまっては、それしかなかろう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...A contest, then. Now that it has come to this, there is no other way.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -392,8 +392,8 @@
   "offset": 896,
   "jp": "「けど、何で勝負するわけ？\nあたし、泳ぐのだけは嫌だからね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But what are we gonna compete at? I'm telling you right now, anything but swimming.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -404,8 +404,8 @@
   "offset": 960,
   "jp": "「ううーん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmmm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -416,8 +416,8 @@
   "offset": 981,
   "jp": "「……ビーチバレーは？\nちょうどコートも空いているみたいだし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...How about beach volleyball? The court seems to be free.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -428,8 +428,8 @@
   "offset": 1047,
   "jp": "「それだっ！　それにしよう！　決まりっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's it! Let's do that! It's decided!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -440,8 +440,8 @@
   "offset": 1094,
   "jp": "「ちょ、ちょっと、天満！\n勝手に決めないでよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "W-Wait just a minute, Tenma! Don't go deciding things on your own!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -452,8 +452,8 @@
   "offset": 1146,
   "jp": "「いや……いいな、そのアイデア。\nビーチバレーでペアを組み、\n最後まで勝ち残った二人がチケットを手にする。\n分かりやすくていい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No... I like that idea. We form pairs for beach volleyball, and the last two standing win the tickets. Nice and simple.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -464,8 +464,8 @@
   "offset": 1276,
   "jp": "「ペアを組むだとう！？\n今、そう言ったのか、花井よ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Form pairs!? Is that what you just said, Hanai!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "offset": 1336,
   "jp": "「うおおお！　それだよ、それ！\n天満ちゃんとペアを組むことができれば、\n一緒にバレーで遊べるだけじゃなく、\n海の家でも気兼ねなくくつろげるじゃねーか！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uoooh! That's it, that's it! If I'm paired up with Tenma-chan, we don't just get to play volleyball, we get to kick back at the beach house, too!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -488,8 +488,8 @@
   "offset": 1490,
   "jp": "「じゃあ……クジで組み合わせを決めましょ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then... let's draw lots for the pairs.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -500,8 +500,8 @@
   "offset": 1537,
   "jp": "「この箱の中に、ＡＢＣＤと書かれた紙が\n２枚ずつ入ってるわ。\n同じものを引いた二人がペアを組む……。\nそれでいいかしら」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In this box are slips of paper marked A, B, C and D, two of each. The two who draw the same letter form a pair... Is that all right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,8 +512,8 @@
   "offset": 1659,
   "jp": "「いいでーす！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Fine by meee!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -524,8 +524,8 @@
   "offset": 1680,
   "jp": "「ホント、晶って用意いいわよねー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You really do come prepared, Akira.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -536,8 +536,8 @@
   "offset": 1719,
   "jp": "「ちなみに対戦表も用意してあるわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I also have a tournament chart ready.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -548,8 +548,8 @@
   "offset": 1758,
   "jp": "「抜かりはないということだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You have left nothing to chance, I see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -560,8 +560,8 @@
   "offset": 1793,
   "jp": "「じゃあ、みんな並んで。\n順番に引いていってね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then line up, everyone. Take turns drawing.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -572,8 +572,8 @@
   "offset": 1845,
   "jp": "「はいはい。じゃ、私から引くわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, yes. I'll draw first, then.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -584,8 +584,8 @@
   "offset": 1884,
   "jp": "「私はＡね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm A.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -596,8 +596,8 @@
   "offset": 1901,
   "jp": "「じゃ、次はあたしが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, I'm next...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -608,8 +608,8 @@
   "offset": 1932,
   "jp": "「その次の次は八雲ね！\nその次の次の……次がわたし！　いい？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then the one after the one after that is Yakumo! And the one after the one after... after that is me! Okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -620,8 +620,8 @@
   "offset": 1998,
   "jp": "「……分かっているだろうな、播磨、今鳥。\n闘いはフェアに行こうじゃないか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I trust you understand, Harima, Imadori. Let us have a fair fight.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,8 +632,8 @@
   "offset": 2076,
   "jp": "「たりめーだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Damn right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -657,8 +657,8 @@
   "offset": 2104,
   "jp": "「オレだって、やると決めたからには\nとことんやるぜ。\n狙うは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, once I say I'm in, I'm in all the way. What I'm going for is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -669,8 +669,8 @@
   "offset": 2173,
   "jp": "「美コちんとペアを！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A pair with Miko-chin!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -681,8 +681,8 @@
   "offset": 2200,
   "jp": "「八雲君とペアを！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A pair with Yakumo-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -693,8 +693,8 @@
   "offset": 2225,
   "jp": "「……天満ちゃんとペアを！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...A pair with Tenma-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -705,8 +705,8 @@
   "offset": 2258,
   "jp": "「あっ、わたしはＣだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, I'm C!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -729,8 +729,8 @@
   "offset": 2298,
   "jp": "「よーし！　Ｃだな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Awright! C, got it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -741,8 +741,8 @@
   "offset": 2325,
   "jp": "「……播磨君、どうぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Harima-kun, go ahead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -753,8 +753,8 @@
   "offset": 2352,
   "jp": "「お、おうよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-You got it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -765,8 +765,8 @@
   "offset": 2373,
   "jp": "「いいか、Ｃを引くんだぞ！\nＣだ、ＣＣＣＣ！\n念を込めろ！\n全ての気を指先に集中させるんだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Listen up, me, you're gonna draw C! It's C, C, C, C, C! Concentrate! Focus all your chi in your fingertips!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -777,8 +777,8 @@
   "offset": 2469,
   "jp": "「ムッ……やたらと指に刺さってくる紙があるな……。\nこれは違うな。\n天満ちゃんとのペアを決める紙が、\nこんな尖ったもののわけがねぇ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm... This one slip keeps stabbin' me in the finger... It ain't this one. No way the slip that pairs me up with Tenma-chan would be so pointy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -789,8 +789,8 @@
   "offset": 2603,
   "jp": "「俺と天満ちゃんを繋ぐ赤い糸はどれだ……！？\n触った瞬間にピンと来るはずだ……。\n探せ、探せ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Which one's the red string of fate that ties me to Tenma-chan...!? I'll know it the second I touch it... Search, search...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -801,8 +801,8 @@
   "offset": 2704,
   "jp": "「こっ……これはっ……！\n温かくて、柔らかくて、丸くて、まろやかで、甘くて、\nなんて手触りのいい……！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Th-This is...! It's warm, and soft, and round, and mellow, and sweet, and it feels so damn good...!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -813,8 +813,8 @@
   "offset": 2813,
   "jp": "「神様……これですね！？\n俺と天満ちゃんの愛のキューピッドは！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "God... This is it, right!? The cupid of love for me and Tenma-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -825,8 +825,8 @@
   "offset": 2881,
   "jp": "「これだっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This is the one!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -837,8 +837,8 @@
   "offset": 2902,
   "jp": "「何て書いてあった？\n見せて見せて♪」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What does it say? Let me see, let me see♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -849,8 +849,8 @@
   "offset": 2944,
   "jp": "「フッ……決まってるだろう？\n君と俺とを繋ぐ赤い糸……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heh... Ain't it obvious? It's the red string that ties you and me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -861,8 +861,8 @@
   "offset": 3004,
   "jp": "「あ、Ａだって。\n愛理ちゃんとペアだね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, it says A. You're with Eri-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -873,8 +873,8 @@
   "offset": 3050,
   "jp": "「ガーーーーーーーーーーーーーーーーーン！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "NOOOOOOOOOOOOOOOOOOOO!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -885,8 +885,8 @@
   "offset": 3099,
   "jp": "「なによ、パートナーはヒゲ？　……まぁいいけど。\n足、引っ張んないでよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What, my partner is Whiskers? ...Well, fine. Just don't drag me down.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -897,8 +897,8 @@
   "offset": 3177,
   "jp": "「……カミサマノイヂワル……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...GOD IS A REAL JERK...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -921,8 +921,8 @@
   "offset": 3223,
   "jp": "「一回戦　第一試合\n愛理・播磨　ＶＳ　美琴・花井」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Round 1, Match 1: Eri and Harima VS Mikoto and Hanai",
+  "status": "done",
   "notes": ""
  },
  {
@@ -933,8 +933,8 @@
   "offset": 3277,
   "jp": "「さぁ、いよいよ始まりました、\n海の家サービスチケット争奪戦！\n第一試合は愛理ちゃん・播磨君ペア対\n美コちゃん・花井君ペアです！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And now, at last, the battle for the beach house service tickets begins! Our first match is Eri-chan and Harima-kun versus Miko-chan and Hanai-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -945,8 +945,8 @@
   "offset": 3409,
   "jp": "「なお、実況はわたし、塚本天満。\n解説は塚本八雲でお送りしま～す」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm Tenma Tsukamoto with the play-by-play, and Yakumo Tsukamoto will be your commentatorrr!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -957,8 +957,8 @@
   "offset": 3479,
   "jp": "「え、わ、私……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What? M-Me...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -969,8 +969,8 @@
   "offset": 3504,
   "jp": "「勝ちに行くわよ！\nいいわね、ヒゲ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "We're going to win this! Understood, Whiskers!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -981,8 +981,8 @@
   "offset": 3546,
   "jp": "「たりめーだ！\nお嬢こそ、手ェ抜くんじゃねーぞ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Damn right! You'd better not slack off either, Princess!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -993,8 +993,8 @@
   "offset": 3600,
   "jp": "「天満ちゃんが見てる前で、\nみっともねー試合ができるかよっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma-chan's watchin'! Like hell I'm gonna play a lousy game!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1017,8 +1017,8 @@
   "offset": 3681,
   "jp": "「来い！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1029,8 +1029,8 @@
   "offset": 3696,
   "jp": "「まずは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "First off...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1041,8 +1041,8 @@
   "offset": 3715,
   "jp": "まずは様子見だ\n全力で打つべし！\nここはフェイントで{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "First, feel 'em out\\nHit it with everythin' I've got!\\nTime for a feint",
+  "status": "done",
   "notes": ""
  }
 ]

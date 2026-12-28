@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「天満ちゃんの言うとおりだと思うぜ。\n幽霊怖ぇーからな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I think Tenma-chan's got it right. Ghosts are scary as hell.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 78,
   "jp": "「へぇ……ちょっと意外。\n播磨君が、幽霊を怖がるなんて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh... That's kind of a surprise. I never thought you'd be afraid of ghosts, Harima-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 138,
   "jp": "「俺にだって、怖いモンくらいあるさ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, even I've got things I'm scared of.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 179,
   "jp": "「なんたって、幽霊は人間と違って、\n腕力でなんとかなる相手じゃねーからな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I mean, a ghost ain't like a person. Ya can't just beat one up and be done with it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 268,
   "jp": "「へぇ……。\nそれって、烏丸君とは正反対の意見だねー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ohhh... That's the exact opposite of what Karasuma-kun said.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 326,
   "jp": "「えっ！？\nそれって、どういうことですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh!? What do you mean by that?",
+  "status": "done",
   "notes": ""
  }
 ]

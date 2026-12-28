@@ -20,8 +20,8 @@
   "offset": 11,
   "jp": "「……困ったな。なんていえばいいんだろう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...This is difficult. How should I put it...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 67,
   "jp": "「ん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,8 +77,8 @@
   "offset": 89,
   "jp": "「その、花井先輩は真面目で、いい人だと思う」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, I think Hanai-senpai is a serious person, and a good one.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,8 +89,8 @@
   "offset": 138,
   "jp": "「うんうん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uh-huh, uh-huh.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,8 +101,8 @@
   "offset": 155,
   "jp": "「で、でも、やっぱり……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "B-But, still...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,8 +113,8 @@
   "offset": 186,
   "jp": "「そっか……やっぱり苦手なんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see... So he does make you uncomfortable.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "offset": 223,
   "jp": "「う、うん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Okay...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "offset": 244,
   "jp": "「まぁ、たしかにいくら好意を寄せているっていっても\n花井先輩のはちょっとやりすぎだもんね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, he may be fond of you, but Hanai-senpai does go a bit overboard, doesn't he?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,8 +150,8 @@
   "offset": 338,
   "jp": "「私の場合は、特に……その思いが眼に見えてしまう\nから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Especially for me... since I can actually see those feelings...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "offset": 402,
   "jp": "「花井先輩も、もう少しあの性格を直せば、それなり\nにいいヒトだと思うんだけどな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If he'd just fix that personality of his a little, I think Hanai-senpai would be a pretty nice guy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,8 +174,8 @@
   "offset": 486,
   "jp": "「まぁ、それに気付いていたらいつまでも八雲のこと\nをしつこく追い回さないか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then again, if he'd noticed that, he wouldn't still be chasing you around all the time, Yakumo.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,8 +186,8 @@
   "offset": 566,
   "jp": "「サ、サラったら……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "S-Sarah, really...",
+  "status": "done",
   "notes": ""
  }
 ]

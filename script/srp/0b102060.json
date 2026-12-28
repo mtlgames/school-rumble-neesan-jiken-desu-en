@@ -19,8 +19,8 @@
   "offset": 9,
   "jp": "「け、けどよ、その……補習はどうするんだよ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "B-But, uh, y'know... what about remedial class?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 71,
   "jp": "「そうだぜ。\n二人の愛のお勉強タイムは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah! What about our lovey-dovey study time...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 128,
   "jp": "「なに言ってるの！？\n補習なんかしてる場合じゃないでしょ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What are you talking about!? This is no time for remedial class!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 192,
   "jp": "「何ィ～！？\n烏丸がどうなろうが関係ねーだろ！　……とか\n言ったら余計に嫌われちまうよなぁ。\nやるしかねぇのか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat!? Who gives a damn what happens to Karasuma!? ...Say that, and she'll hate me even more. Guess I gotta do it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,8 +104,8 @@
   "offset": 317,
   "jp": "「……やる気満々ね、天満」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...You're raring to go, Tenma.",
+  "status": "done",
   "notes": ""
  }
 ]

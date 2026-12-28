@@ -20,8 +20,8 @@
   "offset": 11,
   "jp": "「正直、嫌な予感がする……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Honestly, I got a bad feelin' about this...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 53,
   "jp": "「……播磨君、なに、その疑いの目は？\n言いたいことがあるなら聞くけど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Harima-kun, what's with that doubtful look? If you've got something to say, I'm listening.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 136,
   "jp": "「い、いいえ、何もありませんので、ハイ。\nささ……どうぞ続けてください」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-No, ma'am, nothin' at all, ma'am. Please, please... do go on.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 212,
   "jp": "「……じゃあ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Well, then...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 235,
   "jp": "「ほっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Phew.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 248,
   "jp": "「天満ちゃん……君はエスパーかい？\n俺の気持ちを読むなんて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma-chan... Are you psychic? Readin' my feelings like that...",
+  "status": "done",
   "notes": ""
  }
 ]

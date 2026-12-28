@@ -20,8 +20,8 @@
   "offset": 11,
   "jp": "「……姉さんを、追いかけなくちゃ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I have to go after Nee-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 59,
   "jp": "「どこへ行ったんだろう、姉さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Where did you go, Nee-san...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,8 +56,8 @@
   "offset": 100,
   "jp": "「あ、もしかしたら……あそこかも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, maybe... she might be there...",
+  "status": "done",
   "notes": ""
  }
 ]

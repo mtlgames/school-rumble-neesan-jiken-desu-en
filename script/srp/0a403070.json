@@ -27,8 +27,8 @@
   "offset": 7,
   "jp": "「カレー屋巡りは順調？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is the curry crawl going well?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 45,
   "jp": "「うん！\nさっきもね、そこのカレー屋さんに入ったんだよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yep! I just ate at that curry shop over there!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 105,
   "jp": "「上等な感じの味でね、八雲がたまに作ってくれる『高\n級カレー店風カレー』に似てた！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It tasted sort of fancy, just like the \"Fancy Curry Shop-Style Curry\" Yakumo makes sometimes!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 193,
   "jp": "「高級カレー店風カレー？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Fancy Curry Shop-Style Curry?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 224,
   "jp": "「晶ちゃんも食べてみたい？\nなら八雲に頼んどくよ！　今度一緒に食べよっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Want to try it too, Akira-chan? I'll ask Yakumo to make some! Let's all eat it together!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 302,
   "jp": "「ありがとう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -118,8 +118,8 @@
   "offset": 325,
   "jp": "「そうそう、そういえばあのカレー屋さんね、\n変なメニューがあったんだよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, that reminds me! That curry shop had something weird on the menu!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   "offset": 403,
   "jp": "「変なメニュー？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Something weird?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -142,8 +142,8 @@
   "offset": 426,
   "jp": "「うん。\nカレーライスとライスカレーとあるの！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah! They had curry rice AND rice curry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,8 +154,8 @@
   "offset": 478,
   "jp": "「あ、知ってるそれ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh. I know about that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -166,8 +166,8 @@
   "offset": 503,
   "jp": "「知ってるの！？\nじゃあ、あの２つの違いってなんだか分かる？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You do!? Then do you know what the difference is?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -178,8 +178,8 @@
   "offset": 569,
   "jp": "「天満は分からなかったの？　食べたんでしょ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Couldn't you tell, Tenma? You ate there.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "offset": 620,
   "jp": "「だって食べたのは片方だけだから、もう片方は\nどうなってんのか分かんないんだよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But I only had one of them, so I don't know what the other one's like...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,8 +202,8 @@
   "offset": 708,
   "jp": "「なるほど、そうよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see. That would do it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -214,8 +214,8 @@
   "offset": 735,
   "jp": "「晶ちゃん、分かるの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Do you know, Akira-chan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "offset": 764,
   "jp": "「それは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The difference is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -238,8 +238,8 @@
   "offset": 783,
   "jp": "晶ちゃんがヒントをくれる\n晶ちゃんが教えてくれる{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Akira-chan gives me a hint\\nAkira-chan tells me the answer",
+  "status": "done",
   "notes": ""
  }
 ]

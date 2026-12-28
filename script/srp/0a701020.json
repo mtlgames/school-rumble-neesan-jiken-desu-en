@@ -30,8 +30,8 @@
   "offset": 11,
   "jp": "「ああ～～～～～～っ！\nわたしったらなんてコトしちゃったんだろ～～っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aaaaaaah! What have I dooone!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -42,8 +42,8 @@
   "offset": 89,
   "jp": "「事件解決とか言って、みんなを連れ回して\n結局、わたしの勘違いで……恥ずかしいよ～～～っ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I said I'd solve the case and dragged everybody all over the place, and in the end it was all my mistake... I'm so embarraaassed!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -54,8 +54,8 @@
   "offset": 185,
   "jp": "「はあ……みんなに合わせる顔がないよ……\n烏丸君も呆れちゃったよね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sigh... I can't show my face to anybody... Karasuma-kun must be sick of me, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 270,
   "jp": "「だ、誰っ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-Who's there!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 291,
   "jp": "「烏丸君……！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun...!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 314,
   "jp": "「よりにもよって烏丸君と会っちゃったよ～～っ！\nうう……どんな顔したら良いんだろう……\nなんて言ったら良いんだろう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Of all the people to run into, why did it have to be Karasuma-kun!? Uuugh... What kind of face should I make...? What should I say...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 437,
   "jp": "「言わなきゃダメよね、謝らなきゃダメよね……\nこれは神様がくれたチャンスに違いないわ！\n今、謝らなきゃ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I have to say it, I have to apologize... This must be a chance sent from heaven! I have to apologize, right now!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -144,8 +144,8 @@
   "offset": 546,
   "jp": "「烏丸君……あのね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun... Um, you see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "offset": 584,
   "jp": "「塚本さん、これ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto-san, this is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "offset": 611,
   "jp": "「スパイス……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The spice...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "offset": 632,
   "jp": "「このスパイスが完成したのは\n塚本さんのおかげだよ……\nありがとう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I finished this spice because of you, Tsukamoto-san... Thank you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,8 +212,8 @@
   "offset": 707,
   "jp": "「烏丸君……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma-kun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,8 +224,8 @@
   "offset": 726,
   "jp": "「こんなわたしにありがとう、なんて……\n{T:D6808080}わたしのやったことは、\nそんなに間違いじゃなかったってこと？　嬉しい……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He's thanking me, of all people... {T:D6808080}Does that mean what I did wasn't so wrong after all? I'm so happy...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,8 +236,8 @@
   "offset": 851,
   "jp": "「あのね、烏丸君……わたし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, Karasuma-kun... I...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,8 +248,8 @@
   "offset": 888,
   "jp": "「僕の作ったカレーを食べてくれない…？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Will you eat the curry I made...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -260,8 +260,8 @@
   "offset": 933,
   "jp": "「え？　烏丸君の作ったカレーを……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? The curry you made, Karasuma-kun...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,8 +272,8 @@
   "offset": 976,
   "jp": "「塚本さんにも食べて欲しいんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I want you to eat it too, Tsukamoto-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,8 +284,8 @@
   "offset": 1013,
   "jp": "「そこまでわたしのことを心配してくれているの？\nそうなら……いつまでも落ち込んでいちゃダメよね！\n元気を出さなきゃ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is he that worried about me? Then... I can't stay down in the dumps forever! I have to cheer up!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -296,8 +296,8 @@
   "offset": 1134,
   "jp": "「うん、烏丸君の作ったカレー、食べさせて！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes! I'd love to eat the curry you made, Karasuma-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -308,8 +308,8 @@
   "offset": 1183,
   "jp": "「うん、美味しい！　烏丸君、美味しいよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mmm, it's yummy! Karasuma-kun, this is so yummy!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "offset": 1230,
   "jp": "「良かった」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -332,8 +332,8 @@
   "offset": 1247,
   "jp": "「辛いモノが苦手なわたしでも食べられる！\nこんなに美味しいカレーがあったなんて……\n烏丸君はホントに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Even I can eat it, and I'm no good with spicy food! I never knew there was curry this yummy... Karasuma-kun, you're really...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -344,8 +344,8 @@
   "offset": 1356,
   "jp": "「ホントにスゴイね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're really amazing!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -368,8 +368,8 @@
   "offset": 1400,
   "jp": "「ごちそうさま！　美味しかった！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you for the meal! That was delicious!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,8 +380,8 @@
   "offset": 1439,
   "jp": "「もう、お腹も胸もいっぱいだわ！\n……でも、食べ終わったら帰らないとダメよね。\nやっぱり……{T:D7808080}もう少しだけ……\n烏丸君と一緒にいたいな……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "My tummy's full, and so is my heart! ...But now that I'm done eating, I have to go home, don't I? But still... {T:D7808080}I want to stay with Karasuma-kun... just a little longer...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -392,8 +392,8 @@
   "offset": 1587,
   "jp": "「塚本さん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -404,8 +404,8 @@
   "offset": 1604,
   "jp": "「な、なに？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What is it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -416,8 +416,8 @@
   "offset": 1623,
   "jp": "「おかわりする？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Do you want seconds?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -428,8 +428,8 @@
   "offset": 1646,
   "jp": "「……うん、おかわり！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Yes! Seconds, please!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -440,8 +440,8 @@
   "offset": 1675,
   "jp": "「もう一杯なんて、食べきれるかな……\n大丈夫、カレーとっても美味しいから！\nそれに、烏丸君のそばにいられるから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Can I really finish another plate...? It's okay, the curry's super yummy! And besides, I get to stay by Karasuma-kun's side...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -452,8 +452,8 @@
   "offset": 1794,
   "jp": "「あ～～寝坊した～～っ！\n烏丸君との幸せのひとときが全然、冷めなくて……\n眠れなかったよ～～っ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aaah, I overslept! The glow of my blissful moment with Karasuma-kun just wouldn't fade... and I couldn't sleep at aaall!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -482,8 +482,8 @@
   "offset": 1904,
   "jp": "「よぉ、塚本」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yo, Tsukamoto.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -494,8 +494,8 @@
   "offset": 1923,
   "jp": "「あ、播磨君、おはよー\nごめんね、遅くなっちゃって」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, Harima-kun, good morning! Sorry I'm so late!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -506,8 +506,8 @@
   "offset": 1979,
   "jp": "「い…いや、俺も今来たトコだから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N... Nah, I just got here myself...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -518,8 +518,8 @@
   "offset": 2022,
   "jp": "「せっかくの夏休みに補習なんてつまらないけど\nがんばろうね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Remedial classes in the middle of summer vacation are no fun, but let's do our best!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -530,8 +530,8 @@
   "offset": 2088,
   "jp": "「そうだな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -542,8 +542,8 @@
   "offset": 2109,
   "jp": "{T:D8808080}「ところで、なんかイイコトでもあったのか？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:D8808080}So, did somethin' good happen to ya?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
   "offset": 2166,
   "jp": "「え、なんで？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Why?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -566,8 +566,8 @@
   "offset": 2187,
   "jp": "「なんか、テンションたけぇから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're, y'know, kinda fired up...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -578,8 +578,8 @@
   "offset": 2228,
   "jp": "「わかっちゃう？　エヘヘ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You can tell? Ehehe...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -590,8 +590,8 @@
   "offset": 2263,
   "jp": "「そ…そりゃあわかるさ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "C... 'Course I can tell...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -602,8 +602,8 @@
   "offset": 2296,
   "jp": "「ん～～ないしょ！\n早く教室に行こうよ、\n補習なんてさっさと終わらせちゃお！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm, it's a secret! Hurry, let's go to the classroom and get this remedial stuff over with!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -614,8 +614,8 @@
   "offset": 2377,
   "jp": "「お、おう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "R-Right!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -626,8 +626,8 @@
   "offset": 2394,
   "jp": "「補習を終わらせて、夏休みをいっぱい楽しもう！\nそして、烏丸君に今度こそ……今度こそ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll finish my remedial classes and enjoy summer vacation to the fullest! And then, this time I'll tell Karasuma-kun... This time, I'll...",
+  "status": "done",
   "notes": ""
  }
 ]

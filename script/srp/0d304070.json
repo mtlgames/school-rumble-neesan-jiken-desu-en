@@ -19,8 +19,8 @@
   "offset": 11,
   "jp": "「あたしがサーブを打つべきか、\n今鳥に打たせるべきか……\nまずは相談してみるか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Should I do the serving, or should I have Imadori do it...? Guess I'll talk it over with him first.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 103,
   "jp": "「美コちん、美コちん。\nオレにサーブ打たせてくんね？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Miko-chin, Miko-chin. Can I do the serving?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 170,
   "jp": "「今鳥……アンタ、珍しくやる気じゃん。\n何か秘策でもあるのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Imadori... It's not like you to be so into it. You got some kind of secret plan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 238,
   "jp": "「もちろん！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You bet!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "offset": 259,
   "jp": "「自信たっぷりだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Somebody's sure of himself.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "offset": 284,
   "jp": "「そりゃ～もう！　オレがサーバーになれば、\n美コちんの後ろ姿がバッチリ拝めるもん！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I totally am! If I'm the server, I get a perfect view of you from behind, Miko-chin!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "offset": 374,
   "jp": "「ふ～ん、後ろ姿か……。\nそれに、どんな意味が……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm, from behind, huh... And what's that supposed to do for us...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 432,
   "jp": "「決まってんじゃん！　Ｄもいいけどお尻もねっ♪」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Isn't it obvious!? The D's great, but so's the booty♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 485,
   "jp": "「どっちも却下だ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Both of those are rejected!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -159,8 +159,8 @@
   "offset": 510,
   "jp": "「あたしが打つ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm serving!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -183,8 +183,8 @@
   "offset": 540,
   "jp": "「１回戦、第１試合、開始っ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Round one, match one. Begin.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -195,8 +195,8 @@
   "offset": 573,
   "jp": "「行くぞ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Here I go!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -219,8 +219,8 @@
   "offset": 599,
   "jp": "「大したサーブじゃねーぜ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That serve ain't nothin' special!!",
+  "status": "done",
   "notes": ""
  }
 ]

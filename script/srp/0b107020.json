@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「絃子……先生！\nここは黙って、塚本に任せてやってくれねーか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Itoko... -sensei! Couldn't you keep quiet about this and leave it to Tsukamoto?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,8 +33,8 @@
   "offset": 75,
   "jp": "「頼む！　このとーりだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Please! I'm beggin' you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 115,
   "jp": "「播磨君……。\nこの事件に、そこまで懸けていたんだね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun... You care about this case that much...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 177,
   "jp": "「それなのに、わたしのせいで……ゴメンなさいっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And yet, because of me... I'm so sorry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 232,
   "jp": "「塚本……。\nいーんだよ、気にすんな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto... It's okay. Don't worry about it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 283,
   "jp": "「ふっ……\n俺は俺だけのモンだ……\nそうトガってた君が、人に頭を下げるとは」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heh... \"I belong to nobody but me.\" That's how prickly you used to be. And now you're bowing your head to someone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 362,
   "jp": "「まいったな……\nそんなものを見せられたら、\nこちらも折れるしかないじゃないか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Good grief... After a sight like that, I have no choice but to give in, do I?",
+  "status": "done",
   "notes": ""
  }
 ]

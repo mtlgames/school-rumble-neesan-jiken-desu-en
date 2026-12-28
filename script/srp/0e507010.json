@@ -8,8 +8,8 @@
   "offset": 0,
   "jp": "お留守番二人",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Home Alone, for Two",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 24,
   "jp": "「はあ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "*sigh*...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 41,
   "jp": "「なんだか嵐が過ぎ去ったみたいに、突然\n静かになったな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It got so quiet all of a sudden, as if a storm just passed...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 105,
   "jp": "「残ったのは、私と播磨さんだけ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-san and I are the only ones left...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 170,
   "jp": "「それにしても、おかしな事件が続くな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Even so, strange incidents keep happening...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 217,
   "jp": "「まずは……２－Ｃの教室で倒れていた烏丸さんが、\nこつ然と姿を消した事件……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "First... there's the case of Karasuma-san, who had collapsed in classroom 2-C and then vanished without a trace...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 299,
   "jp": "「どうして烏丸さんは教室で倒れていたのだろう……\nそもそも、教室に来ていた理由は\nいったい、何なのだろう……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why had Karasuma-san collapsed in the classroom...? And why had he come to the classroom in the first place...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 414,
   "jp": "「それから、海で突然、今鳥先輩が倒れたのも\n気になるな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then there's Imadori-senpai, who suddenly collapsed at the beach. That bothers me, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 478,
   "jp": "「スパイスを吐いて倒れたということは、やっぱり\n原因は、そのスパイスなのかな……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He spat out spice and collapsed, so I suppose the spice must have been the cause...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 566,
   "jp": "「そして、播磨さんがなぜか姉さんの部屋で\n倒れていた事件。播磨さんを倒してしまうなんて、\nいったい誰が襲った犯人なのかしら……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And then there's the case of Harima-san, who for some reason had collapsed in Nee-san's room. What culprit could possibly knock out Harima-san...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -181,8 +181,8 @@
   "offset": 697,
   "jp": "「そもそも、どうして播磨さんは\n姉さんの部屋なんかにいったのかしら？\n偶然か、あるいは知ってて入ったのか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why did Harima-san go into Nee-san's room to begin with? Was it by accident, or did he know whose it was...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 810,
   "jp": "「そういえば播磨さんも倒れていたとき、\nスパイスまみれだった……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now that I think of it, Harima-san was covered in spice when he collapsed, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   "offset": 880,
   "jp": "「スパイス……カレー……烏丸さん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Spice... Curry... Karasuma-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,8 +217,8 @@
   "offset": 923,
   "jp": "「なにか一連の事件がつながりそうな気がする……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I feel like this whole string of incidents is about to connect somehow...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "offset": 976,
   "jp": "「播磨さん、まだ起きそうにもないな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It doesn't look like Harima-san will wake up yet...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -241,8 +241,8 @@
   "offset": 1021,
   "jp": "「ん……ううっ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nn... Uugh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -253,8 +253,8 @@
   "offset": 1046,
   "jp": "「だ、だいじょうぶですか、播磨さん……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A-Are you all right, Harima-san...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,8 +265,8 @@
   "offset": 1093,
   "jp": "「ぬう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nrgh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -277,8 +277,8 @@
   "offset": 1110,
   "jp": "「頭のケガが痛いのかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe the injury to his head hurts...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -289,8 +289,8 @@
   "offset": 1143,
   "jp": "頭を冷やしてあげる\nこのままにしておく{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Cool his head for him\\nLeave him like this",
+  "status": "done",
   "notes": ""
  }
 ]

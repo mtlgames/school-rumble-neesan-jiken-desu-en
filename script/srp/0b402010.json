@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "編集者さんと打ち合わせ",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Meeting with the Editor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "offset": 34,
   "jp": "「俺のすべてを賭けて描き上げたこの原稿。\n編集さんはどう判断してくれるのか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I put everythin' I had into these pages. What's my editor gonna think of 'em...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 118,
   "jp": "「ふぅ……。\n編集部まで歩くこの時間が、一番緊張するぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Phew... This walk to the editorial office is the most nerve-rackin' part.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,8 +76,8 @@
   "offset": 189,
   "jp": "「う～～～ん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmmm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,8 +104,8 @@
   "offset": 221,
   "jp": "「で……どうッスか？\n俺としては、ちょい身を削って描いたんスけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So... what do you think, sir? I kinda poured my heart and soul into this one...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "offset": 295,
   "jp": "{T:86818080}「悪くはないと思うよ。\n新しい作風に挑戦した心意気は買いたいし……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:86818080}It's not bad, you know. I like that you had the guts to try a new style...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,8 +128,8 @@
   "offset": 375,
   "jp": "「ただ、ねぇ……。\n作風がちょっと暗すぎるというか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's just, well... the tone's a bit too dark, I'd say...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,8 +140,8 @@
   "offset": 435,
   "jp": "「暗いッスか……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's dark, huh...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 460,
   "jp": "「ま、まあ……こういうのは一部にウケるけどね。\nウチとは方向性が違うかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "W-Well... some readers love this kind of thing, sure. But it's not the direction our magazine's going, you know?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 540,
   "jp": "「そうッスか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "offset": 563,
   "jp": "{T:87818080}「後学のために、\nその辺に関するアドバイスを\nいただきたいんですけど……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:87818080}Could you gimme some advice on that part, sir? So I can learn from it...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,8 +188,8 @@
   "offset": 648,
   "jp": "「最大の問題点は、ヒロインの目線が、\n主人公以外の男のコに向いてるってトコかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The biggest problem is that the heroine only has eyes for a boy who isn't the hero, wouldn't you say?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "offset": 734,
   "jp": "「しかもラスト……\n主人公は一人で納得してるよね？\n自分が想い続ければ、それで満足だって」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And then the ending... The hero's the only one who's satisfied, right? As long as he goes on loving her, he's fine with it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,8 +212,8 @@
   "offset": 827,
   "jp": "{T:88818080}「これじゃ、読者の共感は得られないよ。\nもう少し明るい要素を取り入れないと」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:88818080}Readers won't be able to relate to that. You need to work in something a little more cheerful.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,8 +224,8 @@
   "offset": 915,
   "jp": "「明るい要素ッスか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Somethin' cheerful, huh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,8 +236,8 @@
   "offset": 944,
   "jp": "あえて反論する\n具体例を聞く\n何も言い返せない{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Go ahead and argue\\nAsk for an example\\nCan't say a word back",
+  "status": "done",
   "notes": ""
  }
 ]

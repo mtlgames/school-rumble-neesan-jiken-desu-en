@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「やっぱりわからないわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I don't know after all!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 49,
   "jp": "「あのな～～～～～～～～～～～～～～っ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "OH, COME OOOOOOOOOOOOOOOON!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 105,
   "jp": "「みなさん、すみません、すみません……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sorry, everyone. I'm so sorry...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 150,
   "jp": "「みみみみみ、みんなぁ……\nお、落ち着いて、落ち着いて……\nこれから、これから面白くなるから……ホント！\nね、ね、お願いです～～っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "E-E-E-Everybody... c-calm down, calm down... It's about to, it's about to get good... Really! Okay? Okay? Pretty pleeease!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 288,
   "jp": "「姉さんが落ち着いて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You calm down, Nee-san...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 315,
   "jp": "「そうね……コホン！\n順を追って話します」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're right... Ahem! I'll go through it in order.",
+  "status": "done",
   "notes": ""
  }
 ]

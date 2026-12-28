@@ -24,8 +24,8 @@
   "offset": 9,
   "jp": "「さぁ、試合も終盤に差しかかりました！\n勝負の行方はまだ判りません！\n今までの試合の流れはいかがですか、\n解説の八雲サン！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The match is entering its final stages, and it's still anybody's game! What do you make of it so far, Yakumo-san, our expert commentator!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 144,
   "jp": "「あ、えと……とても面白いと思います」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, um... I think it's very interesting.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 187,
   "jp": "「本当、目が離せませんね！　……あっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You really can't take your eyes off it! ...Ah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 241,
   "jp": "「あっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 265,
   "jp": "「わっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 282,
   "jp": "「播磨君ペア、ここへ来て息が合わない！\n二人共バランスを崩してしまいました！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh no! Harima-kun's team falls out of sync! They've both lost their balance!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 373,
   "jp": "「チャンス！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Here's our chance!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 392,
   "jp": "「播磨君ペア、ピンチ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun's team is in trouble!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -181,8 +181,8 @@
   "offset": 434,
   "jp": "しまった！\n天満ちゃん…！\nさせるかっ！！{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, crap!\\nTenma-chan...!\\nLike hell you will!!",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「ねぇ、海に行かない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Say, why don't we go to the beach?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "offset": 47,
   "jp": "「はあ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
   "offset": 64,
   "jp": "「だって、せっかくの夏休みなのに\n家の中にこもっててもつまらないじゃない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, it's summer vacation! It's no fun being cooped up in the house, is it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 144,
   "jp": "「だからって……！\nそれに海はさっき行ったばっかだろ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's no reason to...! And we were just at the beach!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 204,
   "jp": "「いーじゃないの。\n今度は夜の海を楽しみに行くのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, what's the harm? This time we'll go and enjoy the sea at night!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "offset": 271,
   "jp": "「い～こと言うね～、愛理ちゃん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now you're talkin', Eri-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,8 +137,8 @@
   "offset": 319,
   "jp": "「うん！　そうしよっか！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah! Let's do that!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 350,
   "jp": "「はぁ！？　なんだよ、塚本まで！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh!? Not you too, Tsukamoto!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "offset": 389,
   "jp": "「だって偶数回目の犯行は\n海で起こる可能性が高いじゃない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But all the even-numbered crimes are likely to happen at the beach!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 453,
   "jp": "「２回目が海だったってだけだろ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Number two was at the beach, that's all!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 492,
   "jp": "「まったくもう……\n花井もなんとか言いなよ！\nお前をおとりにする作戦がこんな状態だぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Jeez, you people... Hanai, say something, will ya? This is what's become of the plan to make you a decoy!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,8 +209,8 @@
   "offset": 590,
   "jp": "「八雲君も行くなら、海でいい！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If Yakumo-kun is coming, the beach is fine by me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,8 +221,8 @@
   "offset": 627,
   "jp": "「アホか！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Are you stupid!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,8 +233,8 @@
   "offset": 644,
   "jp": "「とにかく！\n海に行く金もないし、それはなし！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Look! We don't have the money to go to the beach, so that's out!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,8 +245,8 @@
   "offset": 696,
   "jp": "「あっ！　そうだよー！\nお金がないんだよね～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh! That's right! We don't have any money!",
+  "status": "done",
   "notes": ""
  }
 ]

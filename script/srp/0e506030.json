@@ -22,8 +22,8 @@
   "offset": 11,
   "jp": "「そういえば……沢近先輩がひとり遅れて、\n部屋に戻ってきたっけ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come to think of it... Sawachika-senpai came back to the room later than everyone else.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "offset": 79,
   "jp": "「ちょっと気になる……話を聞いてみよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It bothers me a little... I'll go and ask her about it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -64,8 +64,8 @@
   "offset": 133,
   "jp": "「あの、沢近先輩……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, Sawachika-senpai...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 184,
   "jp": "「あ、あの……先輩」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Um... Senpai?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -118,8 +118,8 @@
   "offset": 209,
   "jp": "「……ん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Hm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   "offset": 226,
   "jp": "「ななな、なぁに、八雲……さん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-Wh-What is it, Yakumo...-san?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -142,8 +142,8 @@
   "offset": 265,
   "jp": "「なんだか、ものすごくうろたえている……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She seems terribly flustered...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,8 +154,8 @@
   "offset": 312,
   "jp": "「あの、先輩は少し遅れて\n部屋に戻ってこられましたけれど、\nどちらにいらしたんですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, you came back to the room a little late, Senpai. Where had you been?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -166,8 +166,8 @@
   "offset": 403,
   "jp": "「えっ？　そ、それは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? W-Well, I was...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -178,8 +178,8 @@
   "offset": 434,
   "jp": "「それは……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You were...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "offset": 455,
   "jp": "「ちょっと庭に出て、外の空気を吸ってたのよ。\nそれで、集合がかかっているのに気づくのが遅れたの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I stepped out into the garden for a breath of fresh air. That's why I was late to notice that everyone was gathering.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,8 +202,8 @@
   "offset": 555,
   "jp": "「そ、そうですか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "O-Oh, I see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -214,8 +214,8 @@
   "offset": 578,
   "jp": "「なぁに？　まさか私のこと疑っているの……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What? Don't tell me you suspect me...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "offset": 629,
   "jp": "「い、いえ。そういうわけじゃ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-No, that's not what I...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -238,8 +238,8 @@
   "offset": 668,
   "jp": "「第一、私にはあのヒゲを襲う理由がないでしょ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In the first place, I have no reason to attack that Whiskers, now do I?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,8 +250,8 @@
   "offset": 721,
   "jp": "「たしかにそうです。ヘンなことを聞いて\nすみませんでした」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's certainly true. I'm sorry for asking something so strange.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -262,8 +262,8 @@
   "offset": 783,
   "jp": "「たしかに沢近先輩には播磨さんを襲う理由がない。\nでも、何かひっかかる……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's true that Sawachika-senpai has no reason to attack Harima-san. But something still bothers me...",
+  "status": "done",
   "notes": ""
  }
 ]

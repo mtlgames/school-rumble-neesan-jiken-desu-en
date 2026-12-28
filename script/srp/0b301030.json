@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「この通りだっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm beggin' ya, here!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 43,
   "jp": "「って、あれぐらいのことで、\nなんで頭下げなきゃいけねぇんだよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait, why do I gotta bow my head over a little thing like that!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 113,
   "jp": "「おい、お嬢！\nこれまで、誰にも下げたことのない頭だ。\nありがたく受け入れやがれ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Princess! I've never bowed this head to anybody before. You'd better be grateful and accept it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 207,
   "jp": "「なにそれ？\n頭がハゲてないか見てほしいの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's this? Do you want me to check whether you're going bald?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "offset": 257,
   "jp": "「は……？？？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "offset": 278,
   "jp": "「ま、アンタは大丈夫なんじゃない？\nストレス感じるほど、頭よくないから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, I shouldn't think you need to worry. You're not bright enough to suffer from stress.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "offset": 354,
   "jp": "「しまったーーーっ！\nコイツ、帰国子女だから、\n日本の風習は知らねーんだ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, craaap! She grew up overseas, so she doesn't know Japanese customs...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 435,
   "jp": "「チクショー！\nこれじゃ、頭の下げ損じゃねーか！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Damn it! I bowed my head for nothin'!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 489,
   "jp": "「ちょっと、いつまでそうしてる気？\n何か言うことがあるでしょ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Excuse me, how long are you going to stay like that? Don't you have something to say?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -159,8 +159,8 @@
   "offset": 557,
   "jp": "「お前に話すコトは何もねぇ……。\nつーか、俺たちは理解し合えないことが、\nつい先頃分かった……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I got nothin' to say to you... Matter of fact, I just figured out that you and me are never gonna understand each other...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "offset": 656,
   "jp": "「何よ、その言いぐさは！\nさっきは謝るっていったくせに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What kind of thing is that to say!? You told me a moment ago that you'd apologize...",
+  "status": "done",
   "notes": ""
  }
 ]

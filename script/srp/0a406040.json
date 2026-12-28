@@ -25,8 +25,8 @@
   "offset": 11,
   "jp": "「それにしてもこのカレー巡りプロジェクト……\nカレー巡りプロジェクト……？\nなんかもっといいネーミングないかな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But this Curry Crawl Project... Curry Crawl Project...? Isn't there some better name for it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -37,8 +37,8 @@
   "offset": 126,
   "jp": "「キーワードは、と……\n烏丸君……スパイスまみれ……気絶……失踪……\nカレー職人……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's see, keywords... Karasuma-kun... Covered in spice... Unconscious... Missing... Curry chef...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 215,
   "jp": "「ん～～失踪烏丸大路スパイスまみれ珍事件を追う、\n世紀のカレー巡り大作戦！！　……長い！\nこれじゃ、キャッチフレーズとしてもまとまりが\nつかないな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm... The Curry Crawl of the Century: On the Trail of the Curious Case of the Missing, Spice-Covered Oji Karasuma!! ...Too long! It's not even catchy!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 369,
   "jp": "「そんなことはいいとして……\nこの作戦、かなり過酷だね……\nなんでこんなに苦しい捜査になったのかな……\nもっと楽なはずだったのに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Never mind that... This operation is pretty brutal... How did the investigation get this painful...? It was supposed to be a lot easier...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 505,
   "jp": "「何か、やり方を間違ったのかも……なんだろ……\nカレー巡りのやり方で何か……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe I went about it the wrong way... What was it...? Something about how I did the curry crawl...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 587,
   "jp": "「……ハッ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Gasp!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 606,
   "jp": "みんなでやればよかった？\n全部食べる必要なかった？{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Should we have done it together?\\nDid I have to eat it all?",
+  "status": "done",
   "notes": ""
  }
 ]

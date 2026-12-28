@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「でも……ヒゲの奇行を根絶するためにも\nみんなに真実を伝えるべきだわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But... to put a stop to Whiskers' bizarre behavior once and for all, I ought to tell everyone the truth!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 96,
   "jp": "「みんな、聞いてほしいことがあるの！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Everyone, there's something I want you to hear!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 148,
   "jp": "「なに、愛理ちゃん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What is it, Eri-chan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 175,
   "jp": "「恥ずかしくて言いづらいんだけど\n涙を飲んで発表するわ！　実はね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's embarrassing and hard for me to say, but I shall swallow my tears and announce it! The truth is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 254,
   "jp": "「じゃあやめておきたまえ。ムリは良くない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then please refrain. One should not force oneself.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 301,
   "jp": "「なっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 327,
   "jp": "「そーそー。\nま、だいたい察しは付いてるけど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, yeah. Eh, I've got a pretty good idea what it is anyway.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 377,
   "jp": "「えっと、あの……\n美琴が一番不安なんだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, well... Mikoto's the one I'm most worried about...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 431,
   "jp": "「誰だって秘密を持ってるわ。\nそれは愛理ちゃんにとって、一つの宝物。\n大切にしまっておこーよ、ね？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Everybody has secrets. This one's your very own treasure, Eri-chan. So let's keep it tucked safely away, okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 541,
   "jp": "「言わぬが花」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Some things are better left unsaid.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,8 +217,8 @@
   "offset": 569,
   "jp": "「そーだぞ、お嬢」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's right, Princess.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "offset": 592,
   "jp": "「え……っと……分かったわ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... well... All right...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -241,8 +241,8 @@
   "offset": 629,
   "jp": "「……もういい。言わない……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Forget it. I won't say it...",
+  "status": "done",
   "notes": ""
  }
 ]

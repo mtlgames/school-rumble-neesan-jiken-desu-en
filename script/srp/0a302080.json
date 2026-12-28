@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「えっと…わたしはカレリンを見つけて、\n話をしている間にみんなと\nはぐれちゃった……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's see... I found Karelin, and while we were talking, I got separated from everybody...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,8 +33,8 @@
   "offset": 100,
   "jp": "「それで播磨君がわたしを捜してくれて……\nすぐに迷子になっちゃうから、\n播磨君がついていてくれるって言ってくれて…」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then Harima-kun went looking for me... and he said he'd stick with me, since I get lost so easily...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 219,
   "jp": "「…でも結局、わたしは自分で播磨君を見つけた\nわけだから決して迷子というわけじゃないわけで……\nでも、捜してたってことは、\nわたしがいなくなったからで……あれれ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...But in the end, I'm the one who found Harima-kun, so I wasn't really lost... But he was looking for me because I'd disappeared, so... Huhhh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,8 +74,8 @@
   "offset": 394,
   "jp": "「おい、塚本……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Tsukamoto...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "offset": 428,
   "jp": "「なんかわからなくなっちゃった……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I don't get it anymore...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "offset": 469,
   "jp": "「え？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "offset": 482,
   "jp": "「ま、いっか。\nこうして播磨君が見つけてくれたんだから\nえへへ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, well! Harima-kun found me, and here we are! Ehehe...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "offset": 553,
   "jp": "「うぐっ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urgh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "offset": 572,
   "jp": "「播磨君、どうしたの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun, what's wrong?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "offset": 601,
   "jp": "「……カワイイ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...So cute...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "offset": 626,
   "jp": "「え？　なんて言ったの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? What did you say?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "offset": 657,
   "jp": "「い、いや……なんでもねえ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-Nah... It's nothin'...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "offset": 709,
   "jp": "「い、いいから…気にするな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "F-Forget it... Don't worry about it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "offset": 742,
   "jp": "「うん……？？？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay...???",
+  "status": "done",
   "notes": ""
  }
 ]

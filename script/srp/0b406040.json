@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「この店のカレーが美味すぎるからなんだよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's 'cause the curry in this place is too damn good!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,8 +32,8 @@
   "offset": 58,
   "jp": "「カレー好きの俺でも一目置くほどだ。\nそりゃ、あんな状態でも食いたくなるぜ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm a curry lover, and even I tip my hat to it. 'Course she'd wanna eat it, even in that state...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,8 +56,8 @@
   "offset": 151,
   "jp": "「ありがとう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 179,
   "jp": "「でも……\n姉さん、そんなにカレーが好きだったかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But... did Nee-san always like curry that much?",
+  "status": "done",
   "notes": ""
  }
 ]

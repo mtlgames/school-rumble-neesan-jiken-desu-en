@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「私、床を拭くわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll wipe the floor!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 41,
   "jp": "「……そんなムリしなくても」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...You don't have to push yourself.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 83,
   "jp": "「そーだよ、ちょっと落ち着け。\n何かいつもと違うぞ、沢近？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, take it easy. You're not acting like yourself, Sawachika.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 158,
   "jp": "「だって……私が床を\n汚したようなものだから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But... I'm practically the one who dirtied the floor...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 212,
   "jp": "「八雲が、掃除の準備をしてくれたわ。\nどうしてもと言うなら、私たちと一緒に」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo has everything ready for cleaning. If you insist, then do it together with us.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 292,
   "jp": "「ありがと……そうさせて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you... I'd like that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 323,
   "jp": "「しかしホント……顔色悪いぞ？\nあんまり見たくねーもんを見ちまったんだから、\nしょーがねぇけど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Seriously, though... you look pale. I guess that's what you get for seeing something you'd rather not have, but still.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,8 +156,8 @@
   "offset": 431,
   "jp": "「花井君たちが播磨君のこと、\n居間に運んでくれたよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai-kun and Imadori-kun carried Harima-kun to the living room for us!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -168,8 +168,8 @@
   "offset": 489,
   "jp": "「よし、早いとこ拭いちまおう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, let's get this wiped up fast!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -180,8 +180,8 @@
   "offset": 526,
   "jp": "「ええ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes!",
+  "status": "done",
   "notes": ""
  }
 ]

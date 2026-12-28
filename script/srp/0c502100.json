@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「天満の意見から聞きたいわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'd like to hear your opinion first, Tenma.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 53,
   "jp": "「さすが！\nそー来ると思ったわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's our Eri-chan! I knew you'd say that!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,8 +77,8 @@
   "offset": 100,
   "jp": "「感心できる意見なんだろーな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This had better be good, y'know?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,8 +89,8 @@
   "offset": 137,
   "jp": "「もちのろんよ。\n実はわたし、真犯人が分かってるの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But of course, of course! The truth is, I already know who the real culprit is.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,8 +101,8 @@
   "offset": 193,
   "jp": "「え、うそ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What? You're joking!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,8 +113,8 @@
   "offset": 214,
   "jp": "「マジ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Seriously...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "offset": 233,
   "jp": "「でも今のままでは立証が難しいの。\n立証のために必要なピース。\nそれは……レシピよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But as things stand, it's hard to prove. The piece we need to prove it is... the recipe!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,8 +137,8 @@
   "offset": 322,
   "jp": "「レシピって……スパイスのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The recipe... For the spice, you mean?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 359,
   "jp": "「そう思うでしょ？\n違うわ……スパイスはもう完成してるもの。\n必要なのはカレーそのもののレシピ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's what you'd think, right? Wrong... The spice is already finished. What we need is the recipe for the curry itself!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 471,
   "jp": "「ええ～？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 488,
   "jp": "「……な、なんと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Y-You don't say...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,8 +197,8 @@
   "offset": 515,
   "jp": "「盲点よね。スパイスばかりに気を取られて\nいたら、この発想はあり得ない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's a blind spot, isn't it? If all you ever thought about was the spice, this idea would never even cross your mind.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,8 +209,8 @@
   "offset": 591,
   "jp": "「みんなにわざわざカレー食べ歩きを\nしてもらったのは、すでにわたしが\nこのことを予期していたからなの！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The reason I had you all go to the trouble of a curry crawl is that I'd already foreseen this!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,8 +221,8 @@
   "offset": 698,
   "jp": "「ほんとかぁ～？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, reeeally?",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -19,8 +19,8 @@
   "offset": 9,
   "jp": "「んな、バカな……。\nどうして今鳥が烏丸を襲わなきゃならないんだよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, c'mon, that's nuts... Why would Imadori have to attack Karasuma?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 90,
   "jp": "「きっと、理性では抑えきれない破壊衝動が今鳥君を\n突き動かしてるのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There must be an urge to destroy driving Imadori-kun, one that reason just can't hold back!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 164,
   "jp": "「そして、今度は晶ちゃんを新たな犠牲者に選んだんだ\nわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And now he's chosen Akira-chan as his next victim!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 224,
   "jp": "「いけない。\nグズグズしてたら、晶ちゃんが危ない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh no! If we keep dawdling, Akira-chan will be in danger!",
+  "status": "done",
   "notes": ""
  }
 ]

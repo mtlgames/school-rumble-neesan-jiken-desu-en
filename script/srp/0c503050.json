@@ -27,8 +27,8 @@
   "offset": 9,
   "jp": "「よかろう。\n真犯人とやらが誰なのか……\nみんな、塚本君の推理を拝聴しよう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Very well. Who is this so-called real culprit...? Everyone, let us lend an ear to the deductions of Tsukamoto-kun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,8 +66,8 @@
   "offset": 97,
   "jp": "「ありがと、花井君！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thanks, Hanai-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,8 +78,8 @@
   "offset": 124,
   "jp": "「まず……事件の発端は矢神高校。\n悲惨な最期を遂げた烏丸君を、何者かが連れ去った！\n{T:E9818080}……それが誰かは伏せておくとして……\n私たちの捜査の隙を突くとは、恐るべき知能犯ね」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "First... The case began at Yagami High. Karasuma-kun met a tragic end, and someone took him away! {T:E9818080}...I won't say who just yet... but to exploit a gap in our search, what a fiendish mind!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,8 +90,8 @@
   "offset": 302,
   "jp": "「うむ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,8 +102,8 @@
   "offset": 319,
   "jp": "「そのあと街中を捜しても\n手掛かりは見つからなかった……。\nこの時すでに烏丸君はカレーショップに\n監禁されていたものと思われるわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "After that, we searched all over town and found no clues... By then, I believe Karasuma-kun was already being held captive in a curry shop.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,8 +128,8 @@
   "offset": 458,
   "jp": "「悲惨な最期を遂げたのに？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Even though he'd met a tragic end?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,8 +140,8 @@
   "offset": 491,
   "jp": "「そして海！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And then, the sea!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 510,
   "jp": "{T:EA818080}「……聞いてない……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:EA818080}...She's not listening...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 545,
   "jp": "「ここで第２の惨劇が起きてしまった。\n今鳥君はモルモットにされたのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's where the second tragedy struck. Imadori-kun was used as a guinea pig!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -191,8 +191,8 @@
   "offset": 630,
   "jp": "「モルモットだぁ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A guinea pig?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "offset": 655,
   "jp": "「そう……犯人に脅された烏丸君が\n泣く泣く調合した強化新型スパイスのね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes... For the New Enhanced Spice that Karasuma-kun tearfully blended under the culprit's threats!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "offset": 733,
   "jp": "「だから……烏丸は死んでるんだよな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Like I said... Karasuma's dead, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -227,8 +227,8 @@
   "offset": 776,
   "jp": "「モルモットとして\n今鳥君が最適だったのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And as guinea pigs go, Imadori-kun was the perfect choice!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -239,8 +239,8 @@
   "offset": 826,
   "jp": "「……やっぱり聞いてねぇ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Yep, not listening...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -251,8 +251,8 @@
   "offset": 861,
   "jp": "「いいかな、塚本君。{T:EB818080}二つ疑問がある。\nなぜ今鳥なのか。\nそして、なぜわざわざ海でコトが起きたのか」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If I may, Tsukamoto-kun. {T:EB818080}I have two questions. Why Imadori? And why did it have to happen at the sea, of all places?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -263,8 +263,8 @@
   "offset": 970,
   "jp": "「これは推測に過ぎないけれど……\n強化新型スパイスには、海でしか得られない成分が\n使われている可能性が高いわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This is only a guess, but... it's highly likely that the New Enhanced Spice uses an ingredient that can only be obtained from the sea!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -288,8 +288,8 @@
   "offset": 1096,
   "jp": "「えーっ、テキトーね～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat? She's making this up as she goes...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -300,8 +300,8 @@
   "offset": 1125,
   "jp": "「なるほど納得できる」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see. That is convincing.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -326,8 +326,8 @@
   "offset": 1161,
   "jp": "「なっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -338,8 +338,8 @@
   "offset": 1178,
   "jp": "「そちらは良いとしてだ、\nもう一方の疑問はどうなる？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That settles that one, then. But what of my other question?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -350,8 +350,8 @@
   "offset": 1236,
   "jp": "「なぜ今鳥君だったか……。\nそれは犯人が今鳥君のコト、嫌いだったから！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why was it Imadori-kun...? Because the culprit didn't like him!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -362,8 +362,8 @@
   "offset": 1312,
   "jp": "「……はあ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Excuse me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -374,8 +374,8 @@
   "offset": 1331,
   "jp": "「だってそーでしょ？\nまずーいスパイスかも知れないのに、\n好きな人に試食なんかさせられないわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, isn't it obvious? The spice might be totally yucky! You couldn't make somebody you like taste-test it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -386,8 +386,8 @@
   "offset": 1430,
   "jp": "「んーまぁ……分からんでもないな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm, well... I suppose I can see that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "offset": 1469,
   "jp": "「スパイスを作ってすぐに実験できるように、\n海の家のサービスチケットを用意しておいたのね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The culprit had those beach house service tickets ready so the spice could be tested as soon as it was made.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,8 +410,8 @@
   "offset": 1563,
   "jp": "「海が好きな今鳥君の性格を巧みに利用するなんて、\nアタマ良すぎよ、犯人！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Cleverly exploiting how much Imadori-kun loves the sea... You're too smart for your own good, culprit!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -422,8 +422,8 @@
   "offset": 1641,
   "jp": "「今鳥は海が好きッつーより……\n水着の女が好きなんじゃねーかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I dunno if it's the sea Imadori loves... More like girls in swimsuits...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -434,8 +434,8 @@
   "offset": 1713,
   "jp": "「かくしてスパイスの実験に成功した犯人は\nいよいよ量産を開始したわ。\n{T:EC818080}烏丸君は涙をこらえて、今こうしてる間も\n量産型強化新型スパイスを作り続けてるの！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "With the spice test a success, the culprit finally began mass production. {T:EC818080}Even as we speak, Karasuma-kun is holding back his tears and making more and more of the New Enhanced Spice!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -459,8 +459,8 @@
   "offset": 1884,
   "jp": "「姉さん……そのカレーショップが\n犯人のアジトっていうこと……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san... Do you mean that curry shop is the culprit's hideout...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -471,8 +471,8 @@
   "offset": 1954,
   "jp": "「ふっふっふ……子どもね、八雲。\nわたしが見つけたカレーショップは\nアジトの一つに過ぎないわ……。\n犯人の本拠地は別にある！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh heh... You're such a child, Yakumo. The curry shop I found is merely one of many hideouts... The culprit's headquarters is elsewhere!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -483,8 +483,8 @@
   "offset": 2082,
   "jp": "「どうして、そう言えるのかしら？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What makes you say that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -495,8 +495,8 @@
   "offset": 2121,
   "jp": "「だあってわたしに見つかるぐらいだもーん。\n本拠地は別のトコにあるに決まってるよ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I mean, even I managed to find iiit! So the headquarters has just got to be someplace else!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -507,8 +507,8 @@
   "offset": 2209,
   "jp": "「どっちが子どもよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now who's the child...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -519,8 +519,8 @@
   "offset": 2238,
   "jp": "「スジの通った話ではあるが\nどーも今一つ釈然とせんなー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There is a certain logic to it, yet somehow I am not entirely satisfied...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -531,8 +531,8 @@
   "offset": 2298,
   "jp": "「私も……ちょっと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm also... a little...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -543,8 +543,8 @@
   "offset": 2327,
   "jp": "「えー、そっかなー？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? You think sooo?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -555,8 +555,8 @@
   "offset": 2354,
   "jp": "「あっ、いーわよ二人とも。\n突っ込んであげるなら今よ！\nそれとも……私が突っ込もうかしら？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, very good, you two. If you're going to pick her story apart, now's the time! Or... should I do it myself?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
   "offset": 2449,
   "jp": "花井君に期待する\n八雲に期待する\n自分で突っ込む{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Count on Hanai-kun\\nCount on Yakumo\\nPick it apart myself",
+  "status": "done",
   "notes": ""
  }
 ]

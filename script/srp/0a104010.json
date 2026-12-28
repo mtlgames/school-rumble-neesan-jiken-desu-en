@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "カレリンに聞き込み",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Questioning Karelin",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   "offset": 28,
   "jp": "「お～っ、やってる、やってる」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ooh, look at them go!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -88,8 +88,8 @@
   "offset": 72,
   "jp": "「夏休みだってのに、ご苦労なこった」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Workin' this hard on summer vacation. Gotta hand it to 'em.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   "offset": 113,
   "jp": "「誰か話の聞けそうな人はいないかな～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Isn't there anybody here we could talk to?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 156,
   "jp": "「えっと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "offset": 175,
   "jp": "「あ、いたいた！\nお～い、カレリ～ン！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, there she is! Heeey, Kareliiin!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
   "offset": 219,
   "jp": "「なにぃーーーっ！！！　カ、カレリンだと！\nオリンピック三連覇の記録を持つ、あの人類最強の男が\nここにいるっていうのか！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaaaat!!! K-Karelin!? You're tellin' me he's here!? The man with three straight Olympic golds, the strongest human bein' alive!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,8 +170,8 @@
   "offset": 353,
   "jp": "「塚本さん……。\n部員の前でその呼び方はちょっと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tsukamoto-san... Could you maybe not call me that in front of the team...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "offset": 411,
   "jp": "「カレリン、練習中にゴメンね。\nちょっと聞きたいことがあるの……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karelin, sorry to interrupt your practice! There's something I want to ask you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -194,8 +194,8 @@
   "offset": 481,
   "jp": "「だぁーっ、カレリンって、コイツのことかよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gaaah! She's the one you call Karelin!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -206,8 +206,8 @@
   "offset": 530,
   "jp": "「どうしたの播磨君？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's the matter, Harima-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,8 +218,8 @@
   "offset": 557,
   "jp": "「な、なんでもねぇぜ……。\n気にしないで聞き込みを続けてくれ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "N-Nothin' at all... Don't mind me, go on and question her...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "offset": 642,
   "jp": "「カレリン、今日怪しい人を見かけなかった？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karelin, did you see anybody suspicious today?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -254,8 +254,8 @@
   "offset": 691,
   "jp": "「怪しい人？　う～ん、どうかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Somebody suspicious? Hmm, I'm not sure...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,8 +266,8 @@
   "offset": 732,
   "jp": "「どんな些細なことでもいいの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Anything at all, even the tiniest little thing!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -278,8 +278,8 @@
   "offset": 767,
   "jp": "「何かあったんですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Did something happen?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -290,8 +290,8 @@
   "offset": 796,
   "jp": "「実は、烏丸君が教室で……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The truth is, Karasuma-kun was in the classroom, and...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -302,8 +302,8 @@
   "offset": 829,
   "jp": "「何者かに襲われた……。\n俺と塚本は烏丸を襲った犯人を捜してるんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Somebody attacked him... Me and Tsukamoto are lookin' for the culprit who got Karasuma.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,8 +314,8 @@
   "offset": 901,
   "jp": "「この学校でそんなことが？\nなんだか怖いです……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Something like that, at our school? That's kind of scary...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -326,8 +326,8 @@
   "offset": 955,
   "jp": "「うん、わたしもまだ信じられないよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I know. I still can't believe it myself...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -338,8 +338,8 @@
   "offset": 1000,
   "jp": "「あ、そういえば……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, now that you mention it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -350,8 +350,8 @@
   "offset": 1027,
   "jp": "「何か思い出したの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Did you remember something?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -362,8 +362,8 @@
   "offset": 1054,
   "jp": "「怪しいヤツを見たのか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You see somebody suspicious?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -374,8 +374,8 @@
   "offset": 1085,
   "jp": "「いえ……烏丸さんのことなんですけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No... It's about Karasuma-san, actually...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -386,8 +386,8 @@
   "offset": 1132,
   "jp": "「烏丸君がどうしたの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What about Karasuma-kun?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "offset": 1161,
   "jp": "「たしか、あれは朝練の時だと思うんだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I think it was during morning practice...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,8 +410,8 @@
   "offset": 1212,
   "jp": "「うんうん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uh-huh, uh-huh!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -422,8 +422,8 @@
   "offset": 1229,
   "jp": "「体育館の前を通り過ぎるのを見たような……。\nあ、でもこんな情報、役に立ちませんよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I think I saw him walk past the gym... Oh, but I'm sorry, that's not much help, is it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -434,8 +434,8 @@
   "offset": 1319,
   "jp": "「そんなことないよ、これは重要な証言だわ。\n烏丸君、少なくとも朝はまだ無事だったんだ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Of course it is! That's crucial testimony! So Karasuma-kun was still safe this morning, at least...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -446,8 +446,8 @@
   "offset": 1413,
   "jp": "「でもよ、朝っぱらから学校に何の用があったんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But what business did he have at school at the crack of dawn?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,8 +458,8 @@
   "offset": 1466,
   "jp": "「う～～～ん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmmmm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -483,8 +483,8 @@
   "offset": 1496,
   "jp": "「早朝から学校に来る理由……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A reason to come to school early in the morning...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -495,8 +495,8 @@
   "offset": 1531,
   "jp": "「それも夏休みの早朝……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And early in the morning on summer vacation, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -507,8 +507,8 @@
   "offset": 1562,
   "jp": "「…………そうか、そうだわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "............That's it! That has to be it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -519,8 +519,8 @@
   "offset": 1597,
   "jp": "「何か分かったんですか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Did you figure something out?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -531,8 +531,8 @@
   "offset": 1628,
   "jp": "「ええ、謎は全て解けたわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes! I've solved the whole mystery!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -543,8 +543,8 @@
   "offset": 1659,
   "jp": "「ホントか塚本！　俺にはさっぱり分からねえ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "For real, Tsukamoto!? I'm totally lost here!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -555,8 +555,8 @@
   "offset": 1708,
   "jp": "「ふっふっふっ……。\nさすれば教えてしんぜよう、ワトソン君」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh heh... Then verily, I shall enlighten thee, my dear Watson!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
   "offset": 1772,
   "jp": "「事件の真相はこうよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The truth behind this case is as follows!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -579,8 +579,8 @@
   "offset": 1801,
   "jp": "「早朝の学校……。\nそして夏休み……。\nヒントは全て揃っていたの……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A school, early in the morning... Summer vacation... All the clues were there from the start...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -591,8 +591,8 @@
   "offset": 1874,
   "jp": "「烏丸君は何故、朝早くから学校に来ていたのか……。\nそれはズバリ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why did Karasuma-kun come to school so early in the morning...? The answer is, without a doubt...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -603,8 +603,8 @@
   "offset": 1948,
   "jp": "「……ゴクリ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...*gulp*",
+  "status": "done",
   "notes": ""
  },
  {
@@ -615,8 +615,8 @@
   "offset": 1967,
   "jp": "「ラジオ体操をしに来ていたからよ！！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He came to do radio calisthenics!!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -627,8 +627,8 @@
   "offset": 2012,
   "jp": "「は……？？？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -639,8 +639,8 @@
   "offset": 2033,
   "jp": "「ラジオ体操？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Radio calisthenics?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -651,8 +651,8 @@
   "offset": 2054,
   "jp": "「そうよ！\n夏休みの朝に学校でやることといったら、ラジオ体操し\nかないわ。どう、この名推理！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes! There's only one thing anybody does at school on a summer vacation morning, and that's radio calisthenics! How's that for a brilliant deduction?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -663,8 +663,8 @@
   "offset": 2151,
   "jp": "播磨君に感想を聞く\nカレリンに感想を聞く\n自画自賛する{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Ask Harima-kun what he thinks\\nAsk Karelin what she thinks\\nSing my own praises",
+  "status": "done",
   "notes": ""
  }
 ]

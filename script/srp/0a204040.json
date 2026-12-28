@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「沢近が見た烏丸は他人の空似ってヤツかもよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe the Karasuma that Sawachika saw was just somebody who looks like him.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 67,
   "jp": "「何よ、美琴まで私の目を疑うの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What? Now you're doubting my eyes too, Mikoto?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 106,
   "jp": "「いや、そうじゃなくて……。\nほら、たまたま烏丸のそっくりさんが通りかかったりっ\nて可能性もあるだろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nah, that's not what I mean... Look, it's possible some guy who's the spitting image of Karasuma just happened to walk by, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 218,
   "jp": "「つごうのいい可能性ね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What a convenient possibility.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "offset": 256,
   "jp": "「幾らなんでもそっくりさんはないよ、美コちゃん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A lookalike? That's a bit much, Miko-chan.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 309,
   "jp": "「お前ら、少しはフォローしろよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "C'mon, you guys, back me up a little here!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 346,
   "jp": "「無理」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Impossible.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -146,8 +146,8 @@
   "offset": 359,
   "jp": "「大体、烏丸君のそっくりさんなんて、そうそう会える\nはずないでしょ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Besides, you don't just bump into someone who looks like Karasuma-kun every day.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   "offset": 431,
   "jp": "「まあ、確かにアイツはオリジナリティーがあるという\nか、独特の雰囲気を持ってるからな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, true. The guy's one of a kind. He's got this vibe that's all his own.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,8 +170,8 @@
   "offset": 521,
   "jp": "「それが魅力なんだよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And that's what's so charming about him!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "offset": 550,
   "jp": "「その感覚も独特ね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Your taste is also one of a kind.",
+  "status": "done",
   "notes": ""
  }
 ]

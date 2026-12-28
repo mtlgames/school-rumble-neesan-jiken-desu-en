@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「えっと、興味深い意見だと思うけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um, I think that's a very interesting opinion, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 63,
   "jp": "「でしょでしょ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Isn't it? Isn't it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 84,
   "jp": "「ただうち、学校ではラジオ体操はやってませんよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's just that our school doesn't do radio calisthenics.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 137,
   "jp": "「うそっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No way!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 161,
   "jp": "「それにラジオ体操なんてやるのは、小学生までじゃね\nえか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Besides, ain't radio calisthenics only for grade school kids?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "offset": 225,
   "jp": "「烏丸君ならラジオ体操に参加すると貰えるシールを\n密かに集めてるかもって、思ったんだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I thought Karasuma-kun might be secretly collecting the stickers you get for radio calisthenics...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 323,
   "jp": "「烏丸さん、私が見たときには真っ直ぐ教室の方へ歩い\nてましたよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "When I saw Karasuma-san, he was walking straight toward the classrooms.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 391,
   "jp": "「襲われた現場も教室だしな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And he was attacked in the classroom, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -146,8 +146,8 @@
   "offset": 428,
   "jp": "「が～～～ん。\nわたしの推理が土台から崩れていく……。\n完璧だと思ったのに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nooooo! My deduction's crumbling from the foundations up... And I thought it was perfect...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   "offset": 511,
   "jp": "「塚本さん、元気出して」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Cheer up, Tsukamoto-san.",
+  "status": "done",
   "notes": ""
  }
 ]

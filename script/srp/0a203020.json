@@ -28,8 +28,8 @@
   "offset": 9,
   "jp": "「そうだ。愛理ちゃんを呼ぼう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I know! I'll call Eri-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -40,8 +40,8 @@
   "offset": 46,
   "jp": "「確か番号がメモリーの中にあったはず……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Her number should be in my phone's memory...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,8 +52,8 @@
   "offset": 93,
   "jp": "「愛理ちゃん、愛理ちゃん……あった」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eri-chan, Eri-chan... Found it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -64,8 +64,8 @@
   "offset": 134,
   "jp": "「早く早く……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hurry, hurry...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,8 +92,8 @@
   "offset": 164,
   "jp": "「もしもし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hello...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,8 +104,8 @@
   "offset": 185,
   "jp": "「あ、愛理ちゃん？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, Eri-chan?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "offset": 210,
   "jp": "「天満？　どうしたの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma? What's the matter?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,8 +128,8 @@
   "offset": 239,
   "jp": "「お願い、今すぐ助けに来て！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Please, come and help me right now!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,8 +140,8 @@
   "offset": 274,
   "jp": "「はぁ？　あんた何言ってるのよ。\n私、今デートの最中なんだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Excuse me? What are you talking about? I'm in the middle of a date, you know...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 346,
   "jp": "「デートなんかしてる場合じゃないよ。\n緊急事態、緊急事態の発生よ。すぐここに来て！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "This is no time for a date! It's an emergency! We have an emergency! Get over here right now!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 434,
   "jp": "「何よ緊急事態って？\nそれにここってどこよ？\n電話なんだから分からないでしょ。\nちゃんと説明しなさい」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What emergency? And where is \"here,\" exactly? We're on the phone, I can't see you. Explain yourself properly.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "offset": 538,
   "jp": "「えっと、えっと……。\nここは坂の近く、矢神坂の近くだよ。\n早く、早く来て！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Umm, umm... I'm near the hill. Near Yagamizaka! Hurry, come quick!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,8 +188,8 @@
   "offset": 619,
   "jp": "「矢神坂ね、分かったわ。\nすぐ行くから動かないで待ってなさいね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yagamizaka. All right. I'll be right there, so stay put and wait for me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "offset": 687,
   "jp": "「うん、待ってる」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, I'll be waiting!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,8 +212,8 @@
   "offset": 710,
   "jp": "「愛理ちゃんが来てくれれば百人力ね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "With Eri-chan on my side, I've got the strength of a hundred!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,8 +236,8 @@
   "offset": 762,
   "jp": "「そうだ。\n折角だから、晶ちゃんや美コちゃんも呼ぼう。\n人手は多い方がいいし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I know! While I'm at it, I'll call Akira-chan and Miko-chan, too. The more hands, the better!",
+  "status": "done",
   "notes": ""
  }
 ]

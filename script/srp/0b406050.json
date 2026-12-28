@@ -19,8 +19,8 @@
   "offset": 9,
   "jp": "「う～～～ん……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmmmmm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 41,
   "jp": "「たいへん……！\n早くどこかで休ませないと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh no...! We have to get her somewhere she can rest...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 93,
   "jp": "「あの……播磨さん……。\nこんなことをお願いするのは心苦しいですけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... Harima-san... I feel terrible asking you this, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 171,
   "jp": "「姉さんを家まで運ぶの、手伝ってもらえませんか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Could you please help me carry Nee-san home?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 235,
   "jp": "「ああ、任せな！\n塚本は俺に任せて、妹さんは道案内を頼むぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, you got it! I'll handle Tsukamoto, so you show me the way, Little Sis.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 299,
   "jp": "「ありがとうございます……！\nこのご恩は一生忘れません」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you so much...! I'll never forget your kindness, as long as I live.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 359,
   "jp": "「あ……いや……\nそこまでかしこまらんでも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah... No, uh... You don't gotta be that formal about it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 422,
   "jp": "「こんな姉思いの妹さんがいるなんて、\n天満ちゃんは幸せモノだぜ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma-chan sure is lucky to have a little sister who loves her this much...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,8 +157,8 @@
   "offset": 494,
   "jp": "「ま、天満ちゃんの家に行けるっつーコトで、\n俺もすっげェ幸せモノだけどな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then again, I'm goin' to Tenma-chan's house, so I'm one hell of a lucky guy myself...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,8 +169,8 @@
   "offset": 576,
   "jp": "「じゃあな、烏丸。\n言いたいことは山ほどあるが、\nカレーは美味かったぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "See ya, Karasuma. I got a mountain of things to say to you, but your curry was good.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 660,
   "jp": "「ありがとうございました」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you for coming.",
+  "status": "done",
   "notes": ""
  }
 ]

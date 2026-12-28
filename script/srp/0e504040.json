@@ -21,8 +21,8 @@
   "offset": 11,
   "jp": "「播磨さん、どこに行ったんだろう……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I wonder where Harima-san went...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,8 +33,8 @@
   "offset": 56,
   "jp": "「姉さんはあんなこと言っていたけれど……\n播磨さんは犯人なんかじゃないと思う……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san said all of that, but... I don't think Harima-san is the culprit...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 142,
   "jp": "「むしろ、高野先輩が何か、重要なことを\n知っているような気がするんだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If anything, I have a feeling that Takano-senpai knows something important...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,8 +69,8 @@
   "offset": 235,
   "jp": "「……ぐはああっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Gwahaaah!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 271,
   "jp": "「……？　こ、この声は……まさか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...? Th-That voice... It can't be...",
+  "status": "done",
   "notes": ""
  }
 ]

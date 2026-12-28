@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「どこをどうすれば、そういう推理に行き着くんだ！？\nもう、付き合ってらんねーぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How do you even end up with a deduction like that!? I can't keep up with this anymore.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 102,
   "jp": "「そうね、あまりにも訳が解らなすぎるわ。\nしかも、かなりバカバカしい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Quite. It makes far too little sense. And it's awfully silly, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 189,
   "jp": "「姉さん……大丈夫？\n考えるの、手伝おうか……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san... Are you okay? Should I help you think...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 252,
   "jp": "「ま、待ってよ。とにかく説明するから！\nそうしたら、みんな納得してくれるわ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "W-Wait! Just let me explain! Then you'll all see that I'm right!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "offset": 336,
   "jp": "「分かった、分かった。\n聞くだけ聞いてやるから、説明してみろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, yeah, okay. We'll hear you out, so go ahead and explain.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -117,8 +117,8 @@
   "offset": 402,
   "jp": "「ならば、説明してあげましょう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In that case, I shall explain it to you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -141,8 +141,8 @@
   "offset": 452,
   "jp": "「調子いいなー。\nあっという間に名探偵気分になってるよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How quick can you get? She's back to playing the great detective already...",
+  "status": "done",
   "notes": ""
  }
 ]

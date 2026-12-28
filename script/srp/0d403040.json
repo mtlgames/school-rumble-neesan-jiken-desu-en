@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「突然、スパーリングしてくれなんて、どうしたんだ、\n一条？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You want to spar, just like that? What's gotten into you, Ichijo?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 82,
   "jp": "「やるの、やらないの！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Will you do it or won't you!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -62,8 +62,8 @@
   "offset": 113,
   "jp": "「少し落ち着けよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Calm down a little, would you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,8 +74,8 @@
   "offset": 136,
   "jp": "「私は充分に落ち着いてます！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm perfectly calm!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "offset": 173,
   "jp": "「そうかなぁ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You sure about that...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 198,
   "jp": "「うんっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "offset": 213,
   "jp": "「じゃあ、聞いて欲しいんだけどさ。\n今、ちょっと忙しいんだよね、あたし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, then hear me out. I'm kinda busy right now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 289,
   "jp": "「忙しい？　そうは見えませんけど」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Busy? You don't look busy to me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,8 +134,8 @@
   "offset": 328,
   "jp": "「いや～、実はいろいろあってな。\nカレー屋巡りをする羽目になっちまったんだよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, y'see, a lot's happened. I got roped into going on this curry crawl.",
+  "status": "done",
   "notes": ""
  }
 ]

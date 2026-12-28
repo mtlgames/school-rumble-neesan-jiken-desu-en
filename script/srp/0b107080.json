@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「よく分かんねーが、\n塚本の言うとおり、\n烏丸はきっと真面目なヤツなんだろうな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I dunno the guy that well, but it's like Tsukamoto says. I bet Karasuma's a real serious type.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,8 +32,8 @@
   "offset": 92,
   "jp": "「ある意味、不器用とも言えるぜ。\nまったく、とんだ大バカ野郎だ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In a way, you could say he's just clumsy with people. Man, what a goddamn fool...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 173,
   "jp": "「播磨君……。\n烏丸君のこと、そこまで理解してたんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun... I had no idea you understood Karasuma-kun so well.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 240,
   "jp": "「さて、話も一段落ついたようだし……\nそろそろ言うべき時かな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now then, we seem to have reached a stopping point... It's about time I said something.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 306,
   "jp": "「刑部先生……\nとうとう自供する気になりましたか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Osakabe-sensei... Are you finally ready to confess?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 362,
   "jp": "「いや、そうじゃないよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, that's not it...",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "最悪の勘違い",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "The Worst Mix-Up Ever",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 24,
   "jp": "「おっ！\nピョートルが天満ちゃんを地面に降ろすぞ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh! Pyotr's puttin' Tenma-chan down on the ground!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 80,
   "jp": "「やっぱ、あいつは俺の考えが分かってるぜ。\nあとでご褒美のキャベツ、買ってやるからな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Man, he always knows just what I'm thinkin'. I'll buy ya some cabbage as a reward later.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 170,
   "jp": "「天満ちゃんは……？\nまだ俺に気づいてないみてぇだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What about Tenma-chan...? Looks like she hasn't noticed me yet.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 228,
   "jp": "「だが、それもまたよし！\nひとりたたずむ君をいきなり抱き締めて、\nサプライズ　アンド　ラブさ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But hey, that works, too! She's standin' there all alone, and bam, I hug her outta nowhere! Surprise and love!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 327,
   "jp": "「天満ちゃん！\n俺の想いを受け止めてくれっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma-chan! Take all these feelings of miiine!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 388,
   "jp": "「やっと見つけたぜ！\n心配させやがって、このヤロー……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I finally found ya! Had me worried sick, ya little...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 457,
   "jp": "「誰が誰に心配させたっていうの……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Who had whom worried sick, exactly...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 500,
   "jp": "「あれ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,8 +209,8 @@
   "offset": 540,
   "jp": "「えーと、目の前の状況を整理すると……\n俺が抱き締めているのは天満ちゃんじゃなくて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uhh, lemme sort out the situation in front of me here... The one I've got my arms around ain't Tenma-chan, it's...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,8 +221,8 @@
   "offset": 632,
   "jp": "{T:F3808080}「お嬢……どーしておめーが……？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:F3808080}Princess... What're you doin' here...?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,8 +233,8 @@
   "offset": 679,
   "jp": "「それはこっちのセリフよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I should be asking you that...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,8 +245,8 @@
   "offset": 714,
   "jp": "「とりあえず、\nこの腕、離してもらえるかしら……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "For starters, would you mind letting go of me...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,8 +257,8 @@
   "offset": 770,
   "jp": "「あ……はい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... Yes, ma'am...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "offset": 804,
   "jp": "「――五分経過」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "--Five minutes later",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,8 +293,8 @@
   "offset": 825,
   "jp": "{T:F4808080}「……で、どうしてあんなコトしたか、\n説明してもらおうじゃないの」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:F4808080}...So, suppose you explain to me why you did that.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,8 +305,8 @@
   "offset": 903,
   "jp": "「……つーか、ここまでしたら、\nフツー気が済むだろ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...I mean, after what ya just did to me, any normal person would call it even...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,8 +317,8 @@
   "offset": 963,
   "jp": "「だいたい、本当のことなんて言えるワケねーよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Anyway, like hell I can tell her the truth!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,8 +329,8 @@
   "offset": 1016,
   "jp": "「天満ちゃんを抱き締めようとして、\n間違えました……なんてな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "\"I was tryin' to hug Tenma-chan and I got the wrong girl...\" Yeah, right!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,8 +341,8 @@
   "offset": 1084,
   "jp": "「だが、やっちまったことを考えれば、\n俺が一方的に悪いワケだし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But considerin' what I went and did, it's all my fault, no two ways about it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,8 +353,8 @@
   "offset": 1156,
   "jp": "「コイツに頭下げるのはシャクに触るが、\nとりあえず下手に出ておくか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It burns me up to bow my head to this one, but I'd better play humble for now...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -365,8 +365,8 @@
   "offset": 1232,
   "jp": "「ちょっと、人のハナシ聞いてるの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Excuse me, are you listening to me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,8 +377,8 @@
   "offset": 1273,
   "jp": "「まったく……。\nキリンに持ち上げられたと思ったら、\n今度はあんたに襲われるなんて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Honestly... First I'm hoisted into the air by a giraffe, and then I'm assaulted by you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -389,8 +389,8 @@
   "offset": 1364,
   "jp": "「っていうか、ヒゲ……\n見境もなく女の子を抱き締めるなんて、\nあんたはキリン以下のケダモノね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Really, Whiskers... Throwing your arms around any girl you see? You're a bigger beast than that giraffe!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,8 +401,8 @@
   "offset": 1463,
   "jp": "「いや、キリンはとても気性の穏やかな動物で……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uh, giraffes are actually real gentle animals...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,8 +413,8 @@
   "offset": 1516,
   "jp": "「あーあ……叫んでたら、喉渇いちゃった\nお茶買って来て」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Haah... All that shouting has made me thirsty. Go buy me some tea.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -425,8 +425,8 @@
   "offset": 1576,
   "jp": "{T:F5808080}「オイ……金髪！\nテメェ、人が下手に出てりゃ……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:F5808080}Hey... Blondie! I play nice for one minute, and you...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "offset": 1638,
   "jp": "「……買って来て」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Go buy it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -449,8 +449,8 @@
   "offset": 1661,
   "jp": "{T:F6808080}「少々お待ちを……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:F6808080}Comin' right up, ma'am...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -461,8 +461,8 @@
   "offset": 1694,
   "jp": "{T:F7808080}「なんで俺がこんな屈辱的な仕打ちを\n受けなきゃいけねぇんだ……クソッ！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:F7808080}Why do I gotta put up with humiliatin' treatment like this...? Damn it!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -473,8 +473,8 @@
   "offset": 1778,
   "jp": "「まあ、いい……。\nとりあえずこれで、あいつの怒りも収まるだろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eh, fine... At least this oughta cool her off.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -485,8 +485,8 @@
   "offset": 1846,
   "jp": "「そしたら、捜索活動再開だ。\n待っててくれよ……天満ちゃん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then it's back to the search. Wait for me... Tenma-chan.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -497,8 +497,8 @@
   "offset": 1910,
   "jp": "「ほらよ、買ってきてやったぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Here, I went and bought it for ya.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -509,8 +509,8 @@
   "offset": 1945,
   "jp": "「なにそれ……？\nお茶と言ったら百六茶でしょ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What is that...? When one says tea, one means One-Oh-Six Tea.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -521,8 +521,8 @@
   "offset": 1995,
   "jp": "「は……？\nんなコト聞いてねーぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...? You never said nothin' about that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -533,8 +533,8 @@
   "offset": 2033,
   "jp": "「それくらい察しなさいよ。\nっとに使えないヒゲね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You might have guessed that much. Honestly, what a useless Whiskers...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -545,8 +545,8 @@
   "offset": 2091,
   "jp": "「ンだと、このアマ……。\nあんま調子こいてんじゃねぇぞ……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why, you little...! Don't push your luck with me...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -557,8 +557,8 @@
   "offset": 2157,
   "jp": "「もう我慢も限界だぜ！\nだいたい、ピョートルが近づいてくるのに\n気づかねぇ、お前も悪いんだろーが！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's it, I've had it! It's your own damn fault, too, for not noticin' Pyotr walkin' right up to ya!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -569,8 +569,8 @@
   "offset": 2260,
   "jp": "「なにそれ！？\n責任転嫁しようだなんて、男として最悪ね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!? You'd shift the blame to me? You're the lowest excuse for a man I've ever seen!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -581,8 +581,8 @@
   "offset": 2322,
   "jp": "「口の利き方を知らねぇ女だな……おい！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You sure don't know how to talk to people, woman...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,8 +593,8 @@
   "offset": 2367,
   "jp": "「漢字の漢とかいて『おとこ』と読む、\nこの俺様に向かってよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're talkin' to a man here. The kind ya spell with a capital M...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -605,8 +605,8 @@
   "offset": 2435,
   "jp": "「私、漢字嫌いだし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I hate spelling.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -617,8 +617,8 @@
   "offset": 2460,
   "jp": "「それに、日本の男はもう少し慎み深いと\n思っていたわ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Besides, I thought Japanese men were supposed to be a little more modest...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -629,8 +629,8 @@
   "offset": 2522,
   "jp": "「でも、まれにアンタみたいなのもいるのね。\nどうせいつもああやって、\n手当たり次第に女の子を襲ってるんでしょ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But I suppose there's the odd one like you. You're always assaulting every girl you come across like that, aren't you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -641,8 +641,8 @@
   "offset": 2637,
   "jp": "「くっそー！\nマジで口の減らねぇ女だな、コイツ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Damn iiit! This woman seriously never runs outta smart remarks...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -653,8 +653,8 @@
   "offset": 2693,
   "jp": "「こんなヤツにどう思われようが、\n別に構いやしねーんだが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Not that I give a rat's ass what somebody like her thinks of me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -665,8 +665,8 @@
   "offset": 2759,
   "jp": "「ここはビシッと言ってやらねーと、気が済まねぇ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But I ain't gonna be satisfied till I set her straight...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -677,8 +677,8 @@
   "offset": 2812,
   "jp": "「よく聞けよ、お嬢……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Listen up good, Princess...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -689,8 +689,8 @@
   "offset": 2841,
   "jp": "ほんの気まぐれだ\nお前が初めてだ\nピョートルが心配で……{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "It was just a whim\\nYou're my first\\nI was worried about Pyotr...",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「姉さん、大丈夫だよ。\n一応ビデオもセットしてあるから……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's all right, Nee-san. I set the VCR, just in case...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 82,
   "jp": "{T:97808080}「ほ、本当？　さすが八雲だね」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:97808080}R-Really? That's my Yakumo!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 132,
   "jp": "「持つべきものは気の利く妹ね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Everyone should have a thoughtful little sister.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 176,
   "jp": "「姉とは大違いだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nothing like her big sister, huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "offset": 210,
   "jp": "{T:98808080}「素晴らしい。\nなんて素晴らしい気配りなんだ、八雲君」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:98808080}Magnificent! What magnificent thoughtfulness, Yakumo-kun!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,8 +137,8 @@
   "offset": 276,
   "jp": "「げっ、花井！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ugh, Hanai!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 297,
   "jp": "「地球上の人間全てが、君のような気配りを持っていれ\nば、世界はもっと平和になれるのに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If only every human being on this earth possessed your thoughtfulness, the world would be a more peaceful place...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "offset": 391,
   "jp": "「ビデオ予約くらいで大げさな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All that over setting a VCR.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,8 +173,8 @@
   "offset": 426,
   "jp": "「花井君、どうしてここに？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai-kun, what are you doing here?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 459,
   "jp": "{T:99808080}「八雲君の香りに誘われてきた」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:99808080}I was drawn here by Yakumo-kun's fragrance!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,8 +197,8 @@
   "offset": 502,
   "jp": "「犬みたいね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Like a dog.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,8 +209,8 @@
   "offset": 521,
   "jp": "「ヘンタイだろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Like a pervert, you mean.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,8 +221,8 @@
   "offset": 542,
   "jp": "「ところで君達、おそろいで何をしているのかな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Now then, what might you all be doing here together?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,8 +233,8 @@
   "offset": 593,
   "jp": "「あのね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, you see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,8 +245,8 @@
   "offset": 612,
   "jp": "花井君に聞き込み\nなんでもない{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Question Hanai-kun\\nSay it's nothing",
+  "status": "done",
   "notes": ""
  }
 ]

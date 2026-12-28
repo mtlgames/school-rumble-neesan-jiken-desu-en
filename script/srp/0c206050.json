@@ -30,8 +30,8 @@
   "offset": 9,
   "jp": "「あら？\nこれって……首筋が……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? Wait... The back of my neck...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -42,8 +42,8 @@
   "offset": 49,
   "jp": "「分かった！\n襟元が何かに引っ掛かってるんだわ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I know! My collar must be caught on something!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 114,
   "jp": "「でも……何に？\nそれに、何かに引っ掛かったからって\nどうして空に浮く必要があるの……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But... on what? And why should getting caught on something make me float in the air...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 207,
   "jp": "「んも～っ、振り返りづらいわね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ugh, it's so hard to turn around like this!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,8 +92,8 @@
   "offset": 246,
   "jp": "「…………。\nえ…………？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "............ Huh...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,8 +104,8 @@
   "offset": 278,
   "jp": "{T:D6818080}「わわっ！？\nなっ、なんなの！？\nキリン……これ、キリンよね！？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:D6818080}Eeek!? Wh-What is this!? A giraffe... This is a giraffe, isn't it!?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "offset": 355,
   "jp": "「で……宙に浮いてる……\n{T:D7818080}と言うことは……\nキリンに咥えられてるの！？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And... I'm hanging in midair... {T:D7818080}Which means... it has me in its mouth!?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,8 +128,8 @@
   "offset": 438,
   "jp": "「きゃああああああああ～ッ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "EEEEEEEEEEEK!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,8 +140,8 @@
   "offset": 475,
   "jp": "「はっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ah!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 492,
   "jp": "「だ、だめだわ……。\nジタバタしたら服が……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Th-This is bad... If I struggle, my clothes will...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 542,
   "jp": "「んもーっ、どうしよう～～？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, what am I going to dooo!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "offset": 577,
   "jp": "「えっ？　こ……今度は何！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Wh... What is it now!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "offset": 623,
   "jp": "{T:D8818080}「そこかぁ～～～～ッ！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:D8818080}THERE YOU AAARE!!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,8 +212,8 @@
   "offset": 660,
   "jp": "「えっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,8 +224,8 @@
   "offset": 677,
   "jp": "「ヒ……ヒゲッ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh... Whiskers!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,8 +250,8 @@
   "offset": 711,
   "jp": "「……えっと……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Uhh...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -262,8 +262,8 @@
   "offset": 736,
   "jp": "{T:D9818080}「のあああああっ！？\nわ、ワケわかんねーっ！\nどーしてピョートルがお嬢を！？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:D9818080}GWAAAAAH!? Th-This makes no sense! Why's Pyotr got Princess!?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -274,8 +274,8 @@
   "offset": 825,
   "jp": "{T:DA818080}「……ど……どぉ……じで……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:DA818080}...Wh... Whyyy... me...?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -286,8 +286,8 @@
   "offset": 868,
   "jp": "{T:DB818080}「……何なのよ、いったい……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:DB818080}...What on earth was that all about...?{t}",
+  "status": "done",
   "notes": ""
  }
 ]

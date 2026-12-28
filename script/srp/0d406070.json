@@ -19,8 +19,8 @@
   "offset": 11,
   "jp": "「一条の相手で精一杯でカレー屋巡りのことを忘れてい\nたあたしが、沢近を責めるなんてできねーよな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I had my hands so full with Ichijo, I forgot all about the curry crawl. I'm in no position to blame Sawachika.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 120,
   "jp": "「やっぱり……許してもらえないかしら……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I suppose... you won't forgive me after all...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,8 +71,8 @@
   "offset": 176,
   "jp": "「別に気にしてねーよ。\n愚痴を聞くっていうのも、友達の特権ってヤツだしな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm not mad or anything. Listening to each other's griping is one of the perks of being friends, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 254,
   "jp": "「ありがとう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 273,
   "jp": "「まぁ、いいってことよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eh, don't mention it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "offset": 304,
   "jp": "「美琴って……ときどきカッコイイこと言うわよね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You know, Mikoto... you do say something cool every now and then.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 357,
   "jp": "「“ときどき”は、余計だ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I could do without the \"every now and then.\"",
+  "status": "done",
   "notes": ""
  }
 ]

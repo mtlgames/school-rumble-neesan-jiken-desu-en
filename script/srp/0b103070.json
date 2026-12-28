@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「目撃者は少なそうだが……、\n事件を迷宮入りにはさせねぇぞ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't look like we've got many witnesses... but I ain't gonna let this case go cold!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 84,
   "jp": "「うん！　そうだよね！\n絶対にこの謎を解き明かしましょ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah! That's the spirit! We'll crack this mystery no matter what!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,8 +57,8 @@
   "offset": 146,
   "jp": "「おう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You bet!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -81,8 +81,8 @@
   "offset": 172,
   "jp": "「よ、よーし、好感度アップだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A-All right! My approval rating just went up!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 209,
   "jp": "「じゃ、次に行きましょ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, on to the next one!",
+  "status": "done",
   "notes": ""
  }
 ]

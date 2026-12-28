@@ -27,8 +27,8 @@
   "offset": 11,
   "jp": "「……にしても、夢の空間に迷い込んだトコロで、\n意外とすることってないのな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Y'know, you stumble into the room of your dreams, and it turns out there ain't all that much to do...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "offset": 95,
   "jp": "「はぁ……。\n精神的に、グッと疲れちまったぜ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Haah... My poor nerves are shot...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 158,
   "jp": "「ここはひとつ、気持ちを落ち着けよう……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I gotta calm myself down here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   "offset": 205,
   "jp": "「そういえば……烏丸からもらったあれは、\nいい気付け薬になるかもな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come to think of it... that stuff I got from Karasuma might make good smellin' salts.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,8 +92,8 @@
   "offset": 277,
   "jp": "「スパイスの刺激で、頭をスッキリさせるか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "One whiff of that spice oughta clear my head...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,8 +104,8 @@
   "offset": 328,
   "jp": "「烏丸……ありがたくいただくぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma... Don't mind if I do.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "offset": 365,
   "jp": "「……ん？　なんだ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Hm? What the...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,8 +128,8 @@
   "offset": 396,
   "jp": "「ぐは……っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Gwah...!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,8 +140,8 @@
   "offset": 419,
   "jp": "「だ、誰だ……！？\n技の切れ味といい、威力といい……ただ者じゃねぇ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-Who's there...!? That sharp technique, that power... This ain't no ordinary fighter...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 495,
   "jp": "「まさか……コイツが烏丸や今鳥をヤッたヤローか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't tell me... Is this the bastard who got Karasuma and Imadori?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 550,
   "jp": "「ってことは……この家に犯人が……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then that means... the culprit's here in this house...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "offset": 593,
   "jp": "「ヤベェ……！\n天満ちゃんの身に、危険が……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh crap...! Tenma-chan's in danger...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,8 +188,8 @@
   "offset": 643,
   "jp": "「おい……どうしたってんだよ！？\nこんなトコで、気絶してる場合か……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey... What's wrong with me!? This ain't no time to be passin' out...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "offset": 717,
   "jp": "「あぁ……でもダメだ……。\n気合いを入れても、体から力が抜けていく……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ahh... It's no good... No matter how hard I fight it, the strength's drainin' outta me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,8 +212,8 @@
   "offset": 793,
   "jp": "「すまねぇ……天満ちゃん……。\n俺は君を守ることも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sorry... Tenma-chan... I couldn't even protect you...",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「ん……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hm...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "offset": 26,
   "jp": "「不用心だな……。\n窓が開きっぱなしじゃねーか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That ain't safe... The window's been left wide open.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 89,
   "jp": "「人の部屋を勝手にいじるのは気が引けるが……。\nま、窓を閉めるくらいはしてもいいだろ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I don't feel right messin' with somebody else's room... but closin' a window oughta be okay.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 179,
   "jp": "「あ～あ……。\n風のせいで、机の上がメチャメチャだぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aw, man... The wind's made a real mess of her desk.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 237,
   "jp": "「……ん？　このノートは……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Hm? This notebook is...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 274,
   "jp": "「まさか……書きかけの日記帳！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't tell me... it's the diary she's still writin' in!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -118,8 +118,8 @@
   "offset": 313,
   "jp": "「お、俺は盗み見たワケじゃねーぞ！\n偶然プラス幸運で、目に入っただけだ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-I wasn't peekin', okay!? It just happened to catch my eye, by pure chance plus good luck...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   "offset": 393,
   "jp": "「にしても、可愛い字だな……おい。\n天満ちゃんらしさがにじみ出てるぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Still, man, what cute handwritin'... It's just oozin' Tenma-chan.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -142,8 +142,8 @@
   "offset": 467,
   "jp": "「なになに……？\n明日からは、待ちに待った夏休み……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Lessee...? \"Tomorrow, the summer holidays I've been waiting for finally start...\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 534,
   "jp": "「遊びまくるぞ～～～♪」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm going to play and play and plaaay♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,8 +184,8 @@
   "offset": 563,
   "jp": "「……と思ったけど、わたしは補習決定なんだよね～。\nはぁ……もっと勉強すればよかったよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Or so I thought, but I'm stuck with remedial classes. Sigh... I should've studied more.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -196,8 +196,8 @@
   "offset": 655,
   "jp": "「でも、補習は晶ちゃんが教えてくれるんだ。\nそのあと、愛理ちゃんや美コちゃんを誘って\n遊びに行っちゃおうかな♪」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But Akira-chan's going to teach my remedial class! Maybe afterward I'll ask Eri-chan and Miko-chan to come and hang out♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -208,8 +208,8 @@
   "offset": 770,
   "jp": "「あ、そうそう……。\n補習はわたし一人じゃないんだっけ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, that's right... I'm not the only one in remedial class.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -220,8 +220,8 @@
   "offset": 830,
   "jp": "「播磨君も誘わないと、可哀想だよね。\n最近、ちょっとずつ仲良くなってきたんだし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It'd be mean not to invite Harima-kun, too. We've been getting to be better friends lately, little by little.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -232,8 +232,8 @@
   "offset": 914,
   "jp": "「天満ちゃん……。\n俺のこと、そんな風に思ってくれてたんだな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma-chan... So that's how you thought of me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -244,8 +244,8 @@
   "offset": 984,
   "jp": "「あと……夏といえば恋の季節だよね♪\nわたしも素敵な恋がしたいよ～～～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, and... summer is the season for love, right♪ I want to have a wonderful romance tooo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -256,8 +256,8 @@
   "offset": 1060,
   "jp": "「あの人に、素直な気持ちを告白できたらな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If only I could tell him how I really feel...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "offset": 1111,
   "jp": "「うおっ！？\n肝心なトコで、次のページか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa!? It cuts off to the next page right at the good part...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,8 +292,8 @@
   "offset": 1182,
   "jp": "「クッ……！\nここでページをめくったら、俺は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Kuh...! If I turn this page, I'm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -304,8 +304,8 @@
   "offset": 1236,
   "jp": "「気になる……すっげぇ気になる！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I wanna know... I wanna know so damn bad!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -316,8 +316,8 @@
   "offset": 1275,
   "jp": "「だが、不良にもやっていいことと悪いことの\n区別くらいはつくってもんだ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But even a delinquent knows there are things you do and things you don't...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -328,8 +328,8 @@
   "offset": 1355,
   "jp": "「それに、もう俺の気持ちは揺るがないぜ。\nどんなことがあろうと、天満ちゃんを\n想い続けるってな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Besides, my heart ain't gonna waver anymore. Whatever happens, I'm gonna keep on lovin' Tenma-chan!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -340,8 +340,8 @@
   "offset": 1456,
   "jp": "「つーことで、日記帳はこのままにしとくか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So I'll leave the diary just the way it is.",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "関係者一同、集う",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "All Parties Assembled",
+  "status": "done",
   "notes": ""
  },
  {
@@ -37,8 +37,8 @@
   "offset": 28,
   "jp": "「言われるままにやってきたものの……、\n天満ちゃんはここで何を始めようっていうんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I came here like I was told... but what's Tenma-chan plannin' to start in a place like this?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 118,
   "jp": "「夕方、人気のない教室に二人きり……とかだったら\nシチュエーション的には\n最高に盛り上がるところだが――」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Evenin', a deserted classroom, just the two of us... Now that'd be the hottest setup you could ask for, but--",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 227,
   "jp": "{T:AC818080}「見ての通り、全員集合だもんなー。\n甘い期待を抱く暇もねぇぜ」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:AC818080}As you can see, the whole gang's here. Ain't even got time to get my hopes up.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 301,
   "jp": "「ところで、天満ちゃんは……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Anyway, where's Tenma-chan...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,8 +102,8 @@
   "offset": 347,
   "jp": "「お待たせしてごめんなさい。\n皆さん、お集まりですね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sorry to have kept you waiting. I see you're all here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,8 +128,8 @@
   "offset": 414,
   "jp": "「ちょっと天満、どういうつもり？\nこんなところに集めて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma, what is the meaning of this? Gathering us in a place like this...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,8 +140,8 @@
   "offset": 478,
   "jp": "「ごめんね、愛理ちゃん。\nみんなに集まってもらわないと、意味がないのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sorry, Eri-chan. There'd be no point unless everybody was here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "offset": 554,
   "jp": "「え？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "offset": 567,
   "jp": "「事件の謎は全て解けました……。\n今度こそ、ホントのホントのホントです」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I've solved the whole mystery of this case... And this time it's really, really, REALLY true.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "offset": 643,
   "jp": "「結論から言うわね。犯人は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'll start with my conclusion. The culprit is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,8 +188,8 @@
   "offset": 680,
   "jp": "{T:AD818080}「この中にいるっ！！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:AD818080}Someone in this room!!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "offset": 715,
   "jp": "「誰よ、誰だれ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Who? Who is it, who!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,8 +212,8 @@
   "offset": 740,
   "jp": "{T:AE818080}「慌てないで、愛理ちゃん。\n順番に説明するから」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:AE818080}Don't rush me, Eri-chan. I'll explain it all in order.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,8 +224,8 @@
   "offset": 800,
   "jp": "「天満ちゃん……。\n今回ばかりは随分と自信たっぷりのようだが、\nこれまでの経験と実績と俺の第六感からいくと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma-chan... You look awful sure of yourself this time, but goin' by past experience, your track record, and my sixth sense...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,8 +236,8 @@
   "offset": 915,
   "jp": "嫌な予感がする\n天満ちゃんを信じよう\n期待できそうだ{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "I got a bad feelin' about this\\nI'm gonna believe in Tenma-chan\\nThis one looks promisin'",
+  "status": "done",
   "notes": ""
  }
 ]

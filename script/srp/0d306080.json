@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「アンタ、何か勘違いしてないか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aren't you getting something mixed up here?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -54,8 +54,8 @@
   "offset": 57,
   "jp": "「してないと思うけど……多分。\n事件のことでウソをついたのは、\n自分が犯人だからでしょう？\n本人だって認めてるし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I don't think so... Probably. He lied about the case because he's the culprit, right? He even admits it himself...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,8 +78,8 @@
   "offset": 186,
   "jp": "「俺は……俺は……なんてことを……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I... I... What have I done...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,8 +90,8 @@
   "offset": 227,
   "jp": "「ほら」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "See?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,8 +102,8 @@
   "offset": 240,
   "jp": "「じゃあ、アンタは今までどこで何をしていたんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, then where were you all this time, and what were you doing?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -114,8 +114,8 @@
   "offset": 295,
   "jp": "「え？　わたし？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "offset": 318,
   "jp": "「そう、アンタ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "offset": 339,
   "jp": "「えーと……海岸でジュース飲んでたよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ummm... I was drinking juice on the beach.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,8 +150,8 @@
   "offset": 382,
   "jp": "「独りで？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "By yourself?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "offset": 399,
   "jp": "「ううん……播磨君と……\n播磨……君と……え？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nuh-uh... I was with Harima-kun... and Harima... -kun... Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,8 +174,8 @@
   "offset": 451,
   "jp": "「あっれー？\n播磨君はわたしと一緒にいて、私は美コちゃんの\n悲鳴を聞いて、播磨君と一緒にここに……。\nあっれー？？？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huuuh? Harima-kun was with me, and I heard Miko-chan scream, and then I came here with Harima-kun... Huuuh???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -198,8 +198,8 @@
   "offset": 580,
   "jp": "「ちょっと、大丈夫なの、天満？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, are you all right, Tenma?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -210,8 +210,8 @@
   "offset": 617,
   "jp": "「うーん、不思議だわ。\nじゃあ播磨君はどうやって犯行に及んだのかしら……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm, how mysterious. Then how did Harima-kun manage to commit the crime...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -222,8 +222,8 @@
   "offset": 695,
   "jp": "「及んでない、及んでない……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He didn't. He really, really didn't.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,8 +234,8 @@
   "offset": 730,
   "jp": "「んー…………」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm............",
+  "status": "done",
   "notes": ""
  }
 ]

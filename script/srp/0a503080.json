@@ -26,8 +26,8 @@
   "offset": 9,
   "jp": "「犯人はこの中にいる！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The culprit is in this very room!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "offset": 49,
   "jp": "「なんだと！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,8 +76,8 @@
   "offset": 79,
   "jp": "「姉さん……！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san...!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,8 +101,8 @@
   "offset": 111,
   "jp": "「まさか！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No way!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "offset": 137,
   "jp": "「私たちの……！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "One of us...!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,8 +150,8 @@
   "offset": 169,
   "jp": "「この中に……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In this very room...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,8 +174,8 @@
   "offset": 199,
   "jp": "「犯人がいるって……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The culprit's one of us...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -198,8 +198,8 @@
   "offset": 237,
   "jp": "「そう言うのか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is that what you are saying!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -210,8 +210,8 @@
   "offset": 262,
   "jp": "「そうよ！　それしか考えられない！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's right! It's the only possible explanation!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -222,8 +222,8 @@
   "offset": 303,
   "jp": "「だって犯人は、２－Ｃの教室で怪しまれずに\n烏丸君を待ち伏せする事ができ、\n烏丸君の事件に模して\n今鳥君を倒す事ができる人物！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The culprit is somebody who could lie in wait for Karasuma-kun in 2-C without looking suspicious, and take down Imadori-kun in the same way as in Karasuma-kun's case!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,8 +234,8 @@
   "offset": 433,
   "jp": "「そして、わたしがカレー職人を捜していることを\n知っている人物なのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And it's someone who knew that I was looking for a curry chef!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -246,8 +246,8 @@
   "offset": 509,
   "jp": "「その条件を満たすのは、ここにいる人たちだけよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The only people who fit all of that are the ones right here!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -258,8 +258,8 @@
   "offset": 564,
   "jp": "「見事な推理だぜ、塚本！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's one hell of a deduction, Tsukamoto!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,8 +270,8 @@
   "offset": 595,
   "jp": "「姉さんにしては、まっとうな推理だけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "For one of Nee-san's deductions, it's surprisingly sound, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,8 +282,8 @@
   "offset": 644,
   "jp": "「聞きずてならねぇな！　一緒に捜してやってんのに\n犯人にされちゃあ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, I can't let that one slide! We help you search, and we end up as the culprits?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "offset": 716,
   "jp": "「そうね、じゃあこの中の誰が犯人だって言うのよ。\nちゃんと説明してもらおうじゃない？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Quite. Then which of us are you saying is the culprit? I'd like a proper explanation, if you please.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -306,8 +306,8 @@
   "offset": 806,
   "jp": "「それは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Because of...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -332,8 +332,8 @@
   "offset": 836,
   "jp": "「まだ特定まではしていなかったんだけど……\nでも答えないとすごくマズそう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I hadn't actually narrowed it down yet... But I think I'm in big trouble if I don't answer!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -344,8 +344,8 @@
   "offset": 916,
   "jp": "「でもこの中に犯人がいることは間違いないのよ！\nてことは、この中でいちばん怪しい人よ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But there's no doubt that the culprit's one of us! So it must be the most suspicious person here!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,8 +356,8 @@
   "offset": 1008,
   "jp": "「この中でいちばん怪しい人といえば……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And the most suspicious person here is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -368,8 +368,8 @@
   "offset": 1053,
   "jp": "犯人は今鳥君だ！\n犯人は花井君だ！\n犯人は晶ちゃんだ！{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "The culprit is Imadori-kun!\\nThe culprit is Hanai-kun!\\nThe culprit is Akira-chan!",
+  "status": "done",
   "notes": ""
  }
 ]

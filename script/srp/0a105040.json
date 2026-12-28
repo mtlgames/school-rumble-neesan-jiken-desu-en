@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「バイトでもしてたんじゃねえか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe he was workin' a part-time job.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "offset": 55,
   "jp": "「アルバイト？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A part-time job?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "offset": 76,
   "jp": "「ああ、新聞配達とか、牛乳配達とか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, deliverin' newspapers, or milk, or somethin'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 124,
   "jp": "「でも、アルバイトするのに制服姿っていうのは\nどうかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "In his school uniform?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 186,
   "jp": "「ちょっと……不自然かな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's a little... unnatural, I guess.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 217,
   "jp": "「かなり不自然」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Very unnatural.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 238,
   "jp": "「すまねえ塚本、力になれなくて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Sorry, Tsukamoto. Guess I ain't much use.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 275,
   "jp": "「そんな、気にしないで……。\n播磨君は一生懸命考えてくれたんだから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, don't worry about it... You tried your very best to think of something, Harima-kun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 347,
   "jp": "「無駄だったけどね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It was a waste of time, though.",
+  "status": "done",
   "notes": ""
  }
 ]

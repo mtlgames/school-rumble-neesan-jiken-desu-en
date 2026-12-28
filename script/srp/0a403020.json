@@ -30,8 +30,8 @@
   "offset": 11,
   "jp": "「とりあえず普通にカレーライス頼んでみようかな……\nもしかしたら、これこそがカレーライスの原点！\nっていうのが出てくるかもしれないし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe I'll just go with the normal curry rice for now... Who knows, they might bring out the one true origin of all curry rice...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -42,8 +42,8 @@
   "offset": 152,
   "jp": "「よし、決めた！\nカレーライスにしよう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, I've decided! I'm getting the curry rice!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -54,8 +54,8 @@
   "offset": 198,
   "jp": "「……あれ？　普通のカレーライスだ……当たり前かあ、\nあ、でもいい香り……すっごくおいしそう！\nやっぱり普通のカレーライスじゃないかも！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Huh? It's just normal curry rice... Well, of course it is. Oh, but it smells nice... It looks so delicious! Maybe this isn't normal curry rice after all!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,8 +66,8 @@
   "offset": 339,
   "jp": "「ちょっとお腹苦しいけど、やる気出てきた！\nいただきま～す！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "My tummy's a little tight, but now I'm all fired up! Let's eeeat!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,8 +78,8 @@
   "offset": 405,
   "jp": "「ん、おいしい！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mm, it's good!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,8 +90,8 @@
   "offset": 428,
   "jp": "「上等な味って感じ。これならお腹苦しくても頑張って\n食べられそうね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It tastes really classy! I think I can manage to eat this one, even with a tight tummy!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,8 +102,8 @@
   "offset": 500,
   "jp": "「……だけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...But...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -114,8 +114,8 @@
   "offset": 523,
   "jp": "「やっぱりなんの変哲もない普通のカレーライス\nみたい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I guess it's just plain old ordinary curry rice after all...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "offset": 585,
   "jp": "「疑惑のスパイスとも違うな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's not the suspicious spice, either...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "offset": 622,
   "jp": "「ん～、こーなってくると、ライスカレーがどんなの\nだったか知りたくなっちゃうよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm, now I really want to know what the rice curry was like...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,8 +150,8 @@
   "offset": 710,
   "jp": "「でも今日はまだまだカレー屋さん巡りをしなきゃ\nだから無理だ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But I can't today. I still have to go around to more curry shops...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "offset": 780,
   "jp": "「うー、\nせっかくならライスカレーにすればよかったぁ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urrrgh, I should've gotten the rice curry while I had the chaaance!",
+  "status": "done",
   "notes": ""
  }
 ]

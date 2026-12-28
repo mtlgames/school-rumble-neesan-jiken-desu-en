@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「うるせーな、やるか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Shut up! You wanna go?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 47,
   "jp": "「望むところだ。\n君とはいつか決着をつけなければならないと\n思っていた……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Just as I wish. I always knew that you and I would have to settle this someday...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 135,
   "jp": "「あ、あの、播磨さん、花井先輩……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "U-Um, Harima-san, Hanai-senpai...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 176,
   "jp": "「下がっていたまえ、八雲君。\n君の受けた屈辱は、この僕が晴らす！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Please stand back, Yakumo-kun. I shall avenge the humiliation you have suffered!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 246,
   "jp": "「でも……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 263,
   "jp": "「いいから、どっか行ってな。\n怪我したくねぇだろ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Just get outta here. You don't wanna get hurt, do ya?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   "offset": 336,
   "jp": "「八雲君に狼藉を働いた罪、\n今ここで、償ってもらう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You shall pay for your outrage against Yakumo-kun, here and now!",
+  "status": "done",
   "notes": ""
  }
 ]

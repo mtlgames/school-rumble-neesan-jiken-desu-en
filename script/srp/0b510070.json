@@ -41,8 +41,8 @@
   "offset": 9,
   "jp": "「ちょっと……\n愛理ちゃんも播磨君も、早く早く！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come on... Eri-chan, Harima-kun, hurry, hurry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,8 +53,8 @@
   "offset": 63,
   "jp": "「聞いて聞いて！\nわたし、この事件の犯人が分かったんだから！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Listen, listen! I know who the culprit in this case is!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "offset": 140,
   "jp": "「またかよ、天満ちゃん……。\nま、ここはひとつ、お約束として……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Again, Tenma-chan...? Well, I know my cue when I hear it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 219,
   "jp": "「なにぃ、マジかよーーーっ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat!? For reeeal!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "offset": 256,
   "jp": "{T:A4818080}「播磨君、ナイスリアクション！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:A4818080}Nice reaction, Harima-kun!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 310,
   "jp": "「ま、あまり期待してないけど……\nとりあえず聞いておこうじゃない」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, I'm not expecting much... but I suppose we may as well hear it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -159,8 +159,8 @@
   "offset": 380,
   "jp": "{T:A5818080}「それじゃあ、全員揃ったコトだし……\nわたしの推理を披露するわね」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:A5818080}Now then, since everyone is here... allow me to present my deduction!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "offset": 458,
   "jp": "「全員揃った……？\nなんとなく、誰か足りないような気も……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Everyone...? I kinda get the feelin' we're short somebody...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -183,8 +183,8 @@
   "offset": 522,
   "jp": "「ま、いいか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Eh, whatever...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -195,8 +195,8 @@
   "offset": 545,
   "jp": "「播磨君が倒れた後……\n２－Ｃの男子が立て続けに襲われていることに\n気づいたわたしたちは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "After Harima-kun collapsed... we realized that the boys of 2-C were being attacked, one after another...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -207,8 +207,8 @@
   "offset": 642,
   "jp": "「まだ襲われてない花井君をおとり役にして、\n犯人をおびき寄せる作戦を取ったわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So we came up with a plan to lure out the culprit, using Hanai-kun as a decoy, since he hadn't been attacked yet!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -219,8 +219,8 @@
   "offset": 724,
   "jp": "「でも、途中で花井君を見失ってしまった。\nそこで作戦をいったん中止して、\n花井君の捜索に切り替えたんだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But partway through, we lost sight of Hanai-kun. So we called off the plan and went searching for him instead...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -231,8 +231,8 @@
   "offset": 839,
   "jp": "{T:A6818080}「みんな、周りを見て！\n捜索隊のメンバーが、ひとり欠けてない？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:A6818080}Everybody, look around you! Isn't one member of our search party missing?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "offset": 924,
   "jp": "「そういや約一名、いなくなってるな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come to think of it, we are short a certain somebody.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -271,8 +271,8 @@
   "offset": 965,
   "jp": "{T:A7818080}「ま、アイツのこった、\nナンパでもしてんじゃねーのか？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:A7818080}Eh, knowing him, he's probably off hitting on girls or something.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -283,8 +283,8 @@
   "offset": 1033,
   "jp": "「だったらいいんだけどね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If only that were all it was...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -295,8 +295,8 @@
   "offset": 1068,
   "jp": "「天満……。\nあなた、ひょっとして彼を……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma... You don't mean to say that he's...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "offset": 1116,
   "jp": "「そう……愛理ちゃんの考えてる通りよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes... It's exactly what you're thinking, Eri-chan.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -319,8 +319,8 @@
   "offset": 1159,
   "jp": "「わたしも信じたくはなかったけど……\n彼には動機があるから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I didn't want to believe it either... but he has a motive.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -331,8 +331,8 @@
   "offset": 1223,
   "jp": "「動機って言われても、ピンと来ねーな。\nアイツ、何も考えてなさそうだし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A motive? I'm not seeing it. That guy doesn't look like he's got a thought in his head.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,8 +343,8 @@
   "offset": 1299,
   "jp": "「いい、美コちゃん？\nまず、自由気ままに動きたい彼にとって、\n仕切り屋の花井君は、正直うるさい存在……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Listen, Miko-chan. First of all, he likes to do whatever he pleases. To him, a bossy guy like Hanai-kun is, frankly, a pain...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -355,8 +355,8 @@
   "offset": 1406,
   "jp": "「さらに……\n美コちゃんにアプローチを掛けるのにも、\n邪魔でしょうがなかった」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's more... Hanai-kun was always in the way when he tried to make a move on you, Miko-chan.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -367,8 +367,8 @@
   "offset": 1487,
   "jp": "「おい……そりゃどういうコトだよ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey... What's that supposed to mean!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -379,8 +379,8 @@
   "offset": 1530,
   "jp": "「美コちゃんと花井君は幼馴染み……。\nいつも美コちゃんの側にいる花井君が、\n彼にはナイト役に見えたのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You and Hanai-kun are childhood friends... He's always by your side, so to him, Hanai-kun looked like your knight in shining armor!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -391,8 +391,8 @@
   "offset": 1637,
   "jp": "{T:A8818080}「はぁ？　ナイト役ぅ！？\nそんなのありえねーって……！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:A8818080}Huh? My knight!? No way in hell...!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -403,8 +403,8 @@
   "offset": 1705,
   "jp": "「でも、一途に想う気持ちは、\n時に人を疑い深くさせるのよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But when you love somebody with all your heart, sometimes it makes you suspicious...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -415,8 +415,8 @@
   "offset": 1771,
   "jp": "「だから……花井君と二人きりになった時、\n彼は衝動を抑えきれなかった……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And so... when he found himself alone with Hanai-kun, he couldn't hold back the urge...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,8 +427,8 @@
   "offset": 1849,
   "jp": "「つまり、犯人は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So you're sayin' the culprit is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -454,8 +454,8 @@
   "offset": 1885,
   "jp": "「お～～～い！　みんな、捜したよ～～～ん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heeey! There you guys are! I was lookin' all over for ya!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -466,8 +466,8 @@
   "offset": 1932,
   "jp": "{T:A9818080}「そう、今鳥君よっ……！！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:A9818080}That's right, it's Imadori-kun...!!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -478,8 +478,8 @@
   "offset": 1973,
   "jp": "「これぞまさに、飛んで火に入る夏の虫！\nさあ、観念しなさい……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Like a moth to the flame, he comes to us! Now, give yourself up...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,8 +490,8 @@
   "offset": 2041,
   "jp": "「え……？　イキナリどーしたのよ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...? Yo, where's this comin' from?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,8 +515,8 @@
   "offset": 2091,
   "jp": "「姉さん……また推理が浮かんだの？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nee-san... Did you come up with another deduction?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -527,8 +527,8 @@
   "offset": 2132,
   "jp": "{T:AA818080}「な、なんで八雲が今鳥君と一緒に！？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:AA818080}Wh-Why are you with Imadori-kun, Yakumo!?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -539,8 +539,8 @@
   "offset": 2183,
   "jp": "「さっきまでそこでナンパしてたら、\n偶然バッタリ会っちゃってサ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I was hittin' on girls over there till just now, and we totally bumped into each other.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -551,8 +551,8 @@
   "offset": 2251,
   "jp": "「カノジョ、天満ちゃんを捜してるってゆーから、\n案内してあげたってワケ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She said she was lookin' for you, Tenma-chan, so I showed her the way. That's all, yo.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -563,8 +563,8 @@
   "offset": 2327,
   "jp": "「え、え、え～～～っ！？\nそれって、つまりは……どーゆーこと？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Wha? Whaaat!? So that means... um, what does it mean?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -575,8 +575,8 @@
   "offset": 2395,
   "jp": "「妹さん、コイツと会ったのはいつ頃だ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Little Sis, about when did you run into this guy?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -587,8 +587,8 @@
   "offset": 2440,
   "jp": "「ええと……たしか、十分くらい前でしょうか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Um... About ten minutes ago, I think...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -599,8 +599,8 @@
   "offset": 2491,
   "jp": "「花井が襲われたのも、それくらいの時間だ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's right around when Hanai got attacked, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -611,8 +611,8 @@
   "offset": 2542,
   "jp": "「ってことは、今鳥にはアリバイがある、と」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Which means Imadori's got an alibi, huh.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -623,8 +623,8 @@
   "offset": 2589,
   "jp": "「名探偵さん……。\nこれをどう説明するのかしら？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, Great Detective-san...? And how do you explain this?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -635,8 +635,8 @@
   "offset": 2643,
   "jp": "{T:AB818080}「あうう……すみません……。\nまた早とちりでした……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:AB818080}Awww... I'm sorry... I jumped to conclusions again...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -647,8 +647,8 @@
   "offset": 2709,
   "jp": "「はぁ……人騒がせなんだから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Haah... All that fuss over nothing.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -659,8 +659,8 @@
   "offset": 2744,
   "jp": "「ま、いいじゃねーか……。\n塚本だって、悪気があったワケじゃねぇし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aw, cut her some slack... It ain't like Tsukamoto meant any harm.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -671,8 +671,8 @@
   "offset": 2816,
   "jp": "想像力がありすぎるんだ\nナンパしてた今鳥が悪い\n下手な鉄砲も……{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "She's just got too much imagination\\nBlame Imadori for chasin' girls\\nEven a lousy shot...",
+  "status": "done",
   "notes": ""
  }
 ]

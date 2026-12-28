@@ -23,8 +23,8 @@
   "offset": 11,
   "jp": "「……ん？\n高野がかけ直してきたのか……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Hm? Is that Takano callin' back...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -35,8 +35,8 @@
   "offset": 59,
   "jp": "「いや……違うな。\n今度はバッチリ携帯番号が表示されてやがる」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No... It ain't her. This time the number's right there on the screen.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -62,8 +62,8 @@
   "offset": 134,
   "jp": "「俺はいま、先を急いでるんだ！\nつまらねぇ電話だったら……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm in a hurry here! If this is some stupid call...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "offset": 207,
   "jp": "「つまらない電話で悪かったわね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, excuse me for being a stupid call.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "offset": 244,
   "jp": "「その声は……お嬢か！？\nどうして、俺の携帯に……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That voice... Princess!? How'd you get my cell number...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "offset": 302,
   "jp": "「さっき晶に聞いたのよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I got it from Akira a moment ago...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "offset": 335,
   "jp": "「あ、携帯番号は消去しといてね。\n妙な電話を掛けてきたら、即訴えるから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, and delete my number, would you? If I get any strange calls from you, I'll sue on the spot.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "offset": 411,
   "jp": "「言われなくても分かってるよ！\nンなことより、今どこにいるんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You don't gotta tell me that! Never mind that, where are you now?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "offset": 481,
   "jp": "「ちょっと……本気でこっちに合流する気？\nアンタ、怪我の具合は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait... You seriously intend to join us? What about your injuries...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "offset": 553,
   "jp": "「余計な心配するな、お嬢。\nそれより、早く居場所を……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't you worry about that, Princess. Just hurry up and tell me where you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "offset": 613,
   "jp": "「なによ、せっかく心配してあげたのに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well! And here I was kind enough to worry about you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "offset": 660,
   "jp": "「もういいわ。\n思ったより元気そうだし、自力で捜せるでしょ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Fine, then. You sound livelier than I expected, so you can find us on your own, can't you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "offset": 726,
   "jp": "「クソッ！\nもう一度かけ直してみるか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Damn it! Maybe I should call her back...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "offset": 772,
   "jp": "「いや……アイツのことだ……。\n俺からの電話は無視する可能性も……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No... Knowin' her... she might just ignore any call from me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "offset": 844,
   "jp": "「だったら、非通知設定にして……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then I'll hide my number, and...",
+  "status": "done",
   "notes": ""
  }
 ]

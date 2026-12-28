@@ -21,8 +21,8 @@
   "offset": 9,
   "jp": "「どうして、花井が容疑者から外れるんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Why does Hanai get left off the suspect list?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 65,
   "jp": "「失敬な！　この僕が犯罪などに走るわけがなかろう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How rude! As if I would ever turn to a life of crime!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 120,
   "jp": "「そんなの、分かんねーだろ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You never know, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 155,
   "jp": "「では、周防は僕が犯人だと言いたいのか！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then do you mean to say that I am the culprit, Suou!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 204,
   "jp": "「そうじゃねーけどさ。\n塚本が容疑者から外した理由が知りたいだけだよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's not what I mean. I just want to know why Tsukamoto took you off the list.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 287,
   "jp": "「花井君は、烏丸君を襲った犯人じゃないわっ。\nだって、花井君には悪だくみなんてできないもの。\nつまり、烏丸君に知られて困ることがない。\n動機がないってことね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai-kun isn't the culprit who attacked Karasuma-kun! I mean, he isn't capable of scheming anything. So Karasuma-kun couldn't have found him out. In other words, no motive!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   "offset": 458,
   "jp": "「それ……理由になってねーよ、塚本……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's... not really a reason, Tsukamoto...",
+  "status": "done",
   "notes": ""
  }
 ]

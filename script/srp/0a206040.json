@@ -26,8 +26,8 @@
   "offset": 9,
   "jp": "「ちょっと、待って」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wait just a second!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   "offset": 43,
   "jp": "「どうした塚本？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's up, Tsukamoto?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,8 +67,8 @@
   "offset": 66,
   "jp": "「何か引っかかる……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Something's bugging me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "offset": 93,
   "jp": "「引っかかるって、何が？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Bugging you? What is?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "offset": 124,
   "jp": "「それが……わたしにもよく分からないんだけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well... I'm not really sure myself, but...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "offset": 194,
   "jp": "「晶ちゃんを見る今鳥君の目に{T:8E808080}……何か引っかかるもの\nを感じるの……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The way Imadori-kun is looking at Akira-chan... {T:8E808080}...there's something about his eyes that bugs me...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "offset": 274,
   "jp": "{T:8F808080}「スケベな視線のことじゃなくてか？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:8F808080}You sure it's not just that he's leering at her?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "offset": 323,
   "jp": "{T:90808080}「違うわ。\nもっと危険な……そう、獲物を狙う獣のような」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:90808080}No, it's something more dangerous... Yes, like a wild beast stalking its prey!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "offset": 391,
   "jp": "{T:91808080}「獣か……。\n確かに動物なみの本能で生きてるヤツだからな」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:91808080}A beast, huh... Well, the guy does live on pure animal instinct.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "offset": 461,
   "jp": "{T:92808080}「分かったわ！\nあれは次の獲物を物色している犯人の目よ」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:92808080}I've got it! Those are the eyes of a culprit picking out his next prey!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "offset": 529,
   "jp": "「犯人の目？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The eyes of a culprit?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "offset": 548,
   "jp": "「そうよ。そうに違いないわ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes! That has to be it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "offset": 585,
   "jp": "一人納得する\n美コちゃんに同意を求める{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Be convinced all by myself\\nAsk Miko-chan to agree",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -27,8 +27,8 @@
   "offset": 11,
   "jp": "「血痕は消えちまってる、目撃情報もない、\n完全にお手上げじゃねーか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The bloodstains are gone, nobody's seen her... I'm at a total dead end here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "offset": 87,
   "jp": "「天満ちゃん……。\n俺たち、もう二度と会えねぇのかな……？\nこのまま一生ずっとずっと……すれ違いを続けて、\n永遠に二人の道は交差しねぇのか……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma-chan... Will we never meet again...? Are we gonna keep missin' each other our whole lives, our two paths never crossin' for all eternity...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "offset": 235,
   "jp": "「いや、まだだ……！\nまだできることがあるはずだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, not yet...! There's gotta be somethin' I can still do!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
   "offset": 291,
   "jp": "「天満ちゃんと再び巡り合うために\n俺ができること、\nその奥の手は……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What I can do to meet Tenma-chan once more... My last resort is...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 366,
   "jp": "街の中心で彼女の名を叫ぶ\n似顔絵ポスターを貼る\nアイツの協力を得る{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Shout her name at the heart of town\\nPut up posters of her face\\nGet help from my buddy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,8 +87,8 @@
   "offset": 435,
   "jp": "似顔絵ポスターを貼る\nアイツの協力を得る{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Put up posters of her face\\nGet help from my buddy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "offset": 479,
   "jp": "街の中心で彼女の名を叫ぶ\nアイツの協力を得る{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Shout her name at the heart of town\\nGet help from my buddy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "offset": 527,
   "jp": "街の中心で彼女の名を叫ぶ\n似顔絵ポスターを貼る{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Shout her name at the heart of town\\nPut up posters of her face",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "offset": 577,
   "jp": "アイツの協力を得る{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Get help from my buddy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 600,
   "jp": "似顔絵ポスターを貼る{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Put up posters of her face",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 625,
   "jp": "街の中心で彼女の名を叫ぶ{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Shout her name at the heart of town",
+  "status": "done",
   "notes": ""
  }
 ]

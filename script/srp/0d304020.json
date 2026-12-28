@@ -29,8 +29,8 @@
   "offset": 9,
   "jp": "「引くと、どうなるんだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What happens when I draw one?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 47,
   "jp": "「当たりが出たら、もう１本」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If it's a winner, you get another one free.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 80,
   "jp": "「違うだろっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's not how it works!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 101,
   "jp": "「そんなにムキになって怒らなくても……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You don't have to get so angry about it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 146,
   "jp": "「怒ってないわい！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm not angry!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 173,
   "jp": "「面倒くさいけど、教えてあげるわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's a bother, but I'll explain.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -118,8 +118,8 @@
   "offset": 212,
   "jp": "「何か恩着せがましいな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're making it sound like I owe you one...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   "offset": 245,
   "jp": "「アイスの棒の先に、Ａ・Ｂ・Ｃ・Ｄのどれかが\n書いてあるから、同じ文字の人同士がペア。\n男子はもう引いたので、残り５本。どれを引く？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Each ice pop stick has an A, B, C, or D on the end. Matching letters make a pair. The boys have already drawn, so there are five left. Which will it be?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,8 +156,8 @@
   "offset": 393,
   "jp": "{T:9A828080}「あのヤローと組むのだけは、絶対イヤだぞ！！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:9A828080}Anybody but that jerk! I am not getting paired up with him!!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -168,8 +168,8 @@
   "offset": 452,
   "jp": "「ええと…………\nじゃあ……これだ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uhhh... ... Okay... this one!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -180,8 +180,8 @@
   "offset": 494,
   "jp": "「……Ｄ、ね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...D, I see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -192,8 +192,8 @@
   "offset": 513,
   "jp": "「あ、ああ、Ｄだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah, it's a D.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -220,8 +220,8 @@
   "offset": 545,
   "jp": "「美コちんもＤ？　なら、オレと一緒だねっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're a D too, Miko-chin? Then you're with me!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -232,8 +232,8 @@
   "offset": 596,
   "jp": "「げっ、マジ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ack, seriously!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -244,8 +244,8 @@
   "offset": 619,
   "jp": "「マジ、マジ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Seriously, seriously!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -256,8 +256,8 @@
   "offset": 640,
   "jp": "「くそ～っ、\nよりによって、いちばん組みたくないヤツと……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Damn it! Of all the people, I get the one guy I didn't want...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "offset": 704,
   "jp": "「美コちーんっ、オレ、がんばっちゃうからね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Miko-chiiin, I'm gonna try super hard, okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -280,8 +280,8 @@
   "offset": 755,
   "jp": "「擦り寄って来るな！　気色悪いっ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't rub up against me! You're creeping me out!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,8 +292,8 @@
   "offset": 798,
   "jp": "「恥ずかしがることないじゃん。\nスキンシップ、スキンシップ……Ｄっ、Ｄっ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You don't gotta be shy. It's just friendly physical contact, contact... D, D!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -304,8 +304,8 @@
   "offset": 876,
   "jp": "「って、どこ触ってるんだ～！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, where do you think you're touchiiing!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -316,8 +316,8 @@
   "offset": 913,
   "jp": "「うっ！　効いたぁ！　美コちんの平手打ちっ！\nおかげで気合いが入ったぜ！！\n{T:9B828080}ありがとう、美コちん！！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Urk! That one stung! Miko-chin's open-hand slap! Now I'm all fired up!! {T:9B828080}Thank you, Miko-chin!!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -328,8 +328,8 @@
   "offset": 1026,
   "jp": "「真面目な顔して、ちょっかい出すな～！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't make a serious face while you're feeling me uuup!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -340,8 +340,8 @@
   "offset": 1073,
   "jp": "「た、た、高野ぉ！\nまさか仕組んだんじゃねぇだろうな！？\n残りのクジも全部Ｄだとか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "T-T-Takanooo! You didn't rig this, did you!? Like, all the lots left are D's, too...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -352,8 +352,8 @@
   "offset": 1164,
   "jp": "{T:9C828080}「さあ……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:9C828080}Who knows...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -364,8 +364,8 @@
   "offset": 1189,
   "jp": "「い、陰謀だ……絶対、陰謀だ……！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I-It's a conspiracy... It's gotta be a conspiracy...!!",
+  "status": "done",
   "notes": ""
  }
 ]

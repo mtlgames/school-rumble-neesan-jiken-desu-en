@@ -22,8 +22,8 @@
   "offset": 11,
   "jp": "「こういうときは、何を言っても\n聞いてもらえないんだろうな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I don't think he'll listen to anything I say when he's like this...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 88,
   "jp": "「ぬぐぐ……むぎぎ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Nrrrgh... Mrrrgh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 117,
   "jp": "「な、悩んでいる……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "H-He's agonizing over it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 144,
   "jp": "「ぐるるるる……がるるるる……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Grrrrrr... Garrrrrr...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 181,
   "jp": "「悩んでいる……のかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is he... agonizing over it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 212,
   "jp": "「……ああっ、もう、やめたぁぁぁぁ──っ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Aaargh, that's it, I'm done with thiiis!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 280,
   "jp": "「くそっ、ウジウジ悩んでいるなんて、\nまったく俺らしくもねぇぜ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Dammit, sittin' around frettin' ain't like me at all!",
+  "status": "done",
   "notes": ""
  }
 ]

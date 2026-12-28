@@ -20,8 +20,8 @@
   "offset": 9,
   "jp": "「えーっと……俺の記憶が確かならば、\nそんなことはしてねぇハズだが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Uhhh... If memory serves, I'm pretty sure I never did anything like that...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "offset": 94,
   "jp": "「しらばっくれても無駄よ、播磨君。\nわたしにはお見通しなの。いいから話の続きを聞いて」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's no use playing dumb, Harima-kun. I can see right through you. Now just listen to the rest of my story.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -81,8 +81,8 @@
   "offset": 212,
   "jp": "「ていうか、俺にはアリバイがあるじゃねーか！\n今鳥が倒れた時、俺は天満ちゃんと一緒にいただろ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hang on, I've got an alibi! When Imadori went down, I was with Tenma-chan, wasn't I?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 312,
   "jp": "「まさか、その時のこと……\nすっからかんに忘れてんじゃねぇだろうな、\n天満ちゃん！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't tell me it's gone clean outta your head, Tenma-chan!",
+  "status": "done",
   "notes": ""
  }
 ]

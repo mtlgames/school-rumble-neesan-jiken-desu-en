@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "沢近と遭遇",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "Running into Sawachika",
+  "status": "done",
   "notes": ""
  },
  {
@@ -36,8 +36,8 @@
   "offset": 22,
   "jp": "「引き受けちまったのはいいけど、さすがにカレーばっ\nか食うのはキツイよな……。そろそろ満腹になってきた\nし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I said I'd do it and all, but eating nothing but curry is rough... I'm just about stuffed already...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 137,
   "jp": "「第一、今鳥のカレーを食べたワケじゃないしな……\n味なんて分かるわけ無いよ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And it's not like I ate any of Imadori's curry... How am I supposed to know what it tasted like?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 221,
   "jp": "「いやいや、やると言ったら最後までやり遂げる！\n友達との約束は果たさにゃいかん！！\nえーと、次の店は……あれ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, no, if I said I'd do it, I'm seeing it through! You don't break a promise to a friend!! Let's see, the next shop is... Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 366,
   "jp": "「沢近……だよな？\n何で、こんなところにいるんだ？\nあいつは駅の向こう側の担当だと思ったけど……？？\n何かあったのかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's Sawachika... right? What's she doing here? I thought she had the other side of the station...?? Did something happen?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,8 +108,8 @@
   "offset": 490,
   "jp": "遠くから呼んでみる\n近づいて声をかける\n爽やかに肩をたたく{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Call out from a distance\\nWalk up and speak to her\\nPat her cheerfully on the shoulder",
+  "status": "done",
   "notes": ""
  }
 ]

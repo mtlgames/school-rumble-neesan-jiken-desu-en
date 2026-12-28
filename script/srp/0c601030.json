@@ -23,8 +23,8 @@
   "offset": 11,
   "jp": "「やっぱり、不意打ちを掛けた私が悪い……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'm the one who attacked him without warning, so I am to blame...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -35,8 +35,8 @@
   "offset": 58,
   "jp": "「でもヒゲ……勝手に天満の部屋に忍び込んだ\nあんたにも落ち度はあるのよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But you're at fault too, Whiskers... You did sneak into Tenma's room without asking.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "offset": 143,
   "jp": "「まだ痛みますか……播磨さん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Does it still hurt... Harima-san?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 187,
   "jp": "「む……いや、平気だ。\nもう気にしなくていいぜ、妹さん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Mm... Nah, I'm fine. You don't gotta worry about it anymore, Little Sis.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 247,
   "jp": "「……八雲！\nそいつ、あなたの部屋に入ってたかも知れないのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Yakumo! For all you know, he might have been in your room, too!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 315,
   "jp": "「それより俺ァ、塚本の部屋を台無しにしちまった。\n床が真っ赤になったろ？\n詫びようもねぇな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Forget about me. I went and wrecked Tsukamoto's room. The floor got all red, right? I can't apologize enough...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 414,
   "jp": "「……え？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,8 +133,8 @@
   "offset": 431,
   "jp": "「いえ、それこそ気になさらないで……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, please, that's the last thing you should worry about...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 474,
   "jp": "「それは私のせいなのに……\n私はヒゲに責任を押し付けてる……。\nつまり、だましてるのよね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But I'm the one who did that... I'm pushing the blame onto Whiskers... In other words, I'm deceiving them...",
+  "status": "done",
   "notes": ""
  }
 ]

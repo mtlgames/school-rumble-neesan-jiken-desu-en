@@ -23,8 +23,8 @@
   "offset": 9,
   "jp": "「天満のそのメガネ、何だか気になるわ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Those glasses of yours, Tenma. There's something about them that bothers me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "offset": 61,
   "jp": "「あ、かけてみたいの？　はい、どーぞ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, you want to try them on? Here you gooo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
   "offset": 104,
   "jp": "「ちょっ、ちょっと！\nやめなさいよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wai-- Wait a minute! Stop that!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "offset": 146,
   "jp": "「あっははははは！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ahahahahaha!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,8 +102,8 @@
   "offset": 182,
   "jp": "「ぷっ、似合うぞ沢近！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Pfft! They suit you, Sawachika!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -129,8 +129,8 @@
   "offset": 220,
   "jp": "「ナンだ、その顔ー。スゲー傑作～！\nちょっと待って、ケータイで撮っとくから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What's with that face? It's a masterpiece! Hang on a sec, lemme get a pic on my phone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -141,8 +141,8 @@
   "offset": 300,
   "jp": "「ジョーダンやめてよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't even joke about it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -153,8 +153,8 @@
   "offset": 329,
   "jp": "「あはは、どーしてはすずの～？\nあっはははははははは～！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Ahaha, why'd you take them offff? Ahahahahahahaha!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -165,8 +165,8 @@
   "offset": 391,
   "jp": "「もっかいメガネかけなよー、ケータイ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Put the glasses on again! My phone's readyyy!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "offset": 436,
   "jp": "「お断りよー！\nそれよりもォ、メガネの落ちてた場所で\n別の証拠が見つかるかも知れないって言いたいの、\n私は！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Absolutely not! What I am trying to say is that we might find some other evidence at the spot where the glasses were dropped!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,8 +189,8 @@
   "offset": 548,
   "jp": "「そーだったな、わりィわりィ。\nあたしも賛成だ。塚本、案内してくれよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh yeah, right. Sorry, sorry. I'm all for it, too. Tsukamoto, show us the way.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -201,8 +201,8 @@
   "offset": 622,
   "jp": "「もっとおもしろい証拠があるかもね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There might be even funnier evidence!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -213,8 +213,8 @@
   "offset": 665,
   "jp": "「よーし、燃えてきたどー」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Awright, now I'm fired up!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -225,8 +225,8 @@
   "offset": 696,
   "jp": "「別の理由で燃えてくれよな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Could you get fired up for some other reason...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -249,8 +249,8 @@
   "offset": 744,
   "jp": "「……ったく、とんだメガネだわ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Honestly. Of all the ridiculous glasses...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -261,8 +261,8 @@
   "offset": 785,
   "jp": "「この辺だったわよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It was somewhere around here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -273,8 +273,8 @@
   "offset": 810,
   "jp": "「細い路地があんなにたくさん？\nだいぶ手間取りそうね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Look at all these narrow alleys. This is going to take quite some time...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -285,8 +285,8 @@
   "offset": 872,
   "jp": "「よし、念入りに捜そーぜ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "All right, let's search every last inch!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -297,8 +297,8 @@
   "offset": 903,
   "jp": "「ほーい。メガネメガネ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yessir. Glasses, glasses...",
+  "status": "done",
   "notes": ""
  }
 ]

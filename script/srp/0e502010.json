@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "全員集合",
   "box": "scene_title",
-  "en": "",
-  "status": "todo",
+  "en": "The Gang's All Here",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "offset": 18,
   "jp": "「塚本は大丈夫か？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Is Tsukamoto okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 52,
   "jp": "「あら。天満、ホントに寝ているのね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh my. Tenma really is asleep.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 102,
   "jp": "「え。どこどこ？　天満ちゃんの寝顔、見てぇよ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Where, where? I wanna see Tenma-chan's sleeping face!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,8 +97,8 @@
   "offset": 155,
   "jp": "「こら！　今鳥！　見るな！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey! Imadori! Don't look!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 188,
   "jp": "「えー、どうしてだよ～見せてくれよぉ～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Aww, why not? C'mooon, lemme seeee!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 242,
   "jp": "「……見るな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Don't look.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,8 +147,8 @@
   "offset": 261,
   "jp": "「……へ～い」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Yes, sirrr.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 289,
   "jp": "「しかし、どうして塚本君は目覚めない？\nどうしたら目覚めるというのだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But why does Tsukamoto-kun not awaken? What must be done to wake her?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -196,8 +196,8 @@
   "offset": 372,
   "jp": "「こういうときには、王子様の{T:BF828080}キスで目覚めるのが\nお約束だね」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "At times like this, it's traditional to be {T:BF828080}woken by a prince's kiss.{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -208,8 +208,8 @@
   "offset": 444,
   "jp": "{T:C0828080}「キキキ、キッス！？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:C0828080}K-K-K-Kiss!?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -220,8 +220,8 @@
   "offset": 479,
   "jp": "{T:C1828080}「はいはーい！　その役、オレがやりま～す！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:C1828080}Ooh, me, me! I'll totally play the prince!{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -232,8 +232,8 @@
   "offset": 536,
   "jp": "「はっはっは。こういうときにこそ、\n{T:C2828080}僕の出番じゃないかな、八雲君？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hahaha. At times like this, {T:C2828080}is it not my turn to step in, Yakumo-kun?{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -244,8 +244,8 @@
   "offset": 616,
   "jp": "「……てめぇらは\nすっこんでろ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...You clowns stay the hell outta this!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "offset": 665,
   "jp": "{T:C3828080}「はあ……あっという間に、\nにぎやかになっちゃったな……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "{T:C3828080}*sigh*... It got so lively in here, in no time at all...{t}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -280,8 +280,8 @@
   "offset": 735,
   "jp": "高野先輩に話しかける\n花井先輩に話しかける\n周防先輩に話しかける{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Talk to Takano-senpai\\nTalk to Hanai-senpai\\nTalk to Suou-senpai",
+  "status": "done",
   "notes": ""
  }
 ]

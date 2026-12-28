@@ -38,8 +38,8 @@
   "offset": 9,
   "jp": "「悪かったね、塚本君。\n捜査には協力させてもらうから、安心するんだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "My apologies, Tsukamoto-kun. Rest easy. I'll cooperate with your investigation.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,8 +92,8 @@
   "offset": 90,
   "jp": "「えっ……！\nいいんですか……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...!? Really...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,8 +104,8 @@
   "offset": 128,
   "jp": "「ああ、生徒の自主性は尊重しないとね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. One must respect a student's initiative, after all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "offset": 171,
   "jp": "「やったぁ！\n刑部先生が話の分かる人でよかったね、播磨君♪」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yay! Isn't it great that Osakabe-sensei's such an understanding person, Harima-kun♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -153,8 +153,8 @@
   "offset": 244,
   "jp": "「あ、ああ……。\nいろいろツッコミたいが、ここは我慢するぜ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah... There's a whole lot I'd like to say to that, but I'll hold it in...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -165,8 +165,8 @@
   "offset": 312,
   "jp": "「それじゃあ、お聞きします。\n刑部先生……\n今朝、烏丸君を見かけませんでしたか？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then here's my question. Osakabe-sensei... did you happen to see Karasuma-kun this morning?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "offset": 397,
   "jp": "「ふむ……。\n今日、彼とは会っていないが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm... I haven't seen him today, no...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,8 +189,8 @@
   "offset": 447,
   "jp": "「ちょっと待っていてくれたまえ。\n捜査の手がかりとなるデータを探してみるから」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But give me a moment. I'll look for some data that might provide you with a clue.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -201,8 +201,8 @@
   "offset": 529,
   "jp": "「うわ、すごい！\n科学捜査ってやつですね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Wow, amazing! This is what they call forensic science, right!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -213,8 +213,8 @@
   "offset": 577,
   "jp": "「うんうん……。\nなんだか、本格的な捜査っぽくなってきたよ。\n燃えるね、播磨君！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, yes... Now it's starting to feel like a real investigation! Doesn't it fire you up, Harima-kun!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -225,8 +225,8 @@
   "offset": 662,
   "jp": "「ああ……そうだな」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah... Sure does.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -262,8 +262,8 @@
   "offset": 698,
   "jp": "「絃子の奴、\n妙に生徒の事情に詳しいと思ゃ……\n個人データなんか取ってやがったのか」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I always wondered how Itoko knew so much about the students... So she's been keepin' personal data on 'em, huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -274,8 +274,8 @@
   "offset": 785,
   "jp": "「……ん？　個人データ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...Hm? Personal data?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -286,8 +286,8 @@
   "offset": 816,
   "jp": "「ってことは、天満ちゃんのデータも！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Does that mean she's got Tenma-chan's data, too!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -298,8 +298,8 @@
   "offset": 861,
   "jp": "「ふーむ、烏丸……烏丸……\nあった、これだね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Let's see, Karasuma... Karasuma... Ah, here we are.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -310,8 +310,8 @@
   "offset": 911,
   "jp": "「あ～ん、ドキドキする～♪\n考えてみればわたし、烏丸君のプライベートって\nあまり知らなかったんですよね～」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oooh, my heart's pounding♪ Now that I think about it, I never knew that much about Karasuma-kun's private life!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -322,8 +322,8 @@
   "offset": 1020,
   "jp": "「ジーザス！！\nあの中に、俺が知りたくても知れなかった\n天満ちゃんのいろんな秘密が……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Jesus!! In there are all of Tenma-chan's secrets, the ones I've been dyin' to know and never could...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -334,8 +334,8 @@
   "offset": 1111,
   "jp": "「天満ちゃん……。\n考えてみれば君のことは、ほとんど知らない……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma-chan... Now that I think about it, I hardly know a thing about you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "offset": 1181,
   "jp": "「ダチとどんなこと話してるのか……\nどんな漫画を読んでいるのか……\n動物は何が好きなのか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What you talk about with your friends... What manga you read... What animals you like...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -358,8 +358,8 @@
   "offset": 1278,
   "jp": "「そして、どんなタイプの男が好きなのか……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And what type of guy you go for...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -370,8 +370,8 @@
   "offset": 1327,
   "jp": "「知りてぇ……すげぇ知りてぇよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I wanna know... I wanna know so damn bad!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -382,8 +382,8 @@
   "offset": 1366,
   "jp": "「つーか絃子……\nおめー、そんな魅惑のシークレットウェポンを\nどーしていままで隠してた！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hell, Itoko... How come you've been hidin' a captivatin' secret weapon like that from me all this time!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -394,8 +394,8 @@
   "offset": 1461,
   "jp": "「おや……これは？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh my... What's this?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -406,8 +406,8 @@
   "offset": 1486,
   "jp": "「どうしたんですか、先生？\n何か手がかりでも……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What is it, Sensei? Did you find a clue...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -418,8 +418,8 @@
   "offset": 1542,
   "jp": "「それが……まったくないんだよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "On the contrary... There's nothing here at all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -430,8 +430,8 @@
   "offset": 1579,
   "jp": "「烏丸君の個人情報自体が、ね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No personal data on Karasuma-kun whatsoever, that is.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,8 +442,8 @@
   "offset": 1614,
   "jp": "「えっ！？\nどうして、烏丸君だけ……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh!? Why just Karasuma-kun...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -454,8 +454,8 @@
   "offset": 1658,
   "jp": "「思い当たる節はあるね……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I have an idea why...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -466,8 +466,8 @@
   "offset": 1691,
   "jp": "「彼は突拍子もない行動をすることが多く、\n非常に興味深い存在だが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "He's forever doing something outlandish, which makes him a most intriguing specimen...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -478,8 +478,8 @@
   "offset": 1765,
   "jp": "「そこに目を奪われるあまり、\n本質的な部分……\nすなわち、パーソナルデータを取ることを\n怠っていたということさ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And I was so captivated by all that, I neglected the essential part... namely, collecting his personal data.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,8 +490,8 @@
   "offset": 1879,
   "jp": "「ま、影の薄いヤツだからな。\n俺もあいつのことは、よー分からん」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Well, the guy's barely even there. I don't get him at all, either.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,8 +502,8 @@
   "offset": 1947,
   "jp": "「私もまだまだだな……。\n彼のことを知ろうにも、いまとなっては手遅れだ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I still have a lot to learn... Now that I'd like to know more about him, it's too late.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -514,8 +514,8 @@
   "offset": 2023,
   "jp": "「気にすんな、絃子。\nそんなことより、天満ちゃんのデータを……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Don't sweat it, Itoko. Never mind him, let's see Tenma-chan's data...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -526,8 +526,8 @@
   "offset": 2091,
   "jp": "「ちょーーーと待ったぁーーーっ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hooold it right theeere!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -538,8 +538,8 @@
   "offset": 2130,
   "jp": "「わ、悪かった、塚本！\nやましい気持ちは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "S-Sorry, Tsukamoto! I swear I didn't have any dirty...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -550,8 +550,8 @@
   "offset": 2180,
   "jp": "「播磨君、落ち着いて聞いて。\n真犯人が分かったのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Harima-kun, stay calm and listen. I know who the real culprit is!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -562,8 +562,8 @@
   "offset": 2238,
   "jp": "「ふぅ……驚かせてくれるなよ、天満ちゃん。\n真犯人が分かったなんて……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Phew... Don't scare me like that, Tenma-chan. So you just know who the real culprit is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -574,8 +574,8 @@
   "offset": 2314,
   "jp": "「真犯人が分かっただって～～～っ！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You know who the real culprit iiis!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -586,8 +586,8 @@
   "offset": 2357,
   "jp": "「マ、マジかよ、塚本……。\nだったら、早くそいつを捕まえに……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "S-Seriously, Tsukamoto...? Then let's hurry up and go catch 'em...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -598,8 +598,8 @@
   "offset": 2425,
   "jp": "「その必要はないわ！\nだって、犯人は目の前にいるもの」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "There's no need for that! Because the culprit is right in front of me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -610,8 +610,8 @@
   "offset": 2483,
   "jp": "「はぁ……！？\n塚本の目の前ってことは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...!? Right in front of you, Tsukamoto? But that means...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -622,8 +622,8 @@
   "offset": 2531,
   "jp": "「ああ。\n拳児君と私しかいないが……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Indeed. There's nobody here but Kenji-kun and myself...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -634,8 +634,8 @@
   "offset": 2573,
   "jp": "「世の中、無情ね……。\nこんな事実、できれば知りたくなかった……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "What a heartless world we live in... If only I'd never learned this terrible truth...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -646,8 +646,8 @@
   "offset": 2643,
   "jp": "「刑部先生、\nあなたが犯人だったなんて！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Osakabe-sensei! To think that you were the culprit all along!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -658,8 +658,8 @@
   "offset": 2691,
   "jp": "「は……？\nイキナリなにを言い出すかと思えば……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...? Where the hell did that come from...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -670,8 +670,8 @@
   "offset": 2745,
   "jp": "「ジョーダンきついぜ、塚本……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You've gotta be kiddin' me, Tsukamoto...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -682,8 +682,8 @@
   "offset": 2782,
   "jp": "「いいえ、ジョーダンでも下段でもないわ。\n刑部先生……墓穴を掘りましたね？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "No, I'm not kidding, and I'm not goating either! Osakabe-sensei... you've dug your own grave, haven't you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -694,8 +694,8 @@
   "offset": 2862,
   "jp": "「ちょっと待ってくれ。\n今のは女子高生の言うギャグとしては……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hold up. As far as schoolgirl humor goes, that one was kinda...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -706,8 +706,8 @@
   "offset": 2930,
   "jp": "「……じゃなくて、\n今の会話のどこに、そんな内容が？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...No, wait. Which part of that conversation made her the culprit?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -718,8 +718,8 @@
   "offset": 2988,
   "jp": "「私も聞きたいね。\n塚本君の推理とやらを……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I'd like to hear that as well. This so-called deduction of yours, Tsukamoto-kun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -730,8 +730,8 @@
   "offset": 3038,
   "jp": "「いいでしょう、\nつまりは、こういうことです」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Very well. In short, it goes like this.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -742,8 +742,8 @@
   "offset": 3088,
   "jp": "「個人データがなかなか集まらない烏丸君に\n興味津々な刑部先生……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Osakabe-sensei was fascinated by Karasuma-kun, whose personal data was so very hard to collect...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -754,8 +754,8 @@
   "offset": 3158,
   "jp": "「彼のことが知りたい……あぁ、知りたい！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "She wanted to know about him... Oh, how she wanted to know!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -766,8 +766,8 @@
   "offset": 3205,
   "jp": "「でも、烏丸君のガードはとっても堅い。\nそれは、よ～～～く分かります」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But Karasuma-kun's guard is sooo hard to get through. Believe me, I know that aaall too well.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -778,8 +778,8 @@
   "offset": 3279,
   "jp": "「そこで、先生は最後の手段を取った。\nそれは……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So Sensei turned to her last resort. And that was...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -790,8 +790,8 @@
   "offset": 3333,
   "jp": "「それは……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That was...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -802,8 +802,8 @@
   "offset": 3354,
   "jp": "「刑部先生にしかできない最終手段……\n大人のお色気作戦よ！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "The one last resort that only Osakabe-sensei could use... Operation Grown-Up Seduction!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -814,8 +814,8 @@
   "offset": 3420,
   "jp": "「どうして烏丸君が教室にいたのか、\nおかしいとは思ってたんですけど……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I did think it was strange that Karasuma-kun was in the classroom at all...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -826,8 +826,8 @@
   "offset": 3496,
   "jp": "「あれは、先生が呼び出したんですね？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You're the one who called him there, aren't you, Sensei?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -838,8 +838,8 @@
   "offset": 3539,
   "jp": "「ふふふ……。\n塚本君が話すと、本当のように聞こえるよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh heh... When you tell it, Tsukamoto-kun, it almost sounds true.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -850,8 +850,8 @@
   "offset": 3599,
   "jp": "「よろしければ、\n続きを聞かせてもらえるかな？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "If you don't mind, might I hear the rest?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -862,8 +862,8 @@
   "offset": 3651,
   "jp": "「それです！\nその、女の子のわたしでもドキッとする\nお色気ですよ！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "That's it! That right there! That sex appeal that makes even a girl like me go all fluttery!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -874,8 +874,8 @@
   "offset": 3722,
   "jp": "「それで烏丸君に……きゃ～～～っ♪」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You used it on Karasuma-kun, and then... Eeeeek♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -886,8 +886,8 @@
   "offset": 3763,
   "jp": "「ゼェ……ゼェ……。\nこ、これ以上、わたしの口からは言えない……。\n播磨君、あとはヨロシク！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Pant... Pant... I-I can't possibly say any more than that... Harima-kun, you take it from here!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -898,8 +898,8 @@
   "offset": 3860,
   "jp": "「いや、俺に任されても困るし」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, don't go dumpin' that on me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -910,8 +910,8 @@
   "offset": 3895,
   "jp": "「つーか、その話がマジだったとして、\nどうして烏丸は殺されなきゃならんのだ？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And even if that story's for real, why the heck would Karasuma have to get killed?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -922,8 +922,8 @@
   "offset": 3977,
   "jp": "「私もぜひ、お聞かせ願いたいね。\nなにやら、面白い展開になってきたよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I would very much like to hear that, too. This is taking quite an entertaining turn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -934,8 +934,8 @@
   "offset": 4051,
   "jp": "「分かりました……ズバり言いましょう！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Very well... Then I'll come right out and say it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -946,8 +946,8 @@
   "offset": 4096,
   "jp": "「烏丸君は見てのとおり、\n真面目を絵に描いたような男の子です」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "As you can see, Karasuma-kun is the very picture of a serious, upright boy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -958,8 +958,8 @@
   "offset": 4162,
   "jp": "「そんな彼に、大人のお色気作戦は通じない……。\nそこでカッとなった刑部先生は……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Operation Grown-Up Seduction would never work on him... And so, in a fit of rage, Osakabe-sensei...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -970,8 +970,8 @@
   "offset": 4248,
   "jp": "「烏丸君に手を掛けてしまったんです！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Did away with Karasuma-kun with her own two hands!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -982,8 +982,8 @@
   "offset": 4291,
   "jp": "「なるほど……\n女として、恥をかかされたということかい？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "I see... So I'd been humiliated as a woman, is that it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -994,8 +994,8 @@
   "offset": 4353,
   "jp": "「気持ちは分からなくもありませんけど……\n罪は罪です！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "It's not that I don't understand how you felt... but a crime is a crime!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1006,8 +1006,8 @@
   "offset": 4413,
   "jp": "「さあ、刑部先生。\nいまならまだ間に合います！\n潔く認めてください！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Come now, Osakabe-sensei. It's not too late! Admit it with good grace!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1018,8 +1018,8 @@
   "offset": 4486,
   "jp": "「こいつは……\n今までの中では、一番マトモな推理だ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Damn... That's the sanest deduction she's come up with so far.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1030,8 +1030,8 @@
   "offset": 4542,
   "jp": "「だが、絃子が烏丸に迫る光景なんて、\n想像もできねぇし……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "But I can't even begin to picture Itoko puttin' the moves on Karasuma...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1042,8 +1042,8 @@
   "offset": 4606,
   "jp": "「ここはどう出るべきか……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "How do I play this one...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1054,8 +1054,8 @@
   "offset": 4641,
   "jp": "絃子の弁明を聞く\n絃子をかばう\n烏丸の潔癖さを褒める{K}{L}",
   "box": "choice",
-  "en": "",
-  "status": "todo",
+  "en": "Hear Itoko's defense\\nStick up for Itoko\\nPraise Karasuma's integrity",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -22,8 +22,8 @@
   "offset": 9,
   "jp": "「じゃあ結局、おとり作戦は\nどこで始めるのがいいのかな……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "So in the end, where should we start Operation Decoy...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
   "offset": 80,
   "jp": "「おとりってのは、普通に生活している風を装って、\n犯人の出方を見るものよ」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "A decoy pretends to be living life as usual, and waits for the culprit to make a move.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,8 +58,8 @@
   "offset": 158,
   "jp": "「そっか。じゃあ、花井君には普段と同じように\nしてもらわなくちゃなんないんだね」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, I get it. So Hanai-kun has to act the same way he always does.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   "offset": 242,
   "jp": "「そしたら……\n適当に矢神町を散歩してもらうことにしよっか！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Then... let's just have him take a stroll around Yagami!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "offset": 317,
   "jp": "「よし、わかった」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Very well. Understood.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 349,
   "jp": "「私たちはそれを尾行するってわけね！\nちょっとおもしろそう」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "And we get to tail him! That sounds like it could be fun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -131,8 +131,8 @@
   "offset": 413,
   "jp": "「うん、なんかドキドキするよね！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, it's kind of thrilling!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -155,8 +155,8 @@
   "offset": 461,
   "jp": "「遊んでるなあ……」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "You guys are just playing around...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -167,8 +167,8 @@
   "offset": 486,
   "jp": "「……ちゃんとやってくれるんだろうな……？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...You are going to do this properly, are you not...?",
+  "status": "done",
   "notes": ""
  }
 ]
