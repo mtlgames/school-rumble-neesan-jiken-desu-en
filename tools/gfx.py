@@ -136,6 +136,20 @@ def groups():
     return sorted(own | {p.stem[4:] for p in Path(__file__).parent.glob("gfx_*.py")})
 
 
+def inventory():
+    """{"group/name.png"} every build must hold, from the survey: a cache can't vouch for itself."""
+    lines = (GFX / "inventory.txt").read_text(encoding="utf-8").splitlines()
+    return {line for line in lines if line and not line.startswith("#")}
+
+
+def cached(group):
+    return {f"{group}/{p.name}" for p in (GFX / "out" / group).glob("*.png")}
+
+
+def listed(group):
+    return {name for name in inventory() if name.startswith(group + "/")}
+
+
 def make(group):
     out = GFX / "out" / group
     if out.exists():
@@ -145,6 +159,8 @@ def make(group):
     for name, im in maker(group)(rows(group)):
         im.save(out / f"{name}.png")
         count += 1
+    if cached(group) != listed(group):
+        raise ValueError(f"{group}: differs from gfx/inventory.txt: {sorted(cached(group) ^ listed(group))}")
     print(f"{group}: {count} pictures", flush=True)
 
 
@@ -154,7 +170,7 @@ def fresh():
     for group in groups():
         sources = [p for p in (GFX / f"{group}.tsv", Path(__file__).with_name(f"gfx_{group}.py"), *shared) if p.exists()]
         made = [p.stat().st_mtime for p in (GFX / "out" / group).glob("*")]
-        if not made or min(made) < max(p.stat().st_mtime for p in sources):
+        if not made or cached(group) != listed(group) or min(made) < max(p.stat().st_mtime for p in sources):
             make(group)
 
 

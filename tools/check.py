@@ -15,6 +15,7 @@ def steps():
     # This verifies rom.sha1 before exercising both archive writers and comparing the entire disc.
     yield "identity", PY + ["tools/build.py", "--identity"]
     yield "extract", PY + ["tools/extract.py", "check"]
+    yield "verify", PY + ["tools/verify.py"]  # lint, polish, English build, disc audit, boxes, Japanese left
     for test in sorted((ROOT / "tests").glob("test_*.py")):
         yield test.name, PY + ["-m", "pytest", "-q", "-p", "no:cacheprovider", str(test)]
 

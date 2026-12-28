@@ -36,33 +36,40 @@ def script(data, en):
     return srp.pack(blocks)
 
 
-def put(data, row, value):
+def write(data, at, new, by, log):
+    """Every edit goes through here, so verify.py can check the writes (romdiff's format)."""
+    if log is not None:  # past the original's end, romdiff reads 0xFF
+        log.append((at, bytes(data[at:at + len(new)]).ljust(len(new), b"\xff"), bytes(new), by))
+    data[at:at + len(new)] = new
+
+
+def put(data, row, value, log=None):
     raw = extract.encode(value, row["encoding"])
     start, size = row["offset"], row["max"] + 1
     if len(raw) >= size:
         raise ValueError(row["id"])
-    data[start:start+size] = raw.ljust(size, b"\0")
+    write(data, start, raw.ljust(size, b"\0"), row["id"], log)
     if "ptr" in row:
-        struct.pack_into("<I", data, row["ptr"]+4, len(raw)+1)
+        write(data, row["ptr"] + 4, struct.pack("<I", len(raw) + 1), row["id"] + " length", log)
 
 
-def fields(data, rows, en):
+def fields(data, rows, en, log=None):
     out = bytearray(data)
     for row in rows:
         if row["id"] in en:
-            put(out, row, fit.final(row, en[row["id"]]))
+            put(out, row, fit.final(row, en[row["id"]]), log)
     return out
 
 
-def pictures(peta, boot, folder):
-    """Replace every folder/<group>/<peta offset>.png. A member too big for its sectors moves to the end of the archive;
+def pictures(peta, boot, folder, names, log=None, boot_log=None):
+    """Replace every folder/<group>/<peta offset>.png of names (the inventory). A member too big for its sectors moves to the end of the archive;
     boot (a bytearray) gets the new positions and sizes. The group "disc" holds XMB art, not archive members."""
     index = {}
     for i in range(MEMBERS):
         sector, size = struct.unpack_from("<II", boot, TABLE + i*8)
         index.setdefault(sector * gppk.SECTOR, []).append((TABLE + i*8, size))
     out = bytearray(peta)
-    files = sorted(p for p in Path(folder).glob("*/*.png") if p.parent.name != "disc")
+    files = sorted(Path(folder) / n for n in names if not n.startswith("disc/"))  # a missing file raises below
     if len({p.stem for p in files}) != len(files):
         raise ValueError("two groups redraw the same picture")
     moved = 0
@@ -84,10 +91,9 @@ def pictures(peta, boot, folder):
         if len(packed) > slot:
             to, moved = len(out), moved + 1
             slot = len(packed) + (-len(packed) % gppk.SECTOR)
-            out.extend(bytes(slot))
-        out[to:to + slot] = packed.ljust(slot, b"\0")
+        write(out, to, packed.ljust(slot, b"\0"), path.stem, log)
         for at, _ in index[pos]:
-            struct.pack_into("<II", boot, at, to // gppk.SECTOR, len(packed))
+            write(boot, at, struct.pack("<II", to // gppk.SECTOR, len(packed)), f"index of {path.stem}", boot_log)
     print(f"{len(files)} pictures replaced, {moved} of them moved to the end of peta.ptd", flush=True)
     return bytes(out)
 

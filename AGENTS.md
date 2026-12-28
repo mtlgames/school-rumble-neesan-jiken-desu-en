@@ -5,8 +5,8 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 ## Commands (run from repo root)
 - Clone setup: `git config core.hooksPath tools/hooks`
 - Build:    `python -X utf8 tools/build.py`  -> `build/school-rumble-neesan-jiken-desu_en.iso` (checks the dump against `rom.sha1` first). Add `--identity` for a separate unedited `_identity.iso` with byte comparison.
-- Check:    `python -X utf8 tools/check.py`  (identity build and pytest, also run by the pre-commit hook)
-- Verify:   `python -X utf8 tools/verify.py`  (lint, polish ticked, build, no changes outside the edited files and ranges)
+- Check:    `python -X utf8 tools/check.py`  (identity build, verify and pytest, also run by the pre-commit hook)
+- Verify:   `python -X utf8 tools/verify.py`  (polish, lint, build, built disc audit, boxes, Japanese left)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/school-rumble-neesan-jiken-desu_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke --timeout 3600` (ends on the title menu)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; never publish without the user; written in phase 9)
 - Warp:     `python -X utf8 tools/debug/warp.py --scene 0xa101050 --out work/qa/w` or `--string BLOCK:MSG` (string viewer); `warp.py regen` = every row of `tools/debug/scenes.tsv` into `work/states/`
