@@ -33,6 +33,14 @@ take a larger file (`iso9660.patch` moves it to the end).
 
 The code section is bytecode; opcode `23 xx xx` appears to show message `xx xx` (**guess**, from the bytes).
 
+## Runtime (verified with `tools/debug/warp.py`)
+
+- Load base 0x08804000. `call(script key)` at EBOOT 0x28828 (`$a0`), `load(slot, block key)` at 0x2878c (`$a1`);
+  one block per key. Keys: 0x0 root (also 0x1), 0x1000000..0x6000000 chapter flows, 0xa/b/c/d/e/f...... scenes.
+- A loaded block's text is decrypted in place once (ends at 0x2a618, `$a3` = block), so RAM patches of the table
+  or text show as is. Block 0x0 has a developer chapter menu behind a script variable (not reachable; unused).
+- Clearing chapter 6 unlocks the gallery and another character's viewpoint.
+
 ## Message text
 
 NUL-terminated Shift-JIS. `\n` breaks the line (up to 4 lines, longest original line 31 characters).
