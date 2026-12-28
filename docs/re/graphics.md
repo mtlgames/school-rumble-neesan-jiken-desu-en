@@ -30,10 +30,40 @@ Every row below is redrawn in English (phase 6): text in `gfx/<group>.tsv`, gene
 | Copyright line | 4e04000 | 1 | © holders |
 | XMB art | `ICON0.PNG`, `PIC1.PNG`, `PARAM.SFO` title | 3 | subtitle, blurb, title (text in `script/xmb.json`) |
 
-## Kept as art (ruling D9 in `docs/decisions.md`)
+## Signs in the art
 
-Signs and posters painted into backgrounds and CGs (school gate 4fa800, café sign, curry posters), 日本一 on
-swim trunks, manga panels (522d000), the opening movie (its logo card includes the English "School Rumble").
+Backgrounds and event pictures with readable signs (ruling D13): one row per sign in `gfx/signs.tsv`, drawn by
+`tools/gfx_signs.py` in the sign's own perspective and colour. The sepia flashback copy of an event picture gets the
+same sign, and four gallery thumbnails follow their picture.
+
+| Ids | Signs |
+|---|---|
+| 4fa800; 22c3000 (sepia 30b9000) | school gate: "Yagami Private High School", cut to "YAGAMI P" |
+| 361800, 37c000 | "ICE" and "RAMEN" flags at the beach house |
+| 69d800 | shopping arcade: "YAMASHITA DRUG", "BEER", "CURRY", "FOOD THIS WAY" behind the flag, "NADONALD'S", menu board |
+| 6bc000, 6da000, 6f8800 | street: "SUPER", "CURRY", "OHNO OFFICE", "COFFEE SHOP", "JFU BANK", "CLEANING", "FAST & CLEAN" |
+| 717800, 736800 | "YAGAMI STA." by day and at night |
+| b20800 (2a93800) | "MODEL KITS", "R/C CARS" |
+| e34000 (2b5f800), ead800 (2b7e800), f1f000 (2b9c000) | cafe board "MERCADO" |
+| 10c9000 (2c09800) | "JAPAN'S NO. 1" on the swim trunks |
+| 15f3800 (2d61000), 1672800 (2d81800) | beach house: "ICE", "RAMEN", the dim menu inside |
+| 1b13000 (2eb6000) | station: "YAGAMI RAILWAY SEA TRIPS", "ROUTE MAP", "TICKET" |
+| 1c00000 (2ef4000) | "COFFEE SHOP" |
+| 233a800 (30d8000), ending slide 6485000 | "CURRY FAIR", "560 yen", "UDON", "BEER" |
+
+Nothing readable, so unchanged: book covers 9d2800, manga sheets 2512000, 17cb800, 1844800 and 522d000, the poster in
+5f1000, the pink banner in 69d800, bus and awning marks in 717800, station names on the route map, price-list strokes.
+In dd8000 (2b46800) only the tip of one letter shows above a head.
+
+## Opening movie
+
+`tools/movie.py` (words in `gfx/movie.tsv`) changes two scenes of `sr.pmf` and leaves every other byte: the kana
+reading スクールランブル that flies in under the English "School Rumble" logo is gone (pictures 103 to 189), and the
+words circling Hanai (1806 to 1864: 好きだ, 塚本, 八雲, お茶サイコー, 袴姿見たい) are English.
+How it fits: the video is H.264 Main, I and P pictures only, one reference, POC type 2; the 54 PPSs differ in their
+first quantizer. Each GOP is encoded with x264, each slice gets the header the movie's own SPS/PPS expect, and zero
+bytes fill the picture up to its old size, so PSMF packets, time stamps and sound stay.
+Left: 寿 on Akira's teacup (about picture 1780 to 1805), a good-luck character that is part of the cup.
 
 ## Already English
 

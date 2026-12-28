@@ -68,13 +68,17 @@ def pictures(peta, boot, folder):
     moved = 0
     for path in files:
         pos = int(path.stem, 16)
-        raw, end = gppk.decompress(peta, pos)
+        if peta[pos:pos + 4] == b"TIM2" and pos in index:  # a few are stored unpacked: same size, same place
+            end = pos + index[pos][0][1]
+            packed = tim2.encode(peta[pos:end], path)
+        else:
+            raw, end = gppk.decompress(peta, pos)
+            new = tim2.encode(raw, path)
+            packed = gppk.compress(new)
+            if gppk.decompress(packed) != (new, len(packed)):
+                raise ValueError(f"{path}: did not roundtrip")
         if pos not in index or any(size != end - pos for _, size in index[pos]):
             raise ValueError(f"{path}: no index entry of {end - pos} bytes at {pos:#x}")
-        new = tim2.encode(raw, path)
-        packed = gppk.compress(new)
-        if gppk.decompress(packed) != (new, len(packed)):
-            raise ValueError(f"{path}: did not roundtrip")
         slot = end - pos + (-(end - pos) % gppk.SECTOR)
         to = pos
         if len(packed) > slot:

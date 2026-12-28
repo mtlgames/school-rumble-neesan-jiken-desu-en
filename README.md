@@ -15,10 +15,10 @@ Work in progress: no patch yet. See `docs/status.md`.
 
 | Part | Status |
 |---|---|
-| Dialogue / story | Not started |
-| Menus, system messages | Not started |
-| Title screen, logos, graphics with text | Not started |
-| Credits | Not started |
+| Dialogue / story | Translated, not yet tested in full |
+| Menus, system messages | Translated, not yet tested in full |
+| Title screen, logos, graphics with text, opening movie | Redrawn, not yet tested in full |
+| Credits | Redrawn, not yet tested in full |
 
 ## What's here
 
@@ -36,8 +36,7 @@ Work in progress: no patch yet. See `docs/status.md`.
 
 ## Verify the build
 
-Use Python 3.12+ and your own dump of the Japanese game. The current build still contains the original
-Japanese text. The identity check unpacks and repacks the archives and compares every byte of the rebuilt disc.
+Use Python 3.12+, ffmpeg with libx264 (for the opening movie) and your own dump of the Japanese game. The identity check unpacks and repacks the archives and compares every byte of the rebuilt disc.
 
 ```sh
 git clone https://github.com/mtlgames/school-rumble-neesan-jiken-desu-en

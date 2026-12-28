@@ -34,6 +34,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import fit as box_fit
+import flow
 
 ROOT = Path(__file__).resolve().parents[1]
 TL = ROOT / "work/tl"
@@ -66,6 +67,7 @@ SPEAKERS = {
 MARKS = str.maketrans({"…": "...", "！": "!", "？": "?", "、": ",", "。": ".", "～": "", "―": "-", "─": "-", "　": " "})
 
 _LOADED = None
+_SLOTS = {}
 
 
 def docs():
@@ -174,6 +176,62 @@ def story(synopsis):
                 for path in sorted(SCRIPT.glob(g)):
                     out[-1][1].extend(e for e in loaded[path] if e["box"] != "speaker")
     return out
+
+
+def when(conditions):
+    """Route conditions (tools/flow.py) in words, a choice with its options' English."""
+    asked, out = {}, []
+    for test, wanted in conditions:
+        if test[0] == "pick":
+            asked.setdefault(test[1:3], []).append((test[3], wanted))
+        else:
+            facts = " ".join(f"{t[0]} {t[1]}" if isinstance(t, tuple) else str(t) for t in test[:-1])
+            out.append(f"hidden check ({facts}) {'passes' if wanted else 'fails'}")
+    for (key, slot), tests in sorted(asked.items()):
+        entry = slots(key)[slot]
+        options = lines(entry["en"])
+        left = [n for n, _ in enumerate(options, 1) if all((n == k) == wanted for k, wanted in tests)]
+        out.append(f"choice {entry['id']} = " + " or ".join(f'{n} "{options[n - 1].strip()}"' for n in left))
+    return "; ".join(out)
+
+
+def slots(key):
+    if not _SLOTS:
+        _SLOTS.update((path.stem, {s: e for e in entries for s in e["slots"]})
+                      for path, _, entries in docs() if path.parent.name == "srp")
+    return _SLOTS[f"{key:08x}"]
+
+
+def told(key):
+    """One script block as the player meets it, for the story pass: every showing of a line in slot order with the
+    speaker of that moment, and which choice leads where. [(text, is it a script row)]"""
+    into, held = flow.routes()
+    out = [(f"\n=== BLOCK {key:08x} ===", False)]
+    if held[key]:
+        out.append((f"ONLY ON THIS ROUTE: {when(sorted(held[key], key=repr))}", False))
+    ways = [f"{k:08x}" + (f" [{when(w)}]" if w else "") for k, w in into[key]]
+    if len(ways) > 1:
+        out.append(("ROUTES REJOIN HERE, after any one of: " + " / ".join(ways), False))
+    elif ways:
+        out.append((f"after {ways[0]}", False))
+    who, inside, seen, by_slot = "", (), {}, slots(key)
+    for kind, slot, conditions in flow.walk(key):
+        if kind == "next":
+            continue
+        if conditions != inside:
+            out.append((f"--- only if {when(conditions)} ---" if conditions else "--- routes rejoin ---", False))
+            inside = conditions
+        e = by_slot[slot]
+        if e["box"] == "speaker":
+            who = name(e)
+        elif translatable(e):
+            label = who if e["box"] == "dialogue" else e["box"].upper()
+            out.append((f">> {e['id']} | {label} | {box_fit.source(e)}\n   {e['en']}", True))
+            if seen.setdefault(e["id"], label) != label:
+                out.append((f"   (one stored line, one English: said by {seen[e['id']]} above, by {label} here)", False))
+    rest = {e["id"]: e for e in by_slot.values() if e["box"] != "speaker" and translatable(e) and e["id"] not in seen}
+    return out + [(f">> {i} | {e['box'].upper()}, never shown | {box_fit.source(e)}\n   {e['en']}", True)
+                  for i, e in rest.items()]
 
 
 def encodable(char):
@@ -531,9 +589,13 @@ def chapters(synopsis, out):
     for n, (name, entries) in enumerate(story(synopsis), 1):
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
         path = out / f"{n:02d}_{slug}.txt"
-        rows = [f">> {entry_key(e)} | {e.get('_speaker', '') if e['box'] == 'dialogue' else e['box'].upper()} | "
-                f"{box_fit.source(e)}\n   {e['en']}\n" for e in entries if translatable(e)]
-        path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
+        # script blocks (ids "0a108050:0003") in play order with their routes; everything else as it is stored
+        blocks = dict.fromkeys(int(e["id"][:8], 16) for e in entries if e["id"][8:9] == ":")
+        rows = [row for key in blocks for row in told(key)]
+        rows += [(f">> {entry_key(e)} | {e['box'].upper()} | {box_fit.source(e)}\n   {e['en']}", True)
+                 for e in entries if translatable(e) and e["id"][8:9] != ":"]
+        path.write_text("".join(text + "\n" for text, _ in rows) + f"## END - {sum(r[1] for r in rows)} entries\n",
+                        encoding="utf-8", newline="\n")
         placed |= {entry_key(e) for e in entries}
         written.add(path.name)
     lost = [k for k, e in index().items() if translatable(e) and e["box"] != "speaker" and k not in placed]

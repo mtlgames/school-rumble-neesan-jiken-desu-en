@@ -35,7 +35,17 @@ is 11,055 bytes. **Guess**: the block load buffer may be smaller than the u8 lim
 Free space: none needed. Blocks are addressed through the index, so a rebuilt `.srp` can grow, and the ISO can
 take a larger file (`iso9660.patch` moves it to the end).
 
-The code section is bytecode; opcode `23 xx xx` appears to show message `xx xx` (**guess**, from the bytes).
+## Bytecode (verified: all 1,110 blocks parse, every jump and next-block key lands)
+
+`tools/flow.py` reads it and gives the order of play; `batches.py chapters` writes the review files from that.
+One byte of opcode, then operands. Handler table at EBOOT 0x46184, expression evaluator 0x2b498, its tokens 0x46338.
+
+- Expression: tokens in postfix order, closed by 0xFF. 0x80..0x84 = a constant of 1 to 5 groups of seven bits, low
+  first; 0x88 variable, 0x89 flag, 0xCE "equal".
+- 0x02 jump if false (u16 target, expression), 0x03/0x04 jump. Only forward if/else occurs.
+- 0x23 show message (speaker, message), 0x20 dialogue, 0x21 choice (answer in variable 1, counted from 1),
+  0x24 title (never shown), 0x18 set variable; variable 2 holds the next block, 0x13 calls a block.
+- 17,574 dialogue calls and 279 choices. One stored line may be shown by several speakers and on several routes.
 
 ## Runtime (verified with `tools/debug/warp.py`)
 

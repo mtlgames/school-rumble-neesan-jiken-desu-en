@@ -37,6 +37,7 @@ def translated(src, stage):
     import extract  # these import this module's constants
     import gfx
     import inject
+    import movie
     gfx.fresh()
     read, en = reader(src), inject.english()
     boot = read(extract.BOOT)
@@ -44,7 +45,7 @@ def translated(src, stage):
     boot = inject.fields(boot, rows, en)
     sfo = read(extract.SFO)
     pictures = inject.pictures(read(PICTURES), boot, GFX)
-    out = {SCRIPT: inject.script(read(SCRIPT), en), PICTURES: pictures,
+    out = {SCRIPT: inject.script(read(SCRIPT), en), PICTURES: pictures, movie.MOVIE: movie.fresh(),
            extract.SFO: inject.fields(sfo, [extract.title_row(sfo)], en), EBOOT: inject.signed(boot, stage)}
     for path in sorted((GFX / "disc").glob("*.png")):  # XMB art
         out[f"/PSP_GAME/{path.name.upper()}"] = path.read_bytes()

@@ -3,10 +3,12 @@
     python -X utf8 tools/review.py b004 b005 ...   # work/review/<batch>.txt (pairs) and .tsv (findings), 4 at a time
     python -X utf8 tools/review.py --collect       # write the findings into script/, the doubtful ones to left.tsv
     python -X utf8 tools/review.py --story         # story pass: every chapter without a current verdict
-    python -X utf8 tools/review.py --story-collect # write the story findings into script/, then refresh the chapters
+    python -X utf8 tools/review.py --story-collect # Critical/Important story findings into script/, Minors into
+                                                   # docs/polish.md; then refresh the chapters
 
 A batch whose findings end in the END line is skipped, so a repeat run does only what is missing.
 """
+import hashlib
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -17,6 +19,7 @@ from skill import SCRIPTS
 SPEC = "codex"
 OUT = batches.ROOT / "work/review"
 STORY = batches.ROOT / "work/qa/story"
+POLISH = batches.ROOT / "docs/polish.md"
 RULES = ("glossary.md", "docs/style-reference.md")
 
 
@@ -46,17 +49,23 @@ def review(batch):
     return ask(out, "docs/reviewer-brief.md", *RULES, f"work/review/{batch}.txt")
 
 
-def collect(paths, since):
-    """Apply every finding, Minors too, that passes the line checks and whose line is unchanged since the review; list
-    the rest for a decision. since(path) names the pairs file reviewed, or is None: nothing was edited in between."""
+def collect(paths, since, polish=False):
+    """Apply every finding that passes the line checks and whose line is unchanged since the review; list the rest for
+    a decision. since(path) names the pairs file reviewed, or is None: nothing was edited in between. polish: Minors
+    are not applied but noted in docs/polish.md, so they don't reopen the chapter."""
     entries, terms = batches.index(), batches.glossary()
     new, left = {}, []
+    notes = POLISH.read_text(encoding="utf-8")
     for path in sorted(paths):
         rows, done = findings(path), path.with_suffix(".applied")
         if rows is None or done.exists():
             continue
         old = batches.stale([(r[0], r[3]) for r in rows], since(path))[0] if since else []
         for i, severity, problem, en in rows:
+            if polish and severity == "Minor":
+                note = f'- [ ] {i} - {problem} Suggested: "{en}"\n'
+                notes += note if note not in notes else ""
+                continue
             bad = batches.problems(entries[i], en, terms) if i in entries else ["unknown id"]
             if (i, en) in old:
                 bad.append("English changed since the review")
@@ -66,6 +75,7 @@ def collect(paths, since):
                 new[i] = en
         done.write_text("")
     batches.merge(new, True)
+    POLISH.write_text(notes, encoding="utf-8", newline="\n")
     if left:
         with (OUT / "left.tsv").open("a", encoding="utf-8", newline="\n") as f:
             f.write("\n".join(left) + "\n")
@@ -87,11 +97,17 @@ def chapters():
 
 def story(name):
     out = STORY / f"reports/{name}.tsv"
+    out.unlink(missing_ok=True)  # a failed run must not leave the last reading's report
     out.with_suffix(".applied").unlink(missing_ok=True)
+    chapter = STORY / f"chapters/{name}.txt"
+    read = hashlib.sha1(chapter.read_bytes()).hexdigest()
     said = ask(out, "docs/story-reviewer-brief.md", *RULES, "docs/synopsis.md", f"work/qa/story/chapters/{name}.txt")
     if "FAILED" not in said:
+        if hashlib.sha1(chapter.read_bytes()).hexdigest() != read:
+            return f"{name}: FAILED: the chapter changed while it was read"
         ok = not any(r[1] in ("Critical", "Important") for r in findings(out))
-        (STORY / f"verdicts/{name}.tsv").write_text(f"{name}\t{'ok' if ok else 'issue'}\t{said}\n", encoding="utf-8")
+        (STORY / f"verdicts/{name}.tsv").write_text(f"{name}\t{'ok' if ok else 'issue'}\t{said}; read sha1 {read}\n",
+                                                    encoding="utf-8")
     return said
 
 
@@ -113,13 +129,8 @@ if __name__ == "__main__":
             (STORY / d).mkdir(parents=True, exist_ok=True)
         sys.exit(run(story, chapters()))
     elif sys.argv[1:] == ["--story-collect"]:
-        reports = {p: findings(p) for p in (STORY / "reports").glob("*.tsv") if not p.with_suffix(".applied").exists()}
-        collect(reports, None)
-        # read as ok, only the reviewer's own Minor wordings went in since: no need to read it again
-        fine = [p.stem for p, rows in reports.items()
-                if rows is not None and not any(r[1] in ("Critical", "Important") for r in rows)]
-        for name in set(chapters()) & set(fine):
-            (STORY / f"verdicts/{name}.tsv").write_text(f"{name}\tfixed\tMinor findings applied\n", encoding="utf-8")
+        collect((STORY / "reports").glob("*.tsv"), None, polish=True)
+        # any edited chapter is read again by --story: a verdict only ever comes from a reading of the current text
         print("without a current verdict:", *chapters())
     else:
         for b in sys.argv[1:]:

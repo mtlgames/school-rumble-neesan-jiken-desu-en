@@ -34,7 +34,10 @@ def archive():
 
 def original(name):
     """The game's own picture at a peta.ptd offset (hex), as RGBA."""
-    return tim2.decode(gppk.decompress(archive(), int(name, 16))[0])
+    pos = int(name, 16)
+    if archive()[pos:pos + 4] == b"TIM2":  # stored unpacked
+        return tim2.decode(archive()[pos:pos + 0x100000])
+    return tim2.decode(gppk.decompress(archive(), pos)[0])
 
 
 def disc(name):

@@ -5,9 +5,14 @@ judging what per-batch review (single lines, +-2 context) can't see. Read-only: 
 Return the report as your final message.
 
 ## Inputs
-- Chapter file: every line of the chapter in story order, `>> id | speaker | JP` / `EN`. Read ALL of it before judging,
-  until its last line, `## END - N entries`. The story branches: blocks are listed by number, so neighbouring blocks can
-  be alternatives after a choice, not a sequence. A contradiction between two alternatives is not an issue.
+- Chapter file: every line of the chapter as the game shows it, `>> id | speaker | JP` / `EN`. ★ after a speaker = a
+  thought, not speech. Read ALL of it before judging, until its last line, `## END - N entries`.
+- The story branches. Each `=== BLOCK key ===` says how the player gets there: `after KEY [choice ID = option]`, `ONLY
+  ON THIS ROUTE` (the choices still in force), `ROUTES REJOIN HERE` (several ways in: the block must follow on from each).
+  `--- only if .. ---` / `--- routes rejoin ---` do the same inside a block. Two blocks on different options never both
+  happen: a contradiction between them is not an issue. A choice's options are the player's possible answers.
+- A stored line can be shown several times under one id, now and then by two speakers: one English must fit every showing.
+  Suggest a wording that fits all of them.
 - `docs/synopsis.md` (plot, who is who, late reveals), `docs/style-reference.md` (voice per character), `glossary.md`.
 
 ## Judge, across the whole chapter
