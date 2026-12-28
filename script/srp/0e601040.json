@@ -225,7 +225,7 @@
   "offset": 842,
   "jp": "「となると、まさか播磨さんも……」{K}{L}",
   "box": "dialogue",
-  "en": "Then don't tell me Harima-san also...",
+  "en": "Then... Harima-san, too...?",
   "status": "done",
   "notes": ""
  },
@@ -237,7 +237,7 @@
   "offset": 881,
   "jp": "{T:D4828080}「それじゃあ…まさか、播磨君も……？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "{T:D4828080}Then... you can't mean that Harima-kun, too...?{t}",
+  "en": "{T:D4828080}Then... Harima-kun, too...!?{t}",
   "status": "done",
   "notes": ""
  },
@@ -381,7 +381,7 @@
   "offset": 1100,
   "jp": "「こういうときは……ふんっ！」{K}{L}",
   "box": "dialogue",
-  "en": "At times like this... Hnh!",
+  "en": "At times like this... Hnh.",
   "status": "done",
   "notes": ""
  },

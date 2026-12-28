@@ -2,13 +2,16 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check, not started.
+- **Phase:** 8. QA in the emulator, not started.
+- **Phase 7 done:** `docs/polish.md` fully ticked (fixed or waived), codex re-read the edited chapters until all 23 were
+  ok; the last re-read's Minors are not collected. `tools/verify.py` = lint, polish ticked, fresh build, and no change
+  outside the edited files and ranges (EBOOT fields, redrawn picture slots, script text).
 - **Phase 6 done:** all 23,061 rows are handled and `batches.py lint` finds 0 problems. Codex reviewed all 114
   batches, then read every one of the 23 chapters in story order (`tools/review.py`, `--story`). The phase review found
   that reading unsafe, so the chapter files now follow the script's bytecode (`tools/flow.py`: slot order, active speaker,
   routes and where they rejoin, each block after every block that leads to it, hidden checks written out as
   comparisons) and all 23 were read again until each had an ok verdict on its current text. A verdict
-  only comes from a reading; open Minors are in `docs/polish.md`.
+  only comes from a reading.
   Every picture listed in `docs/re/graphics.md` is redrawn (181 archive pictures, 2 XMB pictures), with the signs in
   backgrounds and event pictures (`gfx/signs.tsv`) and the three opening-movie scenes with Japanese (`tools/movie.py`).
 - **What exists:** `tools/build.py` makes the English ISO: text through `tools/fit.py` and `tools/inject.py`, pictures
@@ -18,8 +21,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (13 scenes in `work/qa/en/`).
 - **Editing text:** one `id<TAB>English` file, `batches.py fix FILE --dry`, then `fix FILE --since none`. A changed
   chapter loses its story verdict: `review.py --story` reads only the changed ones again.
-- **Next (phase 7):** set its check in `docs/status.json` (lint, control codes, `romdiff.py` against allowed ranges),
-  work through `docs/polish.md`. Phase 8 must look at the pictures not yet seen in the game: signs, names on the voice and viewpoint screens,
+- **Next (phase 8):** many lines changed in phase 7, so tour dialogue too. Look at the pictures not yet seen in the game: signs, names on the voice and viewpoint screens,
   option pages SOUND/VOICE/ETC, chapter cards 1-6, phone portraits, shouts, "Secret" tile, ticket icon, Sarah's banner. `warp.py regen NAME --iso build/..._en.iso --out work/qa/en` shoots a row of
   `tools/debug/scenes.tsv`; `tools/debug/film.py BLOCK` shoots a scene line by line. Chapter title cards of chapters 2-6
   are not a row yet (the warp happens after chapter 1's card).

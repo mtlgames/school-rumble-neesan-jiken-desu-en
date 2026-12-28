@@ -361,7 +361,7 @@
   "offset": 769,
   "jp": "「海！　行く行く！」{K}{L}",
   "box": "dialogue",
-  "en": "The sea!? I'm in, I'm in!",
+  "en": "The beach!? I'm in, I'm in!",
   "status": "done",
   "notes": ""
  },
@@ -385,7 +385,7 @@
   "offset": 847,
   "jp": "{T:9D808080}「美コちんの行くとこなら、どこでも現れるのさ」{K}{L}{t}",
   "box": "dialogue",
-  "en": "{T:9D808080}Wherever Miko-chin goes, I will appear!{t}",
+  "en": "{T:9D808080}Wherever you go, Miko-chin, I'll be there!{t}",
   "status": "done",
   "notes": ""
  },
@@ -421,7 +421,7 @@
   "offset": 942,
   "jp": "「海か……肌を焼きてぇなーと思ってたところだから{T:9E808080}\nちょうどいい。俺も行くぜ」{K}{L}{t}",
   "box": "dialogue",
-  "en": "The sea, huh... I was just thinkin' I could use a tan, {T:9E808080}so that works out great. I'm comin', too!{t}",
+  "en": "The beach, huh... I was just thinkin' I could use a tan, {T:9E808080}so that works out great. I'm comin', too!{t}",
   "status": "done",
   "notes": ""
  },
@@ -541,7 +541,7 @@
   "offset": 1504,
   "jp": "「行き先がプールから海に変わっても、大した違いじゃ\nないわ」{K}{L}",
   "box": "dialogue",
-  "en": "Pool or sea, it makes little difference.",
+  "en": "Pool or beach, what's the difference?",
   "status": "done",
   "notes": ""
  },
@@ -553,7 +553,7 @@
   "offset": 1568,
   "jp": "「晶ちゃんまでそんなこと言って……。\n海には捜査をしに行くんだからね」{K}{L}",
   "box": "dialogue",
-  "en": "Not you, too, Akira-chan... We're going to the sea to investigate, remember!",
+  "en": "Not you, too, Akira-chan... We're going to the beach to investigate, remember!",
   "status": "done",
   "notes": ""
  },
@@ -577,7 +577,7 @@
   "offset": 1706,
   "jp": "「えっ……うん。\nじゃあ、海へ出発！」{K}{L}",
   "box": "dialogue",
-  "en": "Huh...? Y-Yeah! Okay, off to the sea we go!",
+  "en": "Huh...? Y-Yeah! Okay, off to the beach we go!",
   "status": "done",
   "notes": ""
  }

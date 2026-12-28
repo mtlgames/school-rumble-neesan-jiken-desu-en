@@ -367,7 +367,7 @@
   "offset": 1256,
   "jp": "「どうやら妹さんも、\n烏丸のコトには気づいてないようだしな」{K}{L}",
   "box": "dialogue",
-  "en": "Looks like Little Sis hasn't noticed it's Karasuma, either.",
+  "en": "Looks like Little Sis hasn't realized it's Karasuma...",
   "status": "done",
   "notes": ""
  },
@@ -463,7 +463,7 @@
   "offset": 1681,
   "jp": "「そこは、すごく良く描けていると思います。\n胸に響いてくるというか……」{K}{L}",
   "box": "dialogue",
-  "en": "I think you've drawn that part very well. It really touches the heart...",
+  "en": "I think you've drawn that part very well. It really hits home...",
   "status": "done",
   "notes": ""
  },
@@ -523,7 +523,7 @@
   "offset": 2056,
   "jp": "{T:98818080}「それはきっと、\n一瞬でも女の子に対する気持ちが揺らいでしまった、\n自分自身へのショックだったのではないでしょうか？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "{T:98818080}But I wonder if what really shocked him was himself... because for just one moment, his feelings for her wavered.{t}",
+  "en": "{T:98818080}But I wonder... Was he really shocked at himself for letting his feelings for her waver, even for a moment?{t}",
   "status": "done",
   "notes": ""
  },

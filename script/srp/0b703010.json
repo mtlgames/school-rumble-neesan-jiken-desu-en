@@ -731,7 +731,7 @@
   "offset": 2373,
   "jp": "{T:C7818080}「とっさに出ちゃったのよ、技がっ！！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "{T:C7818080}It just came out! My finishing move!!{t}",
+  "en": "{T:C7818080}I didn't mean to! That kick was pure reflex!!{t}",
   "status": "done",
   "notes": ""
  },
@@ -829,7 +829,7 @@
   "offset": 2730,
   "jp": "「ま、お互い様ってトコだろ？\nこれで貸し借りなしだ」{K}{L}",
   "box": "dialogue",
-  "en": "Well, I figure we both owe each other one, right? So we're even now.",
+  "en": "Well, I guess that makes two of us, huh? We're even now.",
   "status": "done",
   "notes": ""
  },
@@ -1129,7 +1129,7 @@
   "offset": 4000,
   "jp": "「それこそ、お互い様でしょ」{K}{L}",
   "box": "dialogue",
-  "en": "Well, the same goes for you.",
+  "en": "Now that makes two of us.",
   "status": "done",
   "notes": ""
  },
