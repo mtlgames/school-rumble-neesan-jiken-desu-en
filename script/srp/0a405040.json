@@ -26,7 +26,7 @@
   "offset": 11,
   "jp": "「おかしいな……\nまだちゃんと注文してないのに……」{K}{L}",
   "box": "dialogue",
-  "en": "That's weird... I haven't even ordered properly yet...",
+  "en": "That's weird... I haven't even placed my order yet...",
   "status": "done",
   "notes": ""
  },
@@ -74,7 +74,7 @@
   "offset": 335,
   "jp": "「…………それにしても姉ヶ崎先生、遅いな。\n厨房の手伝いでもしてんのかな……\n仕方ないからメニューでも見てよ……。\nキャンペーンカレーの他にどんなのがあんのかな～」{K}{L}",
   "box": "dialogue",
-  "en": "......Anegasaki-sensei sure is taking a while. Is she helping in the kitchen...? Guess I'll look at the menu... I wonder what else they have besides the campaign curry?",
+  "en": "......Anegasaki-sensei sure is taking a while. Is she helping in the kitchen...? Guess I'll look at the menu... What else do they have besides the curry challenge?",
   "status": "done",
   "notes": ""
  },
@@ -211,7 +211,7 @@
   "offset": 1009,
   "jp": "「すぐキャンペーンカレー用意するからね！」{K}{L}",
   "box": "dialogue",
-  "en": "I'll have your campaign curry ready in a jiffy!",
+  "en": "I'll have your curry challenge ready in a jiffy!",
   "status": "done",
   "notes": ""
  },

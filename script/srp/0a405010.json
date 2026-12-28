@@ -54,7 +54,7 @@
   "offset": 147,
   "jp": "{T:BB808080}「てことは、今度こそ当たりかもしれない！？\nよおし！　気合いでがんばらなくちゃ！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "{T:BB808080}So maybe this time I'll hit the jackpot!? Okaaay! I've got to do this with fighting spirit!{t}",
+  "en": "{T:BB808080}So maybe this time I'll hit the jackpot!? Okaaay! I've just got to psych myself up and go for it!{t}",
   "status": "done",
   "notes": ""
  },
@@ -66,7 +66,7 @@
   "offset": 241,
   "jp": "「アレ？　店の前に旗が立ってるけどなんだろ？\nなにかキャンペーン中かな？　なになに？　激辛はずし\nクイズ……？　美味しいＢＯＮＧオリジナルカレーを当\nてたらタダ……」{K}{L}",
   "box": "dialogue",
-  "en": "Huh? There's a banner outside the shop. Is it some kind of campaign? Let's see... \"Dodge the Super-Spicy Quiz\"...? Pick the delicious BONG Original Curry and it's free...",
+  "en": "Huh? There's a banner outside the shop. Are they running some kind of promotion? Let's see... \"Dodge the Heat Challenge\"...? Pick the delicious BONG Original Curry and it's free...",
   "status": "done",
   "notes": ""
  },
@@ -145,7 +145,7 @@
   "offset": 594,
   "jp": "「あの、激辛はずしに挑戦したいんですけど……」{K}{L}",
   "box": "dialogue",
-  "en": "Um, I'd like to try the Dodge the Super-Spicy challenge...",
+  "en": "Um, I'd like to try the Dodge the Heat Challenge...",
   "status": "done",
   "notes": ""
  },
@@ -238,7 +238,7 @@
   "offset": 901,
   "jp": "「いいのかなー、先生がアルバイトして……」{K}{L}",
   "box": "dialogue",
-  "en": "Is it really okay for a teacher to have a part-time job...?",
+  "en": "Is it really okay for our school nurse to have a part-time job...?",
   "status": "done",
   "notes": ""
  },

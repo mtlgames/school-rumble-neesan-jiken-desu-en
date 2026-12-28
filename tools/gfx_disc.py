@@ -30,11 +30,11 @@ def icon(text):
     room = 126 * s
     strip = Image.new("RGBA", (round(x) + 10 * s, 28 * s))
     d = ImageDraw.Draw(strip)
-    for grow, only_edge in ((4 * s, True), (round(0.8 * s), False)):
+    for grow, only_edge in ((4 * s, True), (round(0.4 * s), False)):
         for i, (c, f, colour, at) in enumerate(letters):
             if c == " ":
                 continue
-            xy = 5 * s + at, (19 + (1 if i % 2 else -1)) * s  # bounce, like the original's bubbles
+            xy = 5 * s + at, (19 + (0.5 if i % 2 else -0.5)) * s  # bounce, like the original's bubbles
             fill = RED if only_edge else colour
             d.text(xy, c, fill, f, anchor="ls", stroke_width=grow, stroke_fill=RED if only_edge else (180, 20, 55))
     strip = strip.crop(strip.getbbox())
@@ -42,7 +42,7 @@ def icon(text):
         strip = strip.resize((room, strip.height), Image.Resampling.LANCZOS)
     big.paste(strip, ((big.width - strip.width) // 2, 50 * s), strip)
     small = np.asarray(big.resize(im.size, Image.Resampling.LANCZOS))
-    px[50:78, 8:136, :3] = small[50:78, 8:136]
+    px[50:78, 8:136, :3] = (small[50:78, 8:136] >> 4) * 17  # fewer colours: the icon's size is its budget
     return Image.fromarray(px)
 
 
@@ -61,7 +61,7 @@ def blurb(lines):
     text = Image.new("RGBA", out.size)
     for n, line in enumerate(lines):
         im = gfx.text([line], "MPLUSRounded1c-ExtraBold.ttf", 11.5, fill=(20, 12, 14, 255), edge=(20, 12, 14, 255),
-                      max_width=w)
+                      max_width=out.width - x - 10)
         f = gfx.font("MPLUSRounded1c-ExtraBold.ttf", 11.5)
         # text() crops to the ink: place by the font's own ascent so the baselines stay evenly spaced
         top = y + n * step + round((f.getbbox(line, anchor="ls")[1] + 12 * gfx.SCALE) / gfx.SCALE)
@@ -79,5 +79,6 @@ def make(rows):
     texts = {}
     for name, _, english, *_ in rows:
         texts.setdefault(name, []).append(english)
-    yield "icon0", icon(texts["icon0"][0])
-    yield "pic1", blurb(texts["pic1"])
+    # RGB like the disc's own files: the build inserts the saved PNG as it is, and their sizes are the budget
+    yield "icon0", icon(texts["icon0"][0]).convert("RGB")
+    yield "pic1", blurb(texts["pic1"]).convert("RGB")

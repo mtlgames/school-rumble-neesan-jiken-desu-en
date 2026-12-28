@@ -35,7 +35,7 @@
   "offset": 36,
   "jp": "「……結局、姉さんに何も言えないまま\n学校まで来てしまった」{K}{L}",
   "box": "dialogue",
-  "en": "...In the end, we came all the way to school without my being able to tell Nee-san anything.",
+  "en": "...We've made it all the way to school, and I still haven't told Nee-san a thing.",
   "status": "done",
   "notes": ""
  },
@@ -574,7 +574,7 @@
   "offset": 1498,
   "jp": "「もしかして姉さん、{T:CF828080}犯人が誰なのか\n今ここで考えている？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "Don't tell me Nee-san is {T:CF828080}only now thinking up who the culprit is?{t}",
+  "en": "Is Nee-san {T:CF828080}just now trying to figure out who the culprit is?{t}",
   "status": "done",
   "notes": ""
  },
@@ -610,7 +610,7 @@
   "offset": 1685,
   "jp": "「………は？」{K}{L}",
   "box": "dialogue",
-  "en": ".........Pardon?",
+  "en": "...Pardon?",
   "status": "done",
   "notes": ""
  },
@@ -706,7 +706,7 @@
   "offset": 1942,
   "jp": "「それは……これだけ支離滅裂な推理を披露されたら\nもう、{T:D1828080}突っ込む気力もないんだと思う……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "That's because... after being shown such an incoherent deduction, {T:D1828080}I don't think anyone has the energy left to point out what's wrong with it...{t}",
+  "en": "I think... Nee-san's theory was such a mess that {T:D1828080}nobody's got the energy left to point out all the holes in it...{t}",
   "status": "done",
   "notes": ""
  },
@@ -718,7 +718,7 @@
   "offset": 2044,
   "jp": "「やっぱりここは、姉さんに\nきちんというべきなのかな？」{K}{L}",
   "box": "dialogue",
-  "en": "Maybe I really should tell Nee-san properly?",
+  "en": "Maybe I really should tell Nee-san what's wrong with her theory...",
   "status": "done",
   "notes": ""
  },

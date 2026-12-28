@@ -73,7 +73,7 @@
   "offset": 62,
   "jp": "「この播磨君殺人事件の全貌がわかったわ！」{K}{L}",
   "box": "dialogue",
-  "en": "I've got the whole picture of this Harima-kun murder case!",
+  "en": "I know exactly how Harima-kun was murdered!",
   "status": "done",
   "notes": ""
  },
@@ -109,7 +109,7 @@
   "offset": 171,
   "jp": "「とにかく、今回の事件の謎は全て解けたのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "Anyway, I've solved the whole mystery of this case!",
+  "en": "Anyway, I've solved the whole mystery!",
   "status": "done",
   "notes": ""
  },
@@ -407,7 +407,7 @@
   "offset": 1121,
   "jp": "「そ、それは……そう！\nあのスパイスの香りをかいで、死のうとしたのよ！」{K}{L}",
   "box": "dialogue",
-  "en": "Th-That's... Of course! He tried to die by sniffing that spice!",
+  "en": "Th-That's... Of course! He tried to kill himself by sniffing that spice!",
   "status": "done",
   "notes": ""
  },
@@ -467,7 +467,7 @@
   "offset": 1348,
   "jp": "「と、とにかくヒゲは\n自分でスパイスの匂いをかいで倒れたのよ！\nそうに決まってる！」{K}{L}",
   "box": "dialogue",
-  "en": "A-Anyway, Whiskers sniffed the spice all by himself and collapsed! That has to be it!",
+  "en": "A-Anyway, Whiskers chose to sniff the spice himself, and that's why he collapsed! That has to be it!",
   "status": "done",
   "notes": ""
  },

@@ -29,8 +29,10 @@ def title(name, words):
     kana = np.asarray(Image.fromarray((blue & (y < 24)).astype(np.uint8) * 255).filter(ImageFilter.MaxFilter(3))) > 0
     # the kana's blue and its soft edge; the red and white of "Rumble" stay
     px[kana & ~((px[..., 0] > 180) & (px[..., 3] > 0))] = 0
-    exclaim = np.where(((x >= 150) & (y >= 76))[..., None], px, 0)
+    # the "!" and its star, without the bubble of the kana beside them
+    exclaim = np.where((((x >= 163) & (y >= 76) & (y < 106)) | ((x >= 157) & (y >= 106)))[..., None], px, 0)
     px[76:] = 0
+    px[:11, 118:] = 0  # nothing but the kana up there
     out = Image.fromarray(px)
 
     sizes = (23, 15, 23)
@@ -62,16 +64,16 @@ def title(name, words):
     if sub.width > 164:
         sub = sub.resize((164, sub.height), Image.Resampling.LANCZOS)
     gfx.paste(out, sub, (0, 76, 166, 44))
-    out.alpha_composite(Image.fromarray(exclaim), dest=(12, 0), source=(0, 0, 188, 120))
+    out.alpha_composite(Image.fromarray(exclaim), dest=(7, 0), source=(0, 0, 193, 120))
     return out
 
 
 def banner(name, english):
     px = np.array(gfx.original(name))
-    px[:, :198] = 0
+    px[:, :200] = 0
     out = Image.fromarray(px)
-    im = gfx.text([english], "ArchivoNarrow.ttf", 17, fill=(255, 20, 36, 255), stroke=0.5, edge=(255, 20, 36, 255),
-                  max_width=194, variation=(700,))
+    im = gfx.text([english], "LiberationSansNarrow-Bold.ttf", 17, fill=(255, 20, 36, 255), max_width=194)
+    im = im.resize((im.width, 19), Image.Resampling.LANCZOS)  # as tall as the Japanese, for legibility
     gfx.paste(out, im, (3, 0, 194, 24))
     return out
 
@@ -98,7 +100,7 @@ def sarah(name, words):
 def secret(name, english):
     px = np.array(gfx.original(name))
     y, x = np.mgrid[0:40, 0:64]
-    px[(y >= 18) & (y < 37) & (x >= 3) & (x < 41)] = px[8, 8]
+    px[(y >= 15) & (y < 37) & (x >= 3) & (x < 41)] = px[8, 8]
     out = Image.fromarray(px)
     shade = gfx.text([english], FONT, 12, fill=(80, 80, 80, 255), stroke=1.5, edge=(80, 80, 80, 255), max_width=36)
     out.alpha_composite(shade, (5, 22))
@@ -109,14 +111,11 @@ def secret(name, english):
 
 def ticket(name, english):
     px = np.array(gfx.original(name))
-    rgb = px[..., :3].astype(int)
-    y, x = np.mgrid[0:64, 0:64]
-    grey = rgb.max(-1) - rgb.min(-1) < 30
-    front = (y >= 30) & (y < 42) & (x >= 4) & (x < 47) & grey & ((rgb.sum(-1) < 560) | (rgb.sum(-1) > 690))
-    front = np.asarray(Image.fromarray(front.astype(np.uint8) * 255).filter(ImageFilter.MaxFilter(3))) > 0
-    front &= (y < 42) & (x >= 4)
-    back = (y >= 43) & (y < 50) & (x >= 7) & (x < 45)
-    out = inpaint(px, front | back)
+    # flat colours under the lettering: the front ticket's sky and island, the dim ticket behind it
+    px[30:41, 4:47] = px[25, 18]
+    px[37:41, 37:46] = px[38, 52]
+    px[43:49, 9:43] = px[45, 46]
+    out = Image.fromarray(px)
 
     def lettering(fill, edge):
         return gfx.text([english], FONT, 10, fill=fill, stroke=1, edge=edge, max_width=45)

@@ -212,7 +212,7 @@
   "offset": 725,
   "jp": "「……過ぎ去った思い出か。\nま、そんなモンかもしれねーな」{K}{L}",
   "box": "dialogue",
-  "en": "...A summer long gone, huh. Yeah, maybe that's all it ever was.",
+  "en": "...Just a memory now, huh. Yeah, maybe that's all it is.",
   "status": "done",
   "notes": ""
  },
@@ -419,7 +419,7 @@
   "offset": 1649,
   "jp": "「そうか……あれも今日の出来事だったんだよな。\nもう、遠い記憶の果てに沈んでいたぜ……」{K}{L}",
   "box": "dialogue",
-  "en": "Yeah... That was today, too, wasn't it? It'd already sunk down to the bottom of my memory...",
+  "en": "Yeah... That was today, too, wasn't it? I'd already buried it way in the back of my mind...",
   "status": "done",
   "notes": ""
  },
@@ -861,7 +861,7 @@
   "offset": 3835,
   "jp": "「いえ、違います……。\nそのことは、もう……」{K}{L}",
   "box": "dialogue",
-  "en": "No, it ain't... That's already...",
+  "en": "No, ma'am... As for her, I've pretty much given up...",
   "status": "done",
   "notes": ""
  },
@@ -897,7 +897,7 @@
   "offset": 3996,
   "jp": "{T:90818080}「今のキミ、ちょっと影があっていい感じだし♪\n母性本能をくすぐるっていうのかな～？」{K}{L}{t}",
   "box": "dialogue",
-  "en": "{T:90818080}You've got a bit of a shadow about you today, and it suits you♪ It tickles my maternal instincts, you might say...{t}",
+  "en": "{T:90818080}I like that brooding look you've got today♪ I guess it brings out my motherly side?{t}",
   "status": "done",
   "notes": ""
  },
@@ -1017,7 +1017,7 @@
   "offset": 4619,
   "jp": "「お二人は、ずいぶんススんだご関係のようで。\n播磨君と先生が……ねぇ？」{K}{L}",
   "box": "dialogue",
-  "en": "The two of you seem to have a very advanced relationship. Harima-kun and a teacher... Well, well.",
+  "en": "Things seem to have gone quite far between you two. Harima-kun and a teacher... Well, well.",
   "status": "done",
   "notes": ""
  },
@@ -1077,7 +1077,7 @@
   "offset": 4999,
   "jp": "「う～ん……ススんだ関係？\nたしかに、フツーの関係とは違うかも」{K}{L}",
   "box": "dialogue",
-  "en": "Hmm... An advanced relationship? It's true we're not quite your ordinary pair.",
+  "en": "Hmm... Gone quite far? Well, I suppose what we have is a little out of the ordinary.",
   "status": "done",
   "notes": ""
  },
@@ -1101,7 +1101,7 @@
   "offset": 5131,
   "jp": "「まあ、漫画の感想を聞かれるなんてコト……」{K}{L}",
   "box": "dialogue",
-  "en": "Well, it's not every day a boy asks me what I think of his man--",
+  "en": "Well, it's not every day a boy asks me what I think of his manga...",
   "status": "done",
   "notes": ""
  },
@@ -1209,7 +1209,7 @@
   "offset": 5632,
   "jp": "「ここは、上手い具合に誤魔化さねーと……。\n天満ちゃんにまで誤解されちまう」{K}{L}",
   "box": "dialogue",
-  "en": "I gotta find some slick way to talk my way outta this... or Tenma-chan'll get the wrong idea, too.",
+  "en": "I gotta come up with a good cover story... or Tenma-chan'll get the wrong idea, too.",
   "status": "done",
   "notes": ""
  }

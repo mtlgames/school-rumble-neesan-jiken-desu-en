@@ -25,7 +25,7 @@
   "offset": 11,
   "jp": "「お待たせしましたーーー！\nキャンペーンカレーでーす！」{K}{L}",
   "box": "dialogue",
-  "en": "Thank you for waiting! One campaign curry!",
+  "en": "Thank you for waiting! One curry challenge!",
   "status": "done",
   "notes": ""
  },
@@ -102,7 +102,7 @@
   "offset": 227,
   "jp": "「……の前に、どれがあたりか観察ね」{K}{L}",
   "box": "dialogue",
-  "en": "...But before that, I've got to observe which one's the winner.",
+  "en": "...But first, a little detective work! Let's see if I can spot the winner.",
   "status": "done",
   "notes": ""
  },
@@ -284,7 +284,7 @@
   "offset": 794,
   "jp": "「あははっ、その顔はハズレだなー？　残念～！」{K}{L}",
   "box": "dialogue",
-  "en": "Ahaha, that's the face of a loser, isn't it? Too bad!",
+  "en": "Ahaha! Judging by that face, you picked the wrong one, huh? Too bad!",
   "status": "done",
   "notes": ""
  },
@@ -308,7 +308,7 @@
   "offset": 901,
   "jp": "「どうしよう……この激辛、並じゃない……\nここまでカラいのは食べらんないよ……」{K}{L}",
   "box": "dialogue",
-  "en": "What do I do...? This isn't your average super-spicy... I can't eat anything this hot...",
+  "en": "What do I do...? This is way beyond super-spicy... I can't eat anything this hot...",
   "status": "done",
   "notes": ""
  },

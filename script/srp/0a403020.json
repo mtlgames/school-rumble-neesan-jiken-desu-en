@@ -30,7 +30,7 @@
   "offset": 11,
   "jp": "「とりあえず普通にカレーライス頼んでみようかな……\nもしかしたら、これこそがカレーライスの原点！\nっていうのが出てくるかもしれないし……」{K}{L}",
   "box": "dialogue",
-  "en": "Maybe I'll just go with the normal curry rice for now... Who knows, they might bring out the one true origin of all curry rice...",
+  "en": "Maybe I'll just go with the usual curry rice for now... Who knows, maybe they'll serve me the curry rice that started it all!",
   "status": "done",
   "notes": ""
  },
@@ -66,7 +66,7 @@
   "offset": 339,
   "jp": "「ちょっとお腹苦しいけど、やる気出てきた！\nいただきま～す！」{K}{L}",
   "box": "dialogue",
-  "en": "My tummy's a little tight, but now I'm all fired up! Let's eeeat!",
+  "en": "I'm a little stuffed, but now I'm all fired up! Let's eeeat!",
   "status": "done",
   "notes": ""
  },
@@ -90,7 +90,7 @@
   "offset": 428,
   "jp": "「上等な味って感じ。これならお腹苦しくても頑張って\n食べられそうね」{K}{L}",
   "box": "dialogue",
-  "en": "It tastes really classy! I think I can manage to eat this one, even with a tight tummy!",
+  "en": "It tastes really classy! Even as stuffed as I am, I think I can make room for this!",
   "status": "done",
   "notes": ""
  },

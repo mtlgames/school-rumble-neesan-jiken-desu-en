@@ -100,7 +100,7 @@
   "offset": 245,
   "jp": "「僕はこの教室に来る直前まで、倒れていたのだぞ。\n今の今まで話を切り出すタイミングがなかったんだ」{K}{L}",
   "box": "dialogue",
-  "en": "I was unconscious until just before we arrived in this classroom! There has been no chance to bring it up until this very moment.",
+  "en": "I was unconscious until just before I came to this classroom! I have had no opportunity to bring it up until this very moment.",
   "status": "done",
   "notes": ""
  },
@@ -174,7 +174,7 @@
   "offset": 640,
   "jp": "「な、何ですって──！？」{K}{L}",
   "box": "dialogue",
-  "en": "Wh-What did you say!?",
+  "en": "Wh-What did you say--!?",
   "status": "done",
   "notes": ""
  },
@@ -453,7 +453,7 @@
   "offset": 1320,
   "jp": "「播磨さん……播磨さんが\n姉さんの部屋で倒れていたのは、\nあの小瓶に入ったスパイスを\n口にしたからですね……？」{K}{L}",
   "box": "dialogue",
-  "en": "Harima-san... The reason you had collapsed in Nee-san's room was that you tasted the spice in that little bottle... wasn't it?",
+  "en": "Harima-san... You collapsed in Nee-san's room because you tasted the spice in that little bottle... didn't you?",
   "status": "done",
   "notes": ""
  },
@@ -768,7 +768,7 @@
   "offset": 2684,
   "jp": "「花井先輩が倒れたところからずっと一緒だったの……」{K}{L}",
   "box": "dialogue",
-  "en": "He's been with us ever since the place where Hanai-senpai collapsed...",
+  "en": "He's been with us ever since Hanai-senpai collapsed...",
   "status": "done",
   "notes": ""
  },
@@ -876,7 +876,7 @@
   "offset": 3120,
   "jp": "「あ、あうう～」{K}{L}",
   "box": "dialogue",
-  "en": "Au, auuu...",
+  "en": "Aw, waaah...",
   "status": "done",
   "notes": ""
  },
@@ -888,7 +888,7 @@
   "offset": 3141,
   "jp": "「そ、そうよ。長い人生、時には\nこんな日もあるってことよ、天満。元気出して」{K}{L}",
   "box": "dialogue",
-  "en": "Th-That's right. Life is long, and now and then there are days like this, Tenma. Cheer up.",
+  "en": "Th-That's right. You're bound to have days like this once in a while, Tenma. Cheer up.",
   "status": "done",
   "notes": ""
  },
@@ -900,7 +900,7 @@
   "offset": 3221,
   "jp": "「ううっ……でも、でも、\nこんな勘違いばっかりしている娘、\n烏丸君はきっと軽蔑するよね……」{K}{L}",
   "box": "dialogue",
-  "en": "Uuu... But, but, I keep getting everything wrong. Karasuma-kun must despise a girl like me...",
+  "en": "*sniff*... But, but, I keep getting everything wrong. Karasuma-kun must despise a girl like me...",
   "status": "done",
   "notes": ""
  },
@@ -924,7 +924,7 @@
   "offset": 3380,
   "jp": "「あ、ああ、そうだ。そうだとも塚本！」{K}{L}",
   "box": "dialogue",
-  "en": "Y-Yeah, that's right. You bet it ain't, Tsukamoto!",
+  "en": "Y-Yeah, that's right! No way he does, Tsukamoto!",
   "status": "done",
   "notes": ""
  },
@@ -936,7 +936,7 @@
   "offset": 3423,
   "jp": "「もし烏丸の野郎が、塚本を軽蔑するようなら、\nこの俺がこの拳で修正してやる──！！」{K}{L}",
   "box": "dialogue",
-  "en": "If that damn Karasuma despises you, Tsukamoto, I'm gonna straighten him out with this fist of mine!!",
+  "en": "If that damn Karasuma despises you, Tsukamoto, I'm gonna straighten him out with this fist of mine--!!",
   "status": "done",
   "notes": ""
  },
@@ -1032,7 +1032,7 @@
   "offset": 3718,
   "jp": "「ううっ……やっぱりわたしなんか、\n{T:DA828080}どうでもいい娘だったんだぁぁぁぁ～っ！！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "Uuu... I knew it! {T:DA828080}I'm just some girl nobody cares abouuuuut!!{t}",
+  "en": "*sniff*... I knew it! {T:DA828080}I don't mean a thing to hiiiiim!!{t}",
   "status": "done",
   "notes": ""
  },

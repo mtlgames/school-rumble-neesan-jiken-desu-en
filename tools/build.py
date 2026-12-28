@@ -46,8 +46,8 @@ def translated(src, stage):
     pictures = inject.pictures(read(PICTURES), boot, GFX)
     out = {SCRIPT: inject.script(read(SCRIPT), en), PICTURES: pictures,
            extract.SFO: inject.fields(sfo, [extract.title_row(sfo)], en), EBOOT: inject.signed(boot, stage)}
-    for path in sorted((GFX / "disc").glob("*.PNG")):  # XMB art
-        out[f"/PSP_GAME/{path.name}"] = path.read_bytes()
+    for path in sorted((GFX / "disc").glob("*.png")):  # XMB art
+        out[f"/PSP_GAME/{path.name.upper()}"] = path.read_bytes()
     print(f"{len(en):,} English rows", flush=True)
     return out
 

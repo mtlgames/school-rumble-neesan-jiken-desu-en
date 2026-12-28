@@ -203,7 +203,7 @@
   "offset": 730,
   "jp": "「大丈夫。何に打撃を受けてるのか、\nだいたい分かるから」{K}{L}",
   "box": "dialogue",
-  "en": "It's all right. I can more or less guess what the blow was.",
+  "en": "It's all right. I've got a pretty good idea what hit her.",
   "status": "done",
   "notes": ""
  },
@@ -227,7 +227,7 @@
   "offset": 803,
   "jp": "「デートのためにバイトしてる烏丸君なんて\n見たくない！\nそんなバイト……そんなバイトやめちゃえばいいんだ！\nカレー職人なんて！！」{K}{L}",
   "box": "dialogue",
-  "en": "I don't want to see Karasuma-kun working just to go on dates! He should quit that job... He should just quit! Being a curry chef and all!!",
+  "en": "I don't want to see Karasuma-kun working just to go on dates! That job... He should just quit that stupid job! Who needs a curry chef anyway!!",
   "status": "done",
   "notes": ""
  },
@@ -299,7 +299,7 @@
   "offset": 1243,
   "jp": "「烏丸君をカレー職人に仕立て上げて、カレー職人を\n犯人だと踏んでいるわたしの捜査を混乱させる気ね！」{K}{L}",
   "box": "dialogue",
-  "en": "They made Karasuma-kun a curry chef to throw me off, because my investigation says the curry chef is the culprit!",
+  "en": "They dressed Karasuma-kun up as a curry chef! They know I think the culprit's a curry chef, and they're trying to throw me off the trail!",
   "status": "done",
   "notes": ""
  },
@@ -311,7 +311,7 @@
   "offset": 1347,
   "jp": "「見えてきたわよ、この事件！」{K}{L}",
   "box": "dialogue",
-  "en": "I'm starting to see it! I'm starting to see this case!",
+  "en": "I'm starting to see how this whole case fits together!",
   "status": "done",
   "notes": ""
  },

@@ -379,7 +379,7 @@
   "offset": 1320,
   "jp": "「では、ご注文を承ります」{K}{L}",
   "box": "dialogue",
-  "en": "May I take your order.",
+  "en": "May I take your order?",
   "status": "done",
   "notes": ""
  },
@@ -451,7 +451,7 @@
   "offset": 1596,
   "jp": "「この男のコは……\n自分の想いが相手に伝わっていないことに\n悩んでますよね……？」{K}{L}",
   "box": "dialogue",
-  "en": "This boy is troubled... because his feelings aren't reaching the girl... isn't he?",
+  "en": "This boy's upset... because the girl doesn't know how he feels about her... isn't he?",
   "status": "done",
   "notes": ""
  },

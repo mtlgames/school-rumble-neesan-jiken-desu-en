@@ -10,7 +10,7 @@
   "max": 183,
   "jp": "メモリースティック™が見つかりません。このゲームのデータをセーブするには800KB以上必要です。\nこのままゲームを開始しますか？",
   "box": "save_os",
-  "en": "No Memory Stick found.\\nSaving this game's data needs\\n800KB or more.\\nStart the game anyway?",
+  "en": "No Memory Stick found.\\nAt least 800KB of free space\\nis required to save.\\nStart the game anyway?",
   "status": "done",
   "notes": ""
  },
@@ -25,7 +25,7 @@
   "max": 195,
   "jp": "メモリースティック™の空き容量が不足しています。このゲームのデータをセーブするには800KB以上必要です。\nこのままゲームを開始しますか？",
   "box": "save_os",
-  "en": "Not enough free Memory Stick space.\\nSaving this game's data needs\\n800KB or more.\\nStart the game anyway?",
+  "en": "Not enough free Memory Stick space.\\nAt least 800KB of free space\\nis required to save.\\nStart the game anyway?",
   "status": "done",
   "notes": ""
  },
@@ -40,7 +40,7 @@
   "max": 195,
   "jp": "メモリースティック™の空き容量が不足しています。このゲームのデータをセーブするには800KB以上必要です。\n不要なデータを削除しますか？",
   "box": "save_os",
-  "en": "Not enough free Memory Stick space.\\nSaving this game's data needs\\n800KB or more.\\nDelete unneeded data?",
+  "en": "Not enough free Memory Stick space.\\nAt least 800KB of free space\\nis required to save.\\nDelete unneeded data?",
   "status": "done",
   "notes": ""
  },

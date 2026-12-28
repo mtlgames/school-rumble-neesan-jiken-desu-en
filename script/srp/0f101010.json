@@ -34,7 +34,7 @@
   "offset": 22,
   "jp": "{T:DF828080}「はぁ…いい天気。夏休みって感じね！\nこんなに暑い毎日でも元気良くやっていけるのは、\n規則正しい生活と茶道部のおかげね！\n今日も元気に楽しくいこう！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "{T:DF828080}Ahh, lovely weather! It really feels like summer vacation! If I'm full of energy in this heat, it's thanks to regular habits and the Tea Club! Let's have another cheerful, fun day!{t}",
+  "en": "{T:DF828080}Ahh, lovely weather! It really feels like summer vacation! My daily routine and the Tea Club keep me full of energy even in this heat! Let's have another great day!{t}",
   "status": "done",
   "notes": ""
  },
@@ -184,7 +184,7 @@
   "offset": 629,
   "jp": "ちゃんと注意しようかな\n気にしてないからＯＫ\nたまにはお笑いで返そう{K}{L}",
   "box": "choice",
-  "en": "Maybe I should tell her off properly\\nI don't mind at all, so it's OK\\nI'll answer with a joke for once",
+  "en": "Maybe I should give her a warning\\nI don't mind at all, so it's OK\\nI'll answer with a joke for once",
   "status": "done",
   "notes": ""
  }

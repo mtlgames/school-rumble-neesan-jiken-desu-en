@@ -78,7 +78,7 @@
   "offset": 124,
   "jp": "「まず……事件の発端は矢神高校。\n悲惨な最期を遂げた烏丸君を、何者かが連れ去った！\n{T:E9818080}……それが誰かは伏せておくとして……\n私たちの捜査の隙を突くとは、恐るべき知能犯ね」{K}{L}{t}",
   "box": "dialogue",
-  "en": "First... The case began at Yagami High. Karasuma-kun met a tragic end, and someone took him away! {T:E9818080}...I won't say who just yet... but to exploit a gap in our search, what a fiendish mind!{t}",
+  "en": "First... The case began at Yagami High. Karasuma-kun met a tragic end, and someone took him away! {T:E9818080}...I won't say who yet... What a criminal mastermind, slipping past us like that!{t}",
   "status": "done",
   "notes": ""
  },
@@ -215,7 +215,7 @@
   "offset": 733,
   "jp": "「だから……烏丸は死んでるんだよな？」{K}{L}",
   "box": "dialogue",
-  "en": "Like I said... Karasuma's dead, right?",
+  "en": "Wait a sec... Karasuma's dead, right?",
   "status": "done",
   "notes": ""
  },
@@ -251,7 +251,7 @@
   "offset": 861,
   "jp": "「いいかな、塚本君。{T:EB818080}二つ疑問がある。\nなぜ今鳥なのか。\nそして、なぜわざわざ海でコトが起きたのか」{K}{L}{t}",
   "box": "dialogue",
-  "en": "If I may, Tsukamoto-kun. {T:EB818080}I have two questions. Why Imadori? And why did it have to happen at the sea, of all places?{t}",
+  "en": "If I may, Tsukamoto-kun. {T:EB818080}I have two questions. Why Imadori? And why did it have to happen at the beach, of all places?{t}",
   "status": "done",
   "notes": ""
  },
@@ -434,7 +434,7 @@
   "offset": 1713,
   "jp": "「かくしてスパイスの実験に成功した犯人は\nいよいよ量産を開始したわ。\n{T:EC818080}烏丸君は涙をこらえて、今こうしてる間も\n量産型強化新型スパイスを作り続けてるの！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "With the spice test a success, the culprit finally began mass production. {T:EC818080}Even as we speak, Karasuma-kun is holding back his tears and making more and more of the New Enhanced Spice!{t}",
+  "en": "With the test a success, the culprit began mass production. {T:EC818080}Even now, Karasuma-kun's fighting back tears as he churns out New Enhanced Spice, Mass-Production Model!{t}",
   "status": "done",
   "notes": ""
  },

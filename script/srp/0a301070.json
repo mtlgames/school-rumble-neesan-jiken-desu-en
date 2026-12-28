@@ -64,7 +64,7 @@
   "offset": 78,
   "jp": "「一緒に来てるんだ。\nせっかくだから、今鳥君と\n夏の海をエンジョイしちゃわない？」{K}{L}",
   "box": "dialogue",
-  "en": "He came here with us. Now that you're here, don't you want to enjoy the summer sea with Imadori-kun?",
+  "en": "He came here with us. Since you're here, why not have some fun in the sun with Imadori-kun?",
   "status": "done",
   "notes": ""
  },
@@ -88,7 +88,7 @@
   "offset": 184,
   "jp": "「トレーニングが大切なのもわかるけど、\n夏の海を男の子と満喫するのも\n大切だと思うなぁ……\nましてや好きな男の子なら……」{K}{L}",
   "box": "dialogue",
-  "en": "I know your training's important, but I think it's important to enjoy the summer sea with a boy, too... Especially if it's the boy you like...",
+  "en": "I know training's important, but I think spending a summer day at the beach with a boy's important, too... Especially if it's the boy you like...",
   "status": "done",
   "notes": ""
  },
@@ -152,7 +152,7 @@
   "offset": 430,
   "jp": "「あ……今鳥君、美コちゃんに声かけてる……\nあれって……そうだよね、なにを話しているのか\n聞こえないけど……{T:A4808080}今鳥君は美コちゃんのことが……\nはっ、カレリン！」{K}{L}{t}",
   "box": "dialogue",
-  "en": "Oh... Imadori-kun is talking to Miko-chan... That's... Of course. I can't hear what they're saying, but... {T:A4808080}Imadori-kun is in love with Miko-chan... Ah! Karelin!{t}",
+  "en": "Oh... Imadori-kun's talking to Miko-chan... That's... Oh, right. I can't hear what they're saying, but... {T:A4808080}The girl Imadori-kun likes is... Oh no! Karelin!{t}",
   "status": "done",
   "notes": ""
  },
@@ -212,7 +212,7 @@
   "offset": 752,
   "jp": "「……ああっ、もおっ！\nわたしのばかっ！！　鈍感！\nいくら夏の海をステキに満喫しているからって……\nこんな大切なことを忘れるなんて……」{K}{L}",
   "box": "dialogue",
-  "en": "...Aaargh! Stupid me!! I'm so dense! I may be having a wonderful time at the summer sea... but how could I forget something so important...?",
+  "en": "...Aaargh! Stupid me!! I'm so dense! Just because I'm having the time of my life at the beach... how could I forget something so important...?",
   "status": "done",
   "notes": ""
  },
@@ -236,7 +236,7 @@
   "offset": 931,
   "jp": "{T:A6808080}「これは、気を引き締めてエンジョイしないと……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "{T:A6808080}I'd better brace myself before I enjoy it any further...{t}",
+  "en": "{T:A6808080}I'd better keep my guard up while I'm having fun...{t}",
   "status": "done",
   "notes": ""
  }

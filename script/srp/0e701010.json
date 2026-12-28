@@ -107,7 +107,7 @@
   "offset": 94,
   "jp": "「なあに、八雲。ため息なんかついちゃって」{K}{L}",
   "box": "dialogue",
-  "en": "What is it, Yakumo? Heaving a sigh like that.",
+  "en": "What's wrong, Yakumo? What's with that big sigh?",
   "status": "done",
   "notes": ""
  },
@@ -597,7 +597,7 @@
   "offset": 2138,
   "jp": "「きっと先輩の思っていることが\n見えるようになっても、\n{T:DE828080}本当のことは私には理解できないんだろうな……」{K}{L}{t}",
   "box": "dialogue",
-  "en": "Even if I became able to see what Senpai is thinking, I'm sure {T:DE828080}I'd never understand what was really true...{t}",
+  "en": "Even if I could learn to see what Takano-senpai's thinking, {T:DE828080}I doubt I'd ever really understand the truth...{t}",
   "status": "done",
   "notes": ""
  }

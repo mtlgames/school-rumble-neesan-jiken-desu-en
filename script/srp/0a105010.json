@@ -375,7 +375,7 @@
   "offset": 843,
   "jp": "「聞きましたよ。\nお姉さんのクラスで事件があったんですって？」{K}{L}",
   "box": "dialogue",
-  "en": "We heard all about it! There was an incident in your class, wasn't there, Onee-san?",
+  "en": "I heard there was an incident in your class, Onee-san. Is that true?",
   "status": "done",
   "notes": ""
  },
@@ -495,7 +495,7 @@
   "offset": 1345,
   "jp": "「いえ、何も。\nで、話は戻るけど、捜査の方はどうなってるの？」{K}{L}",
   "box": "dialogue",
-  "en": "No, nothing. Back to the subject. How is the investigation going?",
+  "en": "No, nothing. Anyway, how's the investigation going?",
   "status": "done",
   "notes": ""
  },

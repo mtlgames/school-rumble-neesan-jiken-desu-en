@@ -325,7 +325,7 @@
   "offset": 1128,
   "jp": "「相手に怪しまれずに毒を飲ませるとなると、顔見知り\nの犯行の可能性が高くなってくるわ」{K}{L}",
   "box": "dialogue",
-  "en": "To make him drink poison without getting suspicious, it was most likely someone he knew.",
+  "en": "To get him to drink poison without arousing his suspicions, the culprit was most likely someone he knew.",
   "status": "done",
   "notes": ""
  },
@@ -385,7 +385,7 @@
   "offset": 1542,
   "jp": "「つまり……クラスメートか、うちを受け持ってる教師\n連中が怪しくなってくるわけだな」{K}{L}",
   "box": "dialogue",
-  "en": "Meanin'... it's lookin' bad for our classmates, or the teachers who take our class.",
+  "en": "Meanin'... it's lookin' bad for our classmates or the teachers who teach us.",
   "status": "done",
   "notes": ""
  },
@@ -445,7 +445,7 @@
   "offset": 1716,
   "jp": "計画的犯行\n衝動的犯行\n偶然の犯行{K}{L}",
   "box": "choice",
-  "en": "A premeditated crime\\nA crime of passion\\nAn accidental crime",
+  "en": "A premeditated crime\\nA crime of passion\\nA crime of opportunity",
   "status": "done",
   "notes": ""
  }
