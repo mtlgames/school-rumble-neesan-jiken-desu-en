@@ -18,8 +18,8 @@
   "offset": 0,
   "jp": "【天満】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,7 +149,7 @@
   ],
   "offset": 616,
   "jp": "洗濯機を見る\n洗面台を見る\nタオルを見る{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

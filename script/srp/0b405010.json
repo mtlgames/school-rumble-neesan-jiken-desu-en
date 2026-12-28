@@ -34,8 +34,8 @@
   "offset": 13,
   "jp": "【播磨】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Harima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -81,8 +81,8 @@
   "offset": 160,
   "jp": "【八雲】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "offset": 641,
   "jp": "【烏丸】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "offset": 683,
   "jp": "【播磨★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Harima★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -391,8 +391,8 @@
   "offset": 1351,
   "jp": "「………………」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "... ...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -535,8 +535,8 @@
   "offset": 2185,
   "jp": "「…………！？」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "... ...!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -558,7 +558,7 @@
   ],
   "offset": 2231,
   "jp": "よくぞ言ってくれた！\n実はプロの編集者だろ？\n原作者になってくれ！{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

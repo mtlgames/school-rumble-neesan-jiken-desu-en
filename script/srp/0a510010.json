@@ -28,8 +28,8 @@
   "offset": 11,
   "jp": "【天満】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,8 +66,8 @@
   "offset": 88,
   "jp": "【美琴】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Mikoto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -117,8 +117,8 @@
   "offset": 221,
   "jp": "【愛理】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Eri",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,8 +189,8 @@
   "offset": 439,
   "jp": "【今鳥】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Imadori",
+  "status": "done",
   "notes": ""
  },
  {
@@ -277,8 +277,8 @@
   "offset": 678,
   "jp": "【天満★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -348,7 +348,7 @@
   ],
   "offset": 1028,
   "jp": "晶ちゃんに聞く\n今鳥君に聞く\n花井君をよく見る{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

@@ -29,8 +29,8 @@
   "offset": 25,
   "jp": "【天満】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   "offset": 96,
   "jp": "【美琴】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Mikoto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "offset": 167,
   "jp": "【愛理】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Eri",
+  "status": "done",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   ],
   "offset": 695,
   "jp": "聞き込みよ！\n張り込みよ！{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

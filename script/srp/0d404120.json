@@ -8,8 +8,8 @@
   "offset": 0,
   "jp": "【美琴★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Mikoto★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,8 +32,8 @@
   "offset": 28,
   "jp": "【一条】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Ichijo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,7 +55,7 @@
   ],
   "offset": 117,
   "jp": "一旦離れる\n攻撃に転じる{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

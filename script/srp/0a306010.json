@@ -27,8 +27,8 @@
   "offset": 15,
   "jp": "【天満】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -64,8 +64,8 @@
   "offset": 82,
   "jp": "【美琴】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Mikoto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "offset": 204,
   "jp": "【愛理】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Eri",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "offset": 413,
   "jp": "【天満★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -196,8 +196,8 @@
   "offset": 514,
   "jp": "【八雲】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -231,7 +231,7 @@
   ],
   "offset": 589,
   "jp": "チケットのコトを！\nカレーのコトを！\nジュースのコトを！{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

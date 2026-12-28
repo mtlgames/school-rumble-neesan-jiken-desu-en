@@ -11,8 +11,8 @@
   "offset": 0,
   "jp": "【花井】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 134,
   "jp": "【天満】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,8 +76,8 @@
   "offset": 170,
   "jp": "【美琴】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Mikoto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "offset": 434,
   "jp": "【今鳥】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Imadori",
+  "status": "done",
   "notes": ""
  },
  {
@@ -213,8 +213,8 @@
   "offset": 831,
   "jp": "【八雲★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,8 +269,8 @@
   "offset": 932,
   "jp": "【播磨】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Harima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -306,8 +306,8 @@
   "offset": 960,
   "jp": "【八雲】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -345,8 +345,8 @@
   "offset": 1055,
   "jp": "【晶】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Akira",
+  "status": "done",
   "notes": ""
  },
  {
@@ -576,8 +576,8 @@
   "offset": 2032,
   "jp": "【愛理】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Eri",
+  "status": "done",
   "notes": ""
  },
  {
@@ -588,8 +588,8 @@
   "offset": 2041,
   "jp": "「………」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "... ...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -720,8 +720,8 @@
   "offset": 2541,
   "jp": "【全員】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Everyone",
+  "status": "done",
   "notes": ""
  },
  {
@@ -996,8 +996,8 @@
   "offset": 3641,
   "jp": "【烏丸】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1079,7 +1079,7 @@
   ],
   "offset": 3909,
   "jp": "姉さんを追いかけない\n姉さんを追いかける{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

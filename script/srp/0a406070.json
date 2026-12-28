@@ -14,8 +14,8 @@
   "offset": 0,
   "jp": "【天満★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,7 +109,7 @@
   ],
   "offset": 631,
   "jp": "厨房をのぞく\nカレー職人を呼び出す{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

@@ -25,8 +25,8 @@
   "offset": 13,
   "jp": "【八雲】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   "offset": 140,
   "jp": "【播磨】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Harima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,8 +109,8 @@
   "offset": 166,
   "jp": "【八雲★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -144,7 +144,7 @@
   ],
   "offset": 271,
   "jp": "机を見る\n播磨さんを見る\n床を見る{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

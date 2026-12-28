@@ -20,8 +20,8 @@
   "offset": 11,
   "jp": "【八雲】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,8 +49,8 @@
   "offset": 49,
   "jp": "【八雲★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,8 +98,8 @@
   "offset": 256,
   "jp": "【？？？】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,7 +169,7 @@
   ],
   "offset": 484,
   "jp": "右へ曲がる\n左へ曲がる{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

@@ -12,8 +12,8 @@
   "offset": 0,
   "jp": "【天満】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "offset": 36,
   "jp": "【美琴】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Mikoto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,8 +89,8 @@
   "offset": 118,
   "jp": "【今鳥】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Imadori",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "offset": 198,
   "jp": "【八雲】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "offset": 222,
   "jp": "【審判】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Referee",
+  "status": "done",
   "notes": ""
  },
  {
@@ -238,8 +238,8 @@
   "offset": 382,
   "jp": "【播磨】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Harima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -264,8 +264,8 @@
   "offset": 438,
   "jp": "【愛理】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Eri",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,8 +301,8 @@
   "offset": 573,
   "jp": "【晶】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Akira",
+  "status": "done",
   "notes": ""
  },
  {
@@ -420,7 +420,7 @@
   ],
   "offset": 931,
   "jp": "八雲をおとりに使う\n自分がおとりになる{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

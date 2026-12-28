@@ -27,8 +27,8 @@
   "offset": 13,
   "jp": "【播磨★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Harima★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,8 +78,8 @@
   "offset": 227,
   "jp": "【播磨】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Harima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,8 +104,8 @@
   "offset": 273,
   "jp": "【天満】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,7 +235,7 @@
   ],
   "offset": 899,
   "jp": "天満ちゃんの妹さん\nお姉さん\n絃子{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

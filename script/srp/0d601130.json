@@ -10,8 +10,8 @@
   "offset": 0,
   "jp": "【晶】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Akira",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   "offset": 42,
   "jp": "【天満】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 224,
   "jp": "【美琴★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Mikoto★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "offset": 299,
   "jp": "【美琴】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Mikoto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -155,8 +155,8 @@
   "offset": 411,
   "jp": "【八雲】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,8 +218,8 @@
   "offset": 660,
   "jp": "【今鳥】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Imadori",
+  "status": "done",
   "notes": ""
  },
  {
@@ -231,8 +231,8 @@
   "offset": 669,
   "jp": "「……………………」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "... ...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,8 +247,8 @@
   "offset": 694,
   "jp": "【播磨】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Harima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -262,8 +262,8 @@
   "offset": 703,
   "jp": "【花井】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai",
+  "status": "done",
   "notes": ""
  },
  {
@@ -310,8 +310,8 @@
   "offset": 827,
   "jp": "【愛理】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Eri",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "offset": 925,
   "jp": "【烏丸】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Karasuma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -549,7 +549,7 @@
   ],
   "offset": 1983,
   "jp": "追いかけて慰める\n播磨に追いかけさせる\n烏丸に追いかけさせる{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

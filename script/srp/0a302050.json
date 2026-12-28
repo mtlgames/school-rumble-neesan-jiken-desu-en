@@ -13,8 +13,8 @@
   "offset": 0,
   "jp": "【播磨】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Harima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -40,8 +40,8 @@
   "offset": 48,
   "jp": "【天満】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "offset": 323,
   "jp": "【天満★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,7 +184,7 @@
   ],
   "offset": 569,
   "jp": "女として守ってくれてる？\n子ども扱いしてる？\nわからない！{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

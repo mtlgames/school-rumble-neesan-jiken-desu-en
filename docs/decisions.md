@@ -16,4 +16,7 @@ D1-D8 are the owner's standing answers from the harness prompt (one-shot run, 20
 | D6 | 2026-12-28 | Specs and plans | need approval, pre-approved | Pre-approved; every checkpoint too. Never `gh release create`, never change the repo's visibility: the run ends at a built and verified release zip. |
 | D7 | 2026-12-28 | Existing saves or savestates | - | None provided; build the debug tool. |
 | D8 | 2026-12-28 | Review agent (no subagents) | claude, codex, opencode, antigravity | codex, through the skill's `scripts/review_agent.py`. |
+| D10 | 2026-12-28 | 「」 around every spoken line (agent default) | keep as quotes, drop | Drop: all 17,724 dialogue lines have them, the name plate already names the speaker, and they cost two cells a box. |
+| D11 | 2026-12-28 | English subtitle for 姉さん事件です！ (agent default, no official English) | literal, playful | "Sis, We've Got a Case!" It keeps the TV catchphrase tone of the original. |
+| D12 | 2026-12-28 | Nicknames (agent default) | romaji, English | ヒゲ Whiskers, お嬢 Princess, 妹さん Little Sis, メガネ Four-Eyes, アホ鳥 Birdbrain: they are jokes, so they must read as English. |
 | D9 | 2026-12-28 | Japanese inside artwork and the opening movie (agent default, not the owner's ruling) | redraw, keep | Keep: signs painted into backgrounds/CGs and the song-only opening are art. UI, shouts, comment sheets, cards, credits and XMB art are redrawn (D5). |

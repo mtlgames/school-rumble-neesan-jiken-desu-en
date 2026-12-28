@@ -13,8 +13,8 @@
   "offset": 0,
   "jp": "【天満★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,7 +96,7 @@
   ],
   "offset": 606,
   "jp": "みんなでやればよかった？\n全部食べる必要なかった？{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

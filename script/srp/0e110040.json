@@ -9,8 +9,8 @@
   "offset": 0,
   "jp": "【八雲★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,8 +52,8 @@
   "offset": 114,
   "jp": "【播磨】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Harima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 176,
   "jp": "【八雲】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -261,7 +261,7 @@
   ],
   "offset": 898,
   "jp": "播磨さんを許す\n播磨さんを怒る{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

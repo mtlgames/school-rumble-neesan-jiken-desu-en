@@ -20,8 +20,8 @@
   "offset": 17,
   "jp": "【？？？】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -48,8 +48,8 @@
   "offset": 73,
   "jp": "【八雲】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "offset": 113,
   "jp": "【愛理】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Eri",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,8 +113,8 @@
   "offset": 225,
   "jp": "【播磨】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Harima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "offset": 308,
   "jp": "【天満】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "offset": 338,
   "jp": "【八雲★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "offset": 497,
   "jp": "【美琴】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Mikoto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -283,8 +283,8 @@
   "offset": 650,
   "jp": "【花井】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "offset": 710,
   "jp": "【今鳥】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Imadori",
+  "status": "done",
   "notes": ""
  },
  {
@@ -345,8 +345,8 @@
   "offset": 850,
   "jp": "【晶】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Akira",
+  "status": "done",
   "notes": ""
  },
  {
@@ -428,7 +428,7 @@
   ],
   "offset": 1123,
   "jp": "播磨さんを叩く\n落ち着かせる{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

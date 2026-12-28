@@ -10,8 +10,8 @@
   "offset": 0,
   "jp": "【愛理】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Eri",
+  "status": "done",
   "notes": ""
  },
  {
@@ -35,8 +35,8 @@
   "offset": 44,
   "jp": "【今鳥】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Imadori",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 70,
   "jp": "【天満】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,8 +92,8 @@
   "offset": 124,
   "jp": "【晶】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Akira",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "offset": 191,
   "jp": "【絃子】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Itoko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,8 +197,8 @@
   "offset": 393,
   "jp": "【美琴】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Mikoto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "offset": 697,
   "jp": "【天満★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -462,8 +462,8 @@
   "offset": 1256,
   "jp": "【全員】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Everyone",
+  "status": "done",
   "notes": ""
  },
  {
@@ -485,7 +485,7 @@
   ],
   "offset": 1284,
   "jp": "そんなはずない！\n本当なの！？{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

@@ -32,8 +32,8 @@
   "offset": 17,
   "jp": "【天満】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,7 +199,7 @@
   ],
   "offset": 958,
   "jp": "わたしがいけないんだ……\n播磨君がいけないんだ！{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

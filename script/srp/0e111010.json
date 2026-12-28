@@ -24,8 +24,8 @@
   "offset": 11,
   "jp": "【八雲★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 63,
   "jp": "【八雲】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -64,8 +64,8 @@
   "offset": 72,
   "jp": "「………」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "... ...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,8 +90,8 @@
   "offset": 118,
   "jp": "【播磨】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Harima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   "offset": 127,
   "jp": "【花井】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,7 +237,7 @@
   ],
   "offset": 497,
   "jp": "播磨さんを介抱する\n花井先輩を介抱する\n二人を介抱する{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

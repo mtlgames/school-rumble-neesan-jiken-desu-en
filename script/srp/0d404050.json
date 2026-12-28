@@ -13,8 +13,8 @@
   "offset": 0,
   "jp": "【美琴】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Mikoto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -41,8 +41,8 @@
   "offset": 42,
   "jp": "【一条】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Ichijo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "offset": 97,
   "jp": "【美琴★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Mikoto★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -210,7 +210,7 @@
   ],
   "offset": 491,
   "jp": "難なくかわす\n何とかかわす\nかわしきれない{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

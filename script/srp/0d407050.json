@@ -11,8 +11,8 @@
   "offset": 0,
   "jp": "【美琴★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Mikoto★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -40,8 +40,8 @@
   "offset": 54,
   "jp": "【美琴】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Mikoto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "offset": 114,
   "jp": "【八雲】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -142,8 +142,8 @@
   "offset": 335,
   "jp": "【播磨】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Harima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "offset": 734,
   "jp": "【花井】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai",
+  "status": "done",
   "notes": ""
  },
  {
@@ -336,7 +336,7 @@
   ],
   "offset": 1281,
   "jp": "沢近に電話……\n高野に電話……\n今鳥に電話……{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

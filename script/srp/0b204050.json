@@ -15,8 +15,8 @@
   "offset": 0,
   "jp": "【播磨★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Harima★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,7 +74,7 @@
   ],
   "offset": 366,
   "jp": "街の中心で彼女の名を叫ぶ\n似顔絵ポスターを貼る\nアイツの協力を得る{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""
@@ -86,7 +86,7 @@
   ],
   "offset": 435,
   "jp": "似顔絵ポスターを貼る\nアイツの協力を得る{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""
@@ -98,7 +98,7 @@
   ],
   "offset": 479,
   "jp": "街の中心で彼女の名を叫ぶ\nアイツの協力を得る{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""
@@ -110,7 +110,7 @@
   ],
   "offset": 527,
   "jp": "街の中心で彼女の名を叫ぶ\n似顔絵ポスターを貼る{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""
@@ -122,7 +122,7 @@
   ],
   "offset": 577,
   "jp": "アイツの協力を得る{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""
@@ -134,7 +134,7 @@
   ],
   "offset": 600,
   "jp": "似顔絵ポスターを貼る{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""
@@ -146,7 +146,7 @@
   ],
   "offset": 625,
   "jp": "街の中心で彼女の名を叫ぶ{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

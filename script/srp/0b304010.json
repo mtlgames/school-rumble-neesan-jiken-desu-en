@@ -36,8 +36,8 @@
   "offset": 11,
   "jp": "【天満】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,8 +74,8 @@
   "offset": 125,
   "jp": "【播磨★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Harima★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -114,8 +114,8 @@
   "offset": 227,
   "jp": "【美琴】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Mikoto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "offset": 269,
   "jp": "【愛理】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Eri",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "offset": 373,
   "jp": "【八雲】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -225,8 +225,8 @@
   "offset": 443,
   "jp": "【晶】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Akira",
+  "status": "done",
   "notes": ""
  },
  {
@@ -279,8 +279,8 @@
   "offset": 589,
   "jp": "【播磨】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Harima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -368,8 +368,8 @@
   "offset": 821,
   "jp": "【花井】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai",
+  "status": "done",
   "notes": ""
  },
  {
@@ -645,8 +645,8 @@
   "offset": 2095,
   "jp": "【今鳥】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Imadori",
+  "status": "done",
   "notes": ""
  },
  {
@@ -717,8 +717,8 @@
   "offset": 2285,
   "jp": "「！！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -909,8 +909,8 @@
   "offset": 3212,
   "jp": "【★　　】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1005,8 +1005,8 @@
   "offset": 3666,
   "jp": "「……！」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1040,7 +1040,7 @@
   ],
   "offset": 3715,
   "jp": "まずは様子見だ\n全力で打つべし！\nここはフェイントで{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

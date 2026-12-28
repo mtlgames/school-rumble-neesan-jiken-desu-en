@@ -25,8 +25,8 @@
   "offset": 9,
   "jp": "【播磨】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Harima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
   "offset": 92,
   "jp": "【播磨★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Harima★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -302,7 +302,7 @@
   ],
   "offset": 1414,
   "jp": "キリンは歯がないんだよ！\n次は播磨君が鬼だよ！\n来てくれるって信じてた！{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

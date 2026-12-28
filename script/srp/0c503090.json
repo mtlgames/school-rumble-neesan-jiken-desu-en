@@ -17,8 +17,8 @@
   "offset": 0,
   "jp": "【天満】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,8 +77,8 @@
   "offset": 231,
   "jp": "【愛理★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Eri★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "offset": 352,
   "jp": "【愛理】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Eri",
+  "status": "done",
   "notes": ""
  },
  {
@@ -141,8 +141,8 @@
   "offset": 378,
   "jp": "【美琴】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Mikoto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "offset": 632,
   "jp": "【花井】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   ],
   "offset": 981,
   "jp": "花井君が犯人ね\n美琴が犯人ね\n八雲が犯人ね{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

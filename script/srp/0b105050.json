@@ -19,8 +19,8 @@
   "offset": 0,
   "jp": "【晶】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Akira",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
   "offset": 98,
   "jp": "【天満】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "offset": 227,
   "jp": "【播磨★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Harima★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   "offset": 692,
   "jp": "【播磨】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Harima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -362,8 +362,8 @@
   "offset": 1490,
   "jp": "【サラ】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Sarah",
+  "status": "done",
   "notes": ""
  },
  {
@@ -400,8 +400,8 @@
   "offset": 1663,
   "jp": "【八雲】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -711,7 +711,7 @@
   ],
   "offset": 3284,
   "jp": "烏丸自身だ\n見回りの教師だ\n俺だ{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

@@ -25,8 +25,8 @@
   "offset": 15,
   "jp": "【サラ】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Sarah",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   "offset": 92,
   "jp": "【八雲】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "offset": 118,
   "jp": "【？？？】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -117,8 +117,8 @@
   "offset": 193,
   "jp": "【八雲★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -154,8 +154,8 @@
   "offset": 227,
   "jp": "【花井】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "offset": 380,
   "jp": "【晶】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Akira",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "offset": 387,
   "jp": "「…………」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "... ...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -308,8 +308,8 @@
   "offset": 681,
   "jp": "「………」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "... ...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -607,7 +607,7 @@
   ],
   "offset": 1670,
   "jp": "入部試験を受けさせる\n入部試験を受けさせない{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

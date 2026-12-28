@@ -25,8 +25,8 @@
   "offset": 23,
   "jp": "【天満★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,7 +108,7 @@
   ],
   "offset": 487,
   "jp": "雨の中の結婚式\n雨の中の男女{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

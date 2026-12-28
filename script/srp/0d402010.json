@@ -24,8 +24,8 @@
   "offset": 11,
   "jp": "【美琴★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Mikoto★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "offset": 336,
   "jp": "【愛理】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Eri",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,8 +84,8 @@
   "offset": 345,
   "jp": "「………………」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "... ...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,7 +107,7 @@
   ],
   "offset": 490,
   "jp": "遠くから呼んでみる\n近づいて声をかける\n爽やかに肩をたたく{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

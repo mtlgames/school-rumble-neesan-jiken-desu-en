@@ -32,8 +32,8 @@
   "offset": 0,
   "jp": "【晶】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Akira",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "offset": 71,
   "jp": "【花井】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Hanai",
+  "status": "done",
   "notes": ""
  },
  {
@@ -153,8 +153,8 @@
   "offset": 229,
   "jp": "【八雲】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,8 +185,8 @@
   "offset": 255,
   "jp": "【サラ】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Sarah",
+  "status": "done",
   "notes": ""
  },
  {
@@ -526,8 +526,8 @@
   "offset": 1333,
   "jp": "【八雲★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1029,7 +1029,7 @@
   ],
   "offset": 3197,
   "jp": "やっぱり止めさせる\n茶碗の数を増やす\n同じことをする{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

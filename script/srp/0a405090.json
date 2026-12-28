@@ -16,8 +16,8 @@
   "offset": 0,
   "jp": "【天満★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -40,8 +40,8 @@
   "offset": 58,
   "jp": "【姉ヶ崎】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Anegasaki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -159,7 +159,7 @@
   ],
   "offset": 587,
   "jp": "全部食べる\n少し残す{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

@@ -31,8 +31,8 @@
   "offset": 17,
   "jp": "【播磨★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Harima★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -81,8 +81,8 @@
   "offset": 221,
   "jp": "【絃子】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Itoko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "offset": 298,
   "jp": "【播磨】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Harima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -117,8 +117,8 @@
   "offset": 307,
   "jp": "「………………」{K}{L}",
   "box": "dialogue",
-  "en": "",
-  "status": "todo",
+  "en": "... ...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -227,8 +227,8 @@
   "offset": 1067,
   "jp": "【主人公】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Hero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -264,8 +264,8 @@
   "offset": 1195,
   "jp": "【ヒロイン】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Heroine",
+  "status": "done",
   "notes": ""
  },
  {
@@ -335,7 +335,7 @@
   ],
   "offset": 1516,
   "jp": "屋上から飛び降りてやる！\n号泣させる\nカッコ良く身を引かせる{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

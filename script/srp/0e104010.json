@@ -28,8 +28,8 @@
   "offset": 21,
   "jp": "【絃子】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Itoko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
   "offset": 47,
   "jp": "【サラ】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Sarah",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "offset": 87,
   "jp": "【八雲】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -300,8 +300,8 @@
   "offset": 899,
   "jp": "【八雲★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -332,8 +332,8 @@
   "offset": 990,
   "jp": "【晶】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Akira",
+  "status": "done",
   "notes": ""
  },
  {
@@ -595,7 +595,7 @@
   ],
   "offset": 1853,
   "jp": "意外といける\nこれはちょっと……\n………{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

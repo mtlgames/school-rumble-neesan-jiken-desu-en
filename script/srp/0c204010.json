@@ -26,8 +26,8 @@
   "offset": 23,
   "jp": "【天満】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   "offset": 57,
   "jp": "【晶】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Akira",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "offset": 83,
   "jp": "【美琴】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Mikoto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 180,
   "jp": "【愛理】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Eri",
+  "status": "done",
   "notes": ""
  },
  {
@@ -183,8 +183,8 @@
   "offset": 408,
   "jp": "【愛理★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Eri★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -374,7 +374,7 @@
   ],
   "offset": 1158,
   "jp": "振り分けを提案する\n晶に任せる\nためしに天満に任せる{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

@@ -15,8 +15,8 @@
   "offset": 0,
   "jp": "【姉ヶ崎】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Anegasaki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -42,8 +42,8 @@
   "offset": 73,
   "jp": "【播磨】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Harima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "offset": 198,
   "jp": "【天満】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -225,8 +225,8 @@
   "offset": 577,
   "jp": "【天満★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -416,7 +416,7 @@
   ],
   "offset": 1299,
   "jp": "播磨君に感想を聞く\n姉ヶ崎先生に感想を聞く\n自分の推理を自画自賛する{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

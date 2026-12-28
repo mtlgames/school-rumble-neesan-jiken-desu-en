@@ -22,8 +22,8 @@
   "offset": 23,
   "jp": "【播磨★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Harima★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -64,8 +64,8 @@
   "offset": 178,
   "jp": "【編集者】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Editor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,8 +92,8 @@
   "offset": 212,
   "jp": "【播磨】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Harima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,7 +235,7 @@
   ],
   "offset": 944,
   "jp": "あえて反論する\n具体例を聞く\n何も言い返せない{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

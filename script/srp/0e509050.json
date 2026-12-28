@@ -12,8 +12,8 @@
   "offset": 0,
   "jp": "【八雲★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,7 +71,7 @@
   ],
   "offset": 200,
   "jp": "矢神坂へ\nＹＡＧＡＭＩ銀座へ\n裏路地へ{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

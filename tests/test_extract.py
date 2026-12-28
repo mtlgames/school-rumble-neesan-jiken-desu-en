@@ -29,7 +29,7 @@ def test_bad_commands(raw):
 
 
 def block(messages, text=b"A\0B/K/L\0"):
-    return SimpleNamespace(messages=messages, text=text, text_size=len(text))
+    return SimpleNamespace(messages=messages, text=text, text_size=len(text), code=b"")
 
 
 def test_shared_slots_and_zero_holes():

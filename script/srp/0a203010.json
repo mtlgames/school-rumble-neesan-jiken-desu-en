@@ -24,8 +24,8 @@
   "offset": 15,
   "jp": "【天満★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,7 +83,7 @@
   ],
   "offset": 353,
   "jp": "愛理ちゃんを呼ぶ\n晶ちゃんを呼ぶ\n美コちゃんを呼ぶ{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

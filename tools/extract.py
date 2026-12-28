@@ -55,8 +55,17 @@ def encode(text, encoding):
     return text.encode(encoding) if encoding == "utf-8" else JP.encode(text)
 
 
+CHOICE = re.compile(rb"\x21\x80([\x81-\x84])\xff(..)", re.S)
+
+
+def choices(block):
+    """{message slot: option count} from the bytecode's option-list opcode."""
+    return {int.from_bytes(m[2], "little"): m[1][0] - 128 for m in CHOICE.finditer(block.code)}
+
+
 def block_rows(key, block):
     """One row per physical string. Keep all message slots, including (0,0) holes."""
+    options = choices(block)
     slots = defaultdict(list)
     for index, (msg, offset) in enumerate(block.messages):
         if msg != index and (msg, offset) != (0, 0):
@@ -75,6 +84,8 @@ def block_rows(key, block):
             box = "speaker"
         elif key == 0:
             box = "debug"
+        elif any(s in options for s in aliases):
+            box = "choice"
         elif "{K}" not in text:
             box = "scene_title"
         else:

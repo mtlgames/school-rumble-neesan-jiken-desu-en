@@ -12,8 +12,8 @@
   "offset": 0,
   "jp": "【天満】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "offset": 93,
   "jp": "【一条】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Ichijo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,8 +122,8 @@
   "offset": 365,
   "jp": "【天満★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,7 +145,7 @@
   ],
   "offset": 510,
   "jp": "一緒に遊ばない？\n今鳥君、呼んであげる！\nトレーニングがんばって！{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

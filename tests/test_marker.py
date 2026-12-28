@@ -12,7 +12,7 @@ import marker
 
 def test_single_and_multiple_choice_operands():
     block = SimpleNamespace(code=bytes.fromhex("218081ff0100 208082ff0400 218083ff0a00"))
-    assert marker.choices(block) == {1: 1, 10: 3}
+    assert extract.choices(block) == {1: 1, 10: 3}
     row = {"id": "0a101040:0010", "jp": "A\nB\nC{K}{L}"}
     value = marker.message(row, "choice")
     assert list(map(len, marker.visible(value).splitlines())) == [36] * 3

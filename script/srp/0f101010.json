@@ -22,8 +22,8 @@
   "offset": 11,
   "jp": "【サラ★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Sarah★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "offset": 243,
   "jp": "【八雲】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Yakumo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -88,8 +88,8 @@
   "offset": 279,
   "jp": "【サラ】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Sarah",
+  "status": "done",
   "notes": ""
  },
  {
@@ -183,7 +183,7 @@
   ],
   "offset": 629,
   "jp": "ちゃんと注意しようかな\n気にしてないからＯＫ\nたまにはお笑いで返そう{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""

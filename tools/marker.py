@@ -16,22 +16,11 @@ import font
 import gppk
 import iso9660
 import srp
+from fit import PROMPTS
 
 ISO = build.BUILD / "school-rumble-neesan-jiken-desu_marker.iso"
 OUT = build.ROOT / "work/qa/marker"
 EBOOT = "/PSP_GAME/SYSDIR/EBOOT.BIN"
-CHOICE = re.compile(rb"\x21\x80([\x81-\x84])\xff(..)", re.S)
-# Arguments a2 * 2 and a3 to the common prompt constructor at 1736c.
-PROMPTS = {
-    0x44f94: (28, 1), 0x44fb4: (22, 1),
-    0x45028: (36, 3), 0x4508c: (38, 1), 0x450b4: (26, 1),
-    0x450d0: (32, 1), 0x450f4: (32, 1), 0x45118: (16, 1),
-    0x4512c: (32, 1), 0x45150: (30, 1), 0x45170: (26, 2),
-}
-
-
-def choices(block):
-    return {int.from_bytes(m[2], "little"): m[1][0] - 128 for m in CHOICE.finditer(block.code)}
 
 
 def fill(label, size):
@@ -73,7 +62,7 @@ def script(data, report):
     blocks = list(srp.unpack(data))
     longest = (0, 0)
     for key, b in blocks:
-        options = choices(b)
+        options = extract.choices(b)
         pool = bytearray()
         for r in extract.block_rows(key, b):
             group = r["box"]

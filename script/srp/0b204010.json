@@ -34,8 +34,8 @@
   "offset": 21,
   "jp": "【播磨】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Harima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "offset": 134,
   "jp": "【播磨★】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Harima★",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "offset": 211,
   "jp": "【天満】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,8 +186,8 @@
   "offset": 486,
   "jp": "【絃子】",
   "box": "speaker",
-  "en": "",
-  "status": "todo",
+  "en": "Itoko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,7 +353,7 @@
   ],
   "offset": 1309,
   "jp": "烏丸の血痕を探そう\nとりあえず聞き込みだ\nひとまず休憩するか{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""
@@ -365,7 +365,7 @@
   ],
   "offset": 1372,
   "jp": "とりあえず聞き込みだ\nひとまず休憩するか{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""
@@ -377,7 +377,7 @@
   ],
   "offset": 1416,
   "jp": "烏丸の血痕を探そう\nひとまず休憩するか{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""
@@ -389,7 +389,7 @@
   ],
   "offset": 1458,
   "jp": "烏丸の血痕を探そう\nとりあえず聞き込みだ{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""
@@ -401,7 +401,7 @@
   ],
   "offset": 1502,
   "jp": "ひとまず休憩するか{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""
@@ -413,7 +413,7 @@
   ],
   "offset": 1525,
   "jp": "とりあえず聞き込みだ{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""
@@ -425,7 +425,7 @@
   ],
   "offset": 1550,
   "jp": "烏丸の血痕を探そう{K}{L}",
-  "box": "dialogue",
+  "box": "choice",
   "en": "",
   "status": "todo",
   "notes": ""
