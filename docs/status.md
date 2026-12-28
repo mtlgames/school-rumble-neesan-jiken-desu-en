@@ -2,7 +2,21 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release, not started.
+- **Phase:** 9. Release 1.0 built and verified on 2026-12-29. All phases passed.
+- **Deliverable:** `release/School_Rumble_Neesan_Jiken_Desu_EN_v1.0.zip` (xdelta and README only).
+  Reapplying to a clean Japanese ISO reproduced the English ISO byte for byte. The patch audit found
+  no original data. The English ISO in `build/` has CRC32 `21FD5FDB` and SHA-1 `dec588000ed13343a7d34a424992e48a52c75a9b`.
+  PPSSPP reached the English title menu from a cold boot at 08:09 Sydney time. All 886 sheets and 23 story
+  sections passed with zero scenes to re-tour. Playtesters checked one choice and reply in each story section
+  and opened Relationships from pause, then returned (23 passing reports, `docs/bugs.md`). These checks sample
+  normal play. The full script tour forces branches. Independent Codex review approved the release tool after
+  it required explicit verdicts, validated README tokens and switched to replacing a single verified ZIP.
+- **Next:** None scheduled. The archive stays local and unpublished under D6.
+- **Release procedure:** `python -X utf8 tools/release.py --version 1.0 --force` rebuilds, checks and replaces
+  only the local ZIP. Keep the tours, reviewed sheets and `work/playtest/rc1/` for the harness. A different
+  ISO needs new playtests. Run `python -X utf8 tools/debug/playstarts.py work/playtest/rc2` for fresh states,
+  check step 0000 of each, then dispatch per `docs/playtester-brief.md`. The first 22 sessions each start
+  on a choice in the corresponding story chapter, the 23rd on the pause menu. Evidence stays under `work/`.
 - **Phase 8 done:** `tools/qa.py` is the gate (its docstring lists what it proves; it needs `work/qa/`, which git ignores).
   `tools/debug/tour.py` played all 1,103 script blocks, both sides of every branch, and shot each of the 17,848 boxes;
   `readback.py` read them back glyph by glyph with 0 differences. `tools/debug/menus.py` shot every other screen from a
@@ -35,9 +49,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (13 scenes in `work/qa/en/`).
 - **Editing text:** one `id<TAB>English` file, `batches.py fix FILE --dry`, then `fix FILE --since none`. A changed
   chapter loses its story verdict: `review.py --story` reads only the changed ones again.
-- **Next (phase 9):** `tools/release.py` from the skill's `assets/release.py` (xdelta patch, `patchaudit.py`), README with
-  the base hashes, four screenshots in `docs/screenshots/`, agent playtesters on every chapter. A text change after
-  this: `tour.py` replays its blocks, `menus.py` boots the title once (minutes). A change of a picture, the program or
+- **Future changes:** After a text change `tour.py` replays its blocks and `menus.py` boots the title once (minutes). A change of a picture, the program or
   the movie: `menus.py` runs whole (about 40 min, mostly waiting for emulator slots). Then `qa.py init` and the review of
   the sheets whose pixels changed. A thought `qa.py` calls unseen may lie under a picture of the block played before:
   delete its folder in `work/qa/tour/` and play that block alone.
