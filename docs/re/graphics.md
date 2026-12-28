@@ -24,7 +24,7 @@ means every picture between them.
 | Item icon | 51ce800 | 1 | うみのいえ ticket |
 | Credits | 65fe000, 6625000, 6642800, 6664000, 6683800, 66a1000 | 6 | staff roll pages and 制作/製作 headings |
 | Copyright line | 4e04000 | 1 | © holders |
-| XMB art | `ICON0.PNG`, `PIC1.PNG`, `PARAM.SFO` title | 3 | subtitle, blurb, title |
+| XMB art | `ICON0.PNG`, `PIC1.PNG`, `PARAM.SFO` title | 3 | subtitle, blurb, title (text in `script/xmb.json`) |
 
 ## Kept as art (ruling D9 in `docs/decisions.md`)
 

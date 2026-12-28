@@ -1,0 +1,76 @@
+[
+ {
+  "id": "0d402070:0000",
+  "slots": [
+   0,
+   4
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d402070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「何、勝手なこと言ってるんだ！？\n友達が困っているんだから、助けてやるのが当たり前だ\nろ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d402070:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 106,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d402070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 115,
+  "jp": "「当たり前？　そうかしら？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d402070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 148,
+  "jp": "「どういう意味だよ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d402070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 177,
+  "jp": "「いくら友達でも、無理なことには付き合えないってこ\nとよ。\nくだらない騒ぎに巻き込まれて、夏の貴重な一日を無駄\nにするなんてゴメンだわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,89 @@
+[
+ {
+  "id": "0a402100:0000",
+  "slots": [
+   0,
+   2,
+   6,
+   8
+  ],
+  "offset": 0,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a402100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「犯人のカレー職人、見つかんないな……怪しげなお店\nはいろいろあったけど、このＹＡＧＡＭＩ銀座の\nカレー屋さんではないみたいだね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a402100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 148,
+  "jp": "「烏丸君。いったいどこに誘拐されちゃったの！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a402100:0004",
+  "slots": [
+   4
+  ],
+  "offset": 201,
+  "jp": "【烏丸】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a402100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 210,
+  "jp": "「早く助けて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a402100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 229,
+  "jp": "「そうよ、こうしている間にも、烏丸君に何が起こるか\nわからない！\n早く捜し出さなくちゃ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a402100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 322,
+  "jp": "「じゃあ次は……そうだ！　あの店！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

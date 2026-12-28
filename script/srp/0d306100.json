@@ -1,0 +1,87 @@
+[
+ {
+  "id": "0d306100:0000",
+  "slots": [
+   0,
+   6
+  ],
+  "offset": 0,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「だけど……ヘンに手助けして、\nまた擦り寄られるのもイヤだし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306100:0002",
+  "slots": [
+   2
+  ],
+  "offset": 81,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 90,
+  "jp": "「何やってるの、美琴？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306100:0004",
+  "slots": [
+   4
+  ],
+  "offset": 119,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 128,
+  "jp": "「お、おう！　今行く！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 157,
+  "jp": "「ま、大丈夫そうだから、いいか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,113 @@
+[
+ {
+  "id": "0e504020:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   6
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「そうだ……さっき途中だったお茶をいれ直そう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 66,
+  "jp": "「あ……やっぱりもう一度、お湯を沸かし直さないと\nダメみたい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 132,
+  "jp": "「えっと、今のうちにお茶菓子も用意して……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 181,
+  "jp": "「うん。そろそろお湯も沸くかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504020:0008",
+  "slots": [
+   8
+  ],
+  "offset": 220,
+  "jp": "【？？？】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 231,
+  "jp": "「……ぐはああっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504020:000a",
+  "slots": [
+   10
+  ],
+  "offset": 258,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 267,
+  "jp": "「……？　こ、この声は……まさか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

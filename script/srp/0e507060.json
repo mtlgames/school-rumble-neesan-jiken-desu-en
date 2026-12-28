@@ -1,0 +1,165 @@
+[
+ {
+  "id": "0e507060:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   16
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「まず気になるのは、スパイスです」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507060:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14
+  ],
+  "offset": 48,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 57,
+  "jp": "「スパイス？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 76,
+  "jp": "「ええ。今回の事件にすべて共通するアイテム……\nそれは『スパイス』です」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 152,
+  "jp": "「………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 167,
+  "jp": "「あの……播磨さんが\n姉さんの部屋で倒れていたときも、\nかたわらにスパイスの小瓶が落ちてたんです」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 268,
+  "jp": "「う……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 283,
+  "jp": "「播磨さん、このスパイスの小瓶に\n見覚えはありませんか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 345,
+  "jp": "「う……し、知らねぇな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 378,
+  "jp": "「そ、そうですか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507060:0012",
+  "slots": [
+   18
+  ],
+  "offset": 405,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 416,
+  "jp": "「播磨さん、何か隠しているようにも見えるけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

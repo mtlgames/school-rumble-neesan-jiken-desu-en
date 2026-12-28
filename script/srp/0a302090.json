@@ -1,0 +1,245 @@
+[
+ {
+  "id": "0a302090:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   16,
+   20,
+   24,
+   28,
+   32
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ところでよ、塚本……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302090:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   18,
+   22,
+   26,
+   30
+  ],
+  "offset": 38,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 47,
+  "jp": "「ん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 60,
+  "jp": "「せ、せっかく海に来たんだからよ……なにか\nしたいことはねーのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 132,
+  "jp": "「したいこと？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 153,
+  "jp": "「……俺…つ、つき合うぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 184,
+  "jp": "「あーそれって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 209,
+  "jp": "「お、俺は、や、やましいことを\n考えている訳じゃなくて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 273,
+  "jp": "「またみんなと\nはぐれて迷子になっちゃうと思ったんでしょ～～、\nも～そんなことしないよ～～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 368,
+  "jp": "「あ、いや……そのなんだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302090:0013",
+  "slots": [
+   19
+  ],
+  "offset": 403,
+  "jp": "「でも……そーまで言うんなら、ボディガードを\nやってもらおっかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302090:0015",
+  "slots": [
+   21
+  ],
+  "offset": 477,
+  "jp": "「ボ、ボ、ボ、ボ、ボディガード！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302090:0017",
+  "slots": [
+   23
+  ],
+  "offset": 518,
+  "jp": "「播磨君なら安心だもんね♪」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302090:0019",
+  "slots": [
+   25
+  ],
+  "offset": 551,
+  "jp": "「ま……任せな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302090:001b",
+  "slots": [
+   27
+  ],
+  "offset": 576,
+  "jp": "「播磨君どうしたの？　お腹でも痛いの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302090:001d",
+  "slots": [
+   29
+  ],
+  "offset": 621,
+  "jp": "「大丈夫だ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302090:001f",
+  "slots": [
+   31
+  ],
+  "offset": 640,
+  "jp": "「じゃー夏の海を満喫しよ～～っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302090:0021",
+  "slots": [
+   33
+  ],
+  "offset": 679,
+  "jp": "「おうっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

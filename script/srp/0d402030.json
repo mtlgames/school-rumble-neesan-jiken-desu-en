@@ -1,0 +1,63 @@
+[
+ {
+  "id": "0d402030:0000",
+  "slots": [
+   0,
+   4
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d402030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「沢近？　どうした？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d402030:0002",
+  "slots": [
+   2
+  ],
+  "offset": 36,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d402030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 45,
+  "jp": "「み、美琴……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d402030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 66,
+  "jp": "「アンタ、駅の向こう側に行ったはずじゃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

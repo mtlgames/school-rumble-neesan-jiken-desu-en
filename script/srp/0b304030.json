@@ -1,0 +1,111 @@
+[
+ {
+  "id": "0b304030:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「全力で打つべし！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304030:0002",
+  "slots": [
+   2,
+   8
+  ],
+  "offset": 36,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 45,
+  "jp": "「ハッ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304030:0004",
+  "slots": [
+   4
+  ],
+  "offset": 60,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 69,
+  "jp": "「なんと！\n播磨君の強烈サーブを拾った！\n花井君、ナイスプレイです！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304030:0006",
+  "slots": [
+   6
+  ],
+  "offset": 142,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 151,
+  "jp": "「クッ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 170,
+  "jp": "「ツッ……手が……！\nやるな、播磨……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

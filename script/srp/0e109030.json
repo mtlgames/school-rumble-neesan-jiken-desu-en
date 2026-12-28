@@ -1,0 +1,228 @@
+[
+ {
+  "id": "0e109030:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「花井先輩には申し訳ないけれど、やっぱり……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109030:0002",
+  "slots": [
+   2,
+   8,
+   12,
+   16,
+   20
+  ],
+  "offset": 62,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 71,
+  "jp": "「みなさんにご迷惑はかけられません。花井先輩には\n今日は遠慮していただければと思います……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109030:0004",
+  "slots": [
+   4,
+   10,
+   22,
+   26
+  ],
+  "offset": 167,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 176,
+  "jp": "「や、八雲君！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109030:0006",
+  "slots": [
+   6,
+   14,
+   18,
+   24
+  ],
+  "offset": 199,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 206,
+  "jp": "「ふむ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 223,
+  "jp": "「ごめんなさい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 244,
+  "jp": "「そ、そんな……つれないことを言わんでくれ、八雲\n君～っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 308,
+  "jp": "「………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 323,
+  "jp": "「……気が変わった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 348,
+  "jp": "「はい…？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 365,
+  "jp": "「私が許可する……花井君、入部試験を受けてよし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 418,
+  "jp": "「た、高野先輩？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 441,
+  "jp": "「ほ、本当か、高野部長！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109030:0019",
+  "slots": [
+   25
+  ],
+  "offset": 472,
+  "jp": "「ただし……試験は一回きり。どんな結果が出ても、\n一切文句なし、でいいな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109030:001b",
+  "slots": [
+   27
+  ],
+  "offset": 552,
+  "jp": "「ああ、それで充分だ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

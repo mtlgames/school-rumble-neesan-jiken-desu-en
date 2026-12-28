@@ -1,0 +1,89 @@
+[
+ {
+  "id": "0b205040:0000",
+  "slots": [
+   0,
+   6,
+   8
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b205040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「播磨く～～～ん！\n来てくれるって信じてた！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b205040:0002",
+  "slots": [
+   2,
+   4
+  ],
+  "offset": 59,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b205040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 68,
+  "jp": "「ああ、俺はいつだって、お前の側にいるぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b205040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 115,
+  "jp": "「さあ、俺の胸にカム・ヒヤー！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b205040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 152,
+  "jp": "「わたし、ひとりになってやっと、\n本当の気持ちに気づいた……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b205040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 218,
+  "jp": "「あなたが……好き……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "id": "0d403080:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「でも……こんなことしている場合じゃなかった。\nカレー屋巡りをしなきゃいけねーんだった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403080:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14
+  ],
+  "offset": 103,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 112,
+  "jp": "「今度会ったら、ちゃんと相手してやるから、今日のと\nころは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403080:0004",
+  "slots": [
+   4,
+   8,
+   12,
+   16
+  ],
+  "offset": 180,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 189,
+  "jp": "「逃がしません！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 212,
+  "jp": "「なっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 229,
+  "jp": "「さすが、周防さん。そう簡単には捕まえられませんね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 286,
+  "jp": "「どうあっても、やる気なんだな！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 327,
+  "jp": "「はいっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 342,
+  "jp": "「よし、分かった！\nそんなに言うなら相手になってやる！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403080:0011",
+  "slots": [
+   17
+  ],
+  "offset": 404,
+  "jp": "「それでこそ、周防さん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,128 @@
+[
+ {
+  "id": "0b509010:0000",
+  "slots": [
+   0,
+   14,
+   15
+  ],
+  "offset": 0,
+  "jp": "俺って孤独！？",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509010:0001",
+  "slots": [
+   1,
+   9
+  ],
+  "offset": 15,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 24,
+  "jp": "「どこにいるんだ……天満ちゃん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509010:0003",
+  "slots": [
+   3,
+   5,
+   7,
+   11
+  ],
+  "offset": 65,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 76,
+  "jp": "「冷静になって考えてみれば、\nこの広い街を闇雲に捜し回ることに無理があるよな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 158,
+  "jp": "「さっきは烏丸の血痕っつー目印があったが……\nいまは何の手がかりもねぇし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 236,
+  "jp": "「つーか、あれだけクラスメートいて、\n誰の携帯番号も知らないってコトに問題がないか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 326,
+  "jp": "「俺って……アイツらのグループに数えられてる？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 379,
+  "jp": "「ま、まあいい……。\nここは冷静に、天満ちゃんを捜し出す手を考えよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509010:000d",
+  "slots": [
+   13
+  ],
+  "offset": 453,
+  "jp": "ピョートルを呼ぶ\n携帯アドレスを調べ直す\n通行人に聞き込み{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

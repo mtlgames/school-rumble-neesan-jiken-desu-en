@@ -1,0 +1,76 @@
+[
+ {
+  "id": "0f101090:0000",
+  "slots": [
+   0,
+   2,
+   4
+  ],
+  "offset": 0,
+  "jp": "【サラ★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「はい、後片づけ終了！\nちょうどいい時間だわ。私もバイトに行こう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 81,
+  "jp": "「今日の部活もいろいろあって楽しかった。\n私、日本に来て……矢神高校に入って、\n茶道部に入部してホントによかったと思う」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 204,
+  "jp": "「それに、八雲に会えて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101090:0006",
+  "slots": [
+   6
+  ],
+  "offset": 237,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 246,
+  "jp": "「さあ、張り切ってバイトしましょう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

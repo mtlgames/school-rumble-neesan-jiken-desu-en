@@ -1,0 +1,428 @@
+[
+ {
+  "id": "0a505100:0000",
+  "slots": [
+   0,
+   4,
+   12,
+   20,
+   24,
+   30,
+   32,
+   36,
+   38,
+   42,
+   46
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「そっか……\n薄々感づいてはいたけど、播磨君は\n単に部屋を間違っただけなのね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505100:0002",
+  "slots": [
+   2,
+   34
+  ],
+  "offset": 92,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 101,
+  "jp": "「おそらくね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 120,
+  "jp": "「そっかぁ、でもトイレをどう間違ったら\n２階のこの部屋まで来ちゃうの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505100:0006",
+  "slots": [
+   6,
+   26
+  ],
+  "offset": 196,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 205,
+  "jp": "「まぁ、不自然といえば不自然だけどな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505100:0008",
+  "slots": [
+   8,
+   10,
+   22,
+   40,
+   44
+  ],
+  "offset": 248,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 257,
+  "jp": "「急に思い出したんだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505100:000b",
+  "slots": [
+   11
+  ],
+  "offset": 292,
+  "jp": "「そういえば、播磨さんがトイレに行くって居間を\n立ったとき、なんだか寂しそうだったみたい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505100:000d",
+  "slots": [
+   13
+  ],
+  "offset": 390,
+  "jp": "「え！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505100:000e",
+  "slots": [
+   14,
+   16,
+   18
+  ],
+  "offset": 405,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505100:000f",
+  "slots": [
+   15
+  ],
+  "offset": 416,
+  "jp": "「てことはもしかして……\n播磨君は本当はトイレに行きたくて\n席を立ったんじゃなくて、何かワケがあって……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505100:0011",
+  "slots": [
+   17
+  ],
+  "offset": 527,
+  "jp": "「もしそうだとすれば、なぜわたしの部屋に……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505100:0013",
+  "slots": [
+   19
+  ],
+  "offset": 578,
+  "jp": "「まさか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505100:0015",
+  "slots": [
+   21
+  ],
+  "offset": 597,
+  "jp": "「たいへん！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505100:0017",
+  "slots": [
+   23
+  ],
+  "offset": 618,
+  "jp": "「どうしたの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505100:0019",
+  "slots": [
+   25
+  ],
+  "offset": 639,
+  "jp": "「播磨君は自殺しようとしたのかもしれない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505100:001b",
+  "slots": [
+   27
+  ],
+  "offset": 688,
+  "jp": "「なにぃ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505100:001c",
+  "slots": [
+   28
+  ],
+  "offset": 707,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505100:001d",
+  "slots": [
+   29
+  ],
+  "offset": 714,
+  "jp": "「なんでまた、そんなことになったの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505100:001f",
+  "slots": [
+   31
+  ],
+  "offset": 757,
+  "jp": "「播磨君は何か思い悩んでいたのよ！\nそれは八雲に相談しようとしてたことから考えても\n自然でしょ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505100:0021",
+  "slots": [
+   33
+  ],
+  "offset": 858,
+  "jp": "「理由はわかんないけど、播磨君は自殺を考えるまで\n思い詰めていたのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505100:0023",
+  "slots": [
+   35
+  ],
+  "offset": 934,
+  "jp": "「それで？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505100:0025",
+  "slots": [
+   37
+  ],
+  "offset": 951,
+  "jp": "「死にたいと思った播磨君……\nでも、誰かに分かってほしい気持ちもある……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505100:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1029,
+  "jp": "「そんな心の揺れから、わたしの部屋を\n自殺の実行現場に選んでしまったのね！\nだってここならすぐに見つかるもん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505100:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1144,
+  "jp": "「そこまで思い詰めた様子ではなかった\n気もするけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505100:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1204,
+  "jp": "「そう？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505100:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1219,
+  "jp": "「うん、そんな深刻な事態ではないと思う……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505100:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1268,
+  "jp": "「そっか……\n播磨君て強そうだもんね……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505100:0030",
+  "slots": [
+   48
+  ],
+  "offset": 1316,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505100:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1325,
+  "jp": "「とりあえず、播磨を別の場所に移動しない？\nこの部屋に置いたままじゃ、天満ちゃん\nかわいそーでしょ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505100:0032",
+  "slots": [
+   50
+  ],
+  "offset": 1428,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505100:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1437,
+  "jp": "「よし、僕がやろう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

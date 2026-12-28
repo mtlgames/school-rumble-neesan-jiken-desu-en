@@ -1,0 +1,328 @@
+[
+ {
+  "id": "0a508050:0000",
+  "slots": [
+   0,
+   4,
+   10,
+   16,
+   20,
+   24,
+   32,
+   36
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「さんせー！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508050:0002",
+  "slots": [
+   2,
+   14,
+   30,
+   34
+  ],
+  "offset": 28,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 37,
+  "jp": "「えっ！？　ちょっと塚本、\nお前さっきここでカレー食べたんだろ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 109,
+  "jp": "「うん、２皿も食べちゃった！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508050:0006",
+  "slots": [
+   6,
+   12,
+   18,
+   26
+  ],
+  "offset": 144,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 153,
+  "jp": "「なんで２皿も食べてんのよ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508050:0008",
+  "slots": [
+   8
+  ],
+  "offset": 190,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 199,
+  "jp": "「すっげー、男子並み」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 226,
+  "jp": "「違うんだよ～、スパイスの味を調べるために\n必要だったんだよ～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 296,
+  "jp": "「美味しかったから２皿食べた、なんて返事じゃなくて\n良かったわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 364,
+  "jp": "「とにかく、２皿も食べたならやめたほうがいーって！\nさっきまでカレー食べ過ぎて倒れてたんだぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 464,
+  "jp": "「それはそうだけど……\nでももう平気だもん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 514,
+  "jp": "「すごい食欲ね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 535,
+  "jp": "「うん……なんでだろ……\nあんなにカレーはもうイヤだって思ったのに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508050:0016",
+  "slots": [
+   22,
+   28
+  ],
+  "offset": 611,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 618,
+  "jp": "「スパイスは癖になるって言うからね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 659,
+  "jp": "「そっか、それだ！\nすっかり癖になっちゃったみたいだよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 721,
+  "jp": "「天満がいいって言うなら、いいんじゃない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508050:001d",
+  "slots": [
+   29
+  ],
+  "offset": 770,
+  "jp": "「そうね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508050:001f",
+  "slots": [
+   31
+  ],
+  "offset": 785,
+  "jp": "「だーめ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508050:0021",
+  "slots": [
+   33
+  ],
+  "offset": 802,
+  "jp": "「え～！　どうしても？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508050:0023",
+  "slots": [
+   35
+  ],
+  "offset": 831,
+  "jp": "「どうしても！\nお前のために言ってんだからな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508050:0025",
+  "slots": [
+   37
+  ],
+  "offset": 883,
+  "jp": "「はーい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508050:0026",
+  "slots": [
+   38
+  ],
+  "offset": 902,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508050:0027",
+  "slots": [
+   39
+  ],
+  "offset": 913,
+  "jp": "「カレー食べたいけど……やっぱり心配してくれる\n美コちゃんの言うこときこ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

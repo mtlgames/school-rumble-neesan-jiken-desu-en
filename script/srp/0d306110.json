@@ -1,0 +1,113 @@
+[
+ {
+  "id": "0d306110:0000",
+  "slots": [
+   0,
+   4
+  ],
+  "offset": 0,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306110:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「いや、一応、声だけはかけておこう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306110:0002",
+  "slots": [
+   2,
+   6,
+   10
+  ],
+  "offset": 56,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306110:0003",
+  "slots": [
+   3
+  ],
+  "offset": 65,
+  "jp": "「おい、今鳥……今鳥？　大丈夫……なわけないよな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306110:0005",
+  "slots": [
+   5
+  ],
+  "offset": 120,
+  "jp": "「しかし……見れば見るほど悲惨な倒れっぷりだなぁ。\nホントに生きてるのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306110:0007",
+  "slots": [
+   7
+  ],
+  "offset": 200,
+  "jp": "「今鳥、悪いけど先に帰るぞ……。\n風邪、ひくなよな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306110:0008",
+  "slots": [
+   8
+  ],
+  "offset": 256,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306110:0009",
+  "slots": [
+   9
+  ],
+  "offset": 265,
+  "jp": "「美琴～っ、何やってんの？　置いてくわよ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306110:000b",
+  "slots": [
+   11
+  ],
+  "offset": 314,
+  "jp": "「おう！　待ってくれ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

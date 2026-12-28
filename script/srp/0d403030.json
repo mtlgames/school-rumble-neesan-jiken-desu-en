@@ -1,0 +1,89 @@
+[
+ {
+  "id": "0d403030:0000",
+  "slots": [
+   0,
+   4,
+   8
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「悪いが、アンタの相手はしてられねーんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403030:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 56,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 65,
+  "jp": "「なぜ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 82,
+  "jp": "「だって、何だか怖いんだもん、今日のアンタ。\nあんまり関わり合いたくねーなって感じだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 172,
+  "jp": "「ふざけないでっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 195,
+  "jp": "「ふざけているつもりはないんだけどな。気に障ったの\nなら謝るよ。\nどっちにしろ、今はカレー屋巡りのことで頭がいっぱい\nでさぁ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

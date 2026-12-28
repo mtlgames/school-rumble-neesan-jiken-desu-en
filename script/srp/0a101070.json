@@ -1,0 +1,346 @@
+[
+ {
+  "id": "0a101070:0000",
+  "slots": [
+   0,
+   4,
+   10,
+   14,
+   18,
+   22,
+   38,
+   42,
+   45,
+   46
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ところで晶ちゃん、夏休みは何か予定ある？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101070:0002",
+  "slots": [
+   2,
+   8,
+   12,
+   16,
+   20,
+   26,
+   30,
+   36,
+   40
+  ],
+  "offset": 58,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 65,
+  "jp": "「そうね……部活とバイトぐらいかしら」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 108,
+  "jp": "「じゃあさ、みんなでどこか遊びに行こうよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101070:0006",
+  "slots": [
+   6
+  ],
+  "offset": 155,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 164,
+  "jp": "「むっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 179,
+  "jp": "「構わないけど……どこに行くの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 218,
+  "jp": "「ん～と、山はどう？　大自然の空気はきっとおいしい\nよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 278,
+  "jp": "「でも体力が持つかしら。それに遭難したら大変」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 329,
+  "jp": "「じゃあ、プールは？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 356,
+  "jp": "「いいわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 371,
+  "jp": "「じゃあ、プールね。後でみんなに連絡しなきゃ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 422,
+  "jp": "「誰を誘うの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 443,
+  "jp": "「え～っと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101070:0018",
+  "slots": [
+   24,
+   28,
+   32,
+   34
+  ],
+  "offset": 464,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 475,
+  "jp": "「もちろん烏丸君よ、烏丸君に決まってるじゃない。こ\nんな機会を利用しなきゃ、夏休み中は会えないもん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101070:001b",
+  "slots": [
+   27
+  ],
+  "offset": 579,
+  "jp": "「天満？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101070:001d",
+  "slots": [
+   29
+  ],
+  "offset": 594,
+  "jp": "「あっ！　でもそうなると烏丸君にわたしの水着姿を見\nられちゃう……どうしよう、恥ずかしいよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101070:001f",
+  "slots": [
+   31
+  ],
+  "offset": 690,
+  "jp": "「？？？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101070:0021",
+  "slots": [
+   33
+  ],
+  "offset": 705,
+  "jp": "「……やっぱり、烏丸君とプールには行けないよ。心の\n準備が出来てないし……それに身体の余分なお肉を落と\nしてからじゃないと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101070:0023",
+  "slots": [
+   35
+  ],
+  "offset": 836,
+  "jp": "「ああ～、なんて臆病なわたし……でも時には勇気ある\n撤退も必要だわ。ここは涙を呑んで烏丸君を誘うのは諦\nめよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101070:0025",
+  "slots": [
+   37
+  ],
+  "offset": 951,
+  "jp": "「大丈夫？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101070:0027",
+  "slots": [
+   39
+  ],
+  "offset": 968,
+  "jp": "「えっ？　あ、大丈夫大丈夫。心の整理はついたから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101070:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1023,
+  "jp": "「で、誰を誘うか決まった？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101070:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1056,
+  "jp": "「えっとね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101070:002c",
+  "slots": [
+   44
+  ],
+  "offset": 1077,
+  "jp": "やっぱり愛理ちゃん\n当然、美コちゃん\nここにいる播磨君{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

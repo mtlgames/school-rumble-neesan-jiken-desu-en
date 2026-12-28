@@ -1,0 +1,332 @@
+[
+ {
+  "id": "0a403050:0000",
+  "slots": [
+   0,
+   2
+  ],
+  "offset": 0,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "{T:AF808080}「もうやだー！\n花井君わけわかんない」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 61,
+  "jp": "「誰か助けに来て～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403050:0004",
+  "slots": [
+   4,
+   10,
+   14,
+   18,
+   24,
+   28,
+   32,
+   36,
+   40
+  ],
+  "offset": 88,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 95,
+  "jp": "「あら、二人とも」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403050:0006",
+  "slots": [
+   6,
+   34,
+   38,
+   42
+  ],
+  "offset": 118,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 127,
+  "jp": "{T:B0808080}「晶ちゃん！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403050:0008",
+  "slots": [
+   8,
+   12,
+   16,
+   20,
+   22,
+   26,
+   30
+  ],
+  "offset": 154,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 163,
+  "jp": "「高野君か！　ちょうどいい！\n聞きたいことがあるのだが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 227,
+  "jp": "「後にしてくれる？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 252,
+  "jp": "「へ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 269,
+  "jp": "「あのね、天満……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 294,
+  "jp": "{T:B1808080}「ちょっと待て！　僕は急いでいるのだ！\n質問に答えてくれたっていいだろう！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 382,
+  "jp": "「こっちも急いでるのよ。\n質問ならひとことでお願い」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 438,
+  "jp": "「わかった。一言で質問しよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 473,
+  "jp": "「八雲君がどこにいるか知らないか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 514,
+  "jp": "「八雲なら、この裏の通りで会ったよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 555,
+  "jp": "「ほ、ほんとか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403050:001d",
+  "slots": [
+   29
+  ],
+  "offset": 580,
+  "jp": "「早く行かないといなくなるよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403050:001f",
+  "slots": [
+   31
+  ],
+  "offset": 615,
+  "jp": "「行かねば！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403050:0021",
+  "slots": [
+   33
+  ],
+  "offset": 634,
+  "jp": "「フッ……天満もたいへんね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403050:0023",
+  "slots": [
+   35
+  ],
+  "offset": 667,
+  "jp": "「助かったよ～、晶ちゃん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403050:0025",
+  "slots": [
+   37
+  ],
+  "offset": 702,
+  "jp": "「でも、また来たらごめん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403050:0027",
+  "slots": [
+   39
+  ],
+  "offset": 733,
+  "jp": "「どーゆーこと？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403050:0029",
+  "slots": [
+   41
+  ],
+  "offset": 756,
+  "jp": "{T:B2808080}「いま、てきとーなウソ言ったから……\nどうせならもっと遠い場所を言えばよかったんだけど」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403050:002b",
+  "slots": [
+   43
+  ],
+  "offset": 856,
+  "jp": "「あははっ、そっか。\n裏の通りじゃすぐ戻ってきちゃうかもしんないね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

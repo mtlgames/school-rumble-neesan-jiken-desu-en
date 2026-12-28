@@ -1,0 +1,178 @@
+[
+ {
+  "id": "0b507070:0000",
+  "slots": [
+   0,
+   4,
+   6,
+   10,
+   14,
+   18
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「あのヤローのせいで、\nせっかくのスパイスを台無しにされたからな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507070:0002",
+  "slots": [
+   2,
+   8,
+   16
+  ],
+  "offset": 81,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 90,
+  "jp": "「スパイスならたしかに、\n播磨さんの周りに散らばってましたけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 162,
+  "jp": "「妹さん……俺はな、\n食い物を粗末にするヤツは許しちゃおけんのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 232,
+  "jp": "「しかもあれは、俺がようやく手に入れた\n極上のスパイスだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 294,
+  "jp": "「あの……つかぬ事を伺いますが、\nどうして姉さんの部屋でスパイスを……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 372,
+  "jp": "「うっ……！　そ、それは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507070:000c",
+  "slots": [
+   12,
+   20
+  ],
+  "offset": 407,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 418,
+  "jp": "「言えねェ……。\n興奮を抑えるためにだなんて、マジ言えねェよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 484,
+  "jp": "「それはな……気絶しそうになった時、\nとっさに気付けとして使おうとしたんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 564,
+  "jp": "「そうだったんですか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 595,
+  "jp": "「ま、スパイスが強烈すぎて、\nそのせいで気絶しちまったんだけどな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 665,
+  "jp": "「ということにしといてくれ、妹さん。\nその顔は、明らかに疑ってるみてーだが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

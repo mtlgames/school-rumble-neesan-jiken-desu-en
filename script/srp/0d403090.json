@@ -1,0 +1,100 @@
+[
+ {
+  "id": "0d403090:0000",
+  "slots": [
+   0,
+   4
+  ],
+  "offset": 0,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「そうと決まったら、場所を変えましょう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403090:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 54,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 63,
+  "jp": "「どこに行くつもりなんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 96,
+  "jp": "「矢神高校。\n夏休み中の今なら、邪魔が入る心配がないから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 158,
+  "jp": "「いいだろう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403090:0008",
+  "slots": [
+   8
+  ],
+  "offset": 181,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 192,
+  "jp": "「カレー屋巡りが中断しちまうけど、仕方ねーだろう。\n一条が何で突っかかってくるのか、理由を訊かねーこと\nには落ち着かねーからな。\nここは、こいつの言うとおりにしておこう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

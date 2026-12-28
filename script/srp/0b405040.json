@@ -1,0 +1,154 @@
+[
+ {
+  "id": "0b405040:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   14,
+   18
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「原作者になってくれ！\n絵は俺が描くからよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405040:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   12,
+   16
+  ],
+  "offset": 59,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 68,
+  "jp": "「あっ……それは……。\n私には荷が重すぎます……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 122,
+  "jp": "「そっか……。俺たちが組めば、\nデッカイことができると思ったんだけどな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 198,
+  "jp": "「ご期待に沿えなくて、すいません……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 241,
+  "jp": "「ま、嫌がるのを無理強いはできねぇか……。\n一応、共同ペンネームも考えたんだけどな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 329,
+  "jp": "「そこまで本気だったんですか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 368,
+  "jp": "「あの……播磨さんが考えたペンネーム、\nよろしければ教えていただけませんか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 450,
+  "jp": "「ああ、俺と妹さんの名前を合わせて『播磨八雲』\nっつーのはどうよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 522,
+  "jp": "「それは、ちょっと……。\nいろいろ問題があるような……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 582,
+  "jp": "「そうか？\n響きがいいと思ったんだけどな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

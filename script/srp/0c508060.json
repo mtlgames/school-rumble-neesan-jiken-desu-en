@@ -1,0 +1,304 @@
+[
+ {
+  "id": "0c508060:0000",
+  "slots": [
+   0,
+   6,
+   10,
+   24
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ここは……花井君のことをよく知ってる\n美琴の直感に賭けてみたらどうかしら」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508060:0002",
+  "slots": [
+   2,
+   8,
+   30,
+   34
+  ],
+  "offset": 89,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 98,
+  "jp": "「直感って？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508060:0004",
+  "slots": [
+   4,
+   12,
+   16,
+   20,
+   22,
+   26,
+   36
+  ],
+  "offset": 117,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 126,
+  "jp": "「おい。ちょっと責任、重すぎるぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 165,
+  "jp": "「でもね。花井君が事件に巻き込まれたとは\n限らないし、どんな理由でどこに消えたか\n色んな原因が考えられると思うの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 282,
+  "jp": "「そっかー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 299,
+  "jp": "「美琴なら、花井君の性格が分かってるから\n推測もできるんじゃないかと思うんだけど」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 385,
+  "jp": "「そ、そーは言ってもさー……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508060:000e",
+  "slots": [
+   14,
+   32
+  ],
+  "offset": 420,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 427,
+  "jp": "「愛理の言うとおりかもね。\n幸い人手は多いんだし、可能性があるなら\n当たってみた方がいいわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 522,
+  "jp": "「……分かった、ちょっと考えてみる」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508060:0012",
+  "slots": [
+   18,
+   28
+  ],
+  "offset": 563,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 572,
+  "jp": "「美コちん、オレがオーエンしてるぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 613,
+  "jp": "「せんでいい！　うーん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 646,
+  "jp": "「よし……無駄足になるかもしんねーけど\n花井のロードワークコースを辿ってみるか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508060:0019",
+  "slots": [
+   25
+  ],
+  "offset": 730,
+  "jp": "「近いの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508060:001b",
+  "slots": [
+   27
+  ],
+  "offset": 747,
+  "jp": "「近いけど、裏通りで複雑なんだ。\n手間は掛かるだろうな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508060:001d",
+  "slots": [
+   29
+  ],
+  "offset": 811,
+  "jp": "「美コちんのためにオレひとはだ脱ぐよー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508060:001f",
+  "slots": [
+   31
+  ],
+  "offset": 856,
+  "jp": "「わたしもわたしも～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508060:0021",
+  "slots": [
+   33
+  ],
+  "offset": 885,
+  "jp": "「だったら、私はここに残るわ。\nまだ捜し足りない所もあるし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508060:0023",
+  "slots": [
+   35
+  ],
+  "offset": 953,
+  "jp": "「そーね、お願い！\nじゃあ美コちゃん、案内して」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508060:0025",
+  "slots": [
+   37
+  ],
+  "offset": 1005,
+  "jp": "「よし、こっちだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

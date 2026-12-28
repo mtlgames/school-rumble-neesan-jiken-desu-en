@@ -1,0 +1,293 @@
+[
+ {
+  "id": "0a508070:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   10,
+   12,
+   14,
+   18,
+   26,
+   32,
+   34
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「え～！？　今から？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508070:0002",
+  "slots": [
+   2
+  ],
+  "offset": 36,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 45,
+  "jp": "「いーじゃない。ちょっと休憩しましょーよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 92,
+  "jp": "「だって今、おとり捜査中なんだよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508070:0006",
+  "slots": [
+   6,
+   24
+  ],
+  "offset": 133,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 140,
+  "jp": "「花井君も一緒に休憩すればいいじゃない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 185,
+  "jp": "「だめ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 202,
+  "jp": "「一刻も早く犯人を捕まえなきゃ！\nこれ以上、スパイス被害者を出しちゃいけないの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 288,
+  "jp": "「それに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 307,
+  "jp": "「カレーはもういや！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508070:0010",
+  "slots": [
+   16,
+   20,
+   22,
+   28,
+   30,
+   36
+  ],
+  "offset": 334,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 343,
+  "jp": "「おい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 358,
+  "jp": "「あ、花井君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 379,
+  "jp": "「ちょっと後ろを見てみたら、また立ち止まって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 434,
+  "jp": "「何をしてるんだ、君たちは！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 469,
+  "jp": "「お茶の相談よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508070:001b",
+  "slots": [
+   27
+  ],
+  "offset": 490,
+  "jp": "「ちょっと聞いてよ、花井君！\nみんな休憩しようって言うんだよ、捜査中なのに！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508070:001d",
+  "slots": [
+   29
+  ],
+  "offset": 572,
+  "jp": "「なにい！？　休憩！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508070:001f",
+  "slots": [
+   31
+  ],
+  "offset": 601,
+  "jp": "「僕が真剣におとりをやってるというのに\nちょっとは人の身にもなりたまえ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508070:0021",
+  "slots": [
+   33
+  ],
+  "offset": 679,
+  "jp": "「花井君の言うとおりだよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508070:0023",
+  "slots": [
+   35
+  ],
+  "offset": 712,
+  "jp": "「だから休憩はだめ！\n犯人が見つかるまで、絶対だめだからね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508070:0025",
+  "slots": [
+   37
+  ],
+  "offset": 778,
+  "jp": "「たのんだぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

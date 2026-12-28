@@ -1,0 +1,150 @@
+[
+ {
+  "id": "0d306130:0000",
+  "slots": [
+   0,
+   4,
+   12
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306130:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「美琴、晶。さっさと帰るわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306130:0002",
+  "slots": [
+   2,
+   6,
+   14
+  ],
+  "offset": 44,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306130:0003",
+  "slots": [
+   3
+  ],
+  "offset": 53,
+  "jp": "「うん。そうだな……でも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306130:0005",
+  "slots": [
+   5
+  ],
+  "offset": 88,
+  "jp": "「何よ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306130:0007",
+  "slots": [
+   7
+  ],
+  "offset": 103,
+  "jp": "「今鳥はともかく、あっちの方で\n真っ白に燃え尽きている男どもはどうするんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306130:0008",
+  "slots": [
+   8
+  ],
+  "offset": 185,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306130:0009",
+  "slots": [
+   9
+  ],
+  "offset": 192,
+  "jp": "「天満が烏丸君のことを思い出して\nショックを受けた播磨君と、\n八雲が天満のことばかり懸命に気遣っているのが\nショックの花井君のことね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306130:000a",
+  "slots": [
+   10
+  ],
+  "offset": 328,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306130:000b",
+  "slots": [
+   11
+  ],
+  "offset": 339,
+  "jp": "「高野のくせに、セリフ長いよ。\nしかも、思いっ切り説明セリフ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306130:000d",
+  "slots": [
+   13
+  ],
+  "offset": 409,
+  "jp": "「どっちも面倒くさいわ。置いていきましょう。\n天満たちは、とっくに帰っちゃったみたいだし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306130:000f",
+  "slots": [
+   15
+  ],
+  "offset": 503,
+  "jp": "「それがいい、か……よし、帰ろう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

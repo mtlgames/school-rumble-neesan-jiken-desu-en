@@ -1,0 +1,152 @@
+[
+ {
+  "id": "0a109080:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   17
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「どうやら、犯人は死体を持って、とんずらしちまった\nようだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109080:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14
+  ],
+  "offset": 75,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 84,
+  "jp": "「じゃあ、すぐ追いかけなきゃ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 121,
+  "jp": "「待った！\nただ闇雲に飛び出しても、犯人を見つけることは出来ね\nえよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 194,
+  "jp": "「でも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 211,
+  "jp": "「焦る気持ちは分かるが、まずは手掛かりを探そうぜ。\n急がば回れってやつだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 289,
+  "jp": "「うん。分かったよ、播磨君」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109080:000c",
+  "slots": [
+   12
+  ],
+  "offset": 322,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 333,
+  "jp": "「手掛かり手掛かりっと……何かないかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 382,
+  "jp": "「あ、そうだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109080:0010",
+  "slots": [
+   16
+  ],
+  "offset": 405,
+  "jp": "ドアを調べる\n床を調べる{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

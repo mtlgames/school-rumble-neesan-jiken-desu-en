@@ -1,0 +1,126 @@
+[
+ {
+  "id": "0a106110:0000",
+  "slots": [
+   0,
+   2,
+   6,
+   10
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106110:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ということは……やっぱり、烏丸君は何者かに襲われ\nたんだわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106110:0003",
+  "slots": [
+   3
+  ],
+  "offset": 75,
+  "jp": "「でも、犯人にたどり着くにはまだ情報が足りないよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106110:0004",
+  "slots": [
+   4,
+   8
+  ],
+  "offset": 130,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106110:0005",
+  "slots": [
+   5
+  ],
+  "offset": 139,
+  "jp": "「さらに聞き込みを続けるしかないな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106110:0007",
+  "slots": [
+   7
+  ],
+  "offset": 180,
+  "jp": "「うん、次は職員室よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106110:0009",
+  "slots": [
+   9
+  ],
+  "offset": 209,
+  "jp": "「よし、行くか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106110:000b",
+  "slots": [
+   11
+  ],
+  "offset": 230,
+  "jp": "「先生、それじゃ、失礼します」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106110:000c",
+  "slots": [
+   12
+  ],
+  "offset": 265,
+  "jp": "【姉ヶ崎】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106110:000d",
+  "slots": [
+   13
+  ],
+  "offset": 276,
+  "jp": "「二人とも気をつけてね。\nケガしたら、いつでもいらっしゃい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

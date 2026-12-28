@@ -1,0 +1,243 @@
+[
+ {
+  "id": "0a203020:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   6,
+   10,
+   14,
+   18,
+   22,
+   26,
+   28
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「そうだ。愛理ちゃんを呼ぼう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 46,
+  "jp": "「確か番号がメモリーの中にあったはず……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 93,
+  "jp": "「愛理ちゃん、愛理ちゃん……あった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 134,
+  "jp": "「早く早く……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203020:0008",
+  "slots": [
+   8,
+   12,
+   16,
+   20,
+   24
+  ],
+  "offset": 155,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 164,
+  "jp": "「もしもし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 185,
+  "jp": "「あ、愛理ちゃん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 210,
+  "jp": "「天満？　どうしたの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 239,
+  "jp": "「お願い、今すぐ助けに来て！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 274,
+  "jp": "「はぁ？　あんた何言ってるのよ。\n私、今デートの最中なんだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 346,
+  "jp": "「デートなんかしてる場合じゃないよ。\n緊急事態、緊急事態の発生よ。すぐここに来て！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 434,
+  "jp": "「何よ緊急事態って？\nそれにここってどこよ？\n電話なんだから分からないでしょ。\nちゃんと説明しなさい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203020:0017",
+  "slots": [
+   23
+  ],
+  "offset": 538,
+  "jp": "「えっと、えっと……。\nここは坂の近く、矢神坂の近くだよ。\n早く、早く来て！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203020:0019",
+  "slots": [
+   25
+  ],
+  "offset": 619,
+  "jp": "「矢神坂ね、分かったわ。\nすぐ行くから動かないで待ってなさいね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203020:001b",
+  "slots": [
+   27
+  ],
+  "offset": 687,
+  "jp": "「うん、待ってる」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203020:001d",
+  "slots": [
+   29
+  ],
+  "offset": 710,
+  "jp": "「愛理ちゃんが来てくれれば百人力ね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203020:001e",
+  "slots": [
+   30
+  ],
+  "offset": 751,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203020:001f",
+  "slots": [
+   31
+  ],
+  "offset": 762,
+  "jp": "「そうだ。\n折角だから、晶ちゃんや美コちゃんも呼ぼう。\n人手は多い方がいいし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

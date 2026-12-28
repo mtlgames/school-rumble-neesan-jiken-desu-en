@@ -1,0 +1,334 @@
+[
+ {
+  "id": "0a501100:0000",
+  "slots": [
+   0,
+   4,
+   14,
+   20,
+   24,
+   28,
+   32,
+   34,
+   36,
+   40,
+   44
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「助けて！　誰か助けて～～～！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501100:0002",
+  "slots": [
+   2,
+   10,
+   30,
+   38,
+   42
+  ],
+  "offset": 48,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 57,
+  "jp": "「姉さん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 74,
+  "jp": "「八雲！？　八雲、どこ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501100:0006",
+  "slots": [
+   6,
+   16,
+   22,
+   26
+  ],
+  "offset": 107,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 116,
+  "jp": "「おい！　大丈夫か！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501100:0008",
+  "slots": [
+   8,
+   12,
+   18
+  ],
+  "offset": 145,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 156,
+  "jp": "「……ン？\nいま誰か他の人の声がした……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501100:000b",
+  "slots": [
+   11
+  ],
+  "offset": 204,
+  "jp": "「姉さん、しっかり！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501100:000d",
+  "slots": [
+   13
+  ],
+  "offset": 231,
+  "jp": "「あ、やっぱり八雲だよね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501100:000f",
+  "slots": [
+   15
+  ],
+  "offset": 264,
+  "jp": "「八雲、助けて！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501100:0011",
+  "slots": [
+   17
+  ],
+  "offset": 289,
+  "jp": "「目を覚ましてくれ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501100:0013",
+  "slots": [
+   19
+  ],
+  "offset": 316,
+  "jp": "「ンン？\n今の声って……播磨君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501100:0015",
+  "slots": [
+   21
+  ],
+  "offset": 354,
+  "jp": "「播磨君、いるの？\nいるならカレー食べるの手伝って！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501100:0017",
+  "slots": [
+   23,
+   27
+  ],
+  "offset": 412,
+  "jp": "「……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501100:0019",
+  "slots": [
+   25
+  ],
+  "offset": 425,
+  "jp": "「播磨君～？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501100:001d",
+  "slots": [
+   29
+  ],
+  "offset": 444,
+  "jp": "「なんだ……頼りにならないなぁ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501100:001f",
+  "slots": [
+   31
+  ],
+  "offset": 481,
+  "jp": "「姉さん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501100:0021",
+  "slots": [
+   33
+  ],
+  "offset": 496,
+  "jp": "「あ、八雲！！　たすけ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501100:0023",
+  "slots": [
+   35
+  ],
+  "offset": 529,
+  "jp": "「やっぱり八雲は来ちゃダメーーー！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501100:0025",
+  "slots": [
+   37
+  ],
+  "offset": 570,
+  "jp": "「ここは危ないからお姉ちゃんに任せて\n八雲は帰るのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501100:0027",
+  "slots": [
+   39
+  ],
+  "offset": 630,
+  "jp": "「姉さん、これは夢よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501100:0029",
+  "slots": [
+   41
+  ],
+  "offset": 657,
+  "jp": "「え？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501100:002b",
+  "slots": [
+   43
+  ],
+  "offset": 670,
+  "jp": "「早く、こっちへ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501100:002d",
+  "slots": [
+   45
+  ],
+  "offset": 697,
+  "jp": "「八雲……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

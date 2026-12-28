@@ -1,0 +1,87 @@
+[
+ {
+  "id": "0b304285:0000",
+  "slots": [
+   0,
+   7
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304285:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「同点に追いついた！　次で決着がつくわ……。\n分かってるわね、ヒゲ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304285:0002",
+  "slots": [
+   2
+  ],
+  "offset": 83,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304285:0003",
+  "slots": [
+   3
+  ],
+  "offset": 92,
+  "jp": "「おうよ！\n任せとけ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304285:0004",
+  "slots": [
+   4
+  ],
+  "offset": 120,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304285:0005",
+  "slots": [
+   5
+  ],
+  "offset": 131,
+  "jp": "「今度こそ決めてやるぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304285:0006",
+  "slots": [
+   6
+  ],
+  "offset": 162,
+  "jp": "全力で打つべし！\nここはフェイントで{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

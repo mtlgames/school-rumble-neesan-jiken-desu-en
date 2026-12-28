@@ -1,0 +1,410 @@
+[
+ {
+  "id": "0e505050:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   54
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「この香辛料の香り……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 40,
+  "jp": "「やっぱり、この小瓶に入ったスパイスからだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 89,
+  "jp": "「でもどうして、播磨さんがこんなものを……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505050:0006",
+  "slots": [
+   6
+  ],
+  "offset": 138,
+  "jp": "【？？？】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 149,
+  "jp": "「八雲君、中にいるのかね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505050:0008",
+  "slots": [
+   8,
+   12,
+   18,
+   22,
+   26,
+   32,
+   36,
+   40,
+   44,
+   50
+  ],
+  "offset": 182,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 191,
+  "jp": "「あ……花井先輩」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505050:000a",
+  "slots": [
+   10,
+   14,
+   16,
+   20,
+   24,
+   28,
+   30,
+   34,
+   38,
+   42,
+   46,
+   48,
+   52
+  ],
+  "offset": 214,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 223,
+  "jp": "「今こっちの方から播磨のものらしき声が\n聞こえたんだが？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 285,
+  "jp": "「ええ、今ここで倒れています」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 320,
+  "jp": "「な、何ぃ──っ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 347,
+  "jp": "「な、なんと……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 372,
+  "jp": "「花井先輩、手伝ってもらえませんか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 415,
+  "jp": "「手伝う！？　ああ、何でもおやすい御用だよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 466,
+  "jp": "「よかった……じゃあ、お願いします」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 507,
+  "jp": "「ああ、お願いされよう！　で、なにをすればいい？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 562,
+  "jp": "「あの、播磨さんを下の居間まで\n運んでくださいませんか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505050:001d",
+  "slots": [
+   29
+  ],
+  "offset": 624,
+  "jp": "「ああ、まかせ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505050:001f",
+  "slots": [
+   31
+  ],
+  "offset": 649,
+  "jp": "「え？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505050:0021",
+  "slots": [
+   33
+  ],
+  "offset": 662,
+  "jp": "「あの……無理、ですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505050:0023",
+  "slots": [
+   35
+  ],
+  "offset": 693,
+  "jp": "「い、いや！　そんなことはないぞ！　この花井春樹\n他ならぬ八雲君の頼み、断るはずがあるまい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505050:0025",
+  "slots": [
+   37
+  ],
+  "offset": 791,
+  "jp": "「よかった……あの、私も手伝いますから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505050:0027",
+  "slots": [
+   39
+  ],
+  "offset": 836,
+  "jp": "「え？　あ、いや……八雲君。\nキミの手を煩わせるまでもない！\n僕ひとりでじゅうぶんだ。はっはっは！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505050:0029",
+  "slots": [
+   41
+  ],
+  "offset": 939,
+  "jp": "「は、はあ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505050:002b",
+  "slots": [
+   43
+  ],
+  "offset": 956,
+  "jp": "「よいしょ、っと……ぬぬぬ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505050:002d",
+  "slots": [
+   45
+  ],
+  "offset": 993,
+  "jp": "「あの、やっぱり手伝います」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505050:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1026,
+  "jp": "「いや……こ、これしきのこと……なんでも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505050:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1077,
+  "jp": "「一階の居間に連れて行けばいいんだな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505050:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1122,
+  "jp": "「は、はい、お願いします」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505050:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1153,
+  "jp": "「はあ、はあ、はあ……任せておきたまえ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505050:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1202,
+  "jp": "「やっぱり手伝った方がよかったかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

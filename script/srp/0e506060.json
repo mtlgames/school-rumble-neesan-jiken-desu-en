@@ -1,0 +1,217 @@
+[
+ {
+  "id": "0e506060:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「やっぱりここは、姉さんにひとこと言っておこう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506060:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   12,
+   16,
+   20,
+   24
+  ],
+  "offset": 64,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 73,
+  "jp": "「あの、姉さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506060:0004",
+  "slots": [
+   4,
+   8,
+   14,
+   18,
+   22,
+   26
+  ],
+  "offset": 98,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 107,
+  "jp": "「なあに、八雲」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 128,
+  "jp": "「あのね……姉さんの推理はやっぱりおかしいと思う」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 183,
+  "jp": "「な、何よっ。わたしのカンペキな推理の、\nどこがおかしいっていうのよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 259,
+  "jp": "「えっと、まず……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 284,
+  "jp": "「播磨さんが倒れていたのは、\nスパイスの匂いが原因じゃなくて、\n側頭部に打撃を受けたからだと思う」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 385,
+  "jp": "「そ、それはきっと倒れたときのショックよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 434,
+  "jp": "「でも、播磨さんとぶつかったようなものは\nあの部屋にはなかったよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 506,
+  "jp": "「う……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 521,
+  "jp": "「やっぱり、播磨さんが姉さんの部屋に迷い込んで、\nたまたまをスパイスの香りをかいでいるときに\n誰かと鉢合わせになったと考えるのが\n自然じゃないかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 673,
+  "jp": "「じゃあ、八雲はこの中に\n播磨君を倒しちゃった人がいると思っているの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506060:0019",
+  "slots": [
+   25
+  ],
+  "offset": 749,
+  "jp": "「う、うん……たぶん、そんな気がする」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506060:001b",
+  "slots": [
+   27
+  ],
+  "offset": 792,
+  "jp": "「まっさかぁ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

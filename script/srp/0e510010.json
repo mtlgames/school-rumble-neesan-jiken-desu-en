@@ -1,0 +1,737 @@
+[
+ {
+  "id": "0e510010:0000",
+  "slots": [
+   0,
+   96
+  ],
+  "offset": 0,
+  "jp": "花井先輩、死す！？",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0001",
+  "slots": [
+   1,
+   5,
+   15,
+   27,
+   39,
+   65,
+   69,
+   75
+  ],
+  "offset": 19,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 28,
+  "jp": "「は、花井先輩、しっかりしてください！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0003",
+  "slots": [
+   3
+  ],
+  "offset": 73,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0004",
+  "slots": [
+   4,
+   62
+  ],
+  "offset": 82,
+  "jp": "「………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 97,
+  "jp": "「ダメ、完全に気を失っている……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0007",
+  "slots": [
+   7,
+   9,
+   11,
+   21,
+   53,
+   91,
+   93
+  ],
+  "offset": 136,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 147,
+  "jp": "「それにしても……高野先輩と烏丸さんが\n内通していたなんて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 215,
+  "jp": "「高野先輩と烏丸さん……二人を繋ぐのは\nきっとこのスパイス……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 283,
+  "jp": "「ということはやっぱり、この事件は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:000d",
+  "slots": [
+   13,
+   17,
+   19,
+   51
+  ],
+  "offset": 328,
+  "jp": "【？？？】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 339,
+  "jp": "「たしかこっちの方から聞こえたよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 380,
+  "jp": "「姉さん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 397,
+  "jp": "「ちょっと目を離したスキに見失うなんて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 446,
+  "jp": "「ったく、これでもし花井がやられてたら、\nおとり作戦の意味がねぇぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 520,
+  "jp": "「先輩たちもいっしょだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0017",
+  "slots": [
+   23,
+   25,
+   29,
+   35,
+   41,
+   45,
+   49,
+   57,
+   71,
+   77,
+   81,
+   85,
+   87,
+   89
+  ],
+  "offset": 553,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 562,
+  "jp": "「いた！　あそこ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 587,
+  "jp": "「……あれ、八雲～！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 616,
+  "jp": "「姉さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 635,
+  "jp": "「どうして八雲がここにいるの？　それにこれは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:001f",
+  "slots": [
+   31,
+   61
+  ],
+  "offset": 690,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 699,
+  "jp": "「き……きゃあああ──っ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0021",
+  "slots": [
+   33,
+   37
+  ],
+  "offset": 734,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 743,
+  "jp": "「は、花井が……{T:CB828080}まさか、天満ちゃんが……！？」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 802,
+  "jp": "「ちちち、違うよぉ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 829,
+  "jp": "「じゃあ……八雲ちゃん、あんたがやったのか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 882,
+  "jp": "「えっ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:002a",
+  "slots": [
+   42
+  ],
+  "offset": 901,
+  "jp": "「八雲でもないよ、今鳥君！\nわたしが来たときには\nもう花井君は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:002b",
+  "slots": [
+   43,
+   47
+  ],
+  "offset": 972,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:002c",
+  "slots": [
+   44
+  ],
+  "offset": 981,
+  "jp": "「花井は見つかった……って、なんじゃこりゃあ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:002e",
+  "slots": [
+   46
+  ],
+  "offset": 1036,
+  "jp": "「美コちゃん、それが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0030",
+  "slots": [
+   48
+  ],
+  "offset": 1067,
+  "jp": "「塚本！　{T:CC828080}やっぱりお前が犯人だったのか！？」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0032",
+  "slots": [
+   50
+  ],
+  "offset": 1124,
+  "jp": "「だから、ちがうよぉぉぉ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0034",
+  "slots": [
+   52
+  ],
+  "offset": 1157,
+  "jp": "「塚本、そこにいるのか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0036",
+  "slots": [
+   54
+  ],
+  "offset": 1190,
+  "jp": "「……播磨さん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0037",
+  "slots": [
+   55,
+   59,
+   63,
+   67
+  ],
+  "offset": 1213,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0038",
+  "slots": [
+   56
+  ],
+  "offset": 1222,
+  "jp": "「……あれ？　なんでぇ、みんな揃って」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:003a",
+  "slots": [
+   58
+  ],
+  "offset": 1265,
+  "jp": "「は、播磨君？　ケガはもうだいじょうぶなの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:003c",
+  "slots": [
+   60
+  ],
+  "offset": 1316,
+  "jp": "「おうよ。あんなもん、\n蚊に刺されたうちにも入らねぇぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0040",
+  "slots": [
+   64
+  ],
+  "offset": 1376,
+  "jp": "「しかし、これはいったい……って、\n妹さんまでいるじゃねぇか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0042",
+  "slots": [
+   66
+  ],
+  "offset": 1442,
+  "jp": "「どうも」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0044",
+  "slots": [
+   68
+  ],
+  "offset": 1457,
+  "jp": "「いつの間にかいなくなっていたから捜したぜ。\nどこに行ってたんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0046",
+  "slots": [
+   70
+  ],
+  "offset": 1529,
+  "jp": "「そ、それは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0048",
+  "slots": [
+   72
+  ],
+  "offset": 1552,
+  "jp": "「それより早く、花井君を病院へ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0049",
+  "slots": [
+   73,
+   79,
+   83
+  ],
+  "offset": 1591,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:004a",
+  "slots": [
+   74
+  ],
+  "offset": 1598,
+  "jp": "「{T:CE828080}心配しなくていいよ。気絶しているだけだから」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:004c",
+  "slots": [
+   76
+  ],
+  "offset": 1657,
+  "jp": "「あ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:004e",
+  "slots": [
+   78
+  ],
+  "offset": 1672,
+  "jp": "「晶ちゃん、いつの間に？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0050",
+  "slots": [
+   80
+  ],
+  "offset": 1703,
+  "jp": "「ん。ちょっとね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0052",
+  "slots": [
+   82
+  ],
+  "offset": 1726,
+  "jp": "「でも、でも、頭から血が……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0054",
+  "slots": [
+   84
+  ],
+  "offset": 1761,
+  "jp": "「これ、血じゃないよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0056",
+  "slots": [
+   86
+  ],
+  "offset": 1788,
+  "jp": "「ほっ……よかった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:0058",
+  "slots": [
+   88
+  ],
+  "offset": 1813,
+  "jp": "「ん？　こんなところにカレーが落ちてるわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:005a",
+  "slots": [
+   90
+  ],
+  "offset": 1860,
+  "jp": "「どうやら花井君は、{T:CD828080}そのスパイスのビンをもって、\nカレーを口にして気絶したようね」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:005c",
+  "slots": [
+   92
+  ],
+  "offset": 1954,
+  "jp": "「高野先輩、どういうつもりなのだろう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:005e",
+  "slots": [
+   94
+  ],
+  "offset": 2001,
+  "jp": "「さっきここで私が見たことを、姉さんに\n教えるべきなのかな……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510010:005f",
+  "slots": [
+   95
+  ],
+  "offset": 2071,
+  "jp": "話す\n黙っている{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

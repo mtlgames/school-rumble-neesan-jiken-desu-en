@@ -1,0 +1,330 @@
+[
+ {
+  "id": "0c601060:0000",
+  "slots": [
+   0,
+   14,
+   22,
+   40
+  ],
+  "offset": 0,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「私一人だと不安……でも美琴と晶がいるわ。\nできる限り褒めてみよう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601060:0002",
+  "slots": [
+   2,
+   8,
+   10,
+   24,
+   32
+  ],
+  "offset": 85,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 94,
+  "jp": "「……ね、美琴、晶」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601060:0004",
+  "slots": [
+   4,
+   18,
+   28,
+   36
+  ],
+  "offset": 119,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 126,
+  "jp": "「言いたいことは」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601060:0006",
+  "slots": [
+   6,
+   16,
+   26,
+   34
+  ],
+  "offset": 149,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 158,
+  "jp": "「だいたい分かる！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 183,
+  "jp": "「さっすがー。頼むわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 212,
+  "jp": "「すごいわ、天満！\nこんな複雑なナゾを解いちゃうなんて！\n私には全然、分からなかったのに！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601060:000c",
+  "slots": [
+   12,
+   20,
+   30,
+   38
+  ],
+  "offset": 307,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 316,
+  "jp": "「え～、そお～？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 339,
+  "jp": "「好感触！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 356,
+  "jp": "「そーそー。犯人が次の被害者になるなんて、\n想像もつかなかったよ、ホント」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 434,
+  "jp": "「うん。私も同感」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 457,
+  "jp": "「やっぱりねー、てへへ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 488,
+  "jp": "「美琴も言うわね。晶はまあ、それで良し」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601060:0019",
+  "slots": [
+   25
+  ],
+  "offset": 533,
+  "jp": "「そもそも今鳥君の勘違いが事件の発端だったのね。\nあとから考えれば、なーんだって思うけど、\nそこを解くのが一番難しいのよねー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601060:001b",
+  "slots": [
+   27
+  ],
+  "offset": 662,
+  "jp": "「そーそー。あと\n犯人が一人だって思い込んでたからな、あたしたちは。\nその辺やっぱ凄いよ、\n塚本の妄想……じゃなくて推理は」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601060:001d",
+  "slots": [
+   29
+  ],
+  "offset": 788,
+  "jp": "「うん。同感」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601060:001f",
+  "slots": [
+   31
+  ],
+  "offset": 807,
+  "jp": "「あ～、そこは我ながらナイスよね～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601060:0021",
+  "slots": [
+   33
+  ],
+  "offset": 848,
+  "jp": "「えーっと……動機がね～！\nフツーの人には思い付かないわよ。\n私も色々考えてたけど、\nぜーんぜん見当外れだったわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601060:0023",
+  "slots": [
+   35
+  ],
+  "offset": 966,
+  "jp": "「そーそー。あたしなんか推理しよーとすら\n思わなかったからなー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601060:0025",
+  "slots": [
+   37
+  ],
+  "offset": 1034,
+  "jp": "「同感」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601060:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1047,
+  "jp": "「あはは～、素質なのかなぁ～？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601060:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1084,
+  "jp": "「えっと……いつまで続ければいいのかしら」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

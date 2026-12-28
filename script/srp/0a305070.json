@@ -1,0 +1,165 @@
+[
+ {
+  "id": "0a305070:0000",
+  "slots": [
+   0,
+   6,
+   12,
+   16
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「播磨君て……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305070:0002",
+  "slots": [
+   2,
+   10,
+   14
+  ],
+  "offset": 30,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 39,
+  "jp": "「…………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305070:0004",
+  "slots": [
+   4,
+   8,
+   18
+  ],
+  "offset": 56,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 65,
+  "jp": "「……………………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 90,
+  "jp": "「おちゃめさんだよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 117,
+  "jp": "「お…おちゃめさん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 146,
+  "jp": "「どーゆーこと？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 169,
+  "jp": "「こうやってジュースを持ってきてくれた時の\n表情とか、授業中に寝てるときの手の動きとか、\nわたしになにかしてくれるときの動きがね……\nなんかおちゃめなの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 325,
+  "jp": "「気持ち悪いとかじゃないんだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 364,
+  "jp": "「播磨君のこと不良っぽいって思うんだけど……\nなんか、そういう不良もいいかなって……\nそういう雰囲気みたいものが\n播磨君の播磨君らしいトコなんだよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 516,
+  "jp": "「……塚本……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

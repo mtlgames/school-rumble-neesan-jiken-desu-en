@@ -1,0 +1,139 @@
+[
+ {
+  "id": "0e101110:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101110:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「中吉……みたい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101110:0002",
+  "slots": [
+   2,
+   6,
+   10
+  ],
+  "offset": 32,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101110:0003",
+  "slots": [
+   3
+  ],
+  "offset": 41,
+  "jp": "「へえ、中吉かぁ……なんか八雲らしいね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101110:0005",
+  "slots": [
+   5
+  ],
+  "offset": 86,
+  "jp": "「そ、そうかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101110:0007",
+  "slots": [
+   7
+  ],
+  "offset": 109,
+  "jp": "「他にはどんなことが書いてあるの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101110:0009",
+  "slots": [
+   9
+  ],
+  "offset": 150,
+  "jp": "「えっと……『今日のあなたは、何ごともほどほどが\n吉。多くを望んだり、無理は禁物です』だって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101110:000b",
+  "slots": [
+   11
+  ],
+  "offset": 252,
+  "jp": "「うーん、やっぱり八雲らしいよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101110:000d",
+  "slots": [
+   13
+  ],
+  "offset": 291,
+  "jp": "「う、うん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101110:000e",
+  "slots": [
+   14
+  ],
+  "offset": 312,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101110:000f",
+  "slots": [
+   15
+  ],
+  "offset": 323,
+  "jp": "「そうだね……無理するより、自分のペースが大切だ\nよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

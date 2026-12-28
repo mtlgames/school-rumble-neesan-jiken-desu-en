@@ -1,0 +1,269 @@
+[
+ {
+  "id": "0e509040:0000",
+  "slots": [
+   0,
+   4,
+   14,
+   24,
+   28
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「あの、できれば路地裏の方に行ってみませんか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509040:0002",
+  "slots": [
+   2,
+   6,
+   8,
+   12,
+   20,
+   22,
+   26
+  ],
+  "offset": 62,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 71,
+  "jp": "「路地裏か……本当にいるか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 106,
+  "jp": "「わかりませんが……でも、もし事件がおきるのなら\n表通りではなくて、裏通りだと思うんです」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 200,
+  "jp": "「なるほど……確かにそんな感じがするよな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 247,
+  "jp": "「よぉし、じゃあ出発だ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509040:000a",
+  "slots": [
+   10,
+   16,
+   18,
+   30,
+   32,
+   34
+  ],
+  "offset": 276,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 287,
+  "jp": "「……姉さんたち、どこに行ったんだろう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 332,
+  "jp": "「待っててくれよ、塚本………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 367,
+  "jp": "「……ふぅ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 384,
+  "jp": "「播磨さん、やっぱり歩くのが早いな……\n気をつけないと、どんどん先に行ってしまう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 470,
+  "jp": "「裏路地って、思ってた以上に\nごちゃごちゃしているんだな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 536,
+  "jp": "「ん……あれは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 561,
+  "jp": "「おお、ありゃあ、塚本たちじゃねぇか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509040:0019",
+  "slots": [
+   25
+  ],
+  "offset": 606,
+  "jp": "「えっ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509040:001b",
+  "slots": [
+   27
+  ],
+  "offset": 623,
+  "jp": "「ま、待ってくれ、塚本ぉぉぉっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509040:001d",
+  "slots": [
+   29
+  ],
+  "offset": 664,
+  "jp": "「あっ……播磨、さん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509040:001f",
+  "slots": [
+   31
+  ],
+  "offset": 693,
+  "jp": "「播磨さんを、追いかけないと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509040:0021",
+  "slots": [
+   33
+  ],
+  "offset": 732,
+  "jp": "「だめだ……見失ってしまったみたい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509040:0023",
+  "slots": [
+   35
+  ],
+  "offset": 773,
+  "jp": "「姉さんたちも見つからない……播磨さんとも\nはぐれてしまうなんて……困ったな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

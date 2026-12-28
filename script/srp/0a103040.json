@@ -1,0 +1,152 @@
+[
+ {
+  "id": "0a103040:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   17
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ど、どうした、塚本」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103040:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   12
+  ],
+  "offset": 36,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 45,
+  "jp": "「えっ？　ううん、何でもない何でもないよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 92,
+  "jp": "「で、考えはまとまったのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 127,
+  "jp": "「あ、えっと……烏丸君が教室にいた理由がどうしても\nわからないの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 201,
+  "jp": "「確かにあいつは補習も部活も関係なさそうだな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 256,
+  "jp": "「ねえ、晶ちゃんはどうしてだと思う？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 299,
+  "jp": "「あれ……晶ちゃん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103040:000e",
+  "slots": [
+   14
+  ],
+  "offset": 326,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 337,
+  "jp": "「さっきまでいたのに……どこに行ったのかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103040:0010",
+  "slots": [
+   16
+  ],
+  "offset": 390,
+  "jp": "播磨君に聞く\n自ら推理する{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

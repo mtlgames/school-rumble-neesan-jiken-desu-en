@@ -1,0 +1,285 @@
+[
+ {
+  "id": "0e507040:0000",
+  "slots": [
+   0,
+   6,
+   8,
+   12,
+   16,
+   18,
+   22,
+   28,
+   32,
+   36,
+   39,
+   40
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「だいじょうぶですか、播磨さん。\n頭はまだ痛みませんか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507040:0002",
+  "slots": [
+   2,
+   4,
+   10,
+   14,
+   20,
+   24,
+   26,
+   30,
+   34
+  ],
+  "offset": 71,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 80,
+  "jp": "「ああ、だいじょうぶだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 109,
+  "jp": "「それより……塚本たちの姿が見えねぇが」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 154,
+  "jp": "「それが、実は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 179,
+  "jp": "「……というわけで、みんな揃って\n街に行ってしまいました」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 241,
+  "jp": "「な……なんだそりゃ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 268,
+  "jp": "「す、すみません」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 291,
+  "jp": "「あ、いや、別に妹さんを責めてるわけじゃねぇから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 346,
+  "jp": "「そ、そうですね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 373,
+  "jp": "「あ、あの……播磨さん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 404,
+  "jp": "「ん？　なんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 425,
+  "jp": "「播磨さんは、今回の一連の事件の犯人が\n誰か、見当はついているんですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507040:0019",
+  "slots": [
+   25
+  ],
+  "offset": 503,
+  "jp": "「いや、まるでわからん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507040:001b",
+  "slots": [
+   27
+  ],
+  "offset": 532,
+  "jp": "「まぁ、どうやら俺が襲われたのは\n今回の件とは直接関係ないみてぇだけどよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507040:001d",
+  "slots": [
+   29
+  ],
+  "offset": 610,
+  "jp": "「はい？　なにか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507040:001f",
+  "slots": [
+   31
+  ],
+  "offset": 637,
+  "jp": "「いや、なんでもねぇ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507040:0021",
+  "slots": [
+   33
+  ],
+  "offset": 664,
+  "jp": "「あの……私なりに\nちょっと考えてみたんですけれど」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507040:0023",
+  "slots": [
+   35
+  ],
+  "offset": 720,
+  "jp": "「おっ、そりゃあちょっと興味あるな。\n聞かせてくれねぇか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507040:0025",
+  "slots": [
+   37
+  ],
+  "offset": 784,
+  "jp": "「はい、わかりました」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507040:0026",
+  "slots": [
+   38
+  ],
+  "offset": 811,
+  "jp": "犯人の目的のこと\nスパイスのこと\n高野先輩のこと{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

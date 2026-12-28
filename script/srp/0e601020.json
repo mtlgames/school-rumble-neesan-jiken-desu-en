@@ -1,0 +1,348 @@
+[
+ {
+  "id": "0e601020:0000",
+  "slots": [
+   0,
+   36
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「やっぱりここは、姉さんのためにも\nきちんと話をしよう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601020:0002",
+  "slots": [
+   2,
+   8
+  ],
+  "offset": 75,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 84,
+  "jp": "「姉さん、あのね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601020:0004",
+  "slots": [
+   4,
+   10,
+   16,
+   34
+  ],
+  "offset": 111,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 120,
+  "jp": "「じゃあじゃあ、烏丸君を襲ったのは花井君で、\n今鳥君を襲ったのも花井君、\n播磨君を襲ったのが今鳥君、\n最後に花井君を襲ったのが播磨君ってのはどう？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601020:0006",
+  "slots": [
+   6,
+   24
+  ],
+  "offset": 270,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 279,
+  "jp": "「どう？　ってなぁ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 308,
+  "jp": "「あの、だからね、姉さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 343,
+  "jp": "「と、とにかく、烏丸君が誰かを襲うなんてことは、\n絶っ対にありえないから、容疑者からは除くでしょ？\nそうなると犯人は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601020:000c",
+  "slots": [
+   12,
+   18,
+   26
+  ],
+  "offset": 468,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 477,
+  "jp": "「待ちたまえ塚本君！\nどうして烏丸が容疑者にならないんだ！？\nおかしいぞ、それは」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601020:000e",
+  "slots": [
+   14,
+   20
+  ],
+  "offset": 562,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 571,
+  "jp": "「そーだそーだ、えこひいき反対～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 610,
+  "jp": "「だってだって、烏丸君は、烏丸君は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 655,
+  "jp": "「だいたいだなぁ、\n犯人が男子とは限らないではないのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 717,
+  "jp": "「そーだそーだ。ここにいる女子だって、\n容疑者かも知れねぇんだぞ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601020:0016",
+  "slots": [
+   22,
+   30
+  ],
+  "offset": 791,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601020:0017",
+  "slots": [
+   23
+  ],
+  "offset": 800,
+  "jp": "「ぎくっ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601020:0019",
+  "slots": [
+   25
+  ],
+  "offset": 819,
+  "jp": "「ちょい待て、お前たち。\n今のセリフ、聞き捨てならないよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601020:001b",
+  "slots": [
+   27
+  ],
+  "offset": 881,
+  "jp": "「ぼ、僕はあくまで、一般論を言ったまででな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601020:001c",
+  "slots": [
+   28
+  ],
+  "offset": 934,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601020:001d",
+  "slots": [
+   29
+  ],
+  "offset": 941,
+  "jp": "「まぁ、こういうときは全員怪しいってのが、\n推理ドラマのお約束だね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601020:001f",
+  "slots": [
+   31
+  ],
+  "offset": 1013,
+  "jp": "「あ、晶！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601020:0020",
+  "slots": [
+   32
+  ],
+  "offset": 1032,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601020:0021",
+  "slots": [
+   33
+  ],
+  "offset": 1041,
+  "jp": "「俺ぁ無実だぁ……むしろ被害者なんだぜぇ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601020:0023",
+  "slots": [
+   35
+  ],
+  "offset": 1092,
+  "jp": "「あ～ん、もう！　何が何だか全然わかんないよぉ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601020:0025",
+  "slots": [
+   37
+  ],
+  "offset": 1147,
+  "jp": "「姉さん、すっかり冷静さを失っている……これじゃ\n話しかけるタイミングが見つからない……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

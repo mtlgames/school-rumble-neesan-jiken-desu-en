@@ -1,0 +1,313 @@
+[
+ {
+  "id": "0b306050:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「姉さん、八つ当たりしないで……。\n少し落ち着かなきゃ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306050:0002",
+  "slots": [
+   2
+  ],
+  "offset": 69,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 78,
+  "jp": "「八雲君の言う通りだぞ、塚本君。\n君も姉なら、妹に心配をかけちゃいけない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306050:0004",
+  "slots": [
+   4,
+   12,
+   16,
+   20
+  ],
+  "offset": 156,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 163,
+  "jp": "「で……どうする、天満？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306050:0006",
+  "slots": [
+   6,
+   14,
+   22,
+   24,
+   28
+  ],
+  "offset": 194,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 203,
+  "jp": "「……捜すわ。\n烏丸君……ごめんね……！\n必ずあなたを見つけ出すから……！\nそしてわたしがこの事件の謎を解いてみせる！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306050:0008",
+  "slots": [
+   8
+  ],
+  "offset": 325,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 334,
+  "jp": "「天満ちゃん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306050:000a",
+  "slots": [
+   10,
+   32,
+   34
+  ],
+  "offset": 357,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 368,
+  "jp": "「そんなにも、そんなにも烏丸が大切なのか……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 421,
+  "jp": "「そう、決めたのね。\nじゃあ、帰りましょうか、街へ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 477,
+  "jp": "「え、でも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 498,
+  "jp": "「ここには烏丸君はいないわ。\n捜すだけ時間の無駄よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306050:0012",
+  "slots": [
+   18,
+   26,
+   30
+  ],
+  "offset": 554,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 563,
+  "jp": "「どうして分かるの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 590,
+  "jp": "「……バイトしながら捜していたから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 631,
+  "jp": "「晶ちゃん……！\nわたしたちが遊んでいる間に、\n一人で捜しててくれたのね！？\n嬉しい……ありがとう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 735,
+  "jp": "「じゃあ、帰ろう、みんな！\n烏丸君を捜しに！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 785,
+  "jp": "「……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306050:001d",
+  "slots": [
+   29
+  ],
+  "offset": 798,
+  "jp": "「美コちゃん？　行くよ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306050:001f",
+  "slots": [
+   31
+  ],
+  "offset": 829,
+  "jp": "「あ、うん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306050:0021",
+  "slots": [
+   33
+  ],
+  "offset": 846,
+  "jp": "「……天満ちゃん……。\nそんなにも……烏丸のことを……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306050:0023",
+  "slots": [
+   35
+  ],
+  "offset": 906,
+  "jp": "「……さようなら、俺の夏。\nさようなら、マイ・サンシャイン……天満ちゃん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

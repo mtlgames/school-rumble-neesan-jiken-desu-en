@@ -1,0 +1,146 @@
+[
+ {
+  "id": "0a304020:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「八雲、播磨君を狙ってサーブよ！　驚かせちゃえ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304020:0002",
+  "slots": [
+   2
+  ],
+  "offset": 64,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 73,
+  "jp": "「うん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304020:0004",
+  "slots": [
+   4
+  ],
+  "offset": 86,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 95,
+  "jp": "「おおっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304020:0006",
+  "slots": [
+   6
+  ],
+  "offset": 112,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 121,
+  "jp": "「塚本・八雲ペア、ポイント！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304020:0008",
+  "slots": [
+   8
+  ],
+  "offset": 156,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 165,
+  "jp": "「へえ、やるじゃん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304020:000a",
+  "slots": [
+   10
+  ],
+  "offset": 190,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 199,
+  "jp": "「ヒゲったら、ボーッとしてるから\nレシーブミスするのよ……\nこらっ！　マジメにやんなさいよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

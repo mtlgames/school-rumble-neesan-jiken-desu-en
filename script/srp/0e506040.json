@@ -1,0 +1,408 @@
+[
+ {
+  "id": "0e506040:0000",
+  "slots": [
+   0,
+   52
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「せっかくだから、周防先輩に聞いてみよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506040:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   20,
+   50
+  ],
+  "offset": 58,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 67,
+  "jp": "「あの、周防先輩……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506040:0004",
+  "slots": [
+   4,
+   8,
+   12,
+   16,
+   24,
+   28,
+   32,
+   34,
+   38,
+   42,
+   44,
+   48
+  ],
+  "offset": 94,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 103,
+  "jp": "「うん？　どうした」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 128,
+  "jp": "「あの、先輩は播磨さんが襲われた時間に\nどこにいらっしゃいましたか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 202,
+  "jp": "「それってつまり、あたしのアリバイは\nどうなっているかってことだよね……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 282,
+  "jp": "「そ、そういうことになります……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 321,
+  "jp": "「あちゃー、もしかしてあたし、容疑者？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 366,
+  "jp": "「そ、そういうわけじゃないんです」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 405,
+  "jp": "「たしかにあたし、単独行動だったからねぇ。\nアリバイを証明してくれる人は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506040:0012",
+  "slots": [
+   18
+  ],
+  "offset": 487,
+  "jp": "【？？？】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 498,
+  "jp": "「──ちょっと待ったぁ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 529,
+  "jp": "「えっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506040:0016",
+  "slots": [
+   22,
+   26,
+   30,
+   36,
+   40,
+   46
+  ],
+  "offset": 542,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 551,
+  "jp": "「美コちんのアリバイなら、このオレが\n証明してやるぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506040:0019",
+  "slots": [
+   25
+  ],
+  "offset": 611,
+  "jp": "「い、今鳥？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506040:001b",
+  "slots": [
+   27
+  ],
+  "offset": 630,
+  "jp": "「あのとき美コちんは台所にいたんだ。間違いない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506040:001d",
+  "slots": [
+   29
+  ],
+  "offset": 685,
+  "jp": "「そ、そう。たしかにあの時あたし、台所にいて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506040:001f",
+  "slots": [
+   31
+  ],
+  "offset": 740,
+  "jp": "「でもって、テーブルの上に用意してあった\nお茶菓子をひとつ、こっそりいただいて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506040:0021",
+  "slots": [
+   33
+  ],
+  "offset": 828,
+  "jp": "「そうそう、お腹すいちゃってさ、つい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506040:0023",
+  "slots": [
+   35
+  ],
+  "offset": 875,
+  "jp": "「……って、ちょっと待てっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506040:0025",
+  "slots": [
+   37
+  ],
+  "offset": 910,
+  "jp": "「ん？　どした」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506040:0027",
+  "slots": [
+   39
+  ],
+  "offset": 931,
+  "jp": "「ななな、なんで今鳥が\nそんなこと知ってるんだよ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506040:0029",
+  "slots": [
+   41
+  ],
+  "offset": 989,
+  "jp": "「ああ、そりゃあ播磨捜しなんてかったりぃからさ、\n美コちんウォッチングしてたんだもん、オレ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506040:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1085,
+  "jp": "「ああ、そっかぁ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506040:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1112,
+  "jp": "「……って、おのれは何してたぁぁぁ──っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506040:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1163,
+  "jp": "「どひぇぇぇぇ～っ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506040:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1192,
+  "jp": "「と、とにかくこれで、あたしのアリバイは\n証明できたよな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506040:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1256,
+  "jp": "「は、はい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506040:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1277,
+  "jp": "「周防先輩と、今鳥先輩にはアリバイあり、か……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

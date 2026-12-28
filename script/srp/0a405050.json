@@ -1,0 +1,339 @@
+[
+ {
+  "id": "0a405050:0000",
+  "slots": [
+   0,
+   2,
+   34,
+   40,
+   42,
+   49,
+   50
+  ],
+  "offset": 0,
+  "jp": "【姉ヶ崎】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「お待たせしましたーーー！\nキャンペーンカレーでーす！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 71,
+  "jp": "「じゃあ、この３つの中からＢＯＮＧオリジナルカレー\nをあててネ！\nあたったらタダにしちゃうからネ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405050:0004",
+  "slots": [
+   4,
+   36,
+   38
+  ],
+  "offset": 174,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 183,
+  "jp": "「はーい、いただきまーす！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405050:0006",
+  "slots": [
+   6,
+   8,
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24,
+   26,
+   28,
+   30,
+   32,
+   44,
+   46
+  ],
+  "offset": 216,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 227,
+  "jp": "「……の前に、どれがあたりか観察ね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 268,
+  "jp": "「まずは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405050:000b",
+  "slots": [
+   11,
+   17,
+   23
+  ],
+  "offset": 287,
+  "jp": "「これ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 302,
+  "jp": "「ん～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 315,
+  "jp": "「そして……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 334,
+  "jp": "「ん……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 351,
+  "jp": "「それから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 372,
+  "jp": "「……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 385,
+  "jp": "「やだ……全部まるで同じに見えるよ……\nこれじゃ区別できないよぅ～～～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405050:001d",
+  "slots": [
+   29
+  ],
+  "offset": 463,
+  "jp": "「激辛にあたったらヤだなぁ……\n激辛な上に、お金も払わなくちゃなんないし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405050:001f",
+  "slots": [
+   31
+  ],
+  "offset": 545,
+  "jp": "「よ～し、この勝負、負けるわけにはいかないわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405050:0021",
+  "slots": [
+   33
+  ],
+  "offset": 598,
+  "jp": "「塚本天満、直感全開！！\n当たりのカレーを感じ取るのよ！\nう～～～～～～～～～～～～～～む…………！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405050:0023",
+  "slots": [
+   35
+  ],
+  "offset": 703,
+  "jp": "「どう？　そろそろ決まった？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405050:0025",
+  "slots": [
+   37
+  ],
+  "offset": 738,
+  "jp": "「はい！　このカレーで勝負！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405050:0027",
+  "slots": [
+   39
+  ],
+  "offset": 775,
+  "jp": "「……！！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405050:0029",
+  "slots": [
+   41
+  ],
+  "offset": 794,
+  "jp": "「あははっ、その顔はハズレだなー？　残念～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405050:002b",
+  "slots": [
+   43
+  ],
+  "offset": 845,
+  "jp": "「でもまー、激辛も味はいいから\nゆっくり食べてって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405050:002d",
+  "slots": [
+   45
+  ],
+  "offset": 901,
+  "jp": "「どうしよう……この激辛、並じゃない……\nここまでカラいのは食べらんないよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405050:002f",
+  "slots": [
+   47
+  ],
+  "offset": 985,
+  "jp": "「お金払うから普通のカレーに変えてくれないかな……\nなんかいい方法は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405050:0030",
+  "slots": [
+   48
+  ],
+  "offset": 1063,
+  "jp": "先生と雑談してみる\nカレーをほめてみる\nちゃんと頼んでみる{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

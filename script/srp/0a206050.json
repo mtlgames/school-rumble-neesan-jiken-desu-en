@@ -1,0 +1,76 @@
+[
+ {
+  "id": "0a206050:0000",
+  "slots": [
+   0,
+   2,
+   6
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「烏丸君を襲ったのは、今鳥君だったんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 54,
+  "jp": "「あの軽そうな笑顔に危うく騙されるところだったわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206050:0004",
+  "slots": [
+   4
+  ],
+  "offset": 109,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 118,
+  "jp": "「ちょっと待った。\n烏丸は無事なんだろ、沢近が目撃してるんだし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 190,
+  "jp": "「それはわたし達を欺くために今鳥君が変装したニセ烏\n丸君よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

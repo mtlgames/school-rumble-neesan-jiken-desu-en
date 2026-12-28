@@ -1,0 +1,174 @@
+[
+ {
+  "id": "0e105100:0000",
+  "slots": [
+   0,
+   16
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「どうしよう……姉さんに言うべきかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105100:0002",
+  "slots": [
+   2,
+   6,
+   12,
+   14
+  ],
+  "offset": 56,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 65,
+  "jp": "「そっか……誰も知らないんだね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105100:0004",
+  "slots": [
+   4
+  ],
+  "offset": 102,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 111,
+  "jp": "「あ、あの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 132,
+  "jp": "「それじゃみなさん、お騒がせしました～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105100:0008",
+  "slots": [
+   8
+  ],
+  "offset": 177,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 186,
+  "jp": "「ジャマしたな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105100:000a",
+  "slots": [
+   10
+  ],
+  "offset": 207,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105100:000b",
+  "slots": [
+   11
+  ],
+  "offset": 214,
+  "jp": "「ウチは男子以外はいつでも歓迎だよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105100:000d",
+  "slots": [
+   13
+  ],
+  "offset": 255,
+  "jp": "「うん、ありがとね、晶ちゃん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105100:000f",
+  "slots": [
+   15
+  ],
+  "offset": 290,
+  "jp": "「じゃあね、八雲」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105100:0011",
+  "slots": [
+   17
+  ],
+  "offset": 313,
+  "jp": "「結局高野先輩のこと、姉さんに言えなかったな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

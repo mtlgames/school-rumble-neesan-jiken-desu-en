@@ -1,0 +1,152 @@
+[
+ {
+  "id": "0c601030:0000",
+  "slots": [
+   0,
+   2,
+   8,
+   12,
+   16
+  ],
+  "offset": 0,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「やっぱり、不意打ちを掛けた私が悪い……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 58,
+  "jp": "「でもヒゲ……勝手に天満の部屋に忍び込んだ\nあんたにも落ち度はあるのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601030:0004",
+  "slots": [
+   4,
+   14
+  ],
+  "offset": 134,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 143,
+  "jp": "「まだ痛みますか……播磨さん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601030:0006",
+  "slots": [
+   6,
+   10
+  ],
+  "offset": 178,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 187,
+  "jp": "「む……いや、平気だ。\nもう気にしなくていいぜ、妹さん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 247,
+  "jp": "「……八雲！\nそいつ、あなたの部屋に入ってたかも知れないのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 315,
+  "jp": "「それより俺ァ、塚本の部屋を台無しにしちまった。\n床が真っ赤になったろ？\n詫びようもねぇな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 414,
+  "jp": "「……え？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 431,
+  "jp": "「いえ、それこそ気になさらないで……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 474,
+  "jp": "「それは私のせいなのに……\n私はヒゲに責任を押し付けてる……。\nつまり、だましてるのよね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

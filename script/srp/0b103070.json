@@ -1,0 +1,100 @@
+[
+ {
+  "id": "0b103070:0000",
+  "slots": [
+   0,
+   4
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「目撃者は少なそうだが……、\n事件を迷宮入りにはさせねぇぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103070:0002",
+  "slots": [
+   2,
+   8
+  ],
+  "offset": 75,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 84,
+  "jp": "「うん！　そうだよね！\n絶対にこの謎を解き明かしましょ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 146,
+  "jp": "「おう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103070:0006",
+  "slots": [
+   6
+  ],
+  "offset": 161,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 172,
+  "jp": "「よ、よーし、好感度アップだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 209,
+  "jp": "「じゃ、次に行きましょ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

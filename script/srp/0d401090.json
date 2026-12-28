@@ -1,0 +1,224 @@
+[
+ {
+  "id": "0d401090:0000",
+  "slots": [
+   0,
+   18
+  ],
+  "offset": 0,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 7,
+  "jp": "「こんなこともあろうかと、カレー屋マップを持ってき\nたわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401090:0002",
+  "slots": [
+   2,
+   6,
+   10
+  ],
+  "offset": 69,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 78,
+  "jp": "「さっすが、晶ちゃん。頼りになる～ぅ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401090:0004",
+  "slots": [
+   4
+  ],
+  "offset": 121,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 132,
+  "jp": "「な、何で、そんなもの持ち歩いているんだ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 183,
+  "jp": "「じゃあ、あっちは愛理ちゃん、そっちは美コちゃん。\nで、晶ちゃんはこっちで、八雲はあっち……。\n私はそっちの方をあたるわ。いい？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401090:0008",
+  "slots": [
+   8,
+   14,
+   22
+  ],
+  "offset": 316,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 325,
+  "jp": "「お、おう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 346,
+  "jp": "「問題のスパイスを見つけたら、すぐ連絡すること。\n諸君の健闘を祈るっ、解散！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401090:000c",
+  "slots": [
+   12
+  ],
+  "offset": 430,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 439,
+  "jp": "「姉さん、待ってよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 468,
+  "jp": "「あ……行っちゃった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401090:0010",
+  "slots": [
+   16,
+   20
+  ],
+  "offset": 499,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 508,
+  "jp": "「ときどき妙に行動的よね、あの子……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401090:0013",
+  "slots": [
+   19
+  ],
+  "offset": 551,
+  "jp": "「烏丸君が絡んでいるから必死なのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401090:0015",
+  "slots": [
+   21
+  ],
+  "offset": 592,
+  "jp": "「ふ～ん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401090:0017",
+  "slots": [
+   23
+  ],
+  "offset": 611,
+  "jp": "「塚本のためだ。いっちょ、あたしらも頑張るか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

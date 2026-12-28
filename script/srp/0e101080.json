@@ -1,0 +1,191 @@
+[
+ {
+  "id": "0e101080:0000",
+  "slots": [
+   0,
+   14
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「……困ったな。なんていえばいいんだろう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101080:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   16,
+   20
+  ],
+  "offset": 58,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 67,
+  "jp": "「ん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101080:0004",
+  "slots": [
+   4,
+   8,
+   12,
+   18,
+   22
+  ],
+  "offset": 80,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 89,
+  "jp": "「…………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 106,
+  "jp": "「うーん、答えられないのかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 143,
+  "jp": "「……その、私もよくわからない、から……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 190,
+  "jp": "「女の子としては複雑だよね。熱心に思ってくれるの\nはありがたいけど、あそこまで行くとちょっと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 292,
+  "jp": "「う、うん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 313,
+  "jp": "「私の場合、その思いが眼に見えてしまうから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101080:0011",
+  "slots": [
+   17
+  ],
+  "offset": 366,
+  "jp": "「でもって本人に悪気がないから、よけいに難しいん\nだよねぇ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101080:0013",
+  "slots": [
+   19
+  ],
+  "offset": 430,
+  "jp": "「サ、サラ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101080:0015",
+  "slots": [
+   21
+  ],
+  "offset": 451,
+  "jp": "「ふふっ、心配しないで。私はいつでも八雲の味方だよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101080:0017",
+  "slots": [
+   23
+  ],
+  "offset": 508,
+  "jp": "「ありがとう、サラ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

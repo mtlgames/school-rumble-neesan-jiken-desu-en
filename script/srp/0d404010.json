@@ -1,0 +1,217 @@
+[
+ {
+  "id": "0d404010:0000",
+  "slots": [
+   0,
+   26,
+   27
+  ],
+  "offset": 0,
+  "jp": "スパーリングの理由を訊く",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404010:0001",
+  "slots": [
+   1,
+   5,
+   9,
+   11,
+   15,
+   19,
+   21
+  ],
+  "offset": 25,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 34,
+  "jp": "「ここなら、思い切りやれますね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404010:0003",
+  "slots": [
+   3,
+   17
+  ],
+  "offset": 75,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 84,
+  "jp": "「一条……スパーリングの前に教えてくれ。\nどうして、そうまであたしと戦いたがるんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 174,
+  "jp": "「判らないんですか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404010:0007",
+  "slots": [
+   7,
+   13,
+   23
+  ],
+  "offset": 203,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 214,
+  "jp": "「何を怒っているんだ、こいつ……？\n全然、身に憶えがないぞ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 282,
+  "jp": "「理由を知りたいのなら、私に勝つことです！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 331,
+  "jp": "「ふふふ……っ。\nもっとも、あなたが私に勝てるはずないけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 399,
+  "jp": "「いつになく強気じゃねーか。\nだが……無意味な戦いはやりたくねー……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 473,
+  "jp": "「どうしたの、周防さん？\nこの期に及んで、戦いたくないなんて言い出すんじゃな\nいでしょうね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 570,
+  "jp": "「し、しかし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 593,
+  "jp": "「私は……どうしてもあなたを倒さなければ\nならないんです！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 659,
+  "jp": "「行きます！　周防さん！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 692,
+  "jp": "「問答無用ってことだな……。\nこの勝負、受けて立たなきゃならねーのか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404010:0019",
+  "slots": [
+   25
+  ],
+  "offset": 768,
+  "jp": "先手必勝\nまずは防御\n技を見極める{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

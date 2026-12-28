@@ -1,0 +1,432 @@
+[
+ {
+  "id": "0c507030:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   12,
+   18,
+   48
+  ],
+  "offset": 0,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「……でも……こんなに思い悩むなんて\n私らしくないわよね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 77,
+  "jp": "「そうよ……いつものおしゃべりみたいに\n明るく言えばいいんだわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 147,
+  "jp": "「……だめ……顔を見たら話せないわ。\nあ……そうか。\n目を閉じて、後ろからなら言えそう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507030:0006",
+  "slots": [
+   6,
+   14,
+   20,
+   24,
+   30,
+   34,
+   38,
+   44,
+   50
+  ],
+  "offset": 242,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 251,
+  "jp": "「行くわよ……。\n実は播磨君を倒したの、私なんだァ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507030:0008",
+  "slots": [
+   8,
+   32,
+   36,
+   54
+  ],
+  "offset": 311,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 320,
+  "jp": "「え？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507030:000a",
+  "slots": [
+   10,
+   22,
+   40,
+   46,
+   52
+  ],
+  "offset": 333,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 342,
+  "jp": "「なんだァ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 361,
+  "jp": "「言えたーーーっ！！\nよし、この調子で……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 409,
+  "jp": "「後ろから思いっきり足蹴にしてやったの！\nだって天満の部屋に隠れてるんだもん。\n私、カーッと来ちゃって！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507030:0010",
+  "slots": [
+   16,
+   26,
+   42
+  ],
+  "offset": 518,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 525,
+  "jp": "「あらま……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 544,
+  "jp": "「ううっ……良くやったわ、私！\nもう目を開けても言えそう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 606,
+  "jp": "「それでね、みんな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 635,
+  "jp": "「決めた道を歩かないとダメだろ、花井！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507030:0019",
+  "slots": [
+   25
+  ],
+  "offset": 680,
+  "jp": "「は？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507030:001b",
+  "slots": [
+   27
+  ],
+  "offset": 693,
+  "jp": "「私たちを、まくつもり？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507030:001c",
+  "slots": [
+   28
+  ],
+  "offset": 724,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507030:001d",
+  "slots": [
+   29
+  ],
+  "offset": 733,
+  "jp": "「すまん、うっかり間違えた。\n今後は気を付けるとしよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507030:001f",
+  "slots": [
+   31
+  ],
+  "offset": 793,
+  "jp": "「……え？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507030:0021",
+  "slots": [
+   33
+  ],
+  "offset": 810,
+  "jp": "「しょーがないなぁ、花井君は。\nおとりが道を間違えたら、尾行できないもん。\nねー、愛理ちゃん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507030:0023",
+  "slots": [
+   35
+  ],
+  "offset": 909,
+  "jp": "「えっと……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507030:0025",
+  "slots": [
+   37
+  ],
+  "offset": 930,
+  "jp": "「あ、さっき後ろで何か言ってたみたいだけど、\n何だったの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507030:0027",
+  "slots": [
+   39
+  ],
+  "offset": 994,
+  "jp": "「き……聞いてなかったの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507030:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1027,
+  "jp": "「何だ、沢近？\nちょっと花井に気を取られてたからさ、\nぜんぜん聞こえなかったんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507030:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1112,
+  "jp": "「ごめん。もう一回」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507030:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1137,
+  "jp": "「え……と」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507030:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1154,
+  "jp": "「ん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507030:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1167,
+  "jp": "「って……そんなに注目されると……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507030:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1208,
+  "jp": "「あの……もういいの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507030:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1235,
+  "jp": "「……なんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507030:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1256,
+  "jp": "「変な愛理ちゃん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

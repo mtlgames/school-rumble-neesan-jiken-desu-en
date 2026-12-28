@@ -1,0 +1,100 @@
+[
+ {
+  "id": "0b306030:0000",
+  "slots": [
+   0,
+   8
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「天満ちゃんに冷静になってもらわなきゃな。\nそれには、事実を受け止めさせるしかねぇ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306030:0002",
+  "slots": [
+   2,
+   4
+  ],
+  "offset": 101,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 110,
+  "jp": "「そんなに自分を責めるなよ、塚本。\n烏丸の事件っつったって、\n俺たちはただアイツが倒れてるところを\n見ただけじゃねぇか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 232,
+  "jp": "「一体なんの義理があってそこまで……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306030:0006",
+  "slots": [
+   6
+  ],
+  "offset": 275,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 284,
+  "jp": "「播磨君、ひどい！\n烏丸君はわたしの大切な……友達だよ！\n心配するのは当然でしょ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 371,
+  "jp": "「て、天満ちゃん……！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

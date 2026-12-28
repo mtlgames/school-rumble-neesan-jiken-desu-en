@@ -1,0 +1,178 @@
+[
+ {
+  "id": "0a102080:0000",
+  "slots": [
+   0,
+   6,
+   14,
+   20
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「晶ちゃん、聞き込みするの手伝って」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102080:0002",
+  "slots": [
+   2,
+   10,
+   18
+  ],
+  "offset": 50,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 57,
+  "jp": "「仕方ない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102080:0004",
+  "slots": [
+   4,
+   8,
+   12,
+   16
+  ],
+  "offset": 74,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 83,
+  "jp": "「俺も一緒に行くぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 108,
+  "jp": "「二人とも、ありがとう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 137,
+  "jp": "「な～に、大したことじゃねえって、気にすんなよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 190,
+  "jp": "「ヒマでヒマでしょうがないんだものね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 233,
+  "jp": "「そこ、うるせえぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 258,
+  "jp": "「聞き込み、どこから始めようか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102080:0011",
+  "slots": [
+   17
+  ],
+  "offset": 297,
+  "jp": "「そこら辺にいる奴らに片っ端から聞きゃあ\nいいんじゃねえのか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102080:0013",
+  "slots": [
+   19
+  ],
+  "offset": 363,
+  "jp": "「そうね、捜査は足だって言うし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102080:0015",
+  "slots": [
+   21
+  ],
+  "offset": 400,
+  "jp": "「じゃあ、さっそく聞き込み開始！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

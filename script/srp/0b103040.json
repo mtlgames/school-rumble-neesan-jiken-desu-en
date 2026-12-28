@@ -1,0 +1,50 @@
+[
+ {
+  "id": "0b103040:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「廊下か？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103040:0002",
+  "slots": [
+   2
+  ],
+  "offset": 26,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 35,
+  "jp": "「え、ここ？\nざっと見たかぎり、何も手掛かりはなさそうよ。\n目撃者もいないみたいだし……。\nまずはお隣の教室から行こうよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

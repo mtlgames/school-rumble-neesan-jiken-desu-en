@@ -1,0 +1,126 @@
+[
+ {
+  "id": "0d406070:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「一条の相手で精一杯でカレー屋巡りのことを忘れてい\nたあたしが、沢近を責めるなんてできねーよな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406070:0002",
+  "slots": [
+   2,
+   6,
+   10
+  ],
+  "offset": 111,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 120,
+  "jp": "「やっぱり……許してもらえないかしら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406070:0004",
+  "slots": [
+   4,
+   8,
+   12
+  ],
+  "offset": 167,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 176,
+  "jp": "「別に気にしてねーよ。\n愚痴を聞くっていうのも、友達の特権ってヤツだしな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 254,
+  "jp": "「ありがとう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 273,
+  "jp": "「まぁ、いいってことよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 304,
+  "jp": "「美琴って……ときどきカッコイイこと言うわよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 357,
+  "jp": "「“ときどき”は、余計だ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

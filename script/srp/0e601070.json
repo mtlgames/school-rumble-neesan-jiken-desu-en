@@ -1,0 +1,373 @@
+[
+ {
+  "id": "0e601070:0000",
+  "slots": [
+   0,
+   4,
+   14,
+   18,
+   22,
+   24,
+   28,
+   32,
+   36,
+   40,
+   44,
+   48
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「……いた」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601070:0002",
+  "slots": [
+   2,
+   6,
+   8,
+   10,
+   12,
+   16,
+   20,
+   26,
+   30,
+   34,
+   38,
+   42,
+   46
+  ],
+  "offset": 26,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 35,
+  "jp": "「………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 50,
+  "jp": "「姉さん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 65,
+  "jp": "「八雲……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 82,
+  "jp": "「ごめんね、八雲」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 105,
+  "jp": "「わたし、お姉ちゃんなのに、いつも失敗ばかりして\n八雲やみんなに迷惑ばーっかりかけちゃって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 201,
+  "jp": "「こんなんじゃ、お姉ちゃん失格だよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 244,
+  "jp": "「ううん……そんなこと、ないよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 281,
+  "jp": "「……ホント？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 302,
+  "jp": "「うん、ホントだよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 327,
+  "jp": "「ホントにホント？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 352,
+  "jp": "「ホントにホント、間違いないよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 389,
+  "jp": "「だって……私の姉さんは世界にたった一人だもん。\nウソなんかつかないよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601070:001b",
+  "slots": [
+   27
+  ],
+  "offset": 465,
+  "jp": "「八雲……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601070:001d",
+  "slots": [
+   29
+  ],
+  "offset": 484,
+  "jp": "「姉さん、もう帰ろう……ね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601070:001f",
+  "slots": [
+   31
+  ],
+  "offset": 519,
+  "jp": "「うん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601070:0021",
+  "slots": [
+   33
+  ],
+  "offset": 532,
+  "jp": "「今日の夕飯、何が食べたい？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601070:0023",
+  "slots": [
+   35
+  ],
+  "offset": 567,
+  "jp": "「えっと……冷やし中華！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601070:0025",
+  "slots": [
+   37
+  ],
+  "offset": 598,
+  "jp": "「冷やし中華……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601070:0027",
+  "slots": [
+   39
+  ],
+  "offset": 623,
+  "jp": "「今日はそういう気分なの……ダメかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601070:0029",
+  "slots": [
+   41
+  ],
+  "offset": 668,
+  "jp": "「いいよ。冷やし中華にしよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601070:002b",
+  "slots": [
+   43
+  ],
+  "offset": 701,
+  "jp": "「やったー！　じゃあじゃあ、デザートはスイカ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601070:002d",
+  "slots": [
+   45
+  ],
+  "offset": 754,
+  "jp": "「はいはい、スイカね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601070:002f",
+  "slots": [
+   47
+  ],
+  "offset": 781,
+  "jp": "「あ、冷やし中華は錦糸玉子いっぱいでね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601070:0031",
+  "slots": [
+   49
+  ],
+  "offset": 828,
+  "jp": "「うん。いっぱい山盛りでね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601070:0032",
+  "slots": [
+   50
+  ],
+  "offset": 861,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601070:0033",
+  "slots": [
+   51
+  ],
+  "offset": 872,
+  "jp": "「……こうして、大騒ぎの夏の一日は、\n静かに暮れてゆきました」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

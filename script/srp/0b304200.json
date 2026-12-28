@@ -1,0 +1,174 @@
+[
+ {
+  "id": "0b304200:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304200:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「播磨君のアタック」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304200:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 34,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304200:0003",
+  "slots": [
+   3
+  ],
+  "offset": 43,
+  "jp": "「っ！！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304200:0005",
+  "slots": [
+   5
+  ],
+  "offset": 60,
+  "jp": "「ああーっ！　これは痛恨のミスだ！\n播磨君渾身のアタックは、アウト！\nチャンスをモノに出来ませんでした、播磨君ペア！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304200:0007",
+  "slots": [
+   7
+  ],
+  "offset": 181,
+  "jp": "「し、しまったぁぁぁ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304200:0009",
+  "slots": [
+   9
+  ],
+  "offset": 212,
+  "jp": "「あーあ、もったいないな～。\nせっかく盛り上がってきたところなのに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304200:000a",
+  "slots": [
+   10
+  ],
+  "offset": 288,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304200:000b",
+  "slots": [
+   11
+  ],
+  "offset": 297,
+  "jp": "「姉さん、そんな風に言っちゃ、\n播磨さんが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304200:000d",
+  "slots": [
+   13
+  ],
+  "offset": 349,
+  "jp": "「だってー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304200:000e",
+  "slots": [
+   14
+  ],
+  "offset": 366,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304200:000f",
+  "slots": [
+   15
+  ],
+  "offset": 375,
+  "jp": "「ちょっとヒゲ……！\nワザと手を抜いてんじゃないでしょうね！？\nこんな大事なところでミスなんて、最っ低！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304200:0010",
+  "slots": [
+   16
+  ],
+  "offset": 484,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304200:0011",
+  "slots": [
+   17
+  ],
+  "offset": 495,
+  "jp": "「ああ、そうさ……。\n俺ってヤツぁ……ホント、最低な男さ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

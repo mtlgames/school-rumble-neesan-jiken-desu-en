@@ -1,0 +1,302 @@
+[
+ {
+  "id": "0c508070:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   18,
+   28
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「あなたが決めるべきよ、天満」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508070:0002",
+  "slots": [
+   2,
+   12,
+   16,
+   22,
+   26,
+   34
+  ],
+  "offset": 44,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 53,
+  "jp": "「えっ？　どーして？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 80,
+  "jp": "「どーしてって、結局みんなは\n天満を手伝ってるんだもの。\nあなたの熱意にうたれて、ってゆーか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508070:0006",
+  "slots": [
+   6,
+   24
+  ],
+  "offset": 177,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 184,
+  "jp": "「それはそうね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 205,
+  "jp": "「ここまで努力してきた天満なら、\n私たち以上に判断力が付いてると思うわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508070:000a",
+  "slots": [
+   10,
+   20,
+   32
+  ],
+  "offset": 281,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 290,
+  "jp": "「うーん……むしろ想像力が豊かそーだけど」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 337,
+  "jp": "「そっかー……じゃあ判断力と想像力を\n総動員して考えてみるわ。えーっと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508070:000e",
+  "slots": [
+   14
+  ],
+  "offset": 417,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 428,
+  "jp": "「天満、がんばるのよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 459,
+  "jp": "「天満アンテナが花井君をキャッチしたわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 506,
+  "jp": "「えっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 523,
+  "jp": "「マジか……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 544,
+  "jp": "「みんな、わたしに付いてきて！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 581,
+  "jp": "「タイム。全員で行くことはないでしょ。\n私は残って、できるだけ念入りに捜すわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508070:001b",
+  "slots": [
+   27
+  ],
+  "offset": 663,
+  "jp": "「あっ、それがいーよね！\nじゃあ晶ちゃん以外はわたしと一緒に行っくわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508070:001d",
+  "slots": [
+   29
+  ],
+  "offset": 739,
+  "jp": "「いいわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508070:001e",
+  "slots": [
+   30
+  ],
+  "offset": 754,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508070:001f",
+  "slots": [
+   31
+  ],
+  "offset": 763,
+  "jp": "「アンテナって\n頭の横に飛び出てるアレかな……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508070:0021",
+  "slots": [
+   33
+  ],
+  "offset": 817,
+  "jp": "「真剣に考えることかよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508070:0023",
+  "slots": [
+   35
+  ],
+  "offset": 846,
+  "jp": "「よし、ものども遅れるな～っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

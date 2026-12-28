@@ -1,0 +1,421 @@
+[
+ {
+  "id": "0e105070:0000",
+  "slots": [
+   0,
+   28
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「うん、無難だけれど麦茶をお出ししよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105070:0002",
+  "slots": [
+   2,
+   8,
+   10,
+   16,
+   22,
+   24,
+   34,
+   42,
+   54
+  ],
+  "offset": 56,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 65,
+  "jp": "「麦茶でよろしいですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105070:0004",
+  "slots": [
+   4,
+   12,
+   18,
+   30,
+   38,
+   46
+  ],
+  "offset": 96,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 105,
+  "jp": "「うんうん、やっぱり夏は麦茶だよね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105070:0006",
+  "slots": [
+   6,
+   14,
+   20,
+   26,
+   32,
+   36,
+   40,
+   44,
+   50,
+   52
+  ],
+  "offset": 148,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 157,
+  "jp": "「お、俺も同じモンでいいや」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 190,
+  "jp": "「はい。ではお待ち下さい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 225,
+  "jp": "「お待たせしました、どうぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 258,
+  "jp": "「いただきま～す」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 281,
+  "jp": "「………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 296,
+  "jp": "「お味はいかがですか……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 329,
+  "jp": "「うん。とっても……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 356,
+  "jp": "「こ、これは……！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 383,
+  "jp": "「えっ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 402,
+  "jp": "「きゃっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105070:001b",
+  "slots": [
+   27
+  ],
+  "offset": 421,
+  "jp": "「妹さん、この、この麦茶は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105070:001d",
+  "slots": [
+   29
+  ],
+  "offset": 458,
+  "jp": "「は、播磨さんが真剣な眼差しで、私を見ている……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105070:001f",
+  "slots": [
+   31
+  ],
+  "offset": 513,
+  "jp": "「ど、どうしたの播磨君！？　この麦茶がどうしたと\nいうの──！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105070:0021",
+  "slots": [
+   33
+  ],
+  "offset": 583,
+  "jp": "「この麦茶は……煮出して作ったんだよな！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105070:0023",
+  "slots": [
+   35
+  ],
+  "offset": 632,
+  "jp": "「は、はい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105070:0025",
+  "slots": [
+   37
+  ],
+  "offset": 653,
+  "jp": "「す、す……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105070:0027",
+  "slots": [
+   39
+  ],
+  "offset": 672,
+  "jp": "「す？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105070:0029",
+  "slots": [
+   41
+  ],
+  "offset": 685,
+  "jp": "「すばらし──いいいっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105070:002b",
+  "slots": [
+   43
+  ],
+  "offset": 718,
+  "jp": "「え……ええっ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105070:002d",
+  "slots": [
+   45
+  ],
+  "offset": 741,
+  "jp": "「やっぱり煮出して作るのが、本当の麦茶だよな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105070:002f",
+  "slots": [
+   47
+  ],
+  "offset": 794,
+  "jp": "「そ、そうなの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105070:0030",
+  "slots": [
+   48
+  ],
+  "offset": 817,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105070:0031",
+  "slots": [
+   49
+  ],
+  "offset": 824,
+  "jp": "「麦茶って言うのは、夏の間生水をがぶ飲みしてお腹\nを壊さないように作っていたものだからね。煮出して\n作るのが、本当のやり方」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105070:0033",
+  "slots": [
+   51
+  ],
+  "offset": 951,
+  "jp": "「おお、わかってるじゃねぇか高野！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105070:0035",
+  "slots": [
+   53
+  ],
+  "offset": 992,
+  "jp": "「つまりそういうことだ、な！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105070:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1027,
+  "jp": "「は、はあ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

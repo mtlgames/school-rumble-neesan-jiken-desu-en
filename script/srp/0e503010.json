@@ -1,0 +1,436 @@
+[
+ {
+  "id": "0e503010:0000",
+  "slots": [
+   0,
+   48
+  ],
+  "offset": 0,
+  "jp": "播磨さんおろおろ",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:0001",
+  "slots": [
+   1
+  ],
+  "offset": 17,
+  "jp": "【？？？】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 28,
+  "jp": "「ぬおおお──っ！　つ、塚本ぉぉぉ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:0003",
+  "slots": [
+   3,
+   7,
+   11,
+   37,
+   41
+  ],
+  "offset": 73,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 82,
+  "jp": "「ど、どうしたんですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:0005",
+  "slots": [
+   5,
+   25
+  ],
+  "offset": 113,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 122,
+  "jp": "「どうしたもこうしたもないわよ。\nヒゲのヤツ、突然天満を見てたら叫びだして」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 202,
+  "jp": "「は、播磨さん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:0009",
+  "slots": [
+   9,
+   17,
+   21,
+   27,
+   33
+  ],
+  "offset": 225,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 234,
+  "jp": "「おお、妹さん！　天満ちゃんが、天満ちゃんが！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 287,
+  "jp": "「姉さんが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:000d",
+  "slots": [
+   13
+  ],
+  "offset": 308,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 317,
+  "jp": "「う……ん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:000f",
+  "slots": [
+   15,
+   19,
+   45
+  ],
+  "offset": 338,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 349,
+  "jp": "「えっと、これは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 376,
+  "jp": "「ああ、こんなに苦しそうな顔して……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 419,
+  "jp": "「うなされている……のかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 454,
+  "jp": "「し、しっかりするんだ、塚本ぉぉぉ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:0017",
+  "slots": [
+   23
+  ],
+  "offset": 497,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 506,
+  "jp": "「ふーん、どれどれ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 535,
+  "jp": "「なんか、うなされてるっていうより\nむしろ寝苦しいって感じね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 601,
+  "jp": "「んなこたぁねぇ！　おめぇら何考えてんだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:001d",
+  "slots": [
+   29
+  ],
+  "offset": 650,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 659,
+  "jp": "「氷まくらでも持ってくればいいのではないか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:001f",
+  "slots": [
+   31
+  ],
+  "offset": 710,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 719,
+  "jp": "「ウチワであおいであげりゃいいんじゃねぇの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 770,
+  "jp": "「アホ鳥、てめぇ！　天満ちゃんはなぁ、\nウナギ屋のうなぎじゃねぇんだぞ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:0023",
+  "slots": [
+   35,
+   39,
+   43
+  ],
+  "offset": 850,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 857,
+  "jp": "「播磨君、相当に取り乱してるわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 896,
+  "jp": "「えっ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 911,
+  "jp": "「いつもは天満のこと呼び捨てにしているのに、\n今は『天満ちゃん』って呼んでる」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:002a",
+  "slots": [
+   42
+  ],
+  "offset": 993,
+  "jp": "「そ、そういえば……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:002c",
+  "slots": [
+   44
+  ],
+  "offset": 1020,
+  "jp": "「とはいえ、こうも取り乱されると\nわずらわしいわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:002e",
+  "slots": [
+   46
+  ],
+  "offset": 1076,
+  "jp": "「た、たしかに……どうすればいんだろう？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503010:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1123,
+  "jp": "播磨さんを叩く\n落ち着かせる{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

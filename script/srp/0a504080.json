@@ -1,0 +1,397 @@
+[
+ {
+  "id": "0a504080:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   10,
+   16,
+   18,
+   24,
+   30,
+   38,
+   42,
+   48,
+   50,
+   53
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「すっかり余計なことしちゃった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 50,
+  "jp": "「でもとりあえず、播磨君が脱衣所には\n居ないということは分かったのよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 126,
+  "jp": "「じゃあ次は……あれ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504080:0006",
+  "slots": [
+   6,
+   14,
+   20,
+   26,
+   32,
+   44,
+   46
+  ],
+  "offset": 155,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 164,
+  "jp": "「ねーねー♪」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504080:0008",
+  "slots": [
+   8,
+   12,
+   22,
+   28,
+   34,
+   40
+  ],
+  "offset": 183,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 192,
+  "jp": "「もー！　しつこいなぁ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 225,
+  "jp": "「美コちゃん！　今鳥君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 256,
+  "jp": "「あっ、塚本！\nいいところで会った！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 298,
+  "jp": "「あ、天満ちゃんじゃん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504080:0011",
+  "slots": [
+   17
+  ],
+  "offset": 327,
+  "jp": "「２人とも、播磨君を……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504080:0013",
+  "slots": [
+   19
+  ],
+  "offset": 358,
+  "jp": "「その様子じゃ見つけてないよね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504080:0015",
+  "slots": [
+   21
+  ],
+  "offset": 399,
+  "jp": "「どこにもいないよ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504080:0017",
+  "slots": [
+   23
+  ],
+  "offset": 426,
+  "jp": "「こいつがうるさくて、まともに捜し回れないんだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504080:0019",
+  "slots": [
+   25
+  ],
+  "offset": 481,
+  "jp": "「今鳥君って、ほんとに美コちゃんのこと\n好きなんだねー！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504080:001b",
+  "slots": [
+   27
+  ],
+  "offset": 543,
+  "jp": "「うん、だいすき♪」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504080:001d",
+  "slots": [
+   29
+  ],
+  "offset": 568,
+  "jp": "「そーゆーんじゃねーだろ、お前のは！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504080:001f",
+  "slots": [
+   31
+  ],
+  "offset": 611,
+  "jp": "「え～？　けっこー本気なんじゃない？\nだってこんなに嫌がられてんのにめげずに\n追いかけてくるんだから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504080:0021",
+  "slots": [
+   33
+  ],
+  "offset": 716,
+  "jp": "「だよねー♪」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504080:0023",
+  "slots": [
+   35
+  ],
+  "offset": 735,
+  "jp": "「ただの馬鹿じゃねーか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504080:0024",
+  "slots": [
+   36
+  ],
+  "offset": 766,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504080:0025",
+  "slots": [
+   37
+  ],
+  "offset": 777,
+  "jp": "「いいな～、今鳥君は好きなコに\nこんなに素直に\n想いをぶつけられてさ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504080:0027",
+  "slots": [
+   39
+  ],
+  "offset": 854,
+  "jp": "「ねぇ、今鳥君、美コちゃんのどんなとこが好き？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504080:0029",
+  "slots": [
+   41
+  ],
+  "offset": 907,
+  "jp": "「なっ、塚本お前、なに聞いてんだ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504080:002b",
+  "slots": [
+   43
+  ],
+  "offset": 950,
+  "jp": "「だって知りたいんだも～ん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504080:002d",
+  "slots": [
+   45
+  ],
+  "offset": 985,
+  "jp": "「そうだねぇ……オレが美コちんのどんなところを\n好きかと言うと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504080:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1057,
+  "jp": "「美コちんのかわいーとこと、胸がおっきいとこ～♪」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504080:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1112,
+  "jp": "「今のはだめだよ～、今鳥君」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504080:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1145,
+  "jp": "「女の子は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504080:0034",
+  "slots": [
+   52
+  ],
+  "offset": 1166,
+  "jp": "胸じゃないのよ！\n顔じゃないのよ！{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

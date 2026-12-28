@@ -1,0 +1,167 @@
+[
+ {
+  "id": "0b403060:0000",
+  "slots": [
+   0,
+   4,
+   6,
+   10,
+   14,
+   16,
+   20
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「誰にも言うんじゃねぇぞ……。\n彼女は、俺の主治医だ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403060:0002",
+  "slots": [
+   2,
+   8,
+   12,
+   18
+  ],
+  "offset": 67,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 76,
+  "jp": "「主治医……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 97,
+  "jp": "「俺は原因不明の奇病に冒され、\n明日をも知れない命だった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 163,
+  "jp": "「そこで出会ったのが、先生さ……。\n彼女のおかげで、俺は命を長らえ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 239,
+  "jp": "「で、病名は……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 264,
+  "jp": "「は……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 281,
+  "jp": "「だから、その奇病の名前を聞いてるのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 326,
+  "jp": "「えーーーと……シュート肘？\n小学生の時、野球でシュートを投げすぎて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 404,
+  "jp": "「それが原因で、野球の道を断念した俺は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 453,
+  "jp": "「ウソでしょ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 474,
+  "jp": "「ハイ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

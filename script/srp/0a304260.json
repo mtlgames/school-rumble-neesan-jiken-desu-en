@@ -1,0 +1,76 @@
+[
+ {
+  "id": "0a304260:0000",
+  "slots": [
+   0,
+   4,
+   6
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304260:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「八雲、トスよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304260:0002",
+  "slots": [
+   2
+  ],
+  "offset": 32,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304260:0003",
+  "slots": [
+   3
+  ],
+  "offset": 41,
+  "jp": "「はいっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304260:0005",
+  "slots": [
+   5
+  ],
+  "offset": 58,
+  "jp": "「ナイス、トス！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304260:0007",
+  "slots": [
+   7
+  ],
+  "offset": 81,
+  "jp": "「行くわよ、奥義ペガサス・アタック！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

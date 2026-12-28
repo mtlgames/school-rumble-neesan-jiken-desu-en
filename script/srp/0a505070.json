@@ -1,0 +1,482 @@
+[
+ {
+  "id": "0a505070:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   16,
+   20,
+   22,
+   24,
+   26,
+   28,
+   38,
+   40,
+   46,
+   54,
+   58,
+   61
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「やっぱり３つの犯行は同一犯のしわざという結論ね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 64,
+  "jp": "「じゃあ今度は犯行時の状況を見直してみようよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 117,
+  "jp": "「まずは烏丸君の事件」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 144,
+  "jp": "「場所は２－Ｃの教室……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 175,
+  "jp": "「この時は、補習に来たわたしと晶ちゃんと播磨君の\n３人が見つけるまで、被害者の烏丸君は\n一人きりだったと考えられるのよね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 304,
+  "jp": "「そして、今鳥君の事件」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 333,
+  "jp": "「この時、今鳥君は美コちゃんにかかと落としを\nお見舞いされるまではわたしたちと一緒にいた……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:000e",
+  "slots": [
+   14,
+   34,
+   50
+  ],
+  "offset": 431,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 440,
+  "jp": "「もういーじゃねぇか、そのことは！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 481,
+  "jp": "「犯人がわたしたちの周辺まで来ていたと考えられる」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:0012",
+  "slots": [
+   18,
+   30
+  ],
+  "offset": 536,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 545,
+  "jp": "「そうだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 562,
+  "jp": "「そして播磨君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 585,
+  "jp": "「播磨君はわたしの部屋でやられた……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 628,
+  "jp": "「彼はトイレに行った時に１人になっただけで、あとは\nずっとわたしたちと一緒だった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:001b",
+  "slots": [
+   27
+  ],
+  "offset": 718,
+  "jp": "「ということはつまり……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:001d",
+  "slots": [
+   29
+  ],
+  "offset": 749,
+  "jp": "「……たっ、大変！　犯行現場がどんどん\nわたしたちに近くなってきてるよ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:001f",
+  "slots": [
+   31
+  ],
+  "offset": 829,
+  "jp": "「ほんとだ、やべー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:0020",
+  "slots": [
+   32
+  ],
+  "offset": 854,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:0021",
+  "slots": [
+   33
+  ],
+  "offset": 861,
+  "jp": "「言われてみればそうね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:0023",
+  "slots": [
+   35
+  ],
+  "offset": 890,
+  "jp": "「よく気づいたな、塚本！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:0024",
+  "slots": [
+   36,
+   52
+  ],
+  "offset": 921,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:0025",
+  "slots": [
+   37
+  ],
+  "offset": 930,
+  "jp": "「じゃあ、次起こるとしたら、もっと私たちの近くに\nなるってこと……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1004,
+  "jp": "「そういうことね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1031,
+  "jp": "「最後の犯行が１階と２階の距離……\n次はもっと近くなる！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:002a",
+  "slots": [
+   42,
+   48
+  ],
+  "offset": 1095,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1104,
+  "jp": "「やだ、なんだかちょっと怖い……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:002c",
+  "slots": [
+   44,
+   56
+  ],
+  "offset": 1143,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1152,
+  "jp": "「要はみんなと\nはぐれなければいいんだな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1200,
+  "jp": "「そうなるけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1225,
+  "jp": "「それじゃ、トイレにも行けないじゃない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1272,
+  "jp": "「そうだよな、播磨はトイレに行った間に\nやられたんだし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1336,
+  "jp": "「でも……トイレに行った播磨さんが、\nどうして姉さんの部屋に……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1408,
+  "jp": "「それもそうだね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1435,
+  "jp": "「さすがだ、八雲君！\nそこが事件を解く鍵に違いないぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:003b",
+  "slots": [
+   59
+  ],
+  "offset": 1495,
+  "jp": "「播磨君、なんでわたしの部屋にいたんだろう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505070:003c",
+  "slots": [
+   60
+  ],
+  "offset": 1548,
+  "jp": "犯人におびき寄せられた\nトイレで何かを発見した{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

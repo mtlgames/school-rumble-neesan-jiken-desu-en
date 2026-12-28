@@ -1,0 +1,481 @@
+[
+ {
+  "id": "0c601050:0000",
+  "slots": [
+   0,
+   4,
+   12,
+   16,
+   18,
+   20,
+   28,
+   32,
+   36,
+   46,
+   48,
+   52,
+   54,
+   59,
+   60
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「では始めるわ……。\n今朝この場所で烏丸君が倒れていた。その犯人は！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:0002",
+  "slots": [
+   2,
+   8,
+   24,
+   40
+  ],
+  "offset": 83,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 92,
+  "jp": "「犯人は……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 113,
+  "jp": "「今鳥君！！　あなたよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:0006",
+  "slots": [
+   6,
+   14
+  ],
+  "offset": 144,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 153,
+  "jp": "「おあ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 172,
+  "jp": "「えええっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:000a",
+  "slots": [
+   10
+  ],
+  "offset": 193,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 202,
+  "jp": "「おいおい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 223,
+  "jp": "「その動機はスパイス欲しさ。\nでも今鳥君はスパイスだと知らなかった！\nスタミナドリンクと勘違いしてたのね！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 336,
+  "jp": "「へ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 349,
+  "jp": "「そのうちシラを切れなくなるわ……。\nさて、スタミナドリンクを手に入れたつもりの\n今鳥君は、海に行けると聞いて大喜び。\n遊び疲れたからスパイスをガブリと飲んだわけ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 515,
+  "jp": "「もちろん今鳥君はイチコロ。自業自得よね。\nしかし！　そのスパイスを盗んだ者がいたの。\n火事場泥棒とは正にこのこと！\nそれは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 647,
+  "jp": "「播磨君！！　あなたよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:0016",
+  "slots": [
+   22,
+   30,
+   42
+  ],
+  "offset": 678,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 687,
+  "jp": "「えーーーーーーーーっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 720,
+  "jp": "「はあ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:001a",
+  "slots": [
+   26
+  ],
+  "offset": 737,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 744,
+  "jp": "「わあ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:001d",
+  "slots": [
+   29
+  ],
+  "offset": 757,
+  "jp": "「盗品を盗めば立派な犯罪なのよ、播磨君。\nだから天罰が下ったのね。……ただし！\n播磨君はスパイスのせいで気絶したんじゃないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:001f",
+  "slots": [
+   31
+  ],
+  "offset": 886,
+  "jp": "「……え……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:0021",
+  "slots": [
+   33
+  ],
+  "offset": 907,
+  "jp": "「スパイスを欲しがっている人物が\n播磨君以外にもう一人いたのよ。\nわたしの部屋に隠れた播磨君の背後に\nその人物は忍び寄ったわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:0022",
+  "slots": [
+   34,
+   56
+  ],
+  "offset": 1037,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:0023",
+  "slots": [
+   35
+  ],
+  "offset": 1048,
+  "jp": "「……半分当たってるわよ～、天満……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:0025",
+  "slots": [
+   37
+  ],
+  "offset": 1091,
+  "jp": "{T:80828080}「そしておもむろに回し蹴りを喰らわせた！\nそんなことができるのは一人だけ！{t}\nそう……花井君よ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:0026",
+  "slots": [
+   38,
+   44,
+   50
+  ],
+  "offset": 1200,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1209,
+  "jp": "{T:81828080}「むっ？」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1232,
+  "jp": "「……ええっと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1257,
+  "jp": "{T:82828080}「はーっ！？」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1284,
+  "jp": "「僕が……犯人……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1311,
+  "jp": "「言いたいことは分かってるわ。\n自分だって被害者だ……でしょ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1379,
+  "jp": "「花井君を倒したのは誰でもない……\n花井君自身なのよ！\n平たく言えば自殺！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1458,
+  "jp": "「この僕が自決か……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1487,
+  "jp": "「播磨君に対する申し訳なさがつのって\nわたしたちの尾行の隙をついて逃走！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1565,
+  "jp": "「その後どうなったかは、みんなが見たままよ。\nみんな。これが事件の真相なの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1647,
+  "jp": "{T:83828080}「……静寂が訪れたわね……\n何か……言うべきなのかしら……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601050:003a",
+  "slots": [
+   58
+  ],
+  "offset": 1719,
+  "jp": "みんなでなるべく褒める\n心を鬼にして突っ込む\n成り行きに任せる{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,139 @@
+[
+ {
+  "id": "0a405100:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   10
+  ],
+  "offset": 0,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「苦しいけど……がんばって食べよう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 56,
+  "jp": "「半分食べたんだもん、もう半分くらい平気よ……\n今やったことをもう１度繰り返せばいいんだから！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 156,
+  "jp": "「一気にいくのよ、一気に！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405100:0006",
+  "slots": [
+   6,
+   8,
+   14
+  ],
+  "offset": 189,
+  "jp": "【姉ヶ崎】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 200,
+  "jp": "「ねぇ、なんだか顔色悪いみたいだけど平気？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 249,
+  "jp": "「お腹いっぱいだったら無理しないで残して\nいいのよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405100:000b",
+  "slots": [
+   11
+  ],
+  "offset": 307,
+  "jp": "「残したいけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405100:000c",
+  "slots": [
+   12
+  ],
+  "offset": 332,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405100:000d",
+  "slots": [
+   13
+  ],
+  "offset": 341,
+  "jp": "「ダメ！　出されたものは全部食べなきゃ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405100:000f",
+  "slots": [
+   15
+  ],
+  "offset": 388,
+  "jp": "「ほんとに無理しなくていいのに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,239 @@
+[
+ {
+  "id": "0a304070:0000",
+  "slots": [
+   0,
+   12
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「八雲、ターゲットは播磨君よ！\n彼を攻めて攻めて攻めまくるのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304070:0002",
+  "slots": [
+   2,
+   4,
+   14,
+   16
+  ],
+  "offset": 79,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 88,
+  "jp": "「うん、わかった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304070:0005",
+  "slots": [
+   5,
+   17
+  ],
+  "offset": 111,
+  "jp": "「はっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304070:0006",
+  "slots": [
+   6,
+   8,
+   26
+  ],
+  "offset": 126,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 135,
+  "jp": "「来た、俺だ！\nええぃ！　ゴチャゴチャ考えるな！\n打ち返しゃいいんだよ、打ち返しゃ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 224,
+  "jp": "「オラッ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304070:000a",
+  "slots": [
+   10,
+   18,
+   24
+  ],
+  "offset": 241,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 250,
+  "jp": "「よし、行くぞ！　…………ってオイ！\n直接返してどーすんだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 316,
+  "jp": "「八雲、チャンスよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 343,
+  "jp": "「はいっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 360,
+  "jp": "「八雲君……ビーチに舞う一輪の花……美しい……\nあぁ、しまった！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304070:0014",
+  "slots": [
+   20
+  ],
+  "offset": 430,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 439,
+  "jp": "「塚本・八雲ペア、ポイント！　やるじゃない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304070:0016",
+  "slots": [
+   22
+  ],
+  "offset": 490,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 499,
+  "jp": "「ホント、やっとバレーしてるって感じね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 544,
+  "jp": "「しまった……八雲君の美しさに\nつい、見とれてしまった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304070:001b",
+  "slots": [
+   27
+  ],
+  "offset": 604,
+  "jp": "「今回ばかりは\nコイツを責める気にはなれねぇな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

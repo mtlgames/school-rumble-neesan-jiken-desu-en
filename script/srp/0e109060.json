@@ -1,0 +1,189 @@
+[
+ {
+  "id": "0e109060:0000",
+  "slots": [
+   0,
+   2,
+   20
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「花井先輩を傷つけずに入部をあきらめてもらうには\nどうしたらいいのかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 91,
+  "jp": "「……そうだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109060:0004",
+  "slots": [
+   4,
+   10,
+   14,
+   16
+  ],
+  "offset": 110,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 117,
+  "jp": "「何か妙案が浮かんだかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109060:0006",
+  "slots": [
+   6,
+   12
+  ],
+  "offset": 150,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 159,
+  "jp": "「あの……飲んでもらうお茶の量を増やせば、花井先\n輩もあきらめてくれるんじゃないかなって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109060:0008",
+  "slots": [
+   8,
+   18
+  ],
+  "offset": 253,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 262,
+  "jp": "「なるほど。花井先輩に試合放棄してもらうのね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 313,
+  "jp": "「よし。その作戦いただき」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 344,
+  "jp": "「は、はあ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 361,
+  "jp": "「では早速、お茶の準備をしよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 398,
+  "jp": "「サラ、この部屋にある茶碗を全部かき集めてきて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 451,
+  "jp": "「はい、わかりました」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 478,
+  "jp": "「本当にこれでよかったのかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,165 @@
+[
+ {
+  "id": "0b108030:0000",
+  "slots": [
+   0,
+   4,
+   16
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「塚本……おめぇは一人じゃないだろ？\n俺が助手してるってコト、忘れんなよな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108030:0002",
+  "slots": [
+   2,
+   12,
+   14
+  ],
+  "offset": 89,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 98,
+  "jp": "「播磨君……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 117,
+  "jp": "「自分一人で解決しようなんて思うなよ。\n少しは俺に頼ってくれよな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108030:0006",
+  "slots": [
+   6,
+   8,
+   10,
+   18
+  ],
+  "offset": 187,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 198,
+  "jp": "「そう……\n俺もこれまで、ひとりよがりで漫画を描いてた」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 258,
+  "jp": "「それじゃダメだってことを、\nこの絵が教えてくれたぜ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 320,
+  "jp": "「これからはもっといろんなモノを見て、\n自分の中に取り入れないとな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 392,
+  "jp": "「ごめんね、播磨君……。\nわたし、一人で勝手に突っ走っちゃって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 464,
+  "jp": "「播磨君、寂しかったんだね？\n自分も推理したかったのに、\n全部わたしが持っていっちゃったから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 561,
+  "jp": "「えーと……そーゆーワケじゃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 600,
+  "jp": "「思いっきりズレてるが……\n天満ちゃん、立ち直ったみてーだし、\nま、いっか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

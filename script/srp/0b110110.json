@@ -1,0 +1,152 @@
+[
+ {
+  "id": "0b110110:0000",
+  "slots": [
+   0,
+   4,
+   6,
+   10,
+   12
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110110:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「播拳蹴！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110110:0002",
+  "slots": [
+   2,
+   8,
+   14
+  ],
+  "offset": 28,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110110:0003",
+  "slots": [
+   3
+  ],
+  "offset": 37,
+  "jp": "「遅いっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110110:0005",
+  "slots": [
+   5
+  ],
+  "offset": 54,
+  "jp": "「なにっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110110:0007",
+  "slots": [
+   7
+  ],
+  "offset": 73,
+  "jp": "「ッ……！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110110:0009",
+  "slots": [
+   9
+  ],
+  "offset": 92,
+  "jp": "「思い知ったか！\n僕の怒りを！　八雲君の怒りを！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110110:000b",
+  "slots": [
+   11
+  ],
+  "offset": 146,
+  "jp": "「……知るかよ、ンなモン……。\nたまたま、まぐれで１発入れたくれぇで、\n調子に乗るんじゃねぇ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110110:000d",
+  "slots": [
+   13
+  ],
+  "offset": 247,
+  "jp": "「うおぉぉぉ！　必殺、播拳龍襲！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110110:000f",
+  "slots": [
+   15
+  ],
+  "offset": 288,
+  "jp": "「行くぞ！　奥義、百花虎撃！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110110:0010",
+  "slots": [
+   16
+  ],
+  "offset": 325,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110110:0011",
+  "slots": [
+   17
+  ],
+  "offset": 334,
+  "jp": "「…………！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

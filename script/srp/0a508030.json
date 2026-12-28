@@ -1,0 +1,213 @@
+[
+ {
+  "id": "0a508030:0000",
+  "slots": [
+   0,
+   2,
+   12,
+   18,
+   22
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「そーだよね！　得した、得した♪」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 48,
+  "jp": "「先生ったらおっちょこちょいだね～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508030:0004",
+  "slots": [
+   4
+  ],
+  "offset": 91,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 100,
+  "jp": "「いい先生じゃん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508030:0006",
+  "slots": [
+   6
+  ],
+  "offset": 123,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 132,
+  "jp": "「でもほんと助かったよ！\nあの先生のプリントは多い上に難しいからな～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508030:0008",
+  "slots": [
+   8,
+   14,
+   16
+  ],
+  "offset": 206,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 215,
+  "jp": "「あんなのまともにやってたら\n夏休みが台無しよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508030:000a",
+  "slots": [
+   10,
+   20
+  ],
+  "offset": 269,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 276,
+  "jp": "「先生、そろそろ気づく頃だと思うけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 323,
+  "jp": "「もし誰かが先生に言ったら、今から\nプリント増やされたりすんのかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 399,
+  "jp": "「まさか！　今さら無理でしょ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 434,
+  "jp": "「学校に取りに来いとか言われても、\n絶対行かないわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 492,
+  "jp": "「うん、わたしも行かない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 525,
+  "jp": "「代わりに天満の補習用プリントにされたりして」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 576,
+  "jp": "「え！？　それだけはやだ～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

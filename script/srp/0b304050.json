@@ -1,0 +1,160 @@
+[
+ {
+  "id": "0b304050:0000",
+  "slots": [
+   0,
+   13,
+   14
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「さぁ、がぜん盛り上がってまいりました！\n２回戦に進出するのは\n果たしてどちらのペアなのでしょうか！？\nみんながんばれーっ！　さあ、八雲サンもご一緒に！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304050:0002",
+  "slots": [
+   2
+  ],
+  "offset": 165,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 174,
+  "jp": "「えっ？　えっと……がんばって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304050:0004",
+  "slots": [
+   4
+  ],
+  "offset": 211,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 220,
+  "jp": "「花井！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304050:0006",
+  "slots": [
+   6
+  ],
+  "offset": 235,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 244,
+  "jp": "「よし！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304050:0008",
+  "slots": [
+   8
+  ],
+  "offset": 259,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 268,
+  "jp": "「来る……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304050:000a",
+  "slots": [
+   10
+  ],
+  "offset": 287,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 296,
+  "jp": "「……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304050:000c",
+  "slots": [
+   12
+  ],
+  "offset": 311,
+  "jp": "お嬢、任せた！\n俺に任せろ！\nブロックだ！{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

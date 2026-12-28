@@ -1,0 +1,397 @@
+[
+ {
+  "id": "0a303040:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   22,
+   26,
+   30,
+   34,
+   40,
+   44,
+   48,
+   52
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a303040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「あ、あそこでボディボードのレンタルやってる！\n播磨君、やろうやろう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a303040:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   20,
+   24,
+   28,
+   36,
+   50
+  ],
+  "offset": 85,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a303040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 94,
+  "jp": "「塚本、できるのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a303040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 121,
+  "jp": "「ボードに乗ってればいいんでしょ？\n浮き輪みたいなもんじゃない、へーきへーき」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a303040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 203,
+  "jp": "「まーそーかもな……おし、俺が借りてきてやるよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a303040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 256,
+  "jp": "「ありがと、播磨君」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a303040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 281,
+  "jp": "「すぐ戻るから、待ってろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a303040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 312,
+  "jp": "「はーい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a303040:000e",
+  "slots": [
+   14,
+   16,
+   18,
+   32,
+   38
+  ],
+  "offset": 327,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a303040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 338,
+  "jp": "「ボディボードかぁ……\nなんか海に来たって感じしちゃうよね～うんうん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a303040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 414,
+  "jp": "「こうして、波打ち際でたたずむ\n女子高生っていうのもなんか絵にならない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a303040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 492,
+  "jp": "「……ならないか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a303040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 517,
+  "jp": "「塚本ーーーーっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a303040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 542,
+  "jp": "「あ、播磨君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a303040:0019",
+  "slots": [
+   25
+  ],
+  "offset": 563,
+  "jp": "「危ない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a303040:001b",
+  "slots": [
+   27
+  ],
+  "offset": 580,
+  "jp": "「え？　なーにー？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a303040:001d",
+  "slots": [
+   29
+  ],
+  "offset": 605,
+  "jp": "「塚本っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a303040:001f",
+  "slots": [
+   31
+  ],
+  "offset": 622,
+  "jp": "「きゃっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a303040:0021",
+  "slots": [
+   33
+  ],
+  "offset": 639,
+  "jp": "「なぁに、急に突き飛ばして……ああっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a303040:0023",
+  "slots": [
+   35
+  ],
+  "offset": 684,
+  "jp": "「播磨君っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a303040:0025",
+  "slots": [
+   37
+  ],
+  "offset": 703,
+  "jp": "「ぶくぶくぶく……でんまぢゃーん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a303040:0027",
+  "slots": [
+   39
+  ],
+  "offset": 746,
+  "jp": "「わたしをかばって飛んできたボードに……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a303040:0029",
+  "slots": [
+   41
+  ],
+  "offset": 795,
+  "jp": "「播磨君、大丈夫？　播磨君っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a303040:002a",
+  "slots": [
+   42,
+   46
+  ],
+  "offset": 832,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a303040:002b",
+  "slots": [
+   43
+  ],
+  "offset": 841,
+  "jp": "「やべっ！　コリャ逃げるのが一番だな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a303040:002d",
+  "slots": [
+   45
+  ],
+  "offset": 884,
+  "jp": "「えっ！　これ今鳥君のボードなの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a303040:002f",
+  "slots": [
+   47
+  ],
+  "offset": 925,
+  "jp": "「天満ちゃん、あとお願いっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a303040:0031",
+  "slots": [
+   49
+  ],
+  "offset": 958,
+  "jp": "「今鳥君……逃げ足が速いなぁ…」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a303040:0033",
+  "slots": [
+   51
+  ],
+  "offset": 995,
+  "jp": "「ぶくぶく……べいぎ～～ごぼごぼ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a303040:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1038,
+  "jp": "「あ、播磨君、沈まないで～～～～っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

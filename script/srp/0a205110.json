@@ -1,0 +1,241 @@
+[
+ {
+  "id": "0a205110:0000",
+  "slots": [
+   0,
+   8,
+   12,
+   29
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205110:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「今鳥君は頼りにならないな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205110:0002",
+  "slots": [
+   2,
+   6,
+   16,
+   20,
+   24
+  ],
+  "offset": 46,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205110:0003",
+  "slots": [
+   3
+  ],
+  "offset": 55,
+  "jp": "「これからどうする？　他を当たるか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205110:0004",
+  "slots": [
+   4,
+   10,
+   14,
+   18,
+   22
+  ],
+  "offset": 98,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205110:0005",
+  "slots": [
+   5
+  ],
+  "offset": 107,
+  "jp": "「何？　これからどっか行くの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205110:0007",
+  "slots": [
+   7
+  ],
+  "offset": 144,
+  "jp": "「勘違いするなよ、遊びじゃないんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205110:0009",
+  "slots": [
+   9
+  ],
+  "offset": 185,
+  "jp": "「そうだ、今鳥君も捜査に加わってよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205110:000b",
+  "slots": [
+   11
+  ],
+  "offset": 226,
+  "jp": "「捜査？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205110:000d",
+  "slots": [
+   13
+  ],
+  "offset": 241,
+  "jp": "「うん、一緒に烏丸君を捜すの手伝ってほしいんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205110:000f",
+  "slots": [
+   15
+  ],
+  "offset": 294,
+  "jp": "「え～、なんか面倒くさそうだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205110:0011",
+  "slots": [
+   17
+  ],
+  "offset": 331,
+  "jp": "「オメーな、ちったぁ人の役に立つことしたらどうなん\nだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205110:0013",
+  "slots": [
+   19
+  ],
+  "offset": 391,
+  "jp": "「じゃあ、捜すの手伝ったら、美コちんデートしてくれ\nる？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205110:0015",
+  "slots": [
+   21
+  ],
+  "offset": 453,
+  "jp": "「な、どうして、あたしがデートなんかしなきゃならな\nいんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205110:0017",
+  "slots": [
+   23
+  ],
+  "offset": 517,
+  "jp": "「デートしてくれないなら、手伝わない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205110:0019",
+  "slots": [
+   25
+  ],
+  "offset": 560,
+  "jp": "「ああ、そんな条件を呑むくらいなら、お前の手伝い\nなんていらねーよ。なあ、塚本」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205110:001a",
+  "slots": [
+   26
+  ],
+  "offset": 644,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205110:001b",
+  "slots": [
+   27
+  ],
+  "offset": 655,
+  "jp": "「う～ん、どうしよう……。\n人手は一人でも多い方がいいんだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205110:001c",
+  "slots": [
+   28
+  ],
+  "offset": 727,
+  "jp": "美コちゃんとデートさせる\n今鳥君は諦める{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

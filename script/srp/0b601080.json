@@ -1,0 +1,63 @@
+[
+ {
+  "id": "0b601080:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「そ、そうだったのか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601080:0002",
+  "slots": [
+   2,
+   4
+  ],
+  "offset": 40,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 51,
+  "jp": "「と、ここは大袈裟に驚いてあげなきゃな。\n助手だし、俺……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 115,
+  "jp": "「なんか、先行き不安になってきたぜ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

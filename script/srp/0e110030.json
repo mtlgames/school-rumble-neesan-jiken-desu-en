@@ -1,0 +1,254 @@
+[
+ {
+  "id": "0e110030:0000",
+  "slots": [
+   0,
+   2
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「……よし。左に曲がろう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 42,
+  "jp": "「……急がなくちゃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110030:0004",
+  "slots": [
+   4,
+   8,
+   12,
+   16,
+   22,
+   26,
+   30
+  ],
+  "offset": 71,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 80,
+  "jp": "「きゃっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110030:0006",
+  "slots": [
+   6,
+   10
+  ],
+  "offset": 99,
+  "jp": "【？？？】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 110,
+  "jp": "「おわっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 129,
+  "jp": "「痛……っ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 146,
+  "jp": "「バカ野郎！！　急にぶつかりやがって、危ねぇじゃ\nねぇかっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 214,
+  "jp": "「ご、ごめんなさい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110030:000e",
+  "slots": [
+   14,
+   18,
+   20,
+   24,
+   28
+  ],
+  "offset": 243,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 252,
+  "jp": "「ったく、廊下は走る場所じゃねぇんだぞ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 301,
+  "jp": "「……播磨、さん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 326,
+  "jp": "「おう、俺ぁ播磨拳児だ……って……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 367,
+  "jp": "「ア、アンタは塚本の妹さん……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 406,
+  "jp": "「はあ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110030:0019",
+  "slots": [
+   25
+  ],
+  "offset": 423,
+  "jp": "「す、すまねぇ！　いきなりぶつかっちまって！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110030:001b",
+  "slots": [
+   27
+  ],
+  "offset": 474,
+  "jp": "「いえ、こちらこそ前をよく見ていなくて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110030:001d",
+  "slots": [
+   29
+  ],
+  "offset": 519,
+  "jp": "「ケガぁねぇか！？　どっか痛くねぇか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110030:001f",
+  "slots": [
+   31
+  ],
+  "offset": 566,
+  "jp": "「はい、だいじょうぶです……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

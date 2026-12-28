@@ -1,0 +1,281 @@
+[
+ {
+  "id": "0e501010:0000",
+  "slots": [
+   0,
+   36
+  ],
+  "offset": 0,
+  "jp": "播磨さんと自宅へ",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501010:0001",
+  "slots": [
+   1
+  ],
+  "offset": 17,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 26,
+  "jp": "「う～ん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501010:0003",
+  "slots": [
+   3,
+   9,
+   13,
+   17,
+   23,
+   27,
+   31
+  ],
+  "offset": 45,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 54,
+  "jp": "「姉さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501010:0005",
+  "slots": [
+   5,
+   7,
+   11,
+   15,
+   19,
+   21,
+   25,
+   29,
+   33
+  ],
+  "offset": 73,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 82,
+  "jp": "「待ってろよ、塚本。もうじき家に着くからな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 131,
+  "jp": "「たしかこの道をまっすぐだったな、妹さん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 178,
+  "jp": "「は、はい。あと２、３分だと思います」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 221,
+  "jp": "「わかった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 238,
+  "jp": "「あの、播磨さん……姉さん重くないですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 287,
+  "jp": "「ああ、だいじょうぶ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 314,
+  "jp": "「ただいま」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 331,
+  "jp": "「お、おじゃまするぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 358,
+  "jp": "「ふぅ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 375,
+  "jp": "「あ、あの……部屋に上がっていただけますか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 426,
+  "jp": "「い、いや、滅相もねぇぜ！　俺はここで……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 475,
+  "jp": "「いえ、その……私一人では\n姉さんを部屋まで\n連れて行けそうにもないので……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 556,
+  "jp": "「あ……ああ。そ、そりゃあそうだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 597,
+  "jp": "「とりあえず居間に布団を敷きますから、\nそこまで運んでもらえますか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 671,
+  "jp": "「おう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501010:0023",
+  "slots": [
+   35
+  ],
+  "offset": 684,
+  "jp": "声をかける\n声をかけない{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,293 @@
+[
+ {
+  "id": "0e503020:0000",
+  "slots": [
+   0,
+   2,
+   14
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「これだけ取り乱していると、私が説得しても\n聞いてもらえないだろうな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 89,
+  "jp": "「となると、ここはやっぱり緊急手段を……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503020:0004",
+  "slots": [
+   4,
+   8,
+   12,
+   18,
+   34
+  ],
+  "offset": 136,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 143,
+  "jp": "「……はい、これ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503020:0006",
+  "slots": [
+   6,
+   10,
+   20,
+   26,
+   30
+  ],
+  "offset": 166,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 175,
+  "jp": "「た、高野先輩？　これって、お盆……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 218,
+  "jp": "「背後に回って、首筋にまっすぐ打ち下ろす感じで」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 271,
+  "jp": "「う、打ち下ろすって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 298,
+  "jp": "「インパクトの瞬間に、手首のスナップを利かすのも\n忘れないでね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 366,
+  "jp": "「つ、つまりこのお盆を使って、\n播磨さんを叩けということなのかな……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503020:0010",
+  "slots": [
+   16,
+   22,
+   24,
+   28,
+   32,
+   36
+  ],
+  "offset": 442,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 451,
+  "jp": "「ぬぅおおおお～っ……天満ちゃ～ん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 496,
+  "jp": "「さあ、早く」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 515,
+  "jp": "「……ごめんなさい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503020:0017",
+  "slots": [
+   23
+  ],
+  "offset": 542,
+  "jp": "「ぬおっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503020:0019",
+  "slots": [
+   25
+  ],
+  "offset": 561,
+  "jp": "「お、俺はいったい……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503020:001b",
+  "slots": [
+   27
+  ],
+  "offset": 592,
+  "jp": "「播磨さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503020:001d",
+  "slots": [
+   29
+  ],
+  "offset": 613,
+  "jp": "「俺はいったい、何をしていたんだ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503020:001f",
+  "slots": [
+   31
+  ],
+  "offset": 658,
+  "jp": "「播磨さん、正気に戻ってくれたんですね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503020:0021",
+  "slots": [
+   33
+  ],
+  "offset": 703,
+  "jp": "「い、妹さん……俺はどうなっていたんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503020:0023",
+  "slots": [
+   35
+  ],
+  "offset": 748,
+  "jp": "「天満がうなされているのを見て、\n相当に取り乱していたんだよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503020:0025",
+  "slots": [
+   37
+  ],
+  "offset": 814,
+  "jp": "「そ、そうか……なんかみっともないところを\n見せちまったな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

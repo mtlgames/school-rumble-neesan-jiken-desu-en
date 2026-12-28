@@ -1,0 +1,228 @@
+[
+ {
+  "id": "0e109050:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「やっぱり、入部試験なんてやめてもらおう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109050:0002",
+  "slots": [
+   2,
+   10,
+   14,
+   26
+  ],
+  "offset": 62,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 71,
+  "jp": "「高野先輩、やっぱりこんなことやめましょう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109050:0004",
+  "slots": [
+   4,
+   8,
+   12,
+   16,
+   18,
+   24
+  ],
+  "offset": 120,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 127,
+  "jp": "「………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109050:0006",
+  "slots": [
+   6,
+   20,
+   22
+  ],
+  "offset": 142,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 151,
+  "jp": "「八雲……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 168,
+  "jp": "「本当にそれでいいのかな、八雲？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 207,
+  "jp": "「えっ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 222,
+  "jp": "「ここでびしっとけじめをつけておかないと、花井君\nはキミのことをこの先ずっと追い掛け回すぞ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 320,
+  "jp": "「そ、そんな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 343,
+  "jp": "「この入部試験を通して、彼にしょせんはかなわぬ恋\nだと教えてあげるのが、私たちのつとめだと思うのだ\nが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 454,
+  "jp": "「サラ、キミはどう思う？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 485,
+  "jp": "「え？　わ、私ですか？　うーん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 526,
+  "jp": "「たしかに諦めさせた方が八雲のためにも、花井先輩\nのためにもいいような気が……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 610,
+  "jp": "「……決まりだな。試験続行だ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 645,
+  "jp": "「は、はあ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

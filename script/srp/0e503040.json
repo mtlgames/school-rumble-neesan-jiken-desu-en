@@ -1,0 +1,348 @@
+[
+ {
+  "id": "0e503040:0000",
+  "slots": [
+   0,
+   37
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「……すう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503040:0002",
+  "slots": [
+   2,
+   16,
+   20,
+   32
+  ],
+  "offset": 30,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 39,
+  "jp": "「どうやら塚本のほうも落ち着いたみたいだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503040:0004",
+  "slots": [
+   4,
+   30
+  ],
+  "offset": 88,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 97,
+  "jp": "「まったく、どこまで人騒がせなのかしら」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503040:0006",
+  "slots": [
+   6,
+   12,
+   22
+  ],
+  "offset": 142,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 151,
+  "jp": "「しかし、いつになったら彼女は起きるのだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503040:0008",
+  "slots": [
+   8,
+   14,
+   18
+  ],
+  "offset": 200,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 209,
+  "jp": "「やっぱり目覚めるにはキスだよ、キ・ス！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503040:000a",
+  "slots": [
+   10
+  ],
+  "offset": 256,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 263,
+  "jp": "「まぁ、お約束だな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 288,
+  "jp": "「キス！？　だ、誰がするのだ、いったい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 335,
+  "jp": "「はーい、オレ、やりまーす♪」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 370,
+  "jp": "「ちょ、ちょっと待ちなよ！　なんであんたが」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 419,
+  "jp": "「おっ、もしかして美コちん、妬いてる？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 464,
+  "jp": "「だだだ、誰が妬いてるだって！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 503,
+  "jp": "「あー、今鳥にやらせるくらいなら\nこの僕がだな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503040:0018",
+  "slots": [
+   24,
+   28
+  ],
+  "offset": 559,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503040:0019",
+  "slots": [
+   25
+  ],
+  "offset": 568,
+  "jp": "「……てめえら、いい加減にしやがれぇぇ──っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503040:001a",
+  "slots": [
+   26
+  ],
+  "offset": 623,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503040:001b",
+  "slots": [
+   27
+  ],
+  "offset": 632,
+  "jp": "「は、播磨さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503040:001d",
+  "slots": [
+   29
+  ],
+  "offset": 657,
+  "jp": "「さっきから聞いてりゃあ、\nあーだこーだと好き勝手言いやがって！\nおめぇら本当に塚本の友達かよ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503040:001f",
+  "slots": [
+   31
+  ],
+  "offset": 760,
+  "jp": "「そんなこといっても、ねぇ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503040:0021",
+  "slots": [
+   33
+  ],
+  "offset": 793,
+  "jp": "「ああ。塚本が起きないことには」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503040:0022",
+  "slots": [
+   34
+  ],
+  "offset": 830,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503040:0023",
+  "slots": [
+   35
+  ],
+  "offset": 841,
+  "jp": "「たしかに、姉さんが起きてくれないと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503040:0024",
+  "slots": [
+   36
+  ],
+  "offset": 888,
+  "jp": "姉さんに話しかける\nそのままにしておく{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

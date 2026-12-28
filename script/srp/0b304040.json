@@ -1,0 +1,187 @@
+[
+ {
+  "id": "0b304040:0000",
+  "slots": [
+   0,
+   14,
+   16
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「ここはフェイントで……。\nほっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304040:0002",
+  "slots": [
+   2,
+   10
+  ],
+  "offset": 51,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 60,
+  "jp": "「さぁ、播磨君ペアの攻撃……、\nああっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304040:0004",
+  "slots": [
+   4,
+   18
+  ],
+  "offset": 108,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 117,
+  "jp": "「何っ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304040:0006",
+  "slots": [
+   6,
+   8
+  ],
+  "offset": 134,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 143,
+  "jp": "「えっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 160,
+  "jp": "「何だ、今の……！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 187,
+  "jp": "「ま、曲がった……！？\n曲がりました！　まるでフォークボールです！\n播磨君のフォークボールサーブが決まりました！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304040:000c",
+  "slots": [
+   12
+  ],
+  "offset": 304,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 313,
+  "jp": "「すごい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 332,
+  "jp": "「見ててくれたか、天満ちゃん……！\n今のサーブは、名付けて\n『愛のミラクル播拳サーブ・好きだ天満ちゃん』だ！\nまぐれだったけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 466,
+  "jp": "「受け止めてくれ、俺の熱い思いを！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 507,
+  "jp": "「クソッ！　播磨め……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

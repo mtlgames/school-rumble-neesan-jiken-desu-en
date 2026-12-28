@@ -1,0 +1,102 @@
+[
+ {
+  "id": "0d404110:0000",
+  "slots": [
+   0,
+   8,
+   11
+  ],
+  "offset": 0,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404110:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「か、間一髪っ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404110:0002",
+  "slots": [
+   2,
+   4,
+   6
+  ],
+  "offset": 32,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404110:0003",
+  "slots": [
+   3
+  ],
+  "offset": 41,
+  "jp": "「まだまだぁ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404110:0005",
+  "slots": [
+   5
+  ],
+  "offset": 62,
+  "jp": "「たあぁぁぁぁぁぁっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404110:0007",
+  "slots": [
+   7
+  ],
+  "offset": 89,
+  "jp": "「いつまで逃げてるんですか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404110:0009",
+  "slots": [
+   9
+  ],
+  "offset": 126,
+  "jp": "「くっ、くそ～っ、キリがねーぞ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404110:000a",
+  "slots": [
+   10
+  ],
+  "offset": 167,
+  "jp": "かわし続ける\n攻撃に転じる{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

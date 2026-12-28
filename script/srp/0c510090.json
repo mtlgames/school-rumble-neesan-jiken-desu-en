@@ -1,0 +1,506 @@
+[
+ {
+  "id": "0c510090:0000",
+  "slots": [
+   0,
+   6,
+   10,
+   16,
+   20,
+   22,
+   24,
+   36,
+   40,
+   44,
+   62
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「うーん……だんだん頭が冴えてきたわ。\n何かがひらめきそう……何かが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:0002",
+  "slots": [
+   2,
+   30
+  ],
+  "offset": 87,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 96,
+  "jp": "「あの……姉さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:0004",
+  "slots": [
+   4,
+   12,
+   26
+  ],
+  "offset": 123,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 134,
+  "jp": "「……八雲ったら、さっきから\n何を話そうとしてるのかしら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 200,
+  "jp": "「ああっ、これは！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:0008",
+  "slots": [
+   8,
+   18,
+   34,
+   52
+  ],
+  "offset": 225,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 234,
+  "jp": "「どーした、塚本？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 259,
+  "jp": "「花井君が何か握り締めてると思ったら\nこ、これ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 313,
+  "jp": "「ビン？　……スパイスのビン！？\nヒゲが持ってたのと似てるわね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:000e",
+  "slots": [
+   14,
+   28,
+   48
+  ],
+  "offset": 385,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 394,
+  "jp": "「それはッ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 415,
+  "jp": "「みんな、よく見て。『２－Ｃ』……これは花井君が\n{T:FD818080}残したダイニングメッセージに違いないわ」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:0013",
+  "slots": [
+   19
+  ],
+  "offset": 517,
+  "jp": "「いや、死んでねーから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:0015",
+  "slots": [
+   21
+  ],
+  "offset": 546,
+  "jp": "「２－Ｃと言えば２年Ｃ組……\nわたしたちのクラス……\n思えばすべての始まりは、あの教室なのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:0017",
+  "slots": [
+   23
+  ],
+  "offset": 645,
+  "jp": "「そして、こんなセオリーがあるわ……。\nそう、真犯人は……犯行現場に戻る！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:0019",
+  "slots": [
+   25
+  ],
+  "offset": 725,
+  "jp": "「ついに来たようね……事件解決の瞬間が！\nさあ、行きましょ！！　２年Ｃ組に！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:001b",
+  "slots": [
+   27
+  ],
+  "offset": 807,
+  "jp": "「学校に……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:001d",
+  "slots": [
+   29
+  ],
+  "offset": 826,
+  "jp": "「ん～、塚本がそう言うなら、まあ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:001f",
+  "slots": [
+   31
+  ],
+  "offset": 869,
+  "jp": "「……姉さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:0020",
+  "slots": [
+   32,
+   38,
+   46,
+   50,
+   56,
+   60
+  ],
+  "offset": 892,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:0021",
+  "slots": [
+   33
+  ],
+  "offset": 901,
+  "jp": "「お～ッ、みーんなー。今度は何の相談～？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:0023",
+  "slots": [
+   35
+  ],
+  "offset": 948,
+  "jp": "{T:FE818080}「オメーは何回姿を消しゃー気が済むんだ！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:0025",
+  "slots": [
+   37
+  ],
+  "offset": 1003,
+  "jp": "「今鳥君も学校に行くのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1036,
+  "jp": "「はあ～？　なんでー？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1065,
+  "jp": "「愛理ちゃんもいいわよね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:002a",
+  "slots": [
+   42,
+   58
+  ],
+  "offset": 1098,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1107,
+  "jp": "「そうね。私は天満に賛成よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1140,
+  "jp": "「わーい、ありがと愛理ちゃん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1177,
+  "jp": "{T:FF818080}「やーだね、オレ、もー帰ろーっと」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1224,
+  "jp": "「おい小僧……ここまで来ちまったんだ。\n最後まで付き合うのがスジだろーが」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1302,
+  "jp": "「んあ～？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1319,
+  "jp": "「今鳥～、今さらダダこねんなよ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:0036",
+  "slots": [
+   54
+  ],
+  "offset": 1358,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1365,
+  "jp": "「みんな行くつもりだし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1394,
+  "jp": "「って、オレ待ちなワケ？　スゲー不利？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:003b",
+  "slots": [
+   59
+  ],
+  "offset": 1439,
+  "jp": "「うん……不利かもね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:003d",
+  "slots": [
+   61
+  ],
+  "offset": 1466,
+  "jp": "「……はいはい、分かったよ。行くよー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510090:003f",
+  "slots": [
+   63
+  ],
+  "offset": 1509,
+  "jp": "「よーし！\nではさっそく登校しましょー！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

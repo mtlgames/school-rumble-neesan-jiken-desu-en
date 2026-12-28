@@ -1,0 +1,104 @@
+[
+ {
+  "id": "0a405120:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10,
+   12
+  ],
+  "offset": 0,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405120:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「ふぅ……食べられるだけ食べたけど……\nも……もう限界……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405120:0003",
+  "slots": [
+   3
+  ],
+  "offset": 75,
+  "jp": "「そろそろダウンかも……食べられてあと１皿……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405120:0005",
+  "slots": [
+   5
+  ],
+  "offset": 128,
+  "jp": "「どうしよう……\nまだ疑惑のスパイスは見つかっていないのに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405120:0007",
+  "slots": [
+   7
+  ],
+  "offset": 196,
+  "jp": "「ああっ！\nいくら食べても破裂しない強靭な胃袋がほしい！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405120:0009",
+  "slots": [
+   9
+  ],
+  "offset": 260,
+  "jp": "「烏丸君……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405120:000b",
+  "slots": [
+   11
+  ],
+  "offset": 279,
+  "jp": "「烏丸君待っててね、\nぜったいわたしが助けてあげるから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405120:000d",
+  "slots": [
+   13
+  ],
+  "offset": 343,
+  "jp": "「よおし……\nじゃあ残りの力をふりしぼってあと１軒回るぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,126 @@
+[
+ {
+  "id": "0b401020:0000",
+  "slots": [
+   0,
+   4,
+   8
+  ],
+  "offset": 0,
+  "jp": "【主人公】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「クッソー！！\n俺と付き合ってくれないなら、\nここから飛び降りてやる！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401020:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 86,
+  "jp": "【ヒロイン】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 99,
+  "jp": "「わぁ……♪\nキミもダイビングにチャレンジするんだね♪」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 159,
+  "jp": "「は……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 176,
+  "jp": "「それじゃ、おっ先ぃ～～～っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 213,
+  "jp": "「……って、いつの間に崖！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401020:000a",
+  "slots": [
+   10,
+   12
+  ],
+  "offset": 248,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 259,
+  "jp": "「ア、アホか、俺は……。\nいつから不条理漫画になったんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 321,
+  "jp": "「そもそも、付き合ってくれなきゃ飛び降りるなんて、\n男として最悪だぜ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

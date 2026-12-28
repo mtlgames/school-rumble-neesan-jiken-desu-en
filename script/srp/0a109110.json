@@ -1,0 +1,89 @@
+[
+ {
+  "id": "0a109110:0000",
+  "slots": [
+   0,
+   4,
+   8
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109110:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「これを辿れば犯人のところへ行き着くはず」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109110:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 56,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109110:0003",
+  "slots": [
+   3
+  ],
+  "offset": 65,
+  "jp": "「やっと捜査に光が差してきたぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109110:0005",
+  "slots": [
+   5
+  ],
+  "offset": 102,
+  "jp": "「急ごう！\n犯人はまだそんなに遠くまで行ってないはず！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109110:0007",
+  "slots": [
+   7
+  ],
+  "offset": 162,
+  "jp": "「よっしゃあ、追跡開始だ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109110:0009",
+  "slots": [
+   9
+  ],
+  "offset": 195,
+  "jp": "「レッツ・ゴー！！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

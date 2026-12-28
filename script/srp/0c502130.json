@@ -1,0 +1,285 @@
+[
+ {
+  "id": "0c502130:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502130:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「こうして話してみると、\nちょっと本格的な気分になるわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502130:0002",
+  "slots": [
+   2,
+   16,
+   26
+  ],
+  "offset": 71,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502130:0003",
+  "slots": [
+   3
+  ],
+  "offset": 80,
+  "jp": "「もともと本格的よぉ～っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502130:0004",
+  "slots": [
+   4,
+   20,
+   28
+  ],
+  "offset": 113,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502130:0005",
+  "slots": [
+   5
+  ],
+  "offset": 122,
+  "jp": "「ああ……そーだよな。そーそー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502130:0006",
+  "slots": [
+   6
+  ],
+  "offset": 159,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502130:0007",
+  "slots": [
+   7
+  ],
+  "offset": 168,
+  "jp": "「オメーがいっとテレビに集中できねーんだよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502130:0008",
+  "slots": [
+   8,
+   12,
+   22
+  ],
+  "offset": 219,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502130:0009",
+  "slots": [
+   9
+  ],
+  "offset": 230,
+  "jp": "「え、なに……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502130:000a",
+  "slots": [
+   10
+  ],
+  "offset": 253,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502130:000b",
+  "slots": [
+   11
+  ],
+  "offset": 262,
+  "jp": "「つ、つい夢中になって我を忘れた……。\nさすが八雲君のテレビと言うべきか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502130:000d",
+  "slots": [
+   13
+  ],
+  "offset": 344,
+  "jp": "「戻って来たわ……騒々しいわね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502130:000e",
+  "slots": [
+   14,
+   24
+  ],
+  "offset": 385,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502130:000f",
+  "slots": [
+   15
+  ],
+  "offset": 394,
+  "jp": "「あの……お茶の仕度ができました」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502130:0011",
+  "slots": [
+   17
+  ],
+  "offset": 433,
+  "jp": "「わあーい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502130:0012",
+  "slots": [
+   18
+  ],
+  "offset": 452,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502130:0013",
+  "slots": [
+   19
+  ],
+  "offset": 459,
+  "jp": "「どうぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502130:0015",
+  "slots": [
+   21
+  ],
+  "offset": 474,
+  "jp": "「サンキュ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502130:0017",
+  "slots": [
+   23
+  ],
+  "offset": 493,
+  "jp": "「これで全員揃って……あら？\nヒゲがいないわね……帰ったのかしら」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502130:0019",
+  "slots": [
+   25
+  ],
+  "offset": 563,
+  "jp": "「あら……播磨さんは……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502130:001b",
+  "slots": [
+   27
+  ],
+  "offset": 596,
+  "jp": "「にぎやかになってきたねー。\nさっきの話は後回しにしましょー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502130:001d",
+  "slots": [
+   29
+  ],
+  "offset": 662,
+  "jp": "「え……また何か始めるのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

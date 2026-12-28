@@ -1,0 +1,141 @@
+[
+ {
+  "id": "0e502090:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   10,
+   12,
+   14,
+   16
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「そろそろ、お湯も沸くかな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502090:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 44,
+  "jp": "【？？？】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 55,
+  "jp": "「……ぬ、ぬぅおおおおおお──っ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 98,
+  "jp": "「えっ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 117,
+  "jp": "「ぬぬぬぬ、ぬおおおおおお──っ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 160,
+  "jp": "「こ、この声は……播磨さん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 195,
+  "jp": "「何があったんだろう……行ってみよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 238,
+  "jp": "「あ……いけない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 261,
+  "jp": "「ガスの火を止めて……と」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 292,
+  "jp": "「消火確認。さあ、行こう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

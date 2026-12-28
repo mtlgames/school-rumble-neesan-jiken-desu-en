@@ -1,0 +1,404 @@
+[
+ {
+  "id": "0a401070:0000",
+  "slots": [
+   0,
+   6,
+   10,
+   12,
+   16,
+   24,
+   30,
+   36,
+   46,
+   49
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「よ～し！\n犯人の目的もハッキリしたことだし、さっさと犯人を\nとっ捕まえるぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401070:0002",
+  "slots": [
+   2,
+   38
+  ],
+  "offset": 92,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 103,
+  "jp": "「烏丸君、絶対に助けてあげるからね！　そして……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401070:0004",
+  "slots": [
+   4,
+   8
+  ],
+  "offset": 158,
+  "jp": "【烏丸】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 167,
+  "jp": "「危ないところをありがとう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 200,
+  "jp": "「ううん、いいの。\nあなたのためなら、たとえ火の中、水の中！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 266,
+  "jp": "「塚本さん、どうしてそこまで……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 305,
+  "jp": "「だってわたし、あなたのことがす……す……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 354,
+  "jp": "「よし！！　これっきゃない！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401070:000e",
+  "slots": [
+   14,
+   20,
+   22,
+   34,
+   42
+  ],
+  "offset": 391,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 400,
+  "jp": "「なにか余計なこと考えたわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 435,
+  "jp": "「ねぇ、誰かカレー職人で心当たりはない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401070:0012",
+  "slots": [
+   18,
+   26
+  ],
+  "offset": 482,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 489,
+  "jp": "「ない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 502,
+  "jp": "「あっさり言ったわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 529,
+  "jp": "「だいたい心当たりも何も、推理するには材料が少なす\nぎるわよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 597,
+  "jp": "「そんなことないよ。烏丸君がカレーのスパイス漬けに\nなってただけでもう充分！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401070:001b",
+  "slots": [
+   27
+  ],
+  "offset": 679,
+  "jp": "「いつの間に彼はスパイス漬けになったんだろね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401070:001c",
+  "slots": [
+   28
+  ],
+  "offset": 730,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401070:001d",
+  "slots": [
+   29
+  ],
+  "offset": 739,
+  "jp": "「でもカレー職人ったって、腐るほどいるじゃねぇか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401070:001f",
+  "slots": [
+   31
+  ],
+  "offset": 794,
+  "jp": "「まずは近所にしぼって捜査しようよ！\n手がかりはきっとあるはずだよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401070:0020",
+  "slots": [
+   32,
+   40,
+   44
+  ],
+  "offset": 868,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401070:0021",
+  "slots": [
+   33
+  ],
+  "offset": 877,
+  "jp": "「賛成」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401070:0023",
+  "slots": [
+   35
+  ],
+  "offset": 890,
+  "jp": "「ええ！？　八雲、本気？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401070:0025",
+  "slots": [
+   37
+  ],
+  "offset": 921,
+  "jp": "「八雲、ありがとーーー！！\nやっぱり持つべきものは妹だねっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401070:0027",
+  "slots": [
+   39
+  ],
+  "offset": 987,
+  "jp": "「その気持ちに応えて、お姉ちゃんはがんばるぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401070:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1040,
+  "jp": "「その辺うろつけば、烏丸さんいると思う」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401070:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1085,
+  "jp": "「な～るほど」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401070:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1104,
+  "jp": "「どうやって分けるの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401070:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1133,
+  "jp": "「そうねぇ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401070:0030",
+  "slots": [
+   48
+  ],
+  "offset": 1154,
+  "jp": "わたしが決める\nそれぞれ好きな所に行く{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

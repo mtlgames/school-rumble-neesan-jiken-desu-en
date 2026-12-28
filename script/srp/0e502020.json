@@ -1,0 +1,243 @@
+[
+ {
+  "id": "0e502020:0000",
+  "slots": [
+   0,
+   10,
+   22
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「高野先輩に話しかけてみよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502020:0002",
+  "slots": [
+   2,
+   6,
+   8,
+   14,
+   18,
+   28
+  ],
+  "offset": 46,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 55,
+  "jp": "「あの、高野先輩」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502020:0004",
+  "slots": [
+   4,
+   12,
+   16,
+   20,
+   24,
+   26,
+   30
+  ],
+  "offset": 78,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 85,
+  "jp": "「ん……なにかな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 108,
+  "jp": "「あの、朝から気になっていたのですが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 155,
+  "jp": "「どうして姉さんが烏丸さんのことを聞いたときに、\n知らないって答えたのですか……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 243,
+  "jp": "「やっぱり、聞いちゃいけないことだったかな……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 298,
+  "jp": "「……知りたい？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 321,
+  "jp": "「は、はあ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 342,
+  "jp": "「そのことを知ることによって、もう二度と\n平穏な日常生活に後戻りできなくなるとしても？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 434,
+  "jp": "「えっ？　そ、それは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 465,
+  "jp": "「ふふ……なーんてね。冗談」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502020:0017",
+  "slots": [
+   23
+  ],
+  "offset": 498,
+  "jp": "「今の高野先輩の眼、\nとても冗談を言っているようには見えなかった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502020:0019",
+  "slots": [
+   25
+  ],
+  "offset": 572,
+  "jp": "「そのうち事実は明らかになるから……そのうちね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502020:001b",
+  "slots": [
+   27
+  ],
+  "offset": 625,
+  "jp": "「それまではこの状況を楽しみなさい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502020:001d",
+  "slots": [
+   29
+  ],
+  "offset": 666,
+  "jp": "「そ、そうですか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502020:001f",
+  "slots": [
+   31
+  ],
+  "offset": 693,
+  "jp": "「そういうこと」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

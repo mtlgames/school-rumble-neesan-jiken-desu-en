@@ -1,0 +1,293 @@
+[
+ {
+  "id": "0d404100:0000",
+  "slots": [
+   0,
+   4,
+   36
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「何！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404100:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   18,
+   22,
+   26,
+   30,
+   34
+  ],
+  "offset": 24,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 33,
+  "jp": "「そこまでだ、周防！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 60,
+  "jp": "「花井……どうしてここに！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 95,
+  "jp": "「どうして……ではないっ。\n夏休み中の学校で果たし合いなど、同門として見過ごす\nわけにはいかないのだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404100:0008",
+  "slots": [
+   8,
+   12,
+   16,
+   20,
+   24,
+   28
+  ],
+  "offset": 202,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 211,
+  "jp": "「邪魔しないでください、花井さん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404100:000b",
+  "slots": [
+   11
+  ],
+  "offset": 252,
+  "jp": "「そういうわけにはいかない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404100:000d",
+  "slots": [
+   13
+  ],
+  "offset": 287,
+  "jp": "「なら、花井さんも……私の敵です！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404100:000f",
+  "slots": [
+   15
+  ],
+  "offset": 328,
+  "jp": "「ムダだ。この僕にタックルなど通用せんっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404100:0011",
+  "slots": [
+   17
+  ],
+  "offset": 375,
+  "jp": "「は、は、離してください！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404100:0013",
+  "slots": [
+   19
+  ],
+  "offset": 410,
+  "jp": "「僕も女性に対してこんなことはしたくないのだ。\nこの場を引くと約束してくれれば、すぐに離そう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404100:0015",
+  "slots": [
+   21
+  ],
+  "offset": 508,
+  "jp": "「そ、それは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404100:0017",
+  "slots": [
+   23
+  ],
+  "offset": 531,
+  "jp": "「周防の拳はこんなことをするためにあるのではない。\nすまないが、引いてくれたまえ、一条君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404100:0019",
+  "slots": [
+   25
+  ],
+  "offset": 627,
+  "jp": "「でも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404100:001b",
+  "slots": [
+   27
+  ],
+  "offset": 644,
+  "jp": "「一条君！！！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404100:001d",
+  "slots": [
+   29
+  ],
+  "offset": 667,
+  "jp": "「は、はい……分かりました」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404100:001f",
+  "slots": [
+   31
+  ],
+  "offset": 700,
+  "jp": "「よろしい！\n行きたまえっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404100:0020",
+  "slots": [
+   32
+  ],
+  "offset": 732,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404100:0021",
+  "slots": [
+   33
+  ],
+  "offset": 743,
+  "jp": "「花井……お前って……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404100:0023",
+  "slots": [
+   35
+  ],
+  "offset": 772,
+  "jp": "「何をボーッとしている？　僕たちも帰るぞ、周防」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404100:0025",
+  "slots": [
+   37
+  ],
+  "offset": 825,
+  "jp": "「あ……ああ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

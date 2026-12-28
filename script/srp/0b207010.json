@@ -1,0 +1,696 @@
+[
+ {
+  "id": "0b207010:0000",
+  "slots": [
+   0,
+   98,
+   99
+  ],
+  "offset": 0,
+  "jp": "最悪の勘違い",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:0001",
+  "slots": [
+   1,
+   3,
+   5,
+   7,
+   9,
+   17,
+   19,
+   35,
+   37,
+   39,
+   41,
+   59,
+   61,
+   63,
+   89,
+   91,
+   93
+  ],
+  "offset": 13,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 24,
+  "jp": "「おっ！\nピョートルが天満ちゃんを地面に降ろすぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 80,
+  "jp": "「やっぱ、あいつは俺の考えが分かってるぜ。\nあとでご褒美のキャベツ、買ってやるからな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 170,
+  "jp": "「天満ちゃんは……？\nまだ俺に気づいてないみてぇだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 228,
+  "jp": "「だが、それもまたよし！\nひとりたたずむ君をいきなり抱き締めて、\nサプライズ　アンド　ラブさ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 327,
+  "jp": "「天満ちゃん！\n俺の想いを受け止めてくれっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:000b",
+  "slots": [
+   11,
+   15,
+   21,
+   27,
+   33,
+   49,
+   53,
+   57,
+   65,
+   69,
+   73,
+   75,
+   79,
+   81,
+   95
+  ],
+  "offset": 379,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 388,
+  "jp": "「やっと見つけたぜ！\n心配させやがって、このヤロー……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:000d",
+  "slots": [
+   13,
+   23,
+   25,
+   31,
+   43,
+   45,
+   47,
+   51,
+   55,
+   67,
+   71,
+   77,
+   83,
+   85,
+   87
+  ],
+  "offset": 448,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 457,
+  "jp": "「誰が誰に心配させたっていうの……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 500,
+  "jp": "「あれ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 519,
+  "jp": "「………………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 540,
+  "jp": "「えーと、目の前の状況を整理すると……\n俺が抱き締めているのは天満ちゃんじゃなくて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 632,
+  "jp": "{T:F3808080}「お嬢……どーしておめーが……？」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 679,
+  "jp": "「それはこっちのセリフよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 714,
+  "jp": "「とりあえず、\nこの腕、離してもらえるかしら……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 770,
+  "jp": "「あ……はい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:001d",
+  "slots": [
+   29
+  ],
+  "offset": 793,
+  "jp": "【★　　】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 804,
+  "jp": "「――五分経過」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 825,
+  "jp": "{T:F4808080}「……で、どうしてあんなコトしたか、\n説明してもらおうじゃないの」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 903,
+  "jp": "「……つーか、ここまでしたら、\nフツー気が済むだろ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 963,
+  "jp": "「だいたい、本当のことなんて言えるワケねーよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 1016,
+  "jp": "「天満ちゃんを抱き締めようとして、\n間違えました……なんてな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 1084,
+  "jp": "「だが、やっちまったことを考えれば、\n俺が一方的に悪いワケだし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:002a",
+  "slots": [
+   42
+  ],
+  "offset": 1156,
+  "jp": "「コイツに頭下げるのはシャクに触るが、\nとりあえず下手に出ておくか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:002c",
+  "slots": [
+   44
+  ],
+  "offset": 1232,
+  "jp": "「ちょっと、人のハナシ聞いてるの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:002e",
+  "slots": [
+   46
+  ],
+  "offset": 1273,
+  "jp": "「まったく……。\nキリンに持ち上げられたと思ったら、\n今度はあんたに襲われるなんて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:0030",
+  "slots": [
+   48
+  ],
+  "offset": 1364,
+  "jp": "「っていうか、ヒゲ……\n見境もなく女の子を抱き締めるなんて、\nあんたはキリン以下のケダモノね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:0032",
+  "slots": [
+   50
+  ],
+  "offset": 1463,
+  "jp": "「いや、キリンはとても気性の穏やかな動物で……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:0034",
+  "slots": [
+   52
+  ],
+  "offset": 1516,
+  "jp": "「あーあ……叫んでたら、喉渇いちゃった\nお茶買って来て」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:0036",
+  "slots": [
+   54
+  ],
+  "offset": 1576,
+  "jp": "{T:F5808080}「オイ……金髪！\nテメェ、人が下手に出てりゃ……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:0038",
+  "slots": [
+   56
+  ],
+  "offset": 1638,
+  "jp": "「……買って来て」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:003a",
+  "slots": [
+   58
+  ],
+  "offset": 1661,
+  "jp": "{T:F6808080}「少々お待ちを……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:003c",
+  "slots": [
+   60
+  ],
+  "offset": 1694,
+  "jp": "{T:F7808080}「なんで俺がこんな屈辱的な仕打ちを\n受けなきゃいけねぇんだ……クソッ！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:003e",
+  "slots": [
+   62
+  ],
+  "offset": 1778,
+  "jp": "「まあ、いい……。\nとりあえずこれで、あいつの怒りも収まるだろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:0040",
+  "slots": [
+   64
+  ],
+  "offset": 1846,
+  "jp": "「そしたら、捜索活動再開だ。\n待っててくれよ……天満ちゃん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:0042",
+  "slots": [
+   66
+  ],
+  "offset": 1910,
+  "jp": "「ほらよ、買ってきてやったぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:0044",
+  "slots": [
+   68
+  ],
+  "offset": 1945,
+  "jp": "「なにそれ……？\nお茶と言ったら百六茶でしょ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:0046",
+  "slots": [
+   70
+  ],
+  "offset": 1995,
+  "jp": "「は……？\nんなコト聞いてねーぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:0048",
+  "slots": [
+   72
+  ],
+  "offset": 2033,
+  "jp": "「それくらい察しなさいよ。\nっとに使えないヒゲね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:004a",
+  "slots": [
+   74
+  ],
+  "offset": 2091,
+  "jp": "「ンだと、このアマ……。\nあんま調子こいてんじゃねぇぞ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:004c",
+  "slots": [
+   76
+  ],
+  "offset": 2157,
+  "jp": "「もう我慢も限界だぜ！\nだいたい、ピョートルが近づいてくるのに\n気づかねぇ、お前も悪いんだろーが！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:004e",
+  "slots": [
+   78
+  ],
+  "offset": 2260,
+  "jp": "「なにそれ！？\n責任転嫁しようだなんて、男として最悪ね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:0050",
+  "slots": [
+   80
+  ],
+  "offset": 2322,
+  "jp": "「口の利き方を知らねぇ女だな……おい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:0052",
+  "slots": [
+   82
+  ],
+  "offset": 2367,
+  "jp": "「漢字の漢とかいて『おとこ』と読む、\nこの俺様に向かってよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:0054",
+  "slots": [
+   84
+  ],
+  "offset": 2435,
+  "jp": "「私、漢字嫌いだし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:0056",
+  "slots": [
+   86
+  ],
+  "offset": 2460,
+  "jp": "「それに、日本の男はもう少し慎み深いと\n思っていたわ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:0058",
+  "slots": [
+   88
+  ],
+  "offset": 2522,
+  "jp": "「でも、まれにアンタみたいなのもいるのね。\nどうせいつもああやって、\n手当たり次第に女の子を襲ってるんでしょ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:005a",
+  "slots": [
+   90
+  ],
+  "offset": 2637,
+  "jp": "「くっそー！\nマジで口の減らねぇ女だな、コイツ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:005c",
+  "slots": [
+   92
+  ],
+  "offset": 2693,
+  "jp": "「こんなヤツにどう思われようが、\n別に構いやしねーんだが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:005e",
+  "slots": [
+   94
+  ],
+  "offset": 2759,
+  "jp": "「ここはビシッと言ってやらねーと、気が済まねぇ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:0060",
+  "slots": [
+   96
+  ],
+  "offset": 2812,
+  "jp": "「よく聞けよ、お嬢……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207010:0061",
+  "slots": [
+   97
+  ],
+  "offset": 2841,
+  "jp": "ほんの気まぐれだ\nお前が初めてだ\nピョートルが心配で……{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

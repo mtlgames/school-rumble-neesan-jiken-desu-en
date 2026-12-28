@@ -1,0 +1,254 @@
+[
+ {
+  "id": "0e109110:0000",
+  "slots": [
+   0,
+   4,
+   28,
+   31
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109110:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「花井先輩、完全にのびちゃっているみたい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109110:0002",
+  "slots": [
+   2,
+   8,
+   14,
+   22,
+   26
+  ],
+  "offset": 62,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109110:0003",
+  "slots": [
+   3
+  ],
+  "offset": 71,
+  "jp": "「これは、ちょっとやそっとじゃ起きませんね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109110:0005",
+  "slots": [
+   5
+  ],
+  "offset": 120,
+  "jp": "「だいじょうぶかな、花井先輩……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109110:0006",
+  "slots": [
+   6,
+   12,
+   16,
+   20
+  ],
+  "offset": 159,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109110:0007",
+  "slots": [
+   7
+  ],
+  "offset": 166,
+  "jp": "「それより……今日はこれにて、部活終了」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109110:0009",
+  "slots": [
+   9
+  ],
+  "offset": 211,
+  "jp": "「ええ──っ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109110:000a",
+  "slots": [
+   10,
+   18,
+   24
+  ],
+  "offset": 234,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109110:000b",
+  "slots": [
+   11
+  ],
+  "offset": 243,
+  "jp": "「本気ですか、高野先輩？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109110:000d",
+  "slots": [
+   13
+  ],
+  "offset": 274,
+  "jp": "「朝から色々あって、疲れた」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109110:000f",
+  "slots": [
+   15
+  ],
+  "offset": 307,
+  "jp": "「花井先輩はどうするんですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109110:0011",
+  "slots": [
+   17
+  ],
+  "offset": 344,
+  "jp": "「ほっといても、そのうち眼を覚ますでしょ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109110:0013",
+  "slots": [
+   19
+  ],
+  "offset": 391,
+  "jp": "「は、はあ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109110:0015",
+  "slots": [
+   21
+  ],
+  "offset": 412,
+  "jp": "「というわけで諸君、また明日」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109110:0017",
+  "slots": [
+   23
+  ],
+  "offset": 447,
+  "jp": "「あ……本当に帰っちゃった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109110:0019",
+  "slots": [
+   25
+  ],
+  "offset": 480,
+  "jp": "「う、うん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109110:001b",
+  "slots": [
+   27
+  ],
+  "offset": 501,
+  "jp": "「どうしよう、八雲？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109110:001d",
+  "slots": [
+   29
+  ],
+  "offset": 528,
+  "jp": "「どうしよう……高野先輩の言うとおり、このままに\nしておいた方がいいのかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109110:001e",
+  "slots": [
+   30
+  ],
+  "offset": 612,
+  "jp": "このままに放置\n起こしてあげる{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

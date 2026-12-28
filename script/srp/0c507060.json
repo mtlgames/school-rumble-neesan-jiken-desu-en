@@ -1,0 +1,443 @@
+[
+ {
+  "id": "0c507060:0000",
+  "slots": [
+   0,
+   6,
+   24,
+   54
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「美琴とデートしてみたら？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:0002",
+  "slots": [
+   2,
+   10,
+   14,
+   20,
+   28,
+   32,
+   36,
+   40,
+   44,
+   48
+  ],
+  "offset": 42,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 51,
+  "jp": "「な、なにぃ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:0004",
+  "slots": [
+   4,
+   16,
+   22,
+   26,
+   34,
+   38,
+   42,
+   46,
+   50
+  ],
+  "offset": 74,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 83,
+  "jp": "「周防と！？\nどどど、ど、どーしてだ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 129,
+  "jp": "「どーしてって、美琴と仲がいいでしょ？\n普段のまま自然にしてれば……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:0008",
+  "slots": [
+   8
+  ],
+  "offset": 203,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 212,
+  "jp": "「大反対～！\nだって美コちんはオレのモノ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 258,
+  "jp": "「違う！　断じて違う！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:000c",
+  "slots": [
+   12,
+   52
+  ],
+  "offset": 287,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 294,
+  "jp": "「確かに、わざとらしさは解消できる。\n意外といけるかも知れないわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 366,
+  "jp": "「んな無責任な！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 389,
+  "jp": "「そーだそーだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:0012",
+  "slots": [
+   18
+  ],
+  "offset": 412,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 421,
+  "jp": "「ほらー、息ピッタリじゃなーい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 458,
+  "jp": "「あっ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 473,
+  "jp": "「う、うむむ～……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:0019",
+  "slots": [
+   25
+  ],
+  "offset": 498,
+  "jp": "「みんなもこう言ってるし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:001b",
+  "slots": [
+   27
+  ],
+  "offset": 533,
+  "jp": "「ん……考えていても仕方ないな。\n周防……一度だけだ、手合わせ願おう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:001d",
+  "slots": [
+   29
+  ],
+  "offset": 607,
+  "jp": "「……しょーがねーな……分かったよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:001e",
+  "slots": [
+   30
+  ],
+  "offset": 648,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:001f",
+  "slots": [
+   31
+  ],
+  "offset": 659,
+  "jp": "「納得して行ってくれたわ……。\nしばらく様子を見守ろう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:0021",
+  "slots": [
+   33
+  ],
+  "offset": 723,
+  "jp": "「しっかしオメーは、あっちこっち\n首突っ込むヤツだよなー。\nどーゆーライフスタイルなんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:0023",
+  "slots": [
+   35
+  ],
+  "offset": 818,
+  "jp": "「一言で説明できるか。\nしかしまースケジュール通りに生活するのは\n好きだがな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:0025",
+  "slots": [
+   37
+  ],
+  "offset": 899,
+  "jp": "「できてんのか、スケジュール通りに？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:0027",
+  "slots": [
+   39
+  ],
+  "offset": 942,
+  "jp": "「その辺は臨機応変だ。\n……周防こそアバウトに見えるぞ。\n僕から見るとな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1019,
+  "jp": "「見るなよ！　やらしーヤツだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1056,
+  "jp": "「ん？　まー何だかんだで\n一緒にいることが多いからだろう。\n気に病むな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1131,
+  "jp": "「だいたいアバウトって……\nあたしはこれでも\nダラダラしてねーと思ってンだよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1212,
+  "jp": "「客観視する努力をした方がいいぞ。\n一般的に考えても、お互いそーゆー年頃だぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1294,
+  "jp": "「お前がまずしろよ、客観視！\n時々とんでもなくハズしてるぞ！\n自覚してねーだろ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1379,
+  "jp": "「ぬぬ……それを言われるとタジタジだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1422,
+  "jp": "「……愛理、どう見る？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507060:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1451,
+  "jp": "「……デートらしく……ないわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

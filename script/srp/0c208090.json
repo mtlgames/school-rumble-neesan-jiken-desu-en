@@ -1,0 +1,998 @@
+[
+ {
+  "id": "0c208090:0000",
+  "slots": [
+   0,
+   8,
+   16,
+   22,
+   26,
+   38,
+   42,
+   56,
+   60,
+   64,
+   68,
+   82,
+   88,
+   106,
+   128
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「あぅあ～、\nこのままじゃ迷宮入りになっちゃうよ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0002",
+  "slots": [
+   2,
+   48,
+   58,
+   70,
+   96,
+   112,
+   122
+  ],
+  "offset": 65,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 74,
+  "jp": "「あ～もう、しょーがねぇな。\n今鳥もまたナンパしてやがるし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0004",
+  "slots": [
+   4,
+   12,
+   18,
+   30,
+   52,
+   62,
+   92,
+   108
+  ],
+  "offset": 142,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 151,
+  "jp": "「結局、誰も手掛かりを見つけてないの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0006",
+  "slots": [
+   6,
+   10,
+   20,
+   24,
+   32,
+   36,
+   66,
+   98,
+   124
+  ],
+  "offset": 196,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 203,
+  "jp": "「それなんだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 230,
+  "jp": "「え？　なになに？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 255,
+  "jp": "「実はこんな遺留品が……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 286,
+  "jp": "「えっ……遺留品！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:000e",
+  "slots": [
+   14,
+   40,
+   76,
+   104,
+   116,
+   120,
+   126,
+   136
+  ],
+  "offset": 313,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 324,
+  "jp": "「晶が持ってるのは……チケットかしら」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 367,
+  "jp": "「あ～っ、海の家のサービスチケット！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0013",
+  "slots": [
+   19
+  ],
+  "offset": 410,
+  "jp": "「……随分たくさんあるわね、それ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0015",
+  "slots": [
+   21
+  ],
+  "offset": 449,
+  "jp": "「きっかり８枚。\nそれ以上でもそれ以下でもないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0017",
+  "slots": [
+   23
+  ],
+  "offset": 503,
+  "jp": "「ど、どこで見つけたの！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0019",
+  "slots": [
+   25
+  ],
+  "offset": 536,
+  "jp": "「事件現場にて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:001b",
+  "slots": [
+   27
+  ],
+  "offset": 557,
+  "jp": "「えーっ！？\nわたし、気付かなかった！　播磨君は？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:001c",
+  "slots": [
+   28,
+   34,
+   72,
+   94,
+   118
+  ],
+  "offset": 613,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:001d",
+  "slots": [
+   29
+  ],
+  "offset": 622,
+  "jp": "「えっ？　あ、ああ。俺もだ。\n見落としてたんかな……わりぃ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:001f",
+  "slots": [
+   31
+  ],
+  "offset": 686,
+  "jp": "「でも……遺留品って言ったって、\n誰の持ち物か分からないでしょ？\nクラスの誰かの忘れ物かも知れないし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0021",
+  "slots": [
+   33
+  ],
+  "offset": 795,
+  "jp": "「いいえ、これは烏丸君のよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0023",
+  "slots": [
+   35
+  ],
+  "offset": 828,
+  "jp": "「どーしてそー言えるんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0025",
+  "slots": [
+   37
+  ],
+  "offset": 861,
+  "jp": "「チケット８枚、通し番号順にきちんと揃える。\nそして少しずつ、ずらす。すると……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0027",
+  "slots": [
+   39
+  ],
+  "offset": 947,
+  "jp": "「あっ！！　『からすま』って書いてあるっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0029",
+  "slots": [
+   41
+  ],
+  "offset": 996,
+  "jp": "「本当……私も子どもの頃よくやった遊びだわ。\nなるほど、烏丸君なら今でもやりそうね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1084,
+  "jp": "「これで真相に一歩近付けた気がするわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:002c",
+  "slots": [
+   44,
+   80,
+   84,
+   100,
+   130
+  ],
+  "offset": 1129,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1138,
+  "jp": "「良かったわね、姉さん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:002e",
+  "slots": [
+   46,
+   50,
+   54,
+   74,
+   132
+  ],
+  "offset": 1167,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1176,
+  "jp": "「なになに～？\nおっ！！　それ海の家のチケットじゃん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1236,
+  "jp": "「こーゆーことにはアンテナ働くんだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1279,
+  "jp": "「へへへ～。\n今から泳ぎに行こうって話？\nならノッたー！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1340,
+  "jp": "「はあ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1355,
+  "jp": "「え～、違うのー？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1380,
+  "jp": "「ああっ！　それ、それよ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:003b",
+  "slots": [
+   59
+  ],
+  "offset": 1415,
+  "jp": "「ま、また真相に近付いたのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:003d",
+  "slots": [
+   61
+  ],
+  "offset": 1452,
+  "jp": "「このチケットをよ～く見て！\nほらね……８枚あるよ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:003f",
+  "slots": [
+   63
+  ],
+  "offset": 1512,
+  "jp": "「……うん……確かにね。で？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0041",
+  "slots": [
+   65
+  ],
+  "offset": 1547,
+  "jp": "「やだなあ、わたしたち８人いるじゃない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0043",
+  "slots": [
+   67
+  ],
+  "offset": 1594,
+  "jp": "「花井君と八雲を入れて確かに８人。\nそれ以上でも、それ以下でもない……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0045",
+  "slots": [
+   69
+  ],
+  "offset": 1670,
+  "jp": "「そう！\nこのチケットはきっと\n烏丸君からのプレゼントに違いないわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0047",
+  "slots": [
+   71
+  ],
+  "offset": 1743,
+  "jp": "「……いや。偶然だろ、偶然」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0049",
+  "slots": [
+   73
+  ],
+  "offset": 1776,
+  "jp": "「だよな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:004b",
+  "slots": [
+   75
+  ],
+  "offset": 1791,
+  "jp": "「なんでもいーから海行こーよ、海～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:004d",
+  "slots": [
+   77
+  ],
+  "offset": 1832,
+  "jp": "「海ね……悪くないかも」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:004e",
+  "slots": [
+   78,
+   86,
+   90,
+   102,
+   110,
+   114,
+   134
+  ],
+  "offset": 1861,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:004f",
+  "slots": [
+   79
+  ],
+  "offset": 1870,
+  "jp": "「なんだ？　海がどーしたって？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0051",
+  "slots": [
+   81
+  ],
+  "offset": 1907,
+  "jp": "{T:E1818080}「……姉さん、今度は何を……？」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0053",
+  "slots": [
+   83
+  ],
+  "offset": 1952,
+  "jp": "「あっ、八雲に花井君。海に行くよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0055",
+  "slots": [
+   85
+  ],
+  "offset": 1993,
+  "jp": "「海……いつ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0057",
+  "slots": [
+   87
+  ],
+  "offset": 2014,
+  "jp": "「今から！\nなんて言い出さないでくれよ。\nはっはっは」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0059",
+  "slots": [
+   89
+  ],
+  "offset": 2071,
+  "jp": "「今から！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:005b",
+  "slots": [
+   91
+  ],
+  "offset": 2088,
+  "jp": "「な、なにぃ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:005d",
+  "slots": [
+   93
+  ],
+  "offset": 2109,
+  "jp": "「えっ、ほんとに今から行くの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:005f",
+  "slots": [
+   95
+  ],
+  "offset": 2146,
+  "jp": "{T:E2818080}「仕方ねぇ……俺が付き添うぜ」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0061",
+  "slots": [
+   97
+  ],
+  "offset": 2189,
+  "jp": "「まーいーか、それも。\n今日は暑いからなー！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0063",
+  "slots": [
+   99
+  ],
+  "offset": 2239,
+  "jp": "「そうね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0065",
+  "slots": [
+   101
+  ],
+  "offset": 2254,
+  "jp": "「みなさんが行かれるのなら……私も」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0067",
+  "slots": [
+   103
+  ],
+  "offset": 2295,
+  "jp": "{T:E3818080}「おおっ！　もちろん僕も同行する！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0069",
+  "slots": [
+   105
+  ],
+  "offset": 2344,
+  "jp": "「みんな行く気になったみたいね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:006b",
+  "slots": [
+   107
+  ],
+  "offset": 2385,
+  "jp": "「愛理ちゃんも行くでしょ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:006d",
+  "slots": [
+   109
+  ],
+  "offset": 2418,
+  "jp": "「ええ、もちろん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:006f",
+  "slots": [
+   111
+  ],
+  "offset": 2441,
+  "jp": "「めでたく意見が一致したな。\nではさっそく出発するとしよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0071",
+  "slots": [
+   113
+  ],
+  "offset": 2505,
+  "jp": "「ちょい待ち。\n誰も水着の用意なんかしてねーぞ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0073",
+  "slots": [
+   115
+  ],
+  "offset": 2559,
+  "jp": "「ん……？\nそー言えばそーか。\nでは各自仕度を整えて、改めて集合だ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0075",
+  "slots": [
+   117
+  ],
+  "offset": 2630,
+  "jp": "「……ん？\nヒゲの様子が……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0077",
+  "slots": [
+   119
+  ],
+  "offset": 2666,
+  "jp": "「うしっ……うしっ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0079",
+  "slots": [
+   121
+  ],
+  "offset": 2697,
+  "jp": "「な……なに張り切ってるの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:007b",
+  "slots": [
+   123
+  ],
+  "offset": 2732,
+  "jp": "「どの水着にすっかなー？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:007d",
+  "slots": [
+   125
+  ],
+  "offset": 2763,
+  "jp": "「迷うわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:007f",
+  "slots": [
+   127
+  ],
+  "offset": 2780,
+  "jp": "{T:E4818080}「まさかヒゲは……水着が目当て……！？」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0081",
+  "slots": [
+   129
+  ],
+  "offset": 2833,
+  "jp": "「八雲～、電車代貸してー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0083",
+  "slots": [
+   131
+  ],
+  "offset": 2864,
+  "jp": "「また使い込んだの……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0085",
+  "slots": [
+   133
+  ],
+  "offset": 2895,
+  "jp": "「海だ～、水着だ～、火遊びだ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0087",
+  "slots": [
+   135
+  ],
+  "offset": 2932,
+  "jp": "「こらこら。\n花火の映える時間には帰宅の予定だぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208090:0089",
+  "slots": [
+   137
+  ],
+  "offset": 2986,
+  "jp": "「なんとなく気がゆるんでたけど\nうかつだったわ。そう……。\nヒゲに油断してはいけないのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

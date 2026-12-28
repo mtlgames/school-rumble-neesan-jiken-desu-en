@@ -1,0 +1,113 @@
+[
+ {
+  "id": "0b107060:0000",
+  "slots": [
+   0,
+   4
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「先生よ……\n塚本はああ言ってるが、なにか言うことは？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107060:0002",
+  "slots": [
+   2,
+   10
+  ],
+  "offset": 69,
+  "jp": "【絃子】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 78,
+  "jp": "「私に反論の機会を与えてくれるのかい？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 123,
+  "jp": "「いいよな、塚本？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107060:0006",
+  "slots": [
+   6,
+   8
+  ],
+  "offset": 148,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 157,
+  "jp": "「もちろん、オッケーよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 186,
+  "jp": "「うわ～、これって、サスペンスドラマみたい！\nなんか燃えるモノがあるよ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 264,
+  "jp": "「それでは、言わせてもらうよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

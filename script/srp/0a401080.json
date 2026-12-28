@@ -1,0 +1,406 @@
+[
+ {
+  "id": "0a401080:0000",
+  "slots": [
+   0,
+   4,
+   16,
+   20,
+   24,
+   28,
+   32,
+   36,
+   38,
+   46
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「では、この捜査の責任者であるわたくしが、それぞれ\nの捜査地区を決めさせていただきます！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401080:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   12,
+   40
+  ],
+  "offset": 103,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 112,
+  "jp": "「私、自分のうちの近くがいいわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 149,
+  "jp": "「うん、いーよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 172,
+  "jp": "「ありがとー、天満！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401080:0008",
+  "slots": [
+   8,
+   14,
+   18,
+   34,
+   44
+  ],
+  "offset": 199,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 208,
+  "jp": "「そんなこと言って、沢近は家で休んでる気だろ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 261,
+  "jp": "「そ、そーゆーつもりじゃないわよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 302,
+  "jp": "「家で休んでるくらいなら外歩いたほうがましよ。\nいい人に誘われるかもしれないしね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 388,
+  "jp": "「ったく、相変わらずだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401080:0011",
+  "slots": [
+   17
+  ],
+  "offset": 419,
+  "jp": "「美コちゃんは？　どの辺がいい？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401080:0013",
+  "slots": [
+   19
+  ],
+  "offset": 458,
+  "jp": "「あたしはどこでもいいよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401080:0015",
+  "slots": [
+   21
+  ],
+  "offset": 489,
+  "jp": "「晶ちゃんは？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401080:0016",
+  "slots": [
+   22,
+   42
+  ],
+  "offset": 510,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401080:0017",
+  "slots": [
+   23
+  ],
+  "offset": 517,
+  "jp": "「私もどこでもいいけど」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401080:0019",
+  "slots": [
+   25
+  ],
+  "offset": 546,
+  "jp": "「そっか。じゃあ八雲はどうする？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401080:001a",
+  "slots": [
+   26,
+   30,
+   48
+  ],
+  "offset": 585,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401080:001b",
+  "slots": [
+   27
+  ],
+  "offset": 594,
+  "jp": "「私は、姉さんと一緒に行こうかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401080:001d",
+  "slots": [
+   29
+  ],
+  "offset": 637,
+  "jp": "「な～に、八雲～？\nさては、一人じゃ心細いんだな～？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401080:001f",
+  "slots": [
+   31
+  ],
+  "offset": 695,
+  "jp": "「そうじゃなくて……\n姉さん危なっかしいし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401080:0021",
+  "slots": [
+   33
+  ],
+  "offset": 747,
+  "jp": "「あははっ、八雲ったら心配性だなー！\n大丈夫だよー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401080:0023",
+  "slots": [
+   35
+  ],
+  "offset": 803,
+  "jp": "「じゃー、それぞれ自分ちの周辺ってことでいーんじゃ\nねーか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401080:0025",
+  "slots": [
+   37
+  ],
+  "offset": 869,
+  "jp": "「そだね！\nそれじゃあ……オホン！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401080:0027",
+  "slots": [
+   39
+  ],
+  "offset": 909,
+  "jp": "「みんな今鳥君が食べたカレーを参考に\nそれぞれ自分の担当地域の捜査を\n開始してくれたまえ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401080:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1004,
+  "jp": "「りょーかーい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401080:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1025,
+  "jp": "「がんばってね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401080:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1046,
+  "jp": "「じゃ－またな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401080:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1069,
+  "jp": "「それじゃ、うちの周りは八雲の担当ね！\nわたしはＹＡＧＡＭＩ銀座のほうに行くから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401080:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1155,
+  "jp": "「うん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401080:0032",
+  "slots": [
+   50
+  ],
+  "offset": 1172,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401080:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1183,
+  "jp": "「よ～し！　街中のカレーショップを全部調べて\n必ず烏丸君を見つけ出してみせる！\n待っててね、烏丸君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

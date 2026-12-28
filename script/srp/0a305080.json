@@ -1,0 +1,230 @@
+[
+ {
+  "id": "0a305080:0000",
+  "slots": [
+   0,
+   6,
+   12,
+   18,
+   26
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「播磨君て……なんか、い～つも\nビームを放っているよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305080:0002",
+  "slots": [
+   2,
+   8,
+   16,
+   22
+  ],
+  "offset": 69,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 78,
+  "jp": "「は……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305080:0004",
+  "slots": [
+   4,
+   10,
+   14,
+   20,
+   24,
+   28
+  ],
+  "offset": 95,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 104,
+  "jp": "「……ビームっスか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 131,
+  "jp": "「いつもサングラスしてるからなのかな、\n目が見えない分、眼力というか、眼光を鋭く\nビームしてるって感じ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 238,
+  "jp": "「ガンをとばしてるってこと」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 271,
+  "jp": "「こんな風にか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 294,
+  "jp": "「ちょっと違うかな……\nなんかね、ラブビーム！！　……って感じなの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 366,
+  "jp": "「ラブビーム？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305080:0011",
+  "slots": [
+   17
+  ],
+  "offset": 387,
+  "jp": "「色目を使っているってコト？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305080:0013",
+  "slots": [
+   19
+  ],
+  "offset": 422,
+  "jp": "「そーかも」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305080:0015",
+  "slots": [
+   21
+  ],
+  "offset": 439,
+  "jp": "「い、色目……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305080:0017",
+  "slots": [
+   23
+  ],
+  "offset": 462,
+  "jp": "「よーするに\nいろんな女にチョッカイだしてるってことね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305080:0019",
+  "slots": [
+   25
+  ],
+  "offset": 522,
+  "jp": "「な、お前なぁ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305080:001b",
+  "slots": [
+   27
+  ],
+  "offset": 547,
+  "jp": "「あ、そんな感じ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305080:001d",
+  "slots": [
+   29
+  ],
+  "offset": 572,
+  "jp": "「塚本……これは色目じゃねーよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

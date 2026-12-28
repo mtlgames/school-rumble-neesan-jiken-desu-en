@@ -1,0 +1,304 @@
+[
+ {
+  "id": "0a506020:0000",
+  "slots": [
+   0,
+   6,
+   10,
+   22,
+   32,
+   36
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「うん！\nこうなったら播磨君が目覚めるまで徹底推理よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506020:0002",
+  "slots": [
+   2,
+   4,
+   28,
+   30
+  ],
+  "offset": 69,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 80,
+  "jp": "「とりあえず、今の段階で播磨君の事件を\n一番知っている人は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 148,
+  "jp": "「そうよ！　１人しかいない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 183,
+  "jp": "「愛理ちゃん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506020:0008",
+  "slots": [
+   8,
+   16,
+   24,
+   26,
+   34
+  ],
+  "offset": 204,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 213,
+  "jp": "「なっ、なによ急に！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 240,
+  "jp": "「播磨君の事件現場にいた愛理ちゃん！\nあなたしか手がかりはないのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506020:000c",
+  "slots": [
+   12,
+   20
+  ],
+  "offset": 314,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 323,
+  "jp": "「そーだよなー。\nどうも怪しいんだよね、沢近が」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506020:000e",
+  "slots": [
+   14,
+   18
+  ],
+  "offset": 375,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 382,
+  "jp": "「愛理には動機もあるしね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 413,
+  "jp": "「え？　な、なによそれ？\n動機って何よ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 461,
+  "jp": "「だってよく播磨君のこと怒ってるじゃない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 508,
+  "jp": "「そーそー、何かと目の敵にしてるよな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506020:0017",
+  "slots": [
+   23
+  ],
+  "offset": 551,
+  "jp": "「愛理ちゃん、まさか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506020:0019",
+  "slots": [
+   25
+  ],
+  "offset": 582,
+  "jp": "「な、何言ってるのよ！\nヒゲのことなんか別にどーでもいいわよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506020:001b",
+  "slots": [
+   27
+  ],
+  "offset": 650,
+  "jp": "「だいたい、犯人ならスパイスを持ってるはずでしょ！\n私はそんなの持ってないわよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506020:001d",
+  "slots": [
+   29
+  ],
+  "offset": 736,
+  "jp": "「ん～、確かに状況からして愛理ちゃんは\n怪しいんだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506020:001f",
+  "slots": [
+   31
+  ],
+  "offset": 800,
+  "jp": "「でもスパイスがないからには犯行には及べないよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506020:0021",
+  "slots": [
+   33
+  ],
+  "offset": 855,
+  "jp": "「ねぇ、それなら愛理ちゃん、\n何か目撃はしなかった？\n犯人らしい影とかなにかさ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506020:0023",
+  "slots": [
+   35
+  ],
+  "offset": 944,
+  "jp": "「べ、別になにも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506020:0025",
+  "slots": [
+   37
+  ],
+  "offset": 971,
+  "jp": "「そっかぁ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

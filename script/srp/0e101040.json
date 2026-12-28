@@ -1,0 +1,221 @@
+[
+ {
+  "id": "0e101040:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   10
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「サラ、学校に来ているのかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 50,
+  "jp": "「さがしに行ったほうがいいのかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 91,
+  "jp": "「うん……やっぱりさがしに行ってみよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101040:0006",
+  "slots": [
+   6,
+   8,
+   14,
+   18,
+   22,
+   26,
+   30
+  ],
+  "offset": 136,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101040:0007",
+  "slots": [
+   7,
+   9
+  ],
+  "offset": 145,
+  "jp": "「………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 160,
+  "jp": "「やっぱり、まだ来てないのかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101040:000c",
+  "slots": [
+   12,
+   16,
+   20,
+   24,
+   28
+  ],
+  "offset": 201,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 210,
+  "jp": "「あれ？　八雲」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 231,
+  "jp": "「サラ……今、来たの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 260,
+  "jp": "「うん。ちょっとお茶菓子を買いに寄り道していたか\nら遅くなっちゃって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101040:0013",
+  "slots": [
+   19,
+   23
+  ],
+  "offset": 338,
+  "jp": "「う、うん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 359,
+  "jp": "「もしかして、私のこと捜していたの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101040:0019",
+  "slots": [
+   25
+  ],
+  "offset": 402,
+  "jp": "「それは悪かったね。ごめん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101040:001b",
+  "slots": [
+   27
+  ],
+  "offset": 439,
+  "jp": "「ううん。私こそ、部室で待っていればよかったのに\nつい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101040:001d",
+  "slots": [
+   29
+  ],
+  "offset": 503,
+  "jp": "「じゃあ、早く部室に行こ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101040:001f",
+  "slots": [
+   31
+  ],
+  "offset": 534,
+  "jp": "「うん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

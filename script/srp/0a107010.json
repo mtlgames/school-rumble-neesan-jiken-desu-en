@@ -1,0 +1,318 @@
+[
+ {
+  "id": "0a107010:0000",
+  "slots": [
+   0,
+   40
+  ],
+  "offset": 0,
+  "jp": "職員室にて",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107010:0001",
+  "slots": [
+   1,
+   5,
+   9,
+   15,
+   19,
+   23,
+   27,
+   31
+  ],
+  "offset": 11,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 20,
+  "jp": "「失礼しま～す」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107010:0003",
+  "slots": [
+   3,
+   11,
+   29,
+   35
+  ],
+  "offset": 41,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 50,
+  "jp": "「邪魔するぜぇ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 71,
+  "jp": "「誰かいないかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107010:0007",
+  "slots": [
+   7,
+   13,
+   17,
+   21,
+   25,
+   33
+  ],
+  "offset": 98,
+  "jp": "【絃子】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 107,
+  "jp": "「おや、塚本君じゃないか、どうした？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 150,
+  "jp": "「あ、刑部先生」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 171,
+  "jp": "「げっ、絃子……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 194,
+  "jp": "「播磨君もいたのか、二人して職員室に何の用かな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 247,
+  "jp": "「あの、先生にお聞きしたいことがあるんですが？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 300,
+  "jp": "「ん？　物理のことかな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 329,
+  "jp": "「いえ、勉強のことじゃなくて……事件のことなんです\nけど」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 391,
+  "jp": "「事件？　何の話だ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 416,
+  "jp": "「実は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 433,
+  "jp": "「ちょっと待った。\nキミ達、今日は補習じゃなかったか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 493,
+  "jp": "「いや、あの……それどころじゃないんです」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 540,
+  "jp": "「事件が起こったんだよ、事件が……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 581,
+  "jp": "「烏丸君が何者かに襲われたんです」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 620,
+  "jp": "「なるほど……。\n突拍子もない理由をつけて、補習をサボろうって魂胆だ\nな。良くないな、そういう考えは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 729,
+  "jp": "「まったく信じてねえな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107010:0025",
+  "slots": [
+   37
+  ],
+  "offset": 758,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 769,
+  "jp": "「う～ん、どうしたら、信じてもらえるんだろう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107010:0027",
+  "slots": [
+   39
+  ],
+  "offset": 824,
+  "jp": "自ら事情を説明する\n播磨君に説明してもらう{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

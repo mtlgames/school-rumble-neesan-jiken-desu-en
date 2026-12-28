@@ -1,0 +1,196 @@
+[
+ {
+  "id": "0b304020:0000",
+  "slots": [
+   0,
+   16
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「まずは様子見だ。\nせーのっ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304020:0002",
+  "slots": [
+   2,
+   10
+  ],
+  "offset": 51,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 60,
+  "jp": "「フン！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304020:0004",
+  "slots": [
+   4
+  ],
+  "offset": 77,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 86,
+  "jp": "「はっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304020:0006",
+  "slots": [
+   6
+  ],
+  "offset": 101,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 110,
+  "jp": "「おーっと！　花井君ペアの速攻だ！\n開始１秒で早くも得点が入りましたッ！\n今のプレイはいかがでしたか、八雲サン！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304020:0008",
+  "slots": [
+   8
+  ],
+  "offset": 227,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 236,
+  "jp": "「ええと……その……\nすごいと……思います」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 284,
+  "jp": "「ふはははは！　どうだ、播磨！\n僕たちを甘く見るな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304020:000c",
+  "slots": [
+   12
+  ],
+  "offset": 342,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 351,
+  "jp": "「ちょっと、なに、今のヘロヘロサーブは！？\nもっと気合いを入れなさいよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304020:000e",
+  "slots": [
+   14
+  ],
+  "offset": 429,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 438,
+  "jp": "「クッ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 457,
+  "jp": "「花井の野郎……！\n妹さんの前だからって、張り切ってやがるな。\nだが！　俺だって負けるわけにはいかねぇ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

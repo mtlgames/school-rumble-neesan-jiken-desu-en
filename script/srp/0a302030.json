@@ -1,0 +1,215 @@
+[
+ {
+  "id": "0a302030:0000",
+  "slots": [
+   0,
+   12,
+   24
+  ],
+  "offset": 0,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「美コちゃんは……あ、いたいた、\nやっぱり今鳥君と一緒だ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302030:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   16
+  ],
+  "offset": 73,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 82,
+  "jp": "「で、またムネの話か？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302030:0004",
+  "slots": [
+   4,
+   8,
+   18,
+   22
+  ],
+  "offset": 111,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 120,
+  "jp": "「それもあるけど、せっかくの海なんだし遊ぼうよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 173,
+  "jp": "「まーそーなんだけどよ、いまいち\n乗り切れないのは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 233,
+  "jp": "「あ、キミ一人？　遊ばない？　え、オレ？\n一人になったり、八人くらいになったり……\nでも、今はオレら二人じゃん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 348,
+  "jp": "「お前が節操なさすぎるんだよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 383,
+  "jp": "「今鳥君ったら、他のコをナンパしながら\n美コちゃんを誘っているのね。\nホント、器用なお猿さんね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302030:000e",
+  "slots": [
+   14,
+   20
+  ],
+  "offset": 482,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 491,
+  "jp": "「オイ、塚本、知らねーか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 524,
+  "jp": "「そーいや見ないな。塚本、どこいったんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 573,
+  "jp": "「ナンパされてるとか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 602,
+  "jp": "「それは充分考えられることだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 641,
+  "jp": "「いや、そーマジに返されても……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302030:0019",
+  "slots": [
+   25
+  ],
+  "offset": 680,
+  "jp": "「そっか、わたし、みんなに言わないで\n行っちゃったもんね。播磨君、捜しててくれたんだ。\nこれ以上、迷惑かけるまえに行かなきゃ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

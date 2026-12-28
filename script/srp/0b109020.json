@@ -1,0 +1,126 @@
+[
+ {
+  "id": "0b109020:0000",
+  "slots": [
+   0,
+   4,
+   10
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「と、とにかく落ち着け、塚本！\n落ち着くんだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109020:0002",
+  "slots": [
+   2,
+   6,
+   12
+  ],
+  "offset": 61,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 70,
+  "jp": "「！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 83,
+  "jp": "「パニクってたって埒が明かねぇだろ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 126,
+  "jp": "「播磨君……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109020:0008",
+  "slots": [
+   8
+  ],
+  "offset": 145,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 156,
+  "jp": "「い、いけね！\n言いすぎちまったか……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 202,
+  "jp": "「と、とにかく……深呼吸でもしてだなぁ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 251,
+  "jp": "「……うん。そうだね。\nごめんね、わたしったら取り乱しちゃって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

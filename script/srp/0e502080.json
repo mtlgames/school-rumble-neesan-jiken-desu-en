@@ -1,0 +1,156 @@
+[
+ {
+  "id": "0e502080:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14,
+   16,
+   18,
+   20
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「……そう、やっぱり姉さんのことが心配」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 56,
+  "jp": "「どうして眼を覚まさないのかな……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 99,
+  "jp": "「やっぱり播磨さんの言うとおり、\n何か別の原因があるんじゃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 167,
+  "jp": "「姉さんに、もしものことがあったら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 212,
+  "jp": "「……ううん。ここで私が弱気になったら、ダメだ。\n姉さんは必ず眼を覚ますって、信じなくちゃ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 308,
+  "jp": "「さあ、みなさんを待たせるわけにはいかないわ。\n早くお茶の準備をしないと」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 386,
+  "jp": "「えっと、お客様用のお茶碗は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 425,
+  "jp": "「……ふぅ。どうにか足りるみたい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502080:0011",
+  "slots": [
+   17
+  ],
+  "offset": 464,
+  "jp": "「お茶菓子は……頂き物のおかきがまだあったはず」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502080:0013",
+  "slots": [
+   19
+  ],
+  "offset": 517,
+  "jp": "「……あった。これなら足りるかな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502080:0015",
+  "slots": [
+   21
+  ],
+  "offset": 556,
+  "jp": "「さてと、まずはお湯を沸かして……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

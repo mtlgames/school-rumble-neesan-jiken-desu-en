@@ -1,0 +1,391 @@
+[
+ {
+  "id": "0a506010:0000",
+  "slots": [
+   0,
+   46,
+   47
+  ],
+  "offset": 0,
+  "jp": "播磨君を移動してもらう",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506010:0001",
+  "slots": [
+   1,
+   15,
+   29,
+   31,
+   35,
+   39,
+   41
+  ],
+  "offset": 23,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 32,
+  "jp": "「花井君、ありがとう。助かったよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506010:0003",
+  "slots": [
+   3,
+   9,
+   21
+  ],
+  "offset": 71,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 80,
+  "jp": "「いやいや、気絶しているとはいえ、\nこの男をあのまま女性の部屋に\n置いておくわけにはいかないからな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506010:0005",
+  "slots": [
+   5,
+   11
+  ],
+  "offset": 185,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 194,
+  "jp": "「氷まくらとか……用意したほうがいい？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506010:0007",
+  "slots": [
+   7,
+   43
+  ],
+  "offset": 239,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 248,
+  "jp": "「そんなのいいわよ。ほっとけば目、さめるわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 299,
+  "jp": "「そうだぞ、八雲君！\nそんなにこいつを甘やかしてはいけない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 365,
+  "jp": "「……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506010:000d",
+  "slots": [
+   13,
+   27,
+   33
+  ],
+  "offset": 378,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 387,
+  "jp": "「なんだなんだ、みんな冷てーなあ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 428,
+  "jp": "「そーだよぅ！\n播磨君、災難なんだよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506010:0011",
+  "slots": [
+   17,
+   19,
+   23,
+   25
+  ],
+  "offset": 472,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 481,
+  "jp": "「ほんと冷てーよなー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 508,
+  "jp": "「オレが海で倒れてたときもさぁ、\nだぁれも何にもしてくれなかったんだぜぇ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 588,
+  "jp": "「それは野郎ばかりで気が利かなかったのだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 637,
+  "jp": "「そうそう、アレはショックだった！\n目が覚めたら女の子ひとりもいなくなってんだもん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 727,
+  "jp": "「播磨は幸せだよ。\n目覚めたら女の子がいっぱい居てさ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 789,
+  "jp": "「言ってろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 806,
+  "jp": "「それにしても、播磨君になにが起こったんだろ……\n気になるな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 876,
+  "jp": "「ねぇ、早く目を覚ましてよー、播磨君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 921,
+  "jp": "「ちょっとしたショックを与えて\n起こすという手もあるよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 983,
+  "jp": "「そんな乱暴なぁ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506010:0025",
+  "slots": [
+   37
+  ],
+  "offset": 1008,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 1015,
+  "jp": "「ほっとけばそのうち起きるはずよ。\n今鳥君もそうだったんだし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 1081,
+  "jp": "「うん、そうだよね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506010:002a",
+  "slots": [
+   42
+  ],
+  "offset": 1110,
+  "jp": "「じゃあとりあえず、わたしの部屋で\n播磨君に何が起こったのかを推理してみるよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506010:002c",
+  "slots": [
+   44
+  ],
+  "offset": 1194,
+  "jp": "「またやるのね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506010:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1219,
+  "jp": "愛理ちゃんに聞く\nそのほかのみんなに聞く\n誰にも聞かない{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

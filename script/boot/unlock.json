@@ -1,0 +1,137 @@
+[
+ {
+  "id": "boot:044b7c",
+  "offset": 281468,
+  "base": 281468,
+  "refs": [
+   281680
+  ],
+  "encoding": "cp932",
+  "max": 35,
+  "jp": "「ギャラリー」が追加されました。\n",
+  "box": "unlock",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:044ba0",
+  "offset": 281504,
+  "base": 281504,
+  "refs": [
+   281684
+  ],
+  "encoding": "cp932",
+  "max": 31,
+  "jp": "「音楽鑑賞」が追加されました。\n",
+  "box": "unlock",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:044bc0",
+  "offset": 281536,
+  "base": 281536,
+  "refs": [
+   281688
+  ],
+  "encoding": "cp932",
+  "max": 35,
+  "jp": "「ミニドラマ」が追加されました。\n",
+  "box": "unlock",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:044be4",
+  "offset": 281572,
+  "base": 281572,
+  "refs": [
+   281692
+  ],
+  "encoding": "cp932",
+  "max": 35,
+  "jp": "「音楽鑑賞」に曲が追加されました。\n",
+  "box": "unlock",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:044c08",
+  "offset": 281608,
+  "base": 281608,
+  "refs": [
+   281696
+  ],
+  "encoding": "cp932",
+  "max": 43,
+  "jp": "「ミニドラマ」にドラマが追加されました。\n",
+  "box": "unlock",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:044c34",
+  "offset": 281652,
+  "base": 281652,
+  "refs": [
+   281700
+  ],
+  "encoding": "cp932",
+  "max": 35,
+  "jp": "「沢近愛理」視点が追加されました。\n",
+  "box": "unlock",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:044c58",
+  "offset": 281688,
+  "base": 281688,
+  "refs": [
+   281704
+  ],
+  "encoding": "cp932",
+  "max": 35,
+  "jp": "「周防美琴」視点が追加されました。\n",
+  "box": "unlock",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:044c7c",
+  "offset": 281724,
+  "base": 281724,
+  "refs": [
+   281708
+  ],
+  "encoding": "cp932",
+  "max": 35,
+  "jp": "「塚本八雲」視点が追加されました。\n",
+  "box": "unlock",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:044ca0",
+  "offset": 281760,
+  "base": 281760,
+  "refs": [
+   281712
+  ],
+  "encoding": "cp932",
+  "max": 47,
+  "jp": "「サラ・アディエマス」視点が追加されました。\n",
+  "box": "unlock",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

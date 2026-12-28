@@ -1,0 +1,111 @@
+[
+ {
+  "id": "0b102060:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b102060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「け、けどよ、その……補習はどうするんだよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b102060:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 60,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b102060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 71,
+  "jp": "「そうだぜ。\n二人の愛のお勉強タイムは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b102060:0004",
+  "slots": [
+   4
+  ],
+  "offset": 119,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b102060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 128,
+  "jp": "「なに言ってるの！？\n補習なんかしてる場合じゃないでしょ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b102060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 192,
+  "jp": "「何ィ～！？\n烏丸がどうなろうが関係ねーだろ！　……とか\n言ったら余計に嫌われちまうよなぁ。\nやるしかねぇのか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b102060:0008",
+  "slots": [
+   8
+  ],
+  "offset": 310,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b102060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 317,
+  "jp": "「……やる気満々ね、天満」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

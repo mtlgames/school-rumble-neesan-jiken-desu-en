@@ -1,0 +1,113 @@
+[
+ {
+  "id": "0e507100:0000",
+  "slots": [
+   0,
+   4,
+   6
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「きっとここで播磨さんを止めてもムダだろうな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507100:0002",
+  "slots": [
+   2,
+   8
+  ],
+  "offset": 62,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 71,
+  "jp": "「ってことで、俺は行くぜ……じゃあな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 116,
+  "jp": "「でも……やっぱり心配だな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 149,
+  "jp": "「私もついていった方がいいかも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 190,
+  "jp": "「待ってろよ、塚本──！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507100:000a",
+  "slots": [
+   10
+  ],
+  "offset": 223,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507100:000b",
+  "slots": [
+   11
+  ],
+  "offset": 232,
+  "jp": "「ま、待ってください播磨さん……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

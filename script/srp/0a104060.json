@@ -1,0 +1,386 @@
+[
+ {
+  "id": "0a104060:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   16,
+   20,
+   24,
+   28,
+   32,
+   36,
+   40,
+   44,
+   52
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「よし！\nわたしがカレリンにデートの攻略法を伝授してあげる」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104060:0002",
+  "slots": [
+   2,
+   18,
+   38,
+   42,
+   46,
+   50
+  ],
+  "offset": 73,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 82,
+  "jp": "「えっ、攻略法？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 105,
+  "jp": "「播磨君も手伝って」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104060:0006",
+  "slots": [
+   6,
+   10,
+   14,
+   22,
+   26,
+   30,
+   34,
+   48
+  ],
+  "offset": 130,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 139,
+  "jp": "「構わねえけど、何する気だ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 172,
+  "jp": "「今からデートのシミュレーションをするから\n播磨君はわたしの彼氏を演じてくれるかな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 260,
+  "jp": "「お、お安い御用だぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 287,
+  "jp": "「よろしくね、播磨君」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 314,
+  "jp": "「任せろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 329,
+  "jp": "「さて、カレリン、デートで一番大切なのはなんだと思\nう？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 391,
+  "jp": "「えっと……なんだろう？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 422,
+  "jp": "「それはね、待ち合わせよ。\n最初にしくじると後々まで気まずい思いを引きずっちゃ\nうからね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 515,
+  "jp": "「そいつは言えてる」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104060:0019",
+  "slots": [
+   25
+  ],
+  "offset": 540,
+  "jp": "「今から実演するからよく見てて。\n播磨君、準備はいい？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104060:001b",
+  "slots": [
+   27
+  ],
+  "offset": 600,
+  "jp": "「おう！　いつでもいいぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104060:001d",
+  "slots": [
+   29
+  ],
+  "offset": 633,
+  "jp": "「ごめ～ん、遅れちゃった……待ったでしょ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104060:001f",
+  "slots": [
+   31
+  ],
+  "offset": 682,
+  "jp": "「全然待ってねえよ、俺も今来たところだぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104060:0021",
+  "slots": [
+   33
+  ],
+  "offset": 729,
+  "jp": "「ホント？　よかったぁ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104060:0023",
+  "slots": [
+   35
+  ],
+  "offset": 758,
+  "jp": "「それじゃ、行こうか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104060:0025",
+  "slots": [
+   37
+  ],
+  "offset": 785,
+  "jp": "「はい、カット！\nとまあ、こんな具合よ。\nカレリン、ここでのポイントはどこ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104060:0027",
+  "slots": [
+   39
+  ],
+  "offset": 866,
+  "jp": "「えっ、ポイント？　……ごめんなさい。\n分かりません」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104060:0029",
+  "slots": [
+   41
+  ],
+  "offset": 924,
+  "jp": "「ポイントは待ち合わせに遅れていくこと！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104060:002b",
+  "slots": [
+   43
+  ],
+  "offset": 971,
+  "jp": "「でも、それは相手に失礼になるんじゃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104060:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1018,
+  "jp": "「ちっちっちっ、分かってないな、焦らし作戦よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104060:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1069,
+  "jp": "「焦らし作戦？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104060:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1090,
+  "jp": "「会えない時間が愛を育てるってやつだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104060:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1135,
+  "jp": "「難しそう……私に出来るかな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104060:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1170,
+  "jp": "「大丈夫、自信を持って！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

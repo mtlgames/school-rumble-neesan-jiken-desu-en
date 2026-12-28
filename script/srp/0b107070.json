@@ -1,0 +1,267 @@
+[
+ {
+  "id": "0b107070:0000",
+  "slots": [
+   0,
+   2,
+   8,
+   18,
+   30
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「塚本……\nお前の推理は認めるが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 51,
+  "jp": "「少し一方的すぎる気もするぜ。\nいくら絃子でも、そんなマネは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107070:0004",
+  "slots": [
+   4,
+   6,
+   14,
+   16,
+   20,
+   22,
+   24,
+   26
+  ],
+  "offset": 121,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 130,
+  "jp": "「ストッーーープ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 155,
+  "jp": "「播磨君、いま刑部先生のこと、\n絃子って呼び捨てにしたでしょ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 223,
+  "jp": "「あ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107070:000a",
+  "slots": [
+   10,
+   12
+  ],
+  "offset": 238,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 249,
+  "jp": "「クッ……！　やっちまったぜ……。\nやはり日頃の癖は抜け切らねーか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 325,
+  "jp": "「ここは、腹を括るしかねーか？\n正直に話せば、きっと天満ちゃんも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 399,
+  "jp": "「なるほど……。\n事件は思った以上に複雑だったみたいね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 463,
+  "jp": "「播磨君、キミが共犯者だったなんて！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 506,
+  "jp": "「え～～～っ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 529,
+  "jp": "「刑部先生と播磨君……\n妙に親しげなのが気になっていたんだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 601,
+  "jp": "「まさか、捜査班に犯人が潜んでいたなんて！\nどうりで捜査が難航するはずだわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 681,
+  "jp": "「あぁ……真実って、なんて無情なの！？\nまさか信頼していた助手に裏切られるなんて！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107070:001b",
+  "slots": [
+   27
+  ],
+  "offset": 769,
+  "jp": "「でも、播磨君……\nほんの僅かな間だったけど\n力を貸してくれたキミのことは忘れないから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107070:001c",
+  "slots": [
+   28,
+   32
+  ],
+  "offset": 864,
+  "jp": "【絃子】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107070:001d",
+  "slots": [
+   29
+  ],
+  "offset": 873,
+  "jp": "「いいのかい、拳児君？\n塚本君の暴走はどこまでも止まらないよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107070:001f",
+  "slots": [
+   31
+  ],
+  "offset": 941,
+  "jp": "「悪ぃ、絃子サン……。\nなんとかできるなら、してくれ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107070:0021",
+  "slots": [
+   33
+  ],
+  "offset": 1003,
+  "jp": "「ふっ……。\nこれは貸しにしといてあげるよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

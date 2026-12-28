@@ -1,0 +1,174 @@
+[
+ {
+  "id": "0b304080:0000",
+  "slots": [
+   0,
+   8
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「防御はブロック！\nこれに限るぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304080:0002",
+  "slots": [
+   2
+  ],
+  "offset": 49,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 60,
+  "jp": "「花井の攻撃は強烈だ。\nここは俺が盾になり、\n『漢・播磨拳児ここに有り！』ってとこを、\n天満ちゃんにアピールするぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304080:0004",
+  "slots": [
+   4,
+   16
+  ],
+  "offset": 180,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 189,
+  "jp": "「頼んだわよ、ヒゲ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304080:0006",
+  "slots": [
+   6
+  ],
+  "offset": 216,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304080:0007",
+  "slots": [
+   7,
+   13
+  ],
+  "offset": 225,
+  "jp": "「ッ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 238,
+  "jp": "「うぉぉっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304080:000a",
+  "slots": [
+   10,
+   14
+  ],
+  "offset": 257,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 266,
+  "jp": "「わぁっ！\n花井君のアタックを防いだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304080:000c",
+  "slots": [
+   12
+  ],
+  "offset": 310,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 319,
+  "jp": "「惜しいッ！　美コちゃん、レシーブミス！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304080:0011",
+  "slots": [
+   17
+  ],
+  "offset": 366,
+  "jp": "「Ｙｅｓ！　その調子よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

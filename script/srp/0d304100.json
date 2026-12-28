@@ -1,0 +1,330 @@
+[
+ {
+  "id": "0d304100:0000",
+  "slots": [
+   0,
+   6,
+   40
+  ],
+  "offset": 0,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「そりゃ、播磨なんかにやらせたら\n試合にならなくなっちまいそうだし、\n今鳥は面倒くさがるだろうけど……。\nあたしにできるのかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304100:0002",
+  "slots": [
+   2,
+   8,
+   12,
+   18
+  ],
+  "offset": 145,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 154,
+  "jp": "「自信を持って。美コちんなら大丈夫さっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304100:0004",
+  "slots": [
+   4,
+   10,
+   14,
+   16,
+   20,
+   24,
+   28,
+   32,
+   36
+  ],
+  "offset": 199,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 208,
+  "jp": "「い、今鳥……アンタ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 239,
+  "jp": "「あたしの不安を見抜いて、励ましてくれるのか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 294,
+  "jp": "「美コちんが審判席に座れば\n否応なくローアングルで……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304100:000b",
+  "slots": [
+   11
+  ],
+  "offset": 354,
+  "jp": "「……今鳥」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304100:000d",
+  "slots": [
+   13
+  ],
+  "offset": 371,
+  "jp": "「ん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304100:000f",
+  "slots": [
+   15
+  ],
+  "offset": 384,
+  "jp": "「一瞬でもアンタを見直したあたしが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304100:0011",
+  "slots": [
+   17
+  ],
+  "offset": 429,
+  "jp": "「バカだったよーーーーーーーっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304100:0013",
+  "slots": [
+   19
+  ],
+  "offset": 470,
+  "jp": "「ひょえぇぇぇぇぇぇぇぇ～～～っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304100:0015",
+  "slots": [
+   21
+  ],
+  "offset": 513,
+  "jp": "「ったく、もう！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304100:0016",
+  "slots": [
+   22
+  ],
+  "offset": 538,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304100:0017",
+  "slots": [
+   23
+  ],
+  "offset": 545,
+  "jp": "「で、審判は引き受けてくれるの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304100:0019",
+  "slots": [
+   25
+  ],
+  "offset": 584,
+  "jp": "「え……あ、そっか、そうだったな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304100:001a",
+  "slots": [
+   26,
+   30,
+   34,
+   38
+  ],
+  "offset": 627,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304100:001b",
+  "slots": [
+   27
+  ],
+  "offset": 636,
+  "jp": "「いやっ、僕が引き受けよう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304100:001d",
+  "slots": [
+   29
+  ],
+  "offset": 671,
+  "jp": "「花井！　そうか、お前がいたんだよな。\nすっかり忘れてた」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304100:001f",
+  "slots": [
+   31
+  ],
+  "offset": 733,
+  "jp": "「失敬な！　僕ほど審判に相応しい人物はいないぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304100:0021",
+  "slots": [
+   33
+  ],
+  "offset": 788,
+  "jp": "「うーん……それもそうだ。よし、任せたよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304100:0023",
+  "slots": [
+   35
+  ],
+  "offset": 837,
+  "jp": "「おう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304100:0025",
+  "slots": [
+   37
+  ],
+  "offset": 852,
+  "jp": "「ただし……八雲ちゃんの水着姿に見とれて、\nジャッジを疎かにするんじゃねーぞっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304100:0027",
+  "slots": [
+   39
+  ],
+  "offset": 936,
+  "jp": "「心配ご無用！\n八雲君に見とれるのが第一の目的だが、\n審判役も完璧にこなしてみせる！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304100:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1027,
+  "jp": "「結局、八雲ちゃんが目当てだったのか……\n確かに審判は特等席に座れるよな。\nこれはこれで、イマイチ不安だ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

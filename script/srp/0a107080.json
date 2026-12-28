@@ -1,0 +1,332 @@
+[
+ {
+  "id": "0a107080:0000",
+  "slots": [
+   0,
+   6,
+   18,
+   22,
+   28,
+   30,
+   36,
+   40
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「今日は体調が優れないので、補習はまた別の日で」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107080:0002",
+  "slots": [
+   2,
+   12,
+   16,
+   26,
+   34
+  ],
+  "offset": 62,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 71,
+  "jp": "「そいつはいけねえ。すぐ保健室に行こう。\n俺が連れていってやるぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107080:0004",
+  "slots": [
+   4,
+   10,
+   14,
+   20,
+   24,
+   32,
+   38,
+   42
+  ],
+  "offset": 141,
+  "jp": "【絃子】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 150,
+  "jp": "「待て待て。仮病は良くないぞ仮病は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 195,
+  "jp": "「そんな、先生、仮病だなんて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107080:0008",
+  "slots": [
+   8
+  ],
+  "offset": 234,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 245,
+  "jp": "「ばーれーてーるー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 270,
+  "jp": "「テキトーなこと言って、逃げようとしてるんじゃない\nのか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 332,
+  "jp": "「バカ野郎、そんなこと言って、塚本の病気が手遅れに\nなったらどうする気だよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 412,
+  "jp": "「ほーっ、塚本さんは病気だったのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107080:0011",
+  "slots": [
+   17
+  ],
+  "offset": 455,
+  "jp": "「そうだよな、塚本」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107080:0013",
+  "slots": [
+   19
+  ],
+  "offset": 480,
+  "jp": "「え、ええ。実は病気なんです」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107080:0015",
+  "slots": [
+   21
+  ],
+  "offset": 515,
+  "jp": "「病名は？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107080:0017",
+  "slots": [
+   23
+  ],
+  "offset": 532,
+  "jp": "「びょ、病名ですか？　えーっと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107080:0019",
+  "slots": [
+   25
+  ],
+  "offset": 573,
+  "jp": "「まさか、自分の病名を忘れたりはしないよな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107080:001b",
+  "slots": [
+   27
+  ],
+  "offset": 622,
+  "jp": "「そ、そんなことあるわけねえよ……な、塚本」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107080:001d",
+  "slots": [
+   29
+  ],
+  "offset": 671,
+  "jp": "「も、もちろん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107080:001f",
+  "slots": [
+   31
+  ],
+  "offset": 696,
+  "jp": "「わ、わたしの病気は……しょ、食欲加速症です」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107080:0021",
+  "slots": [
+   33
+  ],
+  "offset": 747,
+  "jp": "「食欲加速症？　聞いたことないな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107080:0023",
+  "slots": [
+   35
+  ],
+  "offset": 786,
+  "jp": "「む、無理もねえよ、珍しい病気だからな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107080:0025",
+  "slots": [
+   37
+  ],
+  "offset": 831,
+  "jp": "「ええ、日本に患者はわたし一人ですから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107080:0027",
+  "slots": [
+   39
+  ],
+  "offset": 876,
+  "jp": "「ほう、そうか。\nよかったらどんな病気なのか説明してもらえるかい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107080:0029",
+  "slots": [
+   41
+  ],
+  "offset": 946,
+  "jp": "「えっと、簡単に説明すると、美味しい物を食べると止\nまらなくなってしまう病気です」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107080:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1032,
+  "jp": "「それは単にいやしいだけなんじゃないか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

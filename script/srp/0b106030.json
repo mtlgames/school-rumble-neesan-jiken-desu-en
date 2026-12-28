@@ -1,0 +1,332 @@
+[
+ {
+  "id": "0b106030:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   14,
+   20,
+   24,
+   26,
+   28,
+   30,
+   36
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「実はな、塚本……。\n先生は、俺の初恋の人だったんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106030:0002",
+  "slots": [
+   2,
+   6,
+   34,
+   38,
+   40
+  ],
+  "offset": 67,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 76,
+  "jp": "「えっ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 95,
+  "jp": "「おっと、勘違いしないでくれ。\n先生にはもう、付き合ってる人がいる……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 171,
+  "jp": "「播磨君……それって、失恋してってこと？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 218,
+  "jp": "「まあ、ガキの頃の話さ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106030:000a",
+  "slots": [
+   10,
+   16,
+   18,
+   22
+  ],
+  "offset": 251,
+  "jp": "【姉ヶ崎】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 262,
+  "jp": "「ハリオ……来ちゃダメだって言ったのに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 311,
+  "jp": "「ズルいぜ……お姉さん！\n俺に内緒で、この街を旅立とうだなんてよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 383,
+  "jp": "「俺は……俺はずっと前から……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 420,
+  "jp": "「ごめんね……今のわたしには、\nキミの想いを受け止めることはできないの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 496,
+  "jp": "「……わたしには日本一の保健医になるって\n夢があるから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 560,
+  "jp": "「お姉さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 581,
+  "jp": "「それじゃあね、ハリオ……。\nわたしのコトは忘れて、素敵な恋をするんだゾ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106030:0019",
+  "slots": [
+   25
+  ],
+  "offset": 659,
+  "jp": "「それが、俺とお姉さんとの別れだった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106030:001b",
+  "slots": [
+   27
+  ],
+  "offset": 706,
+  "jp": "「そして数年後……\n俺たちは生徒と保健医というかたちで\n再会することになる」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106030:001d",
+  "slots": [
+   29
+  ],
+  "offset": 785,
+  "jp": "「……ってな話さ。\n今となっては、いい思い出だ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106030:001f",
+  "slots": [
+   31
+  ],
+  "offset": 837,
+  "jp": "「それに……\nいまから考えれば、あれは恋っつーより、\n憧れみてーなもんだったんだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106030:0020",
+  "slots": [
+   32,
+   42
+  ],
+  "offset": 924,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106030:0021",
+  "slots": [
+   33
+  ],
+  "offset": 935,
+  "jp": "「天満ちゃん、すまねェ……。\n君にウソをつくなんて、俺は最低の男だぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106030:0023",
+  "slots": [
+   35
+  ],
+  "offset": 1009,
+  "jp": "「播磨君、いいっ！\nすっごくいいよ、それ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106030:0025",
+  "slots": [
+   37
+  ],
+  "offset": 1057,
+  "jp": "「へ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106030:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1074,
+  "jp": "「そっかー、播磨君にそんな過去がね～。\nちょっぴり意外だけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106030:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1144,
+  "jp": "「そういう甘酸っぱい思い出、わたしは好きだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106030:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1195,
+  "jp": "「うおっ！？\nなんだか分からんが、\n予想外の好印象をゲットしたみたいだぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

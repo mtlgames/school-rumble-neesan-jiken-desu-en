@@ -1,0 +1,203 @@
+[
+ {
+  "id": "0a306050:0000",
+  "slots": [
+   0,
+   23,
+   24
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「姉さん、大丈夫！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306050:0002",
+  "slots": [
+   2,
+   14,
+   18
+  ],
+  "offset": 36,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 45,
+  "jp": "「塚本、しっかりしろ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306050:0004",
+  "slots": [
+   4,
+   6,
+   12,
+   16,
+   20
+  ],
+  "offset": 74,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 83,
+  "jp": "「ありがと…大丈夫、正気を取り戻したわ！\nわたしは心の平静を保って\nこの事件の謎に挑むことができるわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 190,
+  "jp": "「…………………………え？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306050:0008",
+  "slots": [
+   8,
+   10
+  ],
+  "offset": 223,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 234,
+  "jp": "「わたし、今、何て言った？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 267,
+  "jp": "「正気？　平静？　事件？　……そうよ事件よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 318,
+  "jp": "「これは事件よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 341,
+  "jp": "「まぁ、そうだな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 368,
+  "jp": "「そう、わたしには\nやらなければならないことがあった！\nそれはとっても大切なこと……でも、もう大丈夫！\nわたしは思いっきり取り組むことができるわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 518,
+  "jp": "「それって……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 541,
+  "jp": "「そう、それは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306050:0016",
+  "slots": [
+   22
+  ],
+  "offset": 566,
+  "jp": "烏丸君を捜すコトよ×１０\n烏丸君を捜すコトよ×２０\n烏丸君を捜すコトよ×３０{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,213 @@
+[
+ {
+  "id": "0a208060:0000",
+  "slots": [
+   0,
+   12
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ううん、なんでもないの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208060:0002",
+  "slots": [
+   2,
+   8,
+   22
+  ],
+  "offset": 44,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 53,
+  "jp": "「花井、烏丸見かけなかったか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208060:0004",
+  "slots": [
+   4,
+   10,
+   14,
+   18
+  ],
+  "offset": 90,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 99,
+  "jp": "「見かけん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208060:0006",
+  "slots": [
+   6
+  ],
+  "offset": 116,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 123,
+  "jp": "「力強い返事」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 142,
+  "jp": "「見てないなら、自信満々に答えるな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 183,
+  "jp": "「烏丸がどうかしたのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 214,
+  "jp": "「みんなで捜してるんだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 251,
+  "jp": "「ケータイにでも電話したらどうだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208060:0010",
+  "slots": [
+   16,
+   20
+  ],
+  "offset": 292,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 301,
+  "jp": "「花井先輩、烏丸さんの番号知ってるんですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 352,
+  "jp": "「いや、残念ながら知らないんだ。\nすまない八雲君。力になれなくて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 426,
+  "jp": "「い、いえ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 447,
+  "jp": "「お前、ほんと、使えないね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

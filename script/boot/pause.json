@@ -1,0 +1,34 @@
+[
+ {
+  "id": "boot:044f94",
+  "offset": 282516,
+  "base": 282516,
+  "refs": [
+   63332,
+   63340
+  ],
+  "encoding": "cp932",
+  "max": 31,
+  "jp": "クイックセーブしました。(%02d)",
+  "box": "pause",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:044fb4",
+  "offset": 282548,
+  "base": 282548,
+  "refs": [
+   63632,
+   63640
+  ],
+  "encoding": "cp932",
+  "max": 23,
+  "jp": "タイトルに戻りますか？",
+  "box": "pause",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

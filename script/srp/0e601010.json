@@ -1,0 +1,737 @@
+[
+ {
+  "id": "0e601010:0000",
+  "slots": [
+   0,
+   96
+  ],
+  "offset": 0,
+  "jp": "女子高生探偵天満・解決篇",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0001",
+  "slots": [
+   1,
+   69,
+   91,
+   93
+  ],
+  "offset": 25,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 36,
+  "jp": "「……結局、姉さんに何も言えないまま\n学校まで来てしまった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0003",
+  "slots": [
+   3,
+   7,
+   35,
+   57,
+   65,
+   75
+  ],
+  "offset": 100,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 109,
+  "jp": "「う……ん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0005",
+  "slots": [
+   5,
+   11,
+   33,
+   79
+  ],
+  "offset": 130,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 139,
+  "jp": "「花井、まだ頭が痛むのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 172,
+  "jp": "「だいじょうぶ。たいしたことはない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0009",
+  "slots": [
+   9,
+   43,
+   83
+  ],
+  "offset": 213,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 222,
+  "jp": "「いいな～オレも心配されてぇなぁ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 263,
+  "jp": "「う、うるさいぞ、今鳥」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:000d",
+  "slots": [
+   13,
+   17,
+   23,
+   49,
+   51,
+   85
+  ],
+  "offset": 292,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 301,
+  "jp": "「それにしても、犯人ってのはどんなヤツなんだ？\nその面見せたら、ブン殴ってやるぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:000f",
+  "slots": [
+   15,
+   21,
+   89
+  ],
+  "offset": 389,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 396,
+  "jp": "「案外、もうこの中にいたりしてね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 435,
+  "jp": "「な、なにぃ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0013",
+  "slots": [
+   19,
+   59
+  ],
+  "offset": 458,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 467,
+  "jp": "「は、播磨さん、落ち着いてください」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 508,
+  "jp": "「あくまでモノの例えよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 537,
+  "jp": "「ぬう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0019",
+  "slots": [
+   25,
+   29,
+   31,
+   37,
+   39,
+   41,
+   45,
+   47,
+   53,
+   55,
+   61,
+   63,
+   67,
+   71,
+   73,
+   77,
+   87
+  ],
+  "offset": 554,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 563,
+  "jp": "「うん、みんなそろったね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:001b",
+  "slots": [
+   27,
+   81
+  ],
+  "offset": 594,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 603,
+  "jp": "「本当にこんなところに、犯人が現れるの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 650,
+  "jp": "「間違いないわ！　あのスパイスの小瓶に記された、\n犯人からのメッセージが教えてくれたわ……！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 750,
+  "jp": "「そう……犯人はこの中にいる……！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 793,
+  "jp": "「この中に……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 814,
+  "jp": "「犯人が……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 833,
+  "jp": "「今回の事件を、順を追って整理してみましょう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 884,
+  "jp": "「まずは、烏丸君襲撃事件……その犯人は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:002a",
+  "slots": [
+   42
+  ],
+  "offset": 933,
+  "jp": "「──今鳥君、あなたね！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:002c",
+  "slots": [
+   44
+  ],
+  "offset": 966,
+  "jp": "「へ？　オ、オレ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:002e",
+  "slots": [
+   46
+  ],
+  "offset": 991,
+  "jp": "「その今鳥君を海で襲ったのは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0030",
+  "slots": [
+   48
+  ],
+  "offset": 1030,
+  "jp": "「播磨君、あなた以外に考えられないわ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0032",
+  "slots": [
+   50
+  ],
+  "offset": 1077,
+  "jp": "「そうか──！　俺が犯人だったんだ──！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0034",
+  "slots": [
+   52
+  ],
+  "offset": 1126,
+  "jp": "「って、塚本ぉ、ちょい待ってくれよぉぉ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0036",
+  "slots": [
+   54
+  ],
+  "offset": 1175,
+  "jp": "「さらに、その播磨君を\nわたしの部屋でみごと倒したのは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0038",
+  "slots": [
+   56
+  ],
+  "offset": 1239,
+  "jp": "「花井君、隠さなくてもいいわ、あなたでしょ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:003a",
+  "slots": [
+   58
+  ],
+  "offset": 1292,
+  "jp": "「……どうリアクションすればいいのかな、八雲君？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:003c",
+  "slots": [
+   60
+  ],
+  "offset": 1347,
+  "jp": "「あの、それは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:003e",
+  "slots": [
+   62
+  ],
+  "offset": 1372,
+  "jp": "「そして、最後の花井君襲撃は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0040",
+  "slots": [
+   64
+  ],
+  "offset": 1411,
+  "jp": "「襲撃は……えーと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0042",
+  "slots": [
+   66
+  ],
+  "offset": 1440,
+  "jp": "「どうなんだ、塚本君？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0044",
+  "slots": [
+   68
+  ],
+  "offset": 1469,
+  "jp": "「だからね、ええと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0046",
+  "slots": [
+   70
+  ],
+  "offset": 1498,
+  "jp": "「もしかして姉さん、{T:CF828080}犯人が誰なのか\n今ここで考えている？」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0048",
+  "slots": [
+   72
+  ],
+  "offset": 1568,
+  "jp": "「該当者がいないから……つまり……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:004a",
+  "slots": [
+   74
+  ],
+  "offset": 1609,
+  "jp": "「そう！　最後の事件は、花井君が自殺しようとして\n失敗したのよ──！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:004c",
+  "slots": [
+   76
+  ],
+  "offset": 1685,
+  "jp": "「………は？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:004e",
+  "slots": [
+   78
+  ],
+  "offset": 1704,
+  "jp": "「どう？　これがわたしが導き出した、今回の一連の\n事件の犯人よ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0050",
+  "slots": [
+   80
+  ],
+  "offset": 1776,
+  "jp": "「……はあ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0052",
+  "slots": [
+   82
+  ],
+  "offset": 1793,
+  "jp": "「………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0054",
+  "slots": [
+   84
+  ],
+  "offset": 1808,
+  "jp": "「ふぅ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0056",
+  "slots": [
+   86
+  ],
+  "offset": 1825,
+  "jp": "{T:D0828080}「俺ぁ、なんにもやってねぇ……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:0058",
+  "slots": [
+   88
+  ],
+  "offset": 1870,
+  "jp": "「ど、どうしたのよ、みんな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:005a",
+  "slots": [
+   90
+  ],
+  "offset": 1905,
+  "jp": "「どうした、といわれてもね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:005c",
+  "slots": [
+   92
+  ],
+  "offset": 1942,
+  "jp": "「それは……これだけ支離滅裂な推理を披露されたら\nもう、{T:D1828080}突っ込む気力もないんだと思う……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:005e",
+  "slots": [
+   94
+  ],
+  "offset": 2044,
+  "jp": "「やっぱりここは、姉さんに\nきちんというべきなのかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601010:005f",
+  "slots": [
+   95
+  ],
+  "offset": 2104,
+  "jp": "姉さんにつっこむ\n姉さんにつっこまない{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

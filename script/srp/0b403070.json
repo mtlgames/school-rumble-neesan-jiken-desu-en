@@ -1,0 +1,128 @@
+[
+ {
+  "id": "0b403070:0000",
+  "slots": [
+   0,
+   4,
+   6,
+   10,
+   14
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「誰にも言うんじゃねぇぞ……。\n彼女は、俺のお姉さんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403070:0002",
+  "slots": [
+   2,
+   8,
+   12
+  ],
+  "offset": 69,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 78,
+  "jp": "「お姉さん……？\nそれって、血が繋がってるってこと？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 136,
+  "jp": "「ああ……。\nずっと生き別れになってたんだが、\n学校で運命の再会を果たしてな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 221,
+  "jp": "「だから、たまにああやって、\n過剰なコミュニケーションを求めてくるんだよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 299,
+  "jp": "「で、先生とはいくつ年が離れてるの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 342,
+  "jp": "「えーーーと……\nお姉さんは見た目より、\n意外と人生経験ありそうだから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 421,
+  "jp": "「いいわ……本人に直接聞いてくるから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 464,
+  "jp": "「ダァ～～～っ！\n待て！　今のはウソだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

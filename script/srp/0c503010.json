@@ -1,0 +1,258 @@
+[
+ {
+  "id": "0c503010:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "大捜査会議",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503010:0001",
+  "slots": [
+   1,
+   5,
+   9
+  ],
+  "offset": 11,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 20,
+  "jp": "「さーて、みんな揃ったところで\n大捜査会議を始めるわよ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503010:0003",
+  "slots": [
+   3,
+   13
+  ],
+  "offset": 84,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 93,
+  "jp": "「捜査会議とゆーことは、この事件に関して\n大きな進展があった……そういうコトかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 181,
+  "jp": "「イエース！　問題のスパイスを使ってる\nカレー屋さんを発見したの！\nこれから詳しく話すわね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503010:0007",
+  "slots": [
+   7,
+   23
+  ],
+  "offset": 278,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 289,
+  "jp": "「天満、ずいぶん自信あるみたいね。\nでも……なおさら不安……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 355,
+  "jp": "「まずは結論から言うわよ。\n真犯人は、この中にいる！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503010:000b",
+  "slots": [
+   11
+  ],
+  "offset": 415,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 424,
+  "jp": "「なにっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 443,
+  "jp": "「……やはりな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503010:000f",
+  "slots": [
+   15
+  ],
+  "offset": 466,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 473,
+  "jp": "「おやまぁ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503010:0011",
+  "slots": [
+   17
+  ],
+  "offset": 490,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 499,
+  "jp": "「ナンだ？　……真犯人？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503010:0013",
+  "slots": [
+   19
+  ],
+  "offset": 530,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 539,
+  "jp": "「……姉さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503010:0015",
+  "slots": [
+   21
+  ],
+  "offset": 562,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 571,
+  "jp": "「ええ～！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 590,
+  "jp": "「……ちょっとちょっと、\nいきなり過ぎるわよ、天満～！\n話がこじれない内に何か言っておいた方が\nいいわね……。ん～と……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,180 @@
+[
+ {
+  "id": "0e509060:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「そうだ……矢神坂の方に行ってみよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509060:0002",
+  "slots": [
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "offset": 52,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 63,
+  "jp": "「……姉さんたち、どこに行ったんだろう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 108,
+  "jp": "「……それに、播磨さんのことも心配だ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 155,
+  "jp": "「……やっぱり誰もいない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 186,
+  "jp": "「しかたない、他の場所をさがしてみよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 231,
+  "jp": "「姉さんたちがいそうなのは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 268,
+  "jp": "「やっぱり、裏路地とかかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 303,
+  "jp": "「なんだか、ここで誰かと会いそうな気が……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 352,
+  "jp": "「あっ……あれは？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 377,
+  "jp": "「高野先輩……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 400,
+  "jp": "「確かに烏丸さんと高野先輩だった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 443,
+  "jp": "「やっぱり気になる。追いかけてみよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

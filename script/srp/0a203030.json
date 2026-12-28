@@ -1,0 +1,256 @@
+[
+ {
+  "id": "0a203030:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   6,
+   10,
+   14,
+   18,
+   22,
+   26,
+   30
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「そうだ。晶ちゃんを呼ぼう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 44,
+  "jp": "「確か番号がメモリーの中にあったはず……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 91,
+  "jp": "「晶ちゃん、晶ちゃん……あった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 128,
+  "jp": "「早く早く……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203030:0008",
+  "slots": [
+   8,
+   12,
+   16,
+   20,
+   24,
+   28
+  ],
+  "offset": 149,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 156,
+  "jp": "「はい、高野です……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 183,
+  "jp": "「あ、晶ちゃん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 206,
+  "jp": "「あら、天満。事件はどうなったの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 247,
+  "jp": "「それが大変なことになっちゃって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 290,
+  "jp": "「助けが必要なのね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 317,
+  "jp": "「そ、そうなの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 342,
+  "jp": "「すぐそっちに行くわ。場所はどこ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 383,
+  "jp": "「えっと、えっと……坂があるところ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203030:0019",
+  "slots": [
+   25
+  ],
+  "offset": 424,
+  "jp": "「坂？　矢神坂のこと？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203030:001b",
+  "slots": [
+   27
+  ],
+  "offset": 453,
+  "jp": "「そう。矢神坂」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203030:001d",
+  "slots": [
+   29
+  ],
+  "offset": 474,
+  "jp": "「分かったわ。すぐ行くから待ってて。それじゃ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203030:001f",
+  "slots": [
+   31
+  ],
+  "offset": 525,
+  "jp": "「さすが晶ちゃん。頼りになるなあ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203030:0020",
+  "slots": [
+   32
+  ],
+  "offset": 564,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203030:0021",
+  "slots": [
+   33
+  ],
+  "offset": 575,
+  "jp": "「そうだ。\n折角だから、愛理ちゃんや美コちゃんも呼ぼう。\n人手は多い方がいいし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

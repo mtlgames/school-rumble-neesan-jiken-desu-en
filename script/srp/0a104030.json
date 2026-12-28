@@ -1,0 +1,165 @@
+[
+ {
+  "id": "0a104030:0000",
+  "slots": [
+   0,
+   4,
+   12,
+   18
+  ],
+  "offset": 0,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「えっと、興味深い意見だと思うけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104030:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   16
+  ],
+  "offset": 54,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 63,
+  "jp": "「でしょでしょ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 84,
+  "jp": "「ただうち、学校ではラジオ体操はやってませんよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 137,
+  "jp": "「うそっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104030:0008",
+  "slots": [
+   8,
+   14
+  ],
+  "offset": 152,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 161,
+  "jp": "「それにラジオ体操なんてやるのは、小学生までじゃね\nえか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 225,
+  "jp": "「烏丸君ならラジオ体操に参加すると貰えるシールを\n密かに集めてるかもって、思ったんだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 323,
+  "jp": "「烏丸さん、私が見たときには真っ直ぐ教室の方へ歩い\nてましたよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 391,
+  "jp": "「襲われた現場も教室だしな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 428,
+  "jp": "「が～～～ん。\nわたしの推理が土台から崩れていく……。\n完璧だと思ったのに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 511,
+  "jp": "「塚本さん、元気出して」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

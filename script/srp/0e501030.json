@@ -1,0 +1,139 @@
+[
+ {
+  "id": "0e501030:0000",
+  "slots": [
+   0,
+   6,
+   10,
+   14
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501030:0002",
+  "slots": [
+   2
+  ],
+  "offset": 24,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 35,
+  "jp": "「なんか今は声かけづらいな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501030:0004",
+  "slots": [
+   4,
+   8,
+   12
+  ],
+  "offset": 72,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 81,
+  "jp": "「……おう、妹さんよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 108,
+  "jp": "「は、はい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 127,
+  "jp": "「何ぼおっとしてんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 156,
+  "jp": "「い、いえ、別に……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 183,
+  "jp": "「じゃあ、遠慮なく上がらせてもらうぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 226,
+  "jp": "「は、はい、どうぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

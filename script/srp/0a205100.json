@@ -1,0 +1,178 @@
+[
+ {
+  "id": "0a205100:0000",
+  "slots": [
+   0,
+   4,
+   14,
+   18
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「おい、塚本……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205100:0002",
+  "slots": [
+   2,
+   8,
+   12,
+   20
+  ],
+  "offset": 32,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 41,
+  "jp": "「二人とも戦っちゃダメよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 72,
+  "jp": "「戦うって……何の話だ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205100:0006",
+  "slots": [
+   6,
+   10,
+   16
+  ],
+  "offset": 103,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 112,
+  "jp": "「大丈夫？　塚本さん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 139,
+  "jp": "「ご、ごめん、ちょっと考え事をしてただけ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205100:000b",
+  "slots": [
+   11
+  ],
+  "offset": 186,
+  "jp": "「それじゃあ、私、そろそろランニングに戻るね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205100:000d",
+  "slots": [
+   13
+  ],
+  "offset": 237,
+  "jp": "「うん、気をつけて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205100:000f",
+  "slots": [
+   15
+  ],
+  "offset": 262,
+  "jp": "「がんばれよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205100:0011",
+  "slots": [
+   17
+  ],
+  "offset": 281,
+  "jp": "「さようなら」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205100:0013",
+  "slots": [
+   19
+  ],
+  "offset": 300,
+  "jp": "「さて、あたしらも行くか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205100:0015",
+  "slots": [
+   21
+  ],
+  "offset": 335,
+  "jp": "「うん、早く烏丸君を見つけなくっちゃ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

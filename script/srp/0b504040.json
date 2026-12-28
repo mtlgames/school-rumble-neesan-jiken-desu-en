@@ -1,0 +1,89 @@
+[
+ {
+  "id": "0b504040:0000",
+  "slots": [
+   0,
+   6,
+   8
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b504040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「ゴクリ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b504040:0002",
+  "slots": [
+   2,
+   4
+  ],
+  "offset": 30,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b504040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 39,
+  "jp": "「おや？　クローゼットの扉が開き掛けてるぞ？\nうっかり屋さんだなぁ、塚本は」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b504040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 119,
+  "jp": "「俺が閉めといてやるか。\nでも、間違えてあけちゃうかもなぁ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b504040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 183,
+  "jp": "「って、なに小芝居してんだ、俺は……！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b504040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 230,
+  "jp": "「すまなぇ、天満ちゃん！\n一瞬でも不埒なコトを考えた俺を罵ってくれ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

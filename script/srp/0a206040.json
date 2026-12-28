@@ -1,0 +1,206 @@
+[
+ {
+  "id": "0a206040:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   16,
+   20,
+   24,
+   27
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ちょっと、待って」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206040:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   18,
+   22
+  ],
+  "offset": 34,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 43,
+  "jp": "「どうした塚本？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 66,
+  "jp": "「何か引っかかる……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 93,
+  "jp": "「引っかかるって、何が？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 124,
+  "jp": "「それが……わたしにもよく分からないんだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 179,
+  "jp": "「？？？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 194,
+  "jp": "「晶ちゃんを見る今鳥君の目に{T:8E808080}……何か引っかかるもの\nを感じるの……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 274,
+  "jp": "{T:8F808080}「スケベな視線のことじゃなくてか？」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 323,
+  "jp": "{T:90808080}「違うわ。\nもっと危険な……そう、獲物を狙う獣のような」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 391,
+  "jp": "{T:91808080}「獣か……。\n確かに動物なみの本能で生きてるヤツだからな」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 461,
+  "jp": "{T:92808080}「分かったわ！\nあれは次の獲物を物色している犯人の目よ」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 529,
+  "jp": "「犯人の目？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206040:0019",
+  "slots": [
+   25
+  ],
+  "offset": 548,
+  "jp": "「そうよ。そうに違いないわ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206040:001a",
+  "slots": [
+   26
+  ],
+  "offset": 585,
+  "jp": "一人納得する\n美コちゃんに同意を求める{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

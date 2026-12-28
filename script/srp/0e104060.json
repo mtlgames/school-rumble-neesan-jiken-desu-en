@@ -1,0 +1,137 @@
+[
+ {
+  "id": "0e104060:0000",
+  "slots": [
+   0,
+   4
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「あの、私もやっぱり興味あります……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104060:0002",
+  "slots": [
+   2,
+   6,
+   10
+  ],
+  "offset": 52,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 59,
+  "jp": "「……『好奇心は猫を殺す』って言葉、知ってる？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 112,
+  "jp": "「え……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 129,
+  "jp": "「ふっ……世の中には知らなくてもいいことがあると\nいうわけだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104060:0008",
+  "slots": [
+   8
+  ],
+  "offset": 195,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 204,
+  "jp": "「は、はあ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 225,
+  "jp": "「まぁ、知ったところでキミたちには関係ないことだ\nけれどね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104060:000c",
+  "slots": [
+   12
+  ],
+  "offset": 289,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 300,
+  "jp": "「結局うやむやにされちゃった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

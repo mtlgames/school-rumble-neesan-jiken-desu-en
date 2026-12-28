@@ -1,0 +1,256 @@
+[
+ {
+  "id": "0a302070:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   16,
+   20,
+   24,
+   30
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「わたしってそんなに子どもかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302070:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   18,
+   22,
+   26,
+   32
+  ],
+  "offset": 48,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 57,
+  "jp": "「あ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 70,
+  "jp": "「播磨君もそう思ってる？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 101,
+  "jp": "「どうした急に？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 124,
+  "jp": "「みんなわたしが何かする度に\n子どもじゃないんだから……って言うのよ！\n播磨君もそう思う？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 219,
+  "jp": "「いや、その…なんつーか……俺らのトシじゃ\nガキっぽくてもしょうがねーんじゃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 305,
+  "jp": "「やっぱり子どもだと思ってるんだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 348,
+  "jp": "「そーじゃなくて……塚本は……カワイイから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 401,
+  "jp": "「え、なに？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 420,
+  "jp": "「そんなのどうだっていいんじゃねーの……\n若いんだから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 484,
+  "jp": "「そうなのかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 509,
+  "jp": "「大人だろうが子どもだろうが、\n塚本は塚本だろ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 565,
+  "jp": "「まーみんなと\nはぐれたりしちゃってるんだから、\nそー言われても仕方ないんだけどね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302070:001b",
+  "slots": [
+   27
+  ],
+  "offset": 656,
+  "jp": "「塚本……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302070:001c",
+  "slots": [
+   28
+  ],
+  "offset": 673,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302070:001d",
+  "slots": [
+   29
+  ],
+  "offset": 684,
+  "jp": "「播磨君、困ってるみたい……\nこういうトコが子どもっぽいのかも……\n気を付けよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302070:001f",
+  "slots": [
+   31
+  ],
+  "offset": 769,
+  "jp": "「ごめんね、播磨君…変なこと言っちゃって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302070:0021",
+  "slots": [
+   33
+  ],
+  "offset": 820,
+  "jp": "「いや……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

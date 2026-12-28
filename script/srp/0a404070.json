@@ -1,0 +1,451 @@
+[
+ {
+  "id": "0a404070:0000",
+  "slots": [
+   0,
+   2,
+   4
+  ],
+  "offset": 0,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "{T:B7808080}「あれ？　あそこにいるのって愛理ちゃん……？\nなんでなんで？　愛理ちゃんがここに居るのおかしい\nよ！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 124,
+  "jp": "「人違いかな……でも……あの髪型、あの髪の色、あ\nの年格好……同じ条件の人なんてそうは居ないよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 226,
+  "jp": "「うん、あれは絶対に愛理ちゃんよ！\nどうしてここにいるのか聞かなくちゃ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:0006",
+  "slots": [
+   6,
+   10,
+   14,
+   18,
+   22,
+   24,
+   30,
+   34,
+   38,
+   46,
+   52,
+   56,
+   62
+  ],
+  "offset": 304,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 313,
+  "jp": "「愛理ちゃん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:0008",
+  "slots": [
+   8,
+   12,
+   16,
+   20,
+   26,
+   28,
+   32,
+   36,
+   40,
+   42,
+   44,
+   48,
+   50,
+   54,
+   58,
+   60
+  ],
+  "offset": 334,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 343,
+  "jp": "「え？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 356,
+  "jp": "「やっぱり愛理ちゃんだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 387,
+  "jp": "{T:B8808080}「て、天満！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 414,
+  "jp": "「愛理ちゃん、何でこんなトコにいるの？\n愛理ちゃんの担当、こっちじゃないよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 496,
+  "jp": "「な……アンタこそ、なんでここに居るのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 545,
+  "jp": "「だってここはわたしの調査担当地区だもん！\nだからカレー食べてたんだよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 621,
+  "jp": "「なんでわざわざカレー食べてんのよ！\nメルカドのカレーなんて何度も食べてるじゃない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 709,
+  "jp": "「だってスパイスの味まで覚えてなかったから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 762,
+  "jp": "「それより愛理ちゃんはなんでここに居るの？\nちゃんとカレー屋さん巡りしてくれてるの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:001b",
+  "slots": [
+   27
+  ],
+  "offset": 852,
+  "jp": "「そ、それは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:001d",
+  "slots": [
+   29
+  ],
+  "offset": 875,
+  "jp": "「そんなの……してないわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:001f",
+  "slots": [
+   31
+  ],
+  "offset": 908,
+  "jp": "「ええっ！？\n愛理ちゃん、どうして！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:0021",
+  "slots": [
+   33
+  ],
+  "offset": 950,
+  "jp": "{T:B9808080}「当たり前でしょ！\nそんなことやってられると思う！？」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:0023",
+  "slots": [
+   35
+  ],
+  "offset": 1016,
+  "jp": "「え……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:0025",
+  "slots": [
+   37
+  ],
+  "offset": 1033,
+  "jp": "「せっかくの夏休みなのに、なんで人捜しなんか\nしなきゃなんないのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1107,
+  "jp": "「だって烏丸君が……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1134,
+  "jp": "「烏丸君がなんだって言うのよ！\n私にはカンケーないじゃない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1198,
+  "jp": "「そんなに心配なら、天満が自分で捜せばいいでしょ！\nどーせその辺で遊んでるわよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1284,
+  "jp": "「あーあ、海から帰ってこなきゃよかったわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1333,
+  "jp": "{T:BA808080}「愛理ちゃん……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1364,
+  "jp": "「……ともかく！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1387,
+  "jp": "「みんなはどーだか知らないけど、私はご免よ！\nこんなバカバカしい人捜しは！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1467,
+  "jp": "「……愛理ちゃん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1494,
+  "jp": "「悪いけどお先に！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1519,
+  "jp": "「ちょっと待ってよ！\nもう少し話を……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:003b",
+  "slots": [
+   59
+  ],
+  "offset": 1563,
+  "jp": "「話なんかないわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:003d",
+  "slots": [
+   61
+  ],
+  "offset": 1588,
+  "jp": "「ばいば～い」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404070:003f",
+  "slots": [
+   63
+  ],
+  "offset": 1607,
+  "jp": "「ちょっ……な、なによ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

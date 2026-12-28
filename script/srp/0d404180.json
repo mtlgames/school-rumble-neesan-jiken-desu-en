@@ -1,0 +1,100 @@
+[
+ {
+  "id": "0d404180:0000",
+  "slots": [
+   0,
+   4
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404180:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「くそっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404180:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 26,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404180:0003",
+  "slots": [
+   3
+  ],
+  "offset": 35,
+  "jp": "「う、うまくかわしましたね……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404180:0005",
+  "slots": [
+   5
+  ],
+  "offset": 74,
+  "jp": "「なあ、一条。アンタが強いのは、よく分かったよ。\nだからさ、もうやめにしないか？\nあたしにはアンタとやり合う理由がないんだから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404180:0007",
+  "slots": [
+   7
+  ],
+  "offset": 205,
+  "jp": "「周防さんになくても、私にはある！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404180:0008",
+  "slots": [
+   8
+  ],
+  "offset": 246,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404180:0009",
+  "slots": [
+   9
+  ],
+  "offset": 257,
+  "jp": "「いったい、何なんだよ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

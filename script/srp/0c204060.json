@@ -1,0 +1,128 @@
+[
+ {
+  "id": "0c204060:0000",
+  "slots": [
+   0,
+   6,
+   12,
+   14
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「さっきは表通りで烏丸君を見たけど\nだからって、いつまでも同じ所に\nいないわよね。\nよし、裏通りから行ってみよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204060:0002",
+  "slots": [
+   2,
+   4,
+   8,
+   10
+  ],
+  "offset": 125,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 136,
+  "jp": "「うーん……怪しげな雰囲気。\n見るからに何かありそう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 198,
+  "jp": "「さすがに人通りはまばらね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 235,
+  "jp": "「あら……何か落ちてる？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 266,
+  "jp": "「これは……漫画だわ。\nえっと……『元禄自衛隊』？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 322,
+  "jp": "「どうしてこんな物が落ちてるのかしら。\nま……いいわ。\n烏丸君には関係なさそう。\nそのうち、落した人が拾いに来るでしょう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 446,
+  "jp": "「……しっかし広いわね～……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 481,
+  "jp": "「ふう、だいぶ歩いたわ……。\nちょっとメルカドに行って休憩しよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "id": "0b106040:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   8,
+   14
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「そのことなんだが……。\n実は俺も困ってるんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 61,
+  "jp": "「どうやら、俺のことを誰かと\n勘違いしてるみたいで……。\nたぶん、先生の好きな奴なんだろうけどよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 162,
+  "jp": "「で、いつもああやって、\n親しげに寄ってくるんだよなー。\nいやー、まいったまいった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106040:0006",
+  "slots": [
+   6,
+   10,
+   12
+  ],
+  "offset": 249,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 258,
+  "jp": "「だったら播磨君、\nそのことをキチンと言うべきだよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 314,
+  "jp": "「えっ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 333,
+  "jp": "「それじゃあまるで、\n姉ヶ崎先生の好きな人になりすましてるみたいで……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 409,
+  "jp": "「播磨君に下心があるって、わたしなら思っちゃうな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 464,
+  "jp": "「はい……。\n今度、正直に言います……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106040:0010",
+  "slots": [
+   16
+  ],
+  "offset": 508,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 519,
+  "jp": "「最悪だ……。\n天満ちゃんにウソをついた上に、\n嫌な印象まで持たれちまったよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

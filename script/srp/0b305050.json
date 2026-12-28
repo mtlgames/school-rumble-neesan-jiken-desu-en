@@ -1,0 +1,152 @@
+[
+ {
+  "id": "0b305050:0000",
+  "slots": [
+   0,
+   2,
+   14
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ちょっと、そこのヒゲ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 38,
+  "jp": "「ジュースおかわり」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305050:0004",
+  "slots": [
+   4,
+   10,
+   16
+  ],
+  "offset": 63,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 72,
+  "jp": "「……チッ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305050:0006",
+  "slots": [
+   6,
+   8
+  ],
+  "offset": 93,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 104,
+  "jp": "「くそ、この金髪！\n良いトコなんだから邪魔すんじゃねーよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 168,
+  "jp": "「……っと、いかん、いかん。\nここでキレちゃダメだ。\n試合に負けたのは俺のせいだしな……\n約束しちまったし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 282,
+  "jp": "「へいへい。\n買ってくればいいんだろ、買ってくれば……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305050:000c",
+  "slots": [
+   12
+  ],
+  "offset": 342,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 351,
+  "jp": "「ちょ、ちょっと、今鳥！？\nな、なんなんだよ～～～！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305050:000f",
+  "slots": [
+   15,
+   17
+  ],
+  "offset": 411,
+  "jp": "「！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

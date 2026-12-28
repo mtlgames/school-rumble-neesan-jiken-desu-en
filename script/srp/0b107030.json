@@ -1,0 +1,228 @@
+[
+ {
+  "id": "0b107030:0000",
+  "slots": [
+   0,
+   4,
+   10,
+   14,
+   22
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「絃子……\nここは黙って、塚本に任せてやってくれねーか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107030:0002",
+  "slots": [
+   2,
+   6,
+   8,
+   12,
+   24,
+   26
+  ],
+  "offset": 69,
+  "jp": "【絃子】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 78,
+  "jp": "「なるほど……そういうことか。\n分かったよ、拳児君」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 134,
+  "jp": "「絃子……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 151,
+  "jp": "「捜査という名目で塚本君と二人きり、\nあわよくば、デート気分で急接近……\nといったところかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 250,
+  "jp": "「まあ、机を並べて補習を受けるより、\nいろいろとチャンスは多い……\nってことは分かったよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 343,
+  "jp": "「そっちかよ！　いと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 374,
+  "jp": "「学校では先生と呼びたまえ。\nそれに、塚本君の前だよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 436,
+  "jp": "「う……！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107030:0010",
+  "slots": [
+   16,
+   18
+  ],
+  "offset": 455,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 466,
+  "jp": "「し、しまったぁーーーっ！\nいつもの癖で、ついエキサイトしちまったぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 540,
+  "jp": "「ここは上手いこと誤魔化さねぇと。\nえっと、天満ちゃんは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107030:0014",
+  "slots": [
+   20
+  ],
+  "offset": 606,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 615,
+  "jp": "「あうぅ……。\nゴメンね……烏丸君。\nわたし、女子高生探偵失格だよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 690,
+  "jp": "「…………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107030:0019",
+  "slots": [
+   25
+  ],
+  "offset": 707,
+  "jp": "「よかったね、拳児君。\n誤魔化す必要はなさそうだよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107030:001b",
+  "slots": [
+   27
+  ],
+  "offset": 765,
+  "jp": "「まあ、私も少し大人げなかったかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

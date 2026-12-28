@@ -1,0 +1,178 @@
+[
+ {
+  "id": "0b301030:0000",
+  "slots": [
+   0,
+   8,
+   14,
+   18
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「この通りだっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301030:0002",
+  "slots": [
+   2,
+   4,
+   12
+  ],
+  "offset": 32,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 43,
+  "jp": "「って、あれぐらいのことで、\nなんで頭下げなきゃいけねぇんだよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 113,
+  "jp": "「おい、お嬢！\nこれまで、誰にも下げたことのない頭だ。\nありがたく受け入れやがれ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301030:0006",
+  "slots": [
+   6,
+   10,
+   16,
+   20
+  ],
+  "offset": 198,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 207,
+  "jp": "「なにそれ？\n頭がハゲてないか見てほしいの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 257,
+  "jp": "「は……？？？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 278,
+  "jp": "「ま、アンタは大丈夫なんじゃない？\nストレス感じるほど、頭よくないから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 354,
+  "jp": "「しまったーーーっ！\nコイツ、帰国子女だから、\n日本の風習は知らねーんだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 435,
+  "jp": "「チクショー！\nこれじゃ、頭の下げ損じゃねーか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 489,
+  "jp": "「ちょっと、いつまでそうしてる気？\n何か言うことがあるでしょ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 557,
+  "jp": "「お前に話すコトは何もねぇ……。\nつーか、俺たちは理解し合えないことが、\nつい先頃分かった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 656,
+  "jp": "「何よ、その言いぐさは！\nさっきは謝るっていったくせに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

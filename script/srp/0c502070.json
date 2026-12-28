@@ -1,0 +1,241 @@
+[
+ {
+  "id": "0c502070:0000",
+  "slots": [
+   0,
+   4,
+   14,
+   18,
+   24
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「美琴から訊こうかな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502070:0002",
+  "slots": [
+   2,
+   8,
+   12,
+   22,
+   28
+  ],
+  "offset": 36,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 45,
+  "jp": "「おう！　いいぜ。\nえっと……何軒か回って、\nその途中で沢近に会ったんだっけな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 128,
+  "jp": "「そうだったわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502070:0006",
+  "slots": [
+   6
+  ],
+  "offset": 151,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 162,
+  "jp": "「……私、サボってたのよね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 199,
+  "jp": "「んで一条と出くわして、成り行きで\n学校に行くことになっちまったんだ。\nま、色々あって……そん時だよ、\nいきなり花井が乱入して来てさ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502070:000a",
+  "slots": [
+   10,
+   16,
+   20,
+   26
+  ],
+  "offset": 335,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 344,
+  "jp": "「あっ、花井君ならわたしも会ったよ。\n八雲はどこだって訊かれて、それで\n学校に飛んでっちゃったの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 445,
+  "jp": "「ああ、そーゆーことだったのか。\nまー、そんなこんなであたしの方は\n収穫ナシで終わっちまった。わりィ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 550,
+  "jp": "「私もだわ。ごめんなさい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 581,
+  "jp": "「ふっふっふっ……二人とも安心して」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 622,
+  "jp": "「え？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 635,
+  "jp": "「大きな手掛かりをゲットしたわ！\n最後に行ったカレー屋さんでね、\nあのスパイスを使った\nカレーを発見しちゃったんだから～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 761,
+  "jp": "「おお、すげーっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 786,
+  "jp": "「やるじゃない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502070:001b",
+  "slots": [
+   27
+  ],
+  "offset": 807,
+  "jp": "「解決への糸口をつかんだワケ！\n二人とも、笹舟に乗ったつもりで\n安心してね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502070:001d",
+  "slots": [
+   29
+  ],
+  "offset": 888,
+  "jp": "「……大船な、大船」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

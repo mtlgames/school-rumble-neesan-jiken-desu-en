@@ -1,0 +1,269 @@
+[
+ {
+  "id": "0a101090:0000",
+  "slots": [
+   0,
+   6,
+   10,
+   14,
+   18,
+   26,
+   30
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「美コちゃんを誘おうよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101090:0002",
+  "slots": [
+   2,
+   8,
+   22,
+   34
+  ],
+  "offset": 38,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 45,
+  "jp": "「そうね。あとは？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101090:0004",
+  "slots": [
+   4,
+   12,
+   16,
+   20,
+   24,
+   28,
+   32
+  ],
+  "offset": 70,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 79,
+  "jp": "「あ～、夏休みはヒマだな～、何にも予定決まってねえ\nしな～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 143,
+  "jp": "「愛理ちゃんも誘わなきゃ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 174,
+  "jp": "「そうね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 189,
+  "jp": "「あとは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 208,
+  "jp": "「あ～、ヒマだヒマだ。誰かプールにでも誘って\nくれねぇかな～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 274,
+  "jp": "「そうだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 291,
+  "jp": "「おおっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101090:0013",
+  "slots": [
+   19
+  ],
+  "offset": 308,
+  "jp": "「八雲も誘ってあげなきゃ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101090:0015",
+  "slots": [
+   21
+  ],
+  "offset": 339,
+  "jp": "「ガクッ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101090:0017",
+  "slots": [
+   23
+  ],
+  "offset": 354,
+  "jp": "「あら、落ち込んでるの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101090:0019",
+  "slots": [
+   25
+  ],
+  "offset": 385,
+  "jp": "「うるせー、放っとけ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101090:001b",
+  "slots": [
+   27
+  ],
+  "offset": 412,
+  "jp": "「ねえ……播磨君は夏休みヒマかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101090:001d",
+  "slots": [
+   29
+  ],
+  "offset": 453,
+  "jp": "「ヒ、ヒマヒマ、超ヒマだぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101090:001f",
+  "slots": [
+   31
+  ],
+  "offset": 486,
+  "jp": "「じゃあ、播磨君も行こ、プール」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101090:0021",
+  "slots": [
+   33
+  ],
+  "offset": 523,
+  "jp": "「おう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101090:0023",
+  "slots": [
+   35
+  ],
+  "offset": 538,
+  "jp": "「あとの詳しいことは補習が終わってから考えましょ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

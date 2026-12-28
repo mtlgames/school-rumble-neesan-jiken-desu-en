@@ -1,0 +1,320 @@
+[
+ {
+  "id": "0c502090:0000",
+  "slots": [
+   0,
+   12,
+   16,
+   20,
+   28,
+   32,
+   41,
+   42
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「あ、そーいや高野はどーなんだろうな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502090:0002",
+  "slots": [
+   2,
+   8,
+   14,
+   18,
+   24,
+   26,
+   30,
+   36
+  ],
+  "offset": 54,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 63,
+  "jp": "「そうね。別の収穫とかあったのかなー？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502090:0004",
+  "slots": [
+   4,
+   10
+  ],
+  "offset": 108,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 115,
+  "jp": "「呼んだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502090:0006",
+  "slots": [
+   6,
+   22,
+   34,
+   38
+  ],
+  "offset": 132,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 141,
+  "jp": "「あっ？　晶、いつの間に？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 174,
+  "jp": "「ちょーどいいわ。\n今、みんなの捜査結果をまとめてたの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 236,
+  "jp": "「そう……でも私の方は\nめぼしい手掛かりはなかったわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 294,
+  "jp": "「まー、腹が膨れただけってコトだな。\nあたしたちに関しては」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 358,
+  "jp": "「ううっ……ごめんね、みんな。\nせめてカレーを食べまくった、\nこのかぐわしい思い出を、\n日記の１ページに残しておいて～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 480,
+  "jp": "「いや……あんまし残したくねーから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502090:0013",
+  "slots": [
+   19
+  ],
+  "offset": 521,
+  "jp": "「さあ、今の報告を元に、今度は\nどんなデータが必要かを考えるのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502090:0015",
+  "slots": [
+   21
+  ],
+  "offset": 591,
+  "jp": "「ん、本格的だなー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502090:0017",
+  "slots": [
+   23
+  ],
+  "offset": 616,
+  "jp": "「でも、いきなり言われても……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502090:0019",
+  "slots": [
+   25
+  ],
+  "offset": 653,
+  "jp": "「パズルはゆっくりと組み上がりつつあるわ。\nでも肝心のピースが抜けている……。\nすべてのピースを揃えなくてもいいの。\nこれっていう一番大事なピースは何なのか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502090:001b",
+  "slots": [
+   27
+  ],
+  "offset": 813,
+  "jp": "「それを先に考えればスピード解決！\n警視総監賞ゲット！　万々歳よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502090:001d",
+  "slots": [
+   29
+  ],
+  "offset": 885,
+  "jp": "「なんだそりゃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502090:001f",
+  "slots": [
+   31
+  ],
+  "offset": 910,
+  "jp": "「さーみんな、考えなさい。\n制限時間は約３０秒よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502090:0021",
+  "slots": [
+   33
+  ],
+  "offset": 964,
+  "jp": "「短！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502090:0023",
+  "slots": [
+   35
+  ],
+  "offset": 977,
+  "jp": "「私も考えるの？　えっとー……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502090:0025",
+  "slots": [
+   37
+  ],
+  "offset": 1014,
+  "jp": "「さあ、時間よ！\n誰から発表してもらおっかなー。\n愛理ちゃん、誰がいい？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502090:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1091,
+  "jp": "「んー、そーねぇ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502090:0028",
+  "slots": [
+   40
+  ],
+  "offset": 1118,
+  "jp": "天満の考えを訊く\n美琴の考えを訊く\n自分の考えを発表{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

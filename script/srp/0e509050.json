@@ -1,0 +1,79 @@
+[
+ {
+  "id": "0e509050:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   6,
+   9,
+   10
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「駅前まで戻ってきたけれど……やっぱり\n姉さんたちも播磨さんも見つからない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 91,
+  "jp": "「困ったな……両方とも早く捜さないと」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 134,
+  "jp": "「もう一度、この辺りを捜してみよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 175,
+  "jp": "「どこに行こう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509050:0008",
+  "slots": [
+   8
+  ],
+  "offset": 200,
+  "jp": "矢神坂へ\nＹＡＧＡＭＩ銀座へ\n裏路地へ{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,241 @@
+[
+ {
+  "id": "0a102100:0000",
+  "slots": [
+   0,
+   2
+  ],
+  "offset": 0,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「ダメダメ。\nこんな危険な事件に他人を巻き込むなんて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 73,
+  "jp": "「この先、何が起こるか分からないし……。\nここはわたし一人で聞き込みするしかないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102100:0004",
+  "slots": [
+   4,
+   8,
+   12,
+   16,
+   20,
+   24
+  ],
+  "offset": 161,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 170,
+  "jp": "「どうした塚本、そんなに思いつめた顔して……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102100:0006",
+  "slots": [
+   6,
+   10,
+   14,
+   18,
+   28
+  ],
+  "offset": 221,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 230,
+  "jp": "「えっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 243,
+  "jp": "「もしかして、この事件をたった一人で背負い込もうな\nんて考えてるんじゃねえのか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102100:000b",
+  "slots": [
+   11
+  ],
+  "offset": 327,
+  "jp": "「ど、どうして分かったの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102100:000d",
+  "slots": [
+   13
+  ],
+  "offset": 360,
+  "jp": "「お前の考えてることなら何だって分かるさ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102100:000f",
+  "slots": [
+   15
+  ],
+  "offset": 407,
+  "jp": "「播磨君……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102100:0011",
+  "slots": [
+   17
+  ],
+  "offset": 426,
+  "jp": "「このヤマ、俺にも手伝わしちゃもらえねえか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102100:0013",
+  "slots": [
+   19
+  ],
+  "offset": 477,
+  "jp": "「でも、どんな危険が待ち受けてるか分からないよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102100:0015",
+  "slots": [
+   21
+  ],
+  "offset": 530,
+  "jp": "「なら、尚更女の子一人に任せるわけにはいかねえぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102100:0016",
+  "slots": [
+   22,
+   26
+  ],
+  "offset": 585,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102100:0017",
+  "slots": [
+   23
+  ],
+  "offset": 592,
+  "jp": "「じゃ、播磨君、天満の助手に任命ね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102100:0019",
+  "slots": [
+   25
+  ],
+  "offset": 633,
+  "jp": "「だぁ～、てめぇ、シリアスなムードを壊すんじゃねえ\nよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102100:001b",
+  "slots": [
+   27
+  ],
+  "offset": 693,
+  "jp": "「そんなことよりも早く聞き込み始めた方がいいんじゃ\nない？　事件解決には初動捜査が重要だっていうし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102100:001d",
+  "slots": [
+   29
+  ],
+  "offset": 797,
+  "jp": "「そうだね。さっそく聞き込み開始よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

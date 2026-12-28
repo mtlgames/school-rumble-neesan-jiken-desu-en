@@ -1,0 +1,357 @@
+[
+ {
+  "id": "0e502050:0000",
+  "slots": [
+   0,
+   8,
+   12,
+   24,
+   28,
+   32,
+   36,
+   45,
+   46
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502050:0001",
+  "slots": [
+   1,
+   29
+  ],
+  "offset": 9,
+  "jp": "「はあ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502050:0002",
+  "slots": [
+   2,
+   4,
+   38,
+   40,
+   42
+  ],
+  "offset": 26,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 37,
+  "jp": "「相変わらず姉さんは起きそうもない……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 82,
+  "jp": "「どうしたらいいかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502050:0006",
+  "slots": [
+   6,
+   10,
+   14,
+   22,
+   26,
+   30,
+   34
+  ],
+  "offset": 113,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 122,
+  "jp": "「よお」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 135,
+  "jp": "「播磨さん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 152,
+  "jp": "「お姉さんのことは俺が見ていてやるから、\n茶でもいれて来てくれねぇか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 228,
+  "jp": "「あっ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 245,
+  "jp": "「俺は一向に構わねぇんだが、連中がうるさくてよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502050:0010",
+  "slots": [
+   16
+  ],
+  "offset": 298,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 307,
+  "jp": "「こう暑いとやってられないわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502050:0012",
+  "slots": [
+   18
+  ],
+  "offset": 344,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 353,
+  "jp": "「八雲ちゃ～ん、ノド渇いた～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502050:0014",
+  "slots": [
+   20
+  ],
+  "offset": 388,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 397,
+  "jp": "「よさんか今鳥！　みっともないぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 438,
+  "jp": "「……ってなワケだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 463,
+  "jp": "「ご、ごめんなさい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 488,
+  "jp": "「あ、いや、アンタが悪いってワケじゃねぇんだ。\nただ、こいつらをさっさと追い返すには、\n茶の一杯でも飲ませりゃあいいと思ってよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502050:001f",
+  "slots": [
+   31
+  ],
+  "offset": 619,
+  "jp": "「ホントはそっちも手伝いたいんだが、\n俺ぁそういうことはまるでダメだからよ。頼むわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502050:0021",
+  "slots": [
+   33
+  ],
+  "offset": 707,
+  "jp": "「わかりました。\nそれじゃあ姉さんのこと、お願いします」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502050:0023",
+  "slots": [
+   35
+  ],
+  "offset": 767,
+  "jp": "「おう。任せておけ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502050:0025",
+  "slots": [
+   37
+  ],
+  "offset": 792,
+  "jp": "「ふぅ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502050:0027",
+  "slots": [
+   39
+  ],
+  "offset": 809,
+  "jp": "「台所に来てみたけど……どれから手をつけよう？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502050:0029",
+  "slots": [
+   41
+  ],
+  "offset": 862,
+  "jp": "「麦茶を出したいけど……あの人数じゃ\nとてもじゃないけど足りない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502050:002b",
+  "slots": [
+   43
+  ],
+  "offset": 932,
+  "jp": "「それに、気になることもあるし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502050:002c",
+  "slots": [
+   44
+  ],
+  "offset": 973,
+  "jp": "お茶碗のこと\nお茶菓子のこと\n姉さんのこと{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

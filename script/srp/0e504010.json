@@ -1,0 +1,222 @@
+[
+ {
+  "id": "0e504010:0000",
+  "slots": [
+   0,
+   20,
+   21
+  ],
+  "offset": 0,
+  "jp": "播磨さんを捜せ！",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504010:0001",
+  "slots": [
+   1
+  ],
+  "offset": 17,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 26,
+  "jp": "「どうだった？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504010:0003",
+  "slots": [
+   3
+  ],
+  "offset": 47,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 56,
+  "jp": "「だめ、こっちにはいなかった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504010:0005",
+  "slots": [
+   5
+  ],
+  "offset": 91,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 100,
+  "jp": "「庭にもいなかったわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504010:0007",
+  "slots": [
+   7
+  ],
+  "offset": 127,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 136,
+  "jp": "「トイレにもいなかったぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504010:0009",
+  "slots": [
+   9
+  ],
+  "offset": 169,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 176,
+  "jp": "「玄関にはまだ、彼の靴があったわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504010:000b",
+  "slots": [
+   11,
+   13
+  ],
+  "offset": 215,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 224,
+  "jp": "「ということは、まだ家の中にいるのね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 269,
+  "jp": "「さあ、急ぎましょう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504010:000f",
+  "slots": [
+   15,
+   17
+  ],
+  "offset": 298,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 309,
+  "jp": "「……ヒマだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 330,
+  "jp": "「ここでぼおっとしていてもしかたないよね……\nこれからどうしよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504010:0013",
+  "slots": [
+   19
+  ],
+  "offset": 400,
+  "jp": "お茶をいれる\n伊織の世話をする\n播磨さんの心配をする{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

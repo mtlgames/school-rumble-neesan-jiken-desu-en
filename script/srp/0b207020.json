@@ -1,0 +1,141 @@
+[
+ {
+  "id": "0b207020:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   10,
+   12,
+   16
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「俺があんなことしたのは、ほんの気まぐれだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207020:0002",
+  "slots": [
+   2,
+   6,
+   14
+  ],
+  "offset": 58,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 67,
+  "jp": "「はぁ……！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 88,
+  "jp": "「ったく、誰が好きこのんで、\nおめーなんて抱き締めるかよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 154,
+  "jp": "「ムッカー！！\nアンタって、ホント最悪ね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 202,
+  "jp": "「ああ、最悪で結構。\nおめーに嫌われたって、痛くも痒くもないぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 270,
+  "jp": "「それと、忘れちゃいねーか？\n俺が社会のルールから外れた、不良だってことをな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 354,
+  "jp": "「いわば、抜き身のナイフみてぇな存在よ。\n近づいたら怪我するぜ……\nつーか、近づくな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 443,
+  "jp": "「そう……。\nだったら、アンタには近づかない方がいいって、\nクラスの女子に伝えておくから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 536,
+  "jp": "「あっ、ゴメンなさい。\n大げさに言い過ぎました……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,224 @@
+[
+ {
+  "id": "0b304180:0000",
+  "slots": [
+   0,
+   12
+  ],
+  "offset": 0,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304180:0001",
+  "slots": [
+   1,
+   7
+  ],
+  "offset": 9,
+  "jp": "「はっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304180:0002",
+  "slots": [
+   2,
+   20
+  ],
+  "offset": 24,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304180:0003",
+  "slots": [
+   3
+  ],
+  "offset": 33,
+  "jp": "「っ！！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304180:0004",
+  "slots": [
+   4,
+   22
+  ],
+  "offset": 50,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304180:0005",
+  "slots": [
+   5
+  ],
+  "offset": 61,
+  "jp": "「な、なにぃっ！？\n俺の渾身の播拳撃を止めやがった……！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304180:0006",
+  "slots": [
+   6
+  ],
+  "offset": 125,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304180:0008",
+  "slots": [
+   8,
+   14
+  ],
+  "offset": 134,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304180:0009",
+  "slots": [
+   9
+  ],
+  "offset": 143,
+  "jp": "「花井君ペア、息の合ったプレイで、\n見事ピンチを切り抜けました！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304180:000a",
+  "slots": [
+   10,
+   16
+  ],
+  "offset": 213,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304180:000b",
+  "slots": [
+   11
+  ],
+  "offset": 222,
+  "jp": "「花井先輩、すごい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304180:000d",
+  "slots": [
+   13
+  ],
+  "offset": 251,
+  "jp": "「見たか！\n今のレシーブ……八雲君に捧げる！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304180:000f",
+  "slots": [
+   15
+  ],
+  "offset": 301,
+  "jp": "「いや～、捧げられても困りますよねぇ、八雲サン？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304180:0011",
+  "slots": [
+   17
+  ],
+  "offset": 356,
+  "jp": "「あの、えっと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304180:0012",
+  "slots": [
+   18
+  ],
+  "offset": 381,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304180:0013",
+  "slots": [
+   19
+  ],
+  "offset": 390,
+  "jp": "「ちょっとヒゲ！\n何やってんのよ、この大事なところで！\nったく、使えない男ね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304180:0015",
+  "slots": [
+   21
+  ],
+  "offset": 473,
+  "jp": "「うっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304180:0017",
+  "slots": [
+   23
+  ],
+  "offset": 488,
+  "jp": "「容赦ねぇのな、お嬢……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

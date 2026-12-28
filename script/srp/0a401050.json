@@ -1,0 +1,330 @@
+[
+ {
+  "id": "0a401050:0000",
+  "slots": [
+   0,
+   4,
+   12,
+   16,
+   22,
+   26,
+   30,
+   40
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「学ランだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401050:0002",
+  "slots": [
+   2,
+   32
+  ],
+  "offset": 28,
+  "jp": "【全員】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401050:0003",
+  "slots": [
+   3,
+   33
+  ],
+  "offset": 37,
+  "jp": "「……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 50,
+  "jp": "「犯人は学ランが必要だったのよ！\nだからいつも学ランを着ている烏丸君を……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401050:0006",
+  "slots": [
+   6,
+   20,
+   24,
+   34
+  ],
+  "offset": 130,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 139,
+  "jp": "「真剣に考えたんじゃねーのかぁ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401050:0008",
+  "slots": [
+   8,
+   36
+  ],
+  "offset": 180,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 189,
+  "jp": "「もういやぁ～～～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401050:000a",
+  "slots": [
+   10,
+   18,
+   28
+  ],
+  "offset": 216,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 223,
+  "jp": "「天満の頭の中、のぞけたら面白そうね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 266,
+  "jp": "「ちょっと待ってよ～！\nこの推理はすごいんだからね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401050:000e",
+  "slots": [
+   14,
+   38
+  ],
+  "offset": 324,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 333,
+  "jp": "「姉さんの推理はある意味いつもすごい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 380,
+  "jp": "「よ～し、聞いて驚くなよっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 415,
+  "jp": "「別の意味で驚きたいから聞く」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 450,
+  "jp": "「ああ、別の意味でね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 477,
+  "jp": "「料理人の服って白いでしょ？\nカレー職人も白いの着てるでしょ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 545,
+  "jp": "「ん、まぁそうだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 570,
+  "jp": "「でも白ってカレーがついたら目立つじゃない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401050:001d",
+  "slots": [
+   29
+  ],
+  "offset": 621,
+  "jp": "「確かにね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401050:001f",
+  "slots": [
+   31
+  ],
+  "offset": 638,
+  "jp": "「それでカレー職人は、黒くて形の似た学ランが\nいいなぁって思ったんだよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401050:0023",
+  "slots": [
+   35
+  ],
+  "offset": 716,
+  "jp": "「な、なんというか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401050:0025",
+  "slots": [
+   37
+  ],
+  "offset": 745,
+  "jp": "「ア然ね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401050:0027",
+  "slots": [
+   39
+  ],
+  "offset": 764,
+  "jp": "「でも……学ランでカレー作ってるカレー職人って、\nちょっと面白い」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401050:0029",
+  "slots": [
+   41
+  ],
+  "offset": 834,
+  "jp": "「あははっ、ホントよねー！\nなんだかカワイーねー！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

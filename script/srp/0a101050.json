@@ -1,0 +1,308 @@
+[
+ {
+  "id": "0a101050:0000",
+  "slots": [
+   0,
+   6,
+   10,
+   32
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「もしかして、補習？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101050:0002",
+  "slots": [
+   2,
+   8,
+   14,
+   18,
+   22,
+   26,
+   30,
+   34,
+   38
+  ],
+  "offset": 36,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 43,
+  "jp": "「そう。よろしくね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101050:0004",
+  "slots": [
+   4,
+   12,
+   16,
+   20,
+   24,
+   28,
+   36,
+   40
+  ],
+  "offset": 68,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 77,
+  "jp": "「なんでぇ、テメエも赤点組か」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 112,
+  "jp": "「でも晶ちゃん、テストはいつも高得点だよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 161,
+  "jp": "「ええ、今日はあなたたちの補習を手伝うよう先生に言\nわれて来たの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 231,
+  "jp": "「へえ～、じゃあ今日は晶ちゃんが先生なんだね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 282,
+  "jp": "「早い話が監視役だろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 309,
+  "jp": "「まあ、そんなところね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 338,
+  "jp": "「まったく……担任のやろう、手を抜きやがって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 389,
+  "jp": "「そういうことだから、分からないことがあったら何で\nも聞いて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 455,
+  "jp": "「ち、気にいらねえな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 486,
+  "jp": "「あ、播磨君、発言は手を挙げてからね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 529,
+  "jp": "「なんだと～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 548,
+  "jp": "「いやならいいのよ。補習受けてもらわなくても……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101050:001d",
+  "slots": [
+   29
+  ],
+  "offset": 603,
+  "jp": "「てめえ、調子に乗ってんじゃねえぞ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101050:001f",
+  "slots": [
+   31
+  ],
+  "offset": 648,
+  "jp": "「天満、残念だけど播磨君は補習受けるの止めるみたい\nね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101050:0021",
+  "slots": [
+   33
+  ],
+  "offset": 712,
+  "jp": "「え～、播磨君、一緒にがんばろうよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101050:0023",
+  "slots": [
+   35
+  ],
+  "offset": 753,
+  "jp": "「ダメよ、無理を言っちゃ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101050:0025",
+  "slots": [
+   37
+  ],
+  "offset": 784,
+  "jp": "「先生、僕も補習受けますので、よろしくお願いしま～\nす」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101050:0027",
+  "slots": [
+   39
+  ],
+  "offset": 844,
+  "jp": "「あら、そう？　じゃあよろしく」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101050:0029",
+  "slots": [
+   41
+  ],
+  "offset": 881,
+  "jp": "「は～い」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

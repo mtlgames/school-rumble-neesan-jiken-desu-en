@@ -1,0 +1,258 @@
+[
+ {
+  "id": "0a504020:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   8,
+   12,
+   16,
+   20,
+   22,
+   24,
+   30,
+   32,
+   34
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「きっとわたしがいけないんだよね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 52,
+  "jp": "「烏丸君の危機だっていうのに、こんなに推理に\nもたついてしまったんだもん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 134,
+  "jp": "「こんなことじゃ烏丸君に……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504020:0006",
+  "slots": [
+   6,
+   10,
+   14,
+   18,
+   26,
+   28
+  ],
+  "offset": 169,
+  "jp": "【烏丸】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 178,
+  "jp": "「すぐに助けてくれなかったね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 213,
+  "jp": "「烏丸君！　これにはいろいろワケが！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 256,
+  "jp": "「君の愛はその程度なんだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 291,
+  "jp": "「そんな！　烏丸君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 318,
+  "jp": "「がっかりしたよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 341,
+  "jp": "「違うのよ！　待って、烏丸君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 378,
+  "jp": "「さよなら」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 395,
+  "jp": "「いや～～～！！\nそんなの絶対いやぁ～～～～！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504020:0017",
+  "slots": [
+   23
+  ],
+  "offset": 449,
+  "jp": "「……ハッ！　そうだ！\n事件はまだ終わってないんだったよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504020:0019",
+  "slots": [
+   25
+  ],
+  "offset": 513,
+  "jp": "「これから解決の糸口をつかめばあるいは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504020:001b",
+  "slots": [
+   27
+  ],
+  "offset": 562,
+  "jp": "「塚本さん、ありがとう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504020:001d",
+  "slots": [
+   29
+  ],
+  "offset": 591,
+  "jp": "「お礼に、僕のオリジナルスパイスで作ったカレーを\n君だけに食べさせてあげる」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504020:001f",
+  "slots": [
+   31
+  ],
+  "offset": 671,
+  "jp": "「ほんと！？　烏丸君、うれしい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504020:0021",
+  "slots": [
+   33
+  ],
+  "offset": 710,
+  "jp": "「……ってことになるはずよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504020:0023",
+  "slots": [
+   35
+  ],
+  "offset": 745,
+  "jp": "「よぉし、落ち込んでる場合じゃないもんね！\n早く犯人の播磨君を捜さなくっちゃ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

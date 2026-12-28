@@ -1,0 +1,317 @@
+[
+ {
+  "id": "0a503110:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   16,
+   18,
+   20,
+   24,
+   26,
+   30,
+   34,
+   38
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503110:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「犯人は晶ちゃんよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503110:0002",
+  "slots": [
+   2,
+   6,
+   28,
+   32,
+   36
+  ],
+  "offset": 36,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503110:0003",
+  "slots": [
+   3
+  ],
+  "offset": 43,
+  "jp": "「え……私？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503110:0005",
+  "slots": [
+   5
+  ],
+  "offset": 62,
+  "jp": "「そうよ、晶ちゃん！\nこれはあなたが企画した、夏休みイベントなのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503110:0007",
+  "slots": [
+   7
+  ],
+  "offset": 136,
+  "jp": "「……夏休みイベント……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503110:0009",
+  "slots": [
+   9
+  ],
+  "offset": 169,
+  "jp": "「せっかくの夏休み……それなのに、どうやらみんな\n大した予定もなさそう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503110:000a",
+  "slots": [
+   10
+  ],
+  "offset": 249,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503110:000b",
+  "slots": [
+   11
+  ],
+  "offset": 258,
+  "jp": "「勝手に決めつけないでもらいたいわね～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503110:000d",
+  "slots": [
+   13
+  ],
+  "offset": 303,
+  "jp": "「それにわたしは朝から補習！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503110:000e",
+  "slots": [
+   14
+  ],
+  "offset": 338,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503110:000f",
+  "slots": [
+   15
+  ],
+  "offset": 347,
+  "jp": "「あ、俺も……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503110:0011",
+  "slots": [
+   17
+  ],
+  "offset": 368,
+  "jp": "「そんな仲間たちを不憫に思った晶ちゃんは考えた！\n補習と見せかけて、夏休みの一大イベントを\n開催しようと！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503110:0013",
+  "slots": [
+   19
+  ],
+  "offset": 479,
+  "jp": "「そしてまず手始めに、補習の行われる教室で\n烏丸君を襲ったの！\nわたしがそれを発見する事で\nこのイベントは始まったのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503110:0015",
+  "slots": [
+   21
+  ],
+  "offset": 603,
+  "jp": "「晶ちゃんは現場からチケットを見つけたという、\n何とも自然な形でみんなを海へ連れ出すことに成功！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503110:0016",
+  "slots": [
+   22
+  ],
+  "offset": 705,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503110:0017",
+  "slots": [
+   23
+  ],
+  "offset": 714,
+  "jp": "「どう考えても不自然だろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503110:0019",
+  "slots": [
+   25
+  ],
+  "offset": 745,
+  "jp": "「そして次の事件を起こした！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503110:001b",
+  "slots": [
+   27
+  ],
+  "offset": 780,
+  "jp": "「さらに混乱するわたしたちのドラマを\nさらに盛り上げようと、烏丸君に\nカレー職人のふりをさせたのね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503110:001d",
+  "slots": [
+   29
+  ],
+  "offset": 885,
+  "jp": "「……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503110:001f",
+  "slots": [
+   31
+  ],
+  "offset": 898,
+  "jp": "「そうよね、晶ちゃん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503110:0021",
+  "slots": [
+   33
+  ],
+  "offset": 927,
+  "jp": "「ちがうよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503110:0023",
+  "slots": [
+   35
+  ],
+  "offset": 944,
+  "jp": "「え……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503110:0025",
+  "slots": [
+   37
+  ],
+  "offset": 961,
+  "jp": "「そんな面倒なことするわけないでしょ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503110:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1004,
+  "jp": "「そ、そう……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,260 @@
+[
+ {
+  "id": "0a504050:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24,
+   26,
+   28,
+   30,
+   32,
+   34,
+   36
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ここにいるな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 32,
+  "jp": "「……あれ？　洗濯機の陰かと思ったけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 81,
+  "jp": "「じゃあ、こっちの陰かな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 114,
+  "jp": "「水道ホースの接続、異常なし！　……じゃなくて！\n播磨君はいないな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 190,
+  "jp": "「う～ん……\nじゃあ、洗濯機の中か！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 232,
+  "jp": "「……んなわけないよね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 265,
+  "jp": "「そういえば、夏休みの洗濯は\n八雲と交代でやろうって約束してたんだっけ。\nわたしまだ夏休みに入って\n一度も洗濯してないけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 395,
+  "jp": "「洗濯物たまってないのかな？\nどれどれ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 445,
+  "jp": "「……きゃっ！　やだ！\n洗濯カゴいっぱいじゃない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 501,
+  "jp": "「いっけな～い！\nわたしが忘れてた分だよ、これ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 555,
+  "jp": "「ごめんね、八雲……\nすぐやるから許して！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 603,
+  "jp": "「えっと、洗濯ネットは……\nあれ？　どこかな？\n久しぶりでどこに何があったか忘れちゃったよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 698,
+  "jp": "「あーあ、いつも八雲に頼りっきりだって証拠だね……\n重ね重ね、ごめんよ八雲……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 782,
+  "jp": "「え～とそれから、洗剤は確か棚の上に……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504050:001d",
+  "slots": [
+   29
+  ],
+  "offset": 829,
+  "jp": "「あ、これだこれだ。\nどのくらい入れたらいいんだろ？\nこのくらいかな……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504050:001f",
+  "slots": [
+   31
+  ],
+  "offset": 908,
+  "jp": "「適当でいいや、えい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504050:0021",
+  "slots": [
+   33
+  ],
+  "offset": 937,
+  "jp": "「これでよしっと！\nふぅ……さぁて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504050:0023",
+  "slots": [
+   35
+  ],
+  "offset": 981,
+  "jp": "「あっ！　いけない！！\nわたし、播磨君を捜してたんじゃない！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504050:0025",
+  "slots": [
+   37
+  ],
+  "offset": 1049,
+  "jp": "「行かなきゃ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

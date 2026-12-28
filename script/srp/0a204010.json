@@ -1,0 +1,408 @@
+[
+ {
+  "id": "0a204010:0000",
+  "slots": [
+   0,
+   52,
+   53
+  ],
+  "offset": 0,
+  "jp": "目撃現場",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204010:0001",
+  "slots": [
+   1,
+   7,
+   17,
+   23,
+   27,
+   31,
+   37
+  ],
+  "offset": 9,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 18,
+  "jp": "「ここで烏丸君を目撃したのね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204010:0003",
+  "slots": [
+   3,
+   9,
+   13,
+   15,
+   21,
+   29,
+   35,
+   41,
+   45
+  ],
+  "offset": 53,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 62,
+  "jp": "「ええ、そうよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204010:0005",
+  "slots": [
+   5,
+   19,
+   25,
+   47
+  ],
+  "offset": 83,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 92,
+  "jp": "「流石にもういないな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 119,
+  "jp": "「烏丸君、どんな様子だった？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 154,
+  "jp": "「どんなって……別に普通よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204010:000b",
+  "slots": [
+   11,
+   33,
+   39,
+   43
+  ],
+  "offset": 187,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 194,
+  "jp": "「何か不自然なところとかなかったの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 237,
+  "jp": "「さあ、どうかな……。\nそんなにジッと見てたわけじゃないし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 305,
+  "jp": "「まあ、休みなのに制服を着てたから、学校に用でも\nあったのかなって思ったくらいで……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 395,
+  "jp": "「……烏丸君、死んでいたはずなのに……どうして」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 448,
+  "jp": "「疑うわけじゃないけど、\n烏丸、本当に死んでたのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 506,
+  "jp": "「そうよ、単に寝てただけじゃないの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 549,
+  "jp": "「そんなことないよ。\n烏丸君は間違いなく死んでた……と思う」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 613,
+  "jp": "「脈は調べたか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 636,
+  "jp": "「ううん。現場を荒らしちゃいけないと思って、\n烏丸君には触れなかったから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 718,
+  "jp": "「じゃ、やっぱり死んでないんじゃないの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 763,
+  "jp": "「でも、血まみれで倒れてたし……ね、晶ちゃん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 814,
+  "jp": "「そうね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 829,
+  "jp": "「ペンキか何かじゃないの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 862,
+  "jp": "「あれはペンキじゃなかったよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 897,
+  "jp": "「大体、教室でペンキを使う理由がない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204010:002a",
+  "slots": [
+   42
+  ],
+  "offset": 940,
+  "jp": "「でも、私は烏丸君が歩いているのをこの目で見てるの\nよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204010:002c",
+  "slots": [
+   44
+  ],
+  "offset": 1000,
+  "jp": "「見間違いかも」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204010:002e",
+  "slots": [
+   46
+  ],
+  "offset": 1021,
+  "jp": "「私の目が節穴だっていいたいの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204010:0030",
+  "slots": [
+   48
+  ],
+  "offset": 1060,
+  "jp": "「まあまあ、落ち着けって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204010:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1095,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204010:0032",
+  "slots": [
+   50
+  ],
+  "offset": 1106,
+  "jp": "「烏丸君は生きているのか、それとも死んで\nいるのか。……もう何がなんだか分からないよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204010:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1196,
+  "jp": "愛理ちゃんと話す\n晶ちゃんと話す\n美コちゃんと話す{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

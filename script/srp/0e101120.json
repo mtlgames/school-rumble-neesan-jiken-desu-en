@@ -1,0 +1,139 @@
+[
+ {
+  "id": "0e101120:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101120:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「吉……みたい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101120:0002",
+  "slots": [
+   2,
+   6,
+   10
+  ],
+  "offset": 30,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101120:0003",
+  "slots": [
+   3
+  ],
+  "offset": 39,
+  "jp": "「ただの吉？　大とか小とか付かないの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101120:0005",
+  "slots": [
+   5
+  ],
+  "offset": 84,
+  "jp": "「うん、ただの吉……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101120:0007",
+  "slots": [
+   7
+  ],
+  "offset": 111,
+  "jp": "「他には何が書いてある？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101120:0009",
+  "slots": [
+   9
+  ],
+  "offset": 142,
+  "jp": "「えっと……『今日のあなたは、きわめて凡庸な運勢\nでしょう。でも、それが一番平和に過ごせるのです』\nだって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101120:000b",
+  "slots": [
+   11
+  ],
+  "offset": 257,
+  "jp": "「うーん、わかったような。わからないような」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101120:000d",
+  "slots": [
+   13
+  ],
+  "offset": 306,
+  "jp": "「う、うん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101120:000e",
+  "slots": [
+   14
+  ],
+  "offset": 327,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101120:000f",
+  "slots": [
+   15
+  ],
+  "offset": 338,
+  "jp": "「でも、これくらいの運勢が私にはちょうどいい\nかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

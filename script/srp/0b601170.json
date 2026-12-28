@@ -1,0 +1,113 @@
+[
+ {
+  "id": "0b601170:0000",
+  "slots": [
+   0,
+   6,
+   10
+  ],
+  "offset": 0,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601170:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「つ、塚本君。\nどうしてこの僕が犯人だと言うんだ？\n証拠でもあるのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601170:0002",
+  "slots": [
+   2
+  ],
+  "offset": 84,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601170:0003",
+  "slots": [
+   3
+  ],
+  "offset": 95,
+  "jp": "「あーあ、思いっきり動揺しちゃってるよ。\n天満ちゃんも罪作りだな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601170:0004",
+  "slots": [
+   4,
+   8
+  ],
+  "offset": 169,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601170:0005",
+  "slots": [
+   5
+  ],
+  "offset": 178,
+  "jp": "「もちろんあるわ。証人もここに揃っているし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601170:0007",
+  "slots": [
+   7
+  ],
+  "offset": 231,
+  "jp": "「証人！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601170:0009",
+  "slots": [
+   9
+  ],
+  "offset": 248,
+  "jp": "「ここに集まった全員が証人よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601170:000b",
+  "slots": [
+   11
+  ],
+  "offset": 283,
+  "jp": "「……なに？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

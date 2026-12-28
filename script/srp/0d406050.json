@@ -1,0 +1,89 @@
+[
+ {
+  "id": "0d406050:0000",
+  "slots": [
+   0,
+   4,
+   8
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「果たし合いなんかじゃねーよ。\nただの練習……スパーリングさ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406050:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 75,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 84,
+  "jp": "「本当か？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 101,
+  "jp": "「あ……ああ、本当さ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 128,
+  "jp": "「お前なぁ……。\nまぁ、深くは追及せんが……あまり心配かけるなよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 198,
+  "jp": "「お……おう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

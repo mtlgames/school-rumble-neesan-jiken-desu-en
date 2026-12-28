@@ -1,0 +1,328 @@
+[
+ {
+  "id": "0a301040:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   38
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「どうでしょう、花井君！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301040:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   18,
+   22
+  ],
+  "offset": 42,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 51,
+  "jp": "「一番イケてないなんていうネガティブなコトを\n口にする気はない！\nやはりここは一番イケてるコの発表だ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 158,
+  "jp": "「そう言われれば、そうよね……で、\n一番イケてるコはだれ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 222,
+  "jp": "「それはもちろん、八雲君だ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 257,
+  "jp": "「スゴイ自信……って、花井君の場合\n八雲ばっかだよね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 319,
+  "jp": "「最高にイケてるよ！　八雲君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301040:000c",
+  "slots": [
+   12
+  ],
+  "offset": 356,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 365,
+  "jp": "「いえ、そんな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 390,
+  "jp": "「謙遜することはない、事実なのだから……ところで、\nなぜそんなに八雲君のそばにいるんだ？　播磨」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301040:0010",
+  "slots": [
+   16,
+   20,
+   24
+  ],
+  "offset": 490,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 499,
+  "jp": "「あん？　俺がどこにいようが俺の勝手だ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 544,
+  "jp": "「などと言って、八雲君に迫る気じゃあるまいな…」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 597,
+  "jp": "「だとしてもテメーに言われるスジアイは\nねーがな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 651,
+  "jp": "「そうはいかない、八雲君を守るのは僕の使命だ！\n特にキサマのような不良からな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301040:0019",
+  "slots": [
+   25
+  ],
+  "offset": 733,
+  "jp": "「なんだと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301040:001a",
+  "slots": [
+   26,
+   28,
+   32,
+   36
+  ],
+  "offset": 754,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301040:001b",
+  "slots": [
+   27
+  ],
+  "offset": 763,
+  "jp": "「はーい。やめやめ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301040:001d",
+  "slots": [
+   29
+  ],
+  "offset": 790,
+  "jp": "「…ったく、せっかくの海でつまんないこと\nするなよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301040:001e",
+  "slots": [
+   30,
+   34
+  ],
+  "offset": 846,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301040:001f",
+  "slots": [
+   31
+  ],
+  "offset": 853,
+  "jp": "「夏の海はオトコを野獣に変えるのね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301040:0021",
+  "slots": [
+   33
+  ],
+  "offset": 894,
+  "jp": "「高野、カッコよくまとめようとしてないか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301040:0023",
+  "slots": [
+   35
+  ],
+  "offset": 943,
+  "jp": "「そんなことないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301040:0025",
+  "slots": [
+   37
+  ],
+  "offset": 968,
+  "jp": "「もういいだろ塚本」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301040:0027",
+  "slots": [
+   39
+  ],
+  "offset": 993,
+  "jp": "「あはは……そうだね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

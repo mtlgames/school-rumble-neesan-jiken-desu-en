@@ -1,0 +1,115 @@
+[
+ {
+  "id": "0b504030:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   8,
+   10,
+   12
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b504030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「とりあえず、本棚でも見てみるか……。\nこれくらいなら、罪にならんだろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b504030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 87,
+  "jp": "「ほうほう……\nイメージ通り、漫画が多いな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b504030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 135,
+  "jp": "「……ん？　これは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b504030:0006",
+  "slots": [
+   6
+  ],
+  "offset": 164,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b504030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 173,
+  "jp": "「天満ちゃんの日記帳じゃねーか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b504030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 214,
+  "jp": "「こ、ここに……天満ちゃんの秘密が……。\n見たい！　ぜひとも見てみたい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b504030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 292,
+  "jp": "「だが……その瞬間、俺はアウトだ。\nやっぱルールは守らねーとな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b504030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 360,
+  "jp": "「ここは我慢するか……。\n後ろ髪はメチャメチャ引かれるけどよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

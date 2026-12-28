@@ -1,0 +1,76 @@
+[
+ {
+  "id": "0b110020:0000",
+  "slots": [
+   0,
+   4
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「前方不注意だぜ、妹さんよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110020:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 42,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 51,
+  "jp": "「あ、はい……すみません。\n慌てていたもので、つい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 111,
+  "jp": "「慌ててた？\nそりゃまたどうして？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 151,
+  "jp": "「そ、それは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

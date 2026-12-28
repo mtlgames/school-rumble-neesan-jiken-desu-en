@@ -1,0 +1,198 @@
+[
+ {
+  "id": "0b304430:0000",
+  "slots": [
+   0,
+   6
+  ],
+  "offset": 0,
+  "jp": "【★　　】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304430:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「試合終了――」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304430:0002",
+  "slots": [
+   2
+  ],
+  "offset": 32,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304430:0003",
+  "slots": [
+   3
+  ],
+  "offset": 41,
+  "jp": "「やった～！\n晶ちゃん、わたしたちの勝ちだよっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304430:0004",
+  "slots": [
+   4
+  ],
+  "offset": 95,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304430:0005",
+  "slots": [
+   5
+  ],
+  "offset": 102,
+  "jp": "「これで心置きなく\n海の家でくつろげるわね。\n私はまだバイト残ってるけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304430:0007",
+  "slots": [
+   7
+  ],
+  "offset": 183,
+  "jp": "「決勝戦\n愛理・播磨ペア　敗退」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304430:0008",
+  "slots": [
+   8,
+   14,
+   18
+  ],
+  "offset": 219,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304430:0009",
+  "slots": [
+   9
+  ],
+  "offset": 228,
+  "jp": "「………………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304430:000a",
+  "slots": [
+   10
+  ],
+  "offset": 249,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304430:000b",
+  "slots": [
+   11
+  ],
+  "offset": 260,
+  "jp": "「よかった……よかったな、天満ちゃん。\nこれで俺も本望だぜ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304430:000c",
+  "slots": [
+   12,
+   16
+  ],
+  "offset": 328,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304430:000d",
+  "slots": [
+   13
+  ],
+  "offset": 337,
+  "jp": "「……どーゆーことよ、ヒゲ。\nあんたが手を抜くから、負けたのよ！\nへらへらしてんじゃないわよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304430:000f",
+  "slots": [
+   15
+  ],
+  "offset": 436,
+  "jp": "「う、うう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304430:0011",
+  "slots": [
+   17
+  ],
+  "offset": 457,
+  "jp": "「後でドリンク奢りなさいよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304430:0013",
+  "slots": [
+   19
+  ],
+  "offset": 490,
+  "jp": "「……はい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

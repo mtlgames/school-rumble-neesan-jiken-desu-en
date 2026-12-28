@@ -1,0 +1,100 @@
+[
+ {
+  "id": "0d601160:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601160:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「しゃあねーな、誰かに慰めてもらうか……。\nえーと、そうだっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601160:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 77,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601160:0003",
+  "slots": [
+   3
+  ],
+  "offset": 86,
+  "jp": "「なあ、烏丸……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601160:0004",
+  "slots": [
+   4,
+   8
+  ],
+  "offset": 109,
+  "jp": "【烏丸】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601160:0005",
+  "slots": [
+   5
+  ],
+  "offset": 118,
+  "jp": "「分かってる。僕が行くよ、周防さん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601160:0007",
+  "slots": [
+   7
+  ],
+  "offset": 159,
+  "jp": "「え……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601160:0009",
+  "slots": [
+   9
+  ],
+  "offset": 176,
+  "jp": "「僕が塚本さんと話してくる……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

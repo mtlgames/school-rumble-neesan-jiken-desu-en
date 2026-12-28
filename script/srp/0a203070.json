@@ -1,0 +1,167 @@
+[
+ {
+  "id": "0a203070:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   16,
+   20
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「いつの間にか行方不明になっちゃって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203070:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   18
+  ],
+  "offset": 56,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 63,
+  "jp": "「まあ、播磨君のことだから心配ないでしょう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 112,
+  "jp": "「大丈夫かな。犯人に襲われたりしてないかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 163,
+  "jp": "「播磨君なら相手を返り討ちにしてくれるから、事件が\n早く解決して助かるよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 241,
+  "jp": "「でも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 258,
+  "jp": "「播磨君のことで呼んだんじゃないでしょ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 305,
+  "jp": "「あ、そうだ。\n烏丸君の亡骸なんだけど……。\n実は……教室から消えてしまったの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 388,
+  "jp": "「消えた？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 405,
+  "jp": "「それで残された血痕を辿ったら、ここに来たの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 456,
+  "jp": "「なるほど」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 473,
+  "jp": "「これってどういうことなのかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

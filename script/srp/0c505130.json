@@ -1,0 +1,521 @@
+[
+ {
+  "id": "0c505130:0000",
+  "slots": [
+   0,
+   4,
+   12,
+   20,
+   24,
+   28,
+   60
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「……あれ？　花井と今鳥は？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:0002",
+  "slots": [
+   2,
+   34,
+   62
+  ],
+  "offset": 44,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:0003",
+  "slots": [
+   3
+  ],
+  "offset": 51,
+  "jp": "{T:F4818080}「下でテレビ見てたわ」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:0005",
+  "slots": [
+   5
+  ],
+  "offset": 86,
+  "jp": "「よく飽きねーなー、アイツら！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:0006",
+  "slots": [
+   6,
+   10,
+   14,
+   18,
+   36,
+   56
+  ],
+  "offset": 123,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:0007",
+  "slots": [
+   7
+  ],
+  "offset": 132,
+  "jp": "「じゃあ、わたしたちも降りよう。\n作戦会議したいから！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:0008",
+  "slots": [
+   8,
+   16,
+   22,
+   30,
+   64
+  ],
+  "offset": 192,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:0009",
+  "slots": [
+   9
+  ],
+  "offset": 201,
+  "jp": "「作戦会議って、さっきの続き？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:000b",
+  "slots": [
+   11
+  ],
+  "offset": 238,
+  "jp": "「播磨君があんなことになっちゃったってことは\n播磨君は真犯人じゃなかったのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:000d",
+  "slots": [
+   13
+  ],
+  "offset": 322,
+  "jp": "「そりゃそーだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:000f",
+  "slots": [
+   15
+  ],
+  "offset": 345,
+  "jp": "「だから新しい作戦で真犯人をいぶり出すの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:0011",
+  "slots": [
+   17
+  ],
+  "offset": 392,
+  "jp": "「いぶり出すって……どんな作戦よ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:0013",
+  "slots": [
+   19
+  ],
+  "offset": 433,
+  "jp": "「それをみんなに考えてもらうの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:0015",
+  "slots": [
+   21
+  ],
+  "offset": 470,
+  "jp": "「……人任せかよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:0017",
+  "slots": [
+   23
+  ],
+  "offset": 493,
+  "jp": "「……まあいいわ、降りましょうよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:0019",
+  "slots": [
+   25
+  ],
+  "offset": 532,
+  "jp": "「とりあえず……男子ばっか狙われてるから、\n次があるとすれば花井じゃねーかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:001a",
+  "slots": [
+   26,
+   32,
+   38,
+   42,
+   46,
+   50,
+   58
+  ],
+  "offset": 616,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:001b",
+  "slots": [
+   27
+  ],
+  "offset": 625,
+  "jp": "「なにぃ？　物騒なことを言うな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:001d",
+  "slots": [
+   29
+  ],
+  "offset": 664,
+  "jp": "「いっそ\nおとりになってもらうか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:001f",
+  "slots": [
+   31
+  ],
+  "offset": 704,
+  "jp": "「おとりか……なるほどね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:0021",
+  "slots": [
+   33
+  ],
+  "offset": 735,
+  "jp": "「沢近君まで……。\n僕に万一のことがあったらどーするんだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:0023",
+  "slots": [
+   35
+  ],
+  "offset": 799,
+  "jp": "「私たちがあとを付けるし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:0025",
+  "slots": [
+   37
+  ],
+  "offset": 834,
+  "jp": "「何かあったって、花井君なら\n真犯人をコテンパンにできるよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:0027",
+  "slots": [
+   39
+  ],
+  "offset": 900,
+  "jp": "「ふん！　おだててもダメだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:0028",
+  "slots": [
+   40,
+   48,
+   52
+  ],
+  "offset": 935,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:0029",
+  "slots": [
+   41
+  ],
+  "offset": 944,
+  "jp": "「じゃあ……どうすれば……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:002b",
+  "slots": [
+   43
+  ],
+  "offset": 977,
+  "jp": "「う……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:002c",
+  "slots": [
+   44,
+   54,
+   66
+  ],
+  "offset": 994,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1005,
+  "jp": "「あ……花井君、動揺してる」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1038,
+  "jp": "「くくっ……やむを得んか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1073,
+  "jp": "「え……？　賛成して下さるんですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1116,
+  "jp": "「……うむ。そんな哀しげな八雲君を\nこれ以上、見たくはないからね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1188,
+  "jp": "{T:F5818080}「……えっと……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1219,
+  "jp": "「何か……うまく行ったみたいね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1256,
+  "jp": "「決まり！\n花井君をおとりにして真犯人を誘い出す！\nよろしくね、花井君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:003b",
+  "slots": [
+   59
+  ],
+  "offset": 1333,
+  "jp": "「おうさ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:003d",
+  "slots": [
+   61
+  ],
+  "offset": 1350,
+  "jp": "「はは……ノリやすいヤツ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:003f",
+  "slots": [
+   63
+  ],
+  "offset": 1385,
+  "jp": "「愛理、そういうことになったけど\n大丈夫？　私たちが花井君の尾行役よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:0041",
+  "slots": [
+   65
+  ],
+  "offset": 1459,
+  "jp": "「ええ。心配してくれてありがとう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505130:0043",
+  "slots": [
+   67
+  ],
+  "offset": 1498,
+  "jp": "{T:F6818080}「おとり作戦か……成功すればいいけど」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

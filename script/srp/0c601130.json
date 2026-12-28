@@ -1,0 +1,335 @@
+[
+ {
+  "id": "0c601130:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601130:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「もう、いいよ……。結局、わたしが一人で\nはしゃいでただけ。やっと分かったわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601130:0002",
+  "slots": [
+   2,
+   14
+  ],
+  "offset": 91,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601130:0003",
+  "slots": [
+   3
+  ],
+  "offset": 100,
+  "jp": "「……姉さん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601130:0005",
+  "slots": [
+   5
+  ],
+  "offset": 119,
+  "jp": "「……そーなのよね。自分のことも分からないのに、\n人のこと推理できるわけないよね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601130:0006",
+  "slots": [
+   6,
+   16,
+   22,
+   28
+  ],
+  "offset": 209,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601130:0007",
+  "slots": [
+   7
+  ],
+  "offset": 218,
+  "jp": "「塚本、そいつは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601130:0009",
+  "slots": [
+   9
+  ],
+  "offset": 245,
+  "jp": "「でも……でも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601130:000a",
+  "slots": [
+   10,
+   20,
+   32
+  ],
+  "offset": 270,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601130:000b",
+  "slots": [
+   11
+  ],
+  "offset": 281,
+  "jp": "「天満……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601130:000d",
+  "slots": [
+   13
+  ],
+  "offset": 300,
+  "jp": "「みんなヒドお～～～い！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601130:000f",
+  "slots": [
+   15
+  ],
+  "offset": 333,
+  "jp": "「姉さん……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601130:0011",
+  "slots": [
+   17
+  ],
+  "offset": 354,
+  "jp": "「塚本！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601130:0012",
+  "slots": [
+   18
+  ],
+  "offset": 371,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601130:0013",
+  "slots": [
+   19
+  ],
+  "offset": 380,
+  "jp": "「テ……塚本ぉーっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601130:0015",
+  "slots": [
+   21
+  ],
+  "offset": 409,
+  "jp": "「ヒゲが天満を追って行った……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601130:0017",
+  "slots": [
+   23
+  ],
+  "offset": 448,
+  "jp": "「……ありゃー、そーとーショック受けてるな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601130:0018",
+  "slots": [
+   24
+  ],
+  "offset": 501,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601130:0019",
+  "slots": [
+   25
+  ],
+  "offset": 510,
+  "jp": "「ぐっ……これも試練だ、塚本君。\n誰もが一度は通過するという……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601130:001a",
+  "slots": [
+   26
+  ],
+  "offset": 580,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601130:001b",
+  "slots": [
+   27
+  ],
+  "offset": 589,
+  "jp": "「あ～あ、カワイソ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601130:001d",
+  "slots": [
+   29
+  ],
+  "offset": 614,
+  "jp": "「って、オメーら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601130:001e",
+  "slots": [
+   30
+  ],
+  "offset": 641,
+  "jp": "【烏丸】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601130:001f",
+  "slots": [
+   31
+  ],
+  "offset": 650,
+  "jp": "「…………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601130:0021",
+  "slots": [
+   33
+  ],
+  "offset": 667,
+  "jp": "「……烏丸君も……天満を心配して？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601130:0022",
+  "slots": [
+   34
+  ],
+  "offset": 708,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601130:0023",
+  "slots": [
+   35
+  ],
+  "offset": 717,
+  "jp": "「私は……どうすればいいの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

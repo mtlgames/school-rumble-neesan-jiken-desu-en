@@ -1,0 +1,77 @@
+[
+ {
+  "id": "boot:044ab8",
+  "offset": 281272,
+  "base": 281272,
+  "refs": [
+   281232
+  ],
+  "encoding": "cp932",
+  "max": 27,
+  "jp": "01  播磨が〝お嬢〟と呼ぶ時",
+  "box": "drama",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:044ad4",
+  "offset": 281300,
+  "base": 281300,
+  "refs": [
+   281236
+  ],
+  "encoding": "cp932",
+  "max": 19,
+  "jp": "02  絃子スクープ",
+  "box": "drama",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:044ae8",
+  "offset": 281320,
+  "base": 281320,
+  "refs": [
+   281240
+  ],
+  "encoding": "cp932",
+  "max": 31,
+  "jp": "03  全てはここから始まった…",
+  "box": "drama",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:044b08",
+  "offset": 281352,
+  "base": 281352,
+  "refs": [
+   281244
+  ],
+  "encoding": "cp932",
+  "max": 3,
+  "jp": "04",
+  "box": "drama",
+  "en": "",
+  "status": "keep",
+  "notes": ""
+ },
+ {
+  "id": "boot:044b0c",
+  "offset": 281356,
+  "base": 281356,
+  "refs": [
+   281248
+  ],
+  "encoding": "cp932",
+  "max": 3,
+  "jp": "05",
+  "box": "drama",
+  "en": "",
+  "status": "keep",
+  "notes": ""
+ }
+]

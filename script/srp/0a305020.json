@@ -1,0 +1,291 @@
+[
+ {
+  "id": "0a305020:0000",
+  "slots": [
+   0,
+   8,
+   12,
+   20,
+   24,
+   34
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「賛成！　みんな一緒が一番よ！\n晶ちゃん頭いい～～っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305020:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   32
+  ],
+  "offset": 69,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 78,
+  "jp": "「……だって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305020:0004",
+  "slots": [
+   4
+  ],
+  "offset": 97,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 104,
+  "jp": "「そのように手配するわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 133,
+  "jp": "「自分がビーチバレーで優勝してたら、\nワリカンなんて絶対に言わないわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 209,
+  "jp": "「晶ちゃんらしいね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 234,
+  "jp": "「まぁ、そうなんだけどね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 265,
+  "jp": "「美コちゃんは？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 288,
+  "jp": "「なんか、今鳥君に追いかけられてたけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305020:0010",
+  "slots": [
+   16,
+   28
+  ],
+  "offset": 337,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 346,
+  "jp": "「だから、ダメだって！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305020:0012",
+  "slots": [
+   18,
+   22,
+   26,
+   30
+  ],
+  "offset": 375,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 384,
+  "jp": "「オレ、ガンバッたじゃんよ～～\nご褒美ちょうだい～～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 442,
+  "jp": "「どうしたの？　二人して」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305020:0017",
+  "slots": [
+   23
+  ],
+  "offset": 473,
+  "jp": "「美コちんが、ご褒美くれないんだよ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305020:0019",
+  "slots": [
+   25
+  ],
+  "offset": 516,
+  "jp": "「ご褒美？　……ああ、ビーチバレーする前に\nそんなこと言ってたような……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305020:001b",
+  "slots": [
+   27
+  ],
+  "offset": 594,
+  "jp": "「ほら、天満ちゃんも知ってるじゃん、\nご褒美確定～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305020:001d",
+  "slots": [
+   29
+  ],
+  "offset": 652,
+  "jp": "「い・や・だ・！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305020:001f",
+  "slots": [
+   31
+  ],
+  "offset": 675,
+  "jp": "「待ってよ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305020:0021",
+  "slots": [
+   33
+  ],
+  "offset": 694,
+  "jp": "「なんだかね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305020:0023",
+  "slots": [
+   35
+  ],
+  "offset": 717,
+  "jp": "「元気だね二人とも」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

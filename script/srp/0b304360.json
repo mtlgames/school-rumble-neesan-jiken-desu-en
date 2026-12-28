@@ -1,0 +1,87 @@
+[
+ {
+  "id": "0b304360:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304360:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「軽く様子見しておこう。\nなんたって相手は天満ちゃんだからな。\n行くぞっ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304360:0002",
+  "slots": [
+   2
+  ],
+  "offset": 94,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304360:0003",
+  "slots": [
+   3
+  ],
+  "offset": 103,
+  "jp": "「ええーいっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304360:0004",
+  "slots": [
+   4,
+   6
+  ],
+  "offset": 124,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304360:0005",
+  "slots": [
+   5
+  ],
+  "offset": 133,
+  "jp": "「あっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304360:0007",
+  "slots": [
+   7
+  ],
+  "offset": 148,
+  "jp": "「まさか天満がヒゲのボールを拾うなんて……。\n私としたことが……油断したわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

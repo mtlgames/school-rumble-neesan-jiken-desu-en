@@ -1,0 +1,241 @@
+[
+ {
+  "id": "0d301020:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「おーい、塚本ぉ～……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301020:0002",
+  "slots": [
+   2,
+   8,
+   12,
+   16,
+   22,
+   26
+  ],
+  "offset": 38,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 47,
+  "jp": "「ほーらっ、わたしを捕まえてみて～♪」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301020:0004",
+  "slots": [
+   4,
+   6,
+   10,
+   14,
+   18,
+   20,
+   24
+  ],
+  "offset": 90,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 99,
+  "jp": "「よーしっ、見てろよ～～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 132,
+  "jp": "「って、何やってんだ、俺……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 167,
+  "jp": "「もー、播磨君ったら、ノリ悪～～い」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 208,
+  "jp": "「いや、ノリとか、そーゆーことじゃなくて……\n俺のイメージが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 278,
+  "jp": "「何言ってんの、播磨君。\nそんなに難しい顔しないで。\nノリノリの方が楽しいよっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 361,
+  "jp": "「楽しい？　塚本は俺と一緒で楽しいのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 408,
+  "jp": "「もちろん！　友達と遊ぶのは楽しいよ♪」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 453,
+  "jp": "「友達か……普通に友達なのか……ちょっと寂しいぜ。\nだが、待てよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 527,
+  "jp": "「それって、とりあえず\n嫌われてはいないってことだよな？\nつまり、これからが勝負ってわけだ！　よし！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301020:0017",
+  "slots": [
+   23
+  ],
+  "offset": 632,
+  "jp": "「播磨く～んっ、早く早くぅ♪」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301020:0019",
+  "slots": [
+   25
+  ],
+  "offset": 667,
+  "jp": "「待て～、捕まえちゃうぞぉ～っ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301020:001b",
+  "slots": [
+   27
+  ],
+  "offset": 704,
+  "jp": "「その調子、その調子っ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301020:001c",
+  "slots": [
+   28
+  ],
+  "offset": 733,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301020:001d",
+  "slots": [
+   29
+  ],
+  "offset": 744,
+  "jp": "「…………………。\n塚本も忘れてるみたいだな、烏丸のこと……。\nでも、ま、あいつら見ていた方が面白いから、いっか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

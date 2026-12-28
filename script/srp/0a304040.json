@@ -1,0 +1,174 @@
+[
+ {
+  "id": "0a304040:0000",
+  "slots": [
+   0,
+   4,
+   8
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「八雲、バレーの鉄則を教えてあげるわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304040:0002",
+  "slots": [
+   2,
+   6,
+   10
+  ],
+  "offset": 54,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 63,
+  "jp": "「なに？　姉さん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 86,
+  "jp": "「ボールは人のいないところに打て、よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 131,
+  "jp": "「……そ、そうだね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 160,
+  "jp": "「よって、播磨君と花井君……\n二人の間を縫うようにサーブよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 226,
+  "jp": "「わかった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304040:000c",
+  "slots": [
+   12
+  ],
+  "offset": 243,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 252,
+  "jp": "「はっ！　播磨、来たぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304040:000e",
+  "slots": [
+   14
+  ],
+  "offset": 283,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 292,
+  "jp": "「え？　あっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304040:0010",
+  "slots": [
+   16
+  ],
+  "offset": 313,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 322,
+  "jp": "「塚本・八雲ペア、ポイント！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

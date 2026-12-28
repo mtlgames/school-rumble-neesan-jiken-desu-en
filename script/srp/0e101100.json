@@ -1,0 +1,113 @@
+[
+ {
+  "id": "0e101100:0000",
+  "slots": [
+   0,
+   4,
+   8
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「大吉……みたい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101100:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 32,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 41,
+  "jp": "「わあ！　すごいよ、八雲！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 74,
+  "jp": "「えっと……『今日のあなたには、すべてにおいて天\nが味方してくれます。何もおそれることはありません』\nだって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 191,
+  "jp": "「やったね、八雲！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 216,
+  "jp": "「う、うん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101100:000a",
+  "slots": [
+   10
+  ],
+  "offset": 237,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101100:000b",
+  "slots": [
+   11
+  ],
+  "offset": 248,
+  "jp": "「でも、一番運勢がいいということは、あとは下るだけ\nだから、あまり手放しでは喜べないな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

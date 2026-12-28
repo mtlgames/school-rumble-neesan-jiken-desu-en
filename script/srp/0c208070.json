@@ -1,0 +1,248 @@
+[
+ {
+  "id": "0c208070:0000",
+  "slots": [
+   0,
+   14,
+   24
+  ],
+  "offset": 0,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「でも……ヒゲの奇行を根絶するためにも\nみんなに真実を伝えるべきだわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208070:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   22
+  ],
+  "offset": 87,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 96,
+  "jp": "「みんな、聞いてほしいことがあるの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208070:0004",
+  "slots": [
+   4,
+   16
+  ],
+  "offset": 139,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 148,
+  "jp": "「なに、愛理ちゃん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 175,
+  "jp": "「恥ずかしくて言いづらいんだけど\n涙を飲んで発表するわ！　実はね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208070:0008",
+  "slots": [
+   8
+  ],
+  "offset": 245,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 254,
+  "jp": "「じゃあやめておきたまえ。ムリは良くない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 301,
+  "jp": "「なっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208070:000c",
+  "slots": [
+   12
+  ],
+  "offset": 318,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 327,
+  "jp": "「そーそー。\nま、だいたい察しは付いてるけど」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 377,
+  "jp": "「えっと、あの……\n美琴が一番不安なんだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 431,
+  "jp": "「誰だって秘密を持ってるわ。\nそれは愛理ちゃんにとって、一つの宝物。\n大切にしまっておこーよ、ね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208070:0012",
+  "slots": [
+   18
+  ],
+  "offset": 534,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 541,
+  "jp": "「言わぬが花」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208070:0014",
+  "slots": [
+   20
+  ],
+  "offset": 560,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 569,
+  "jp": "「そーだぞ、お嬢」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 592,
+  "jp": "「え……っと……分かったわ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 629,
+  "jp": "「……もういい。言わない……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

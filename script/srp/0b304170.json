@@ -1,0 +1,237 @@
+[
+ {
+  "id": "0b304170:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304170:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「周防！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304170:0002",
+  "slots": [
+   2,
+   14
+  ],
+  "offset": 24,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304170:0003",
+  "slots": [
+   3
+  ],
+  "offset": 33,
+  "jp": "「よし！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304170:0004",
+  "slots": [
+   4,
+   6,
+   10,
+   22
+  ],
+  "offset": 48,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304170:0005",
+  "slots": [
+   5
+  ],
+  "offset": 57,
+  "jp": "「させないわっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304170:0007",
+  "slots": [
+   7
+  ],
+  "offset": 80,
+  "jp": "「はっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304170:0008",
+  "slots": [
+   8,
+   12,
+   20,
+   24
+  ],
+  "offset": 95,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304170:0009",
+  "slots": [
+   9
+  ],
+  "offset": 104,
+  "jp": "「お嬢っ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304170:000b",
+  "slots": [
+   11
+  ],
+  "offset": 123,
+  "jp": "「アタックよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304170:000d",
+  "slots": [
+   13
+  ],
+  "offset": 144,
+  "jp": "「おらっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304170:000f",
+  "slots": [
+   15
+  ],
+  "offset": 161,
+  "jp": "「なにっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304170:0010",
+  "slots": [
+   16
+  ],
+  "offset": 180,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304170:0011",
+  "slots": [
+   17
+  ],
+  "offset": 189,
+  "jp": "「は……入った……！　播磨君の強烈な一撃！\n愛理ちゃんが良く拾いました！　超ファインプレイ！\n播磨君ペア、息の合ったプレイ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304170:0012",
+  "slots": [
+   18
+  ],
+  "offset": 318,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304170:0013",
+  "slots": [
+   19
+  ],
+  "offset": 327,
+  "jp": "「沢近先輩、すごい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304170:0015",
+  "slots": [
+   21
+  ],
+  "offset": 356,
+  "jp": "「お嬢……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304170:0017",
+  "slots": [
+   23
+  ],
+  "offset": 373,
+  "jp": "「この調子で行くわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304170:0019",
+  "slots": [
+   25
+  ],
+  "offset": 400,
+  "jp": "「おうよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

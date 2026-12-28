@@ -1,0 +1,165 @@
+[
+ {
+  "id": "0a107030:0000",
+  "slots": [
+   0,
+   4
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「播磨君、先生に事情を説明して」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107030:0002",
+  "slots": [
+   2,
+   6,
+   8,
+   12,
+   16
+  ],
+  "offset": 46,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 55,
+  "jp": "「えっ、俺が？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 76,
+  "jp": "「お願い」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 91,
+  "jp": "「わ、分かった。任せろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 120,
+  "jp": "「あ、あのよ……俺達は今、殺人事件の捜査で忙しいん\nだよ。だから、補習なんか受けてる場合じゃねえんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107030:000a",
+  "slots": [
+   10,
+   14,
+   18
+  ],
+  "offset": 226,
+  "jp": "【絃子】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 235,
+  "jp": "「そんなこと言って、本当は塚本君と二人っきりで遊び\nに行きたいだけなんじゃないのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 325,
+  "jp": "「バ、バカ、そんなんじゃねえよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 362,
+  "jp": "「鼻が膨らんでるぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 387,
+  "jp": "「い、いけね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 406,
+  "jp": "「デートも構わないが、その前にやるべきことはちゃん\nとやらないとな。また進級が危なくなるぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

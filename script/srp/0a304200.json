@@ -1,0 +1,161 @@
+[
+ {
+  "id": "0a304200:0000",
+  "slots": [
+   0,
+   12
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304200:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「フレー、フレー、つ・か・も・と！\nフレッフレッ塚本、フレッフレッ塚本！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304200:0002",
+  "slots": [
+   2
+  ],
+  "offset": 87,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304200:0003",
+  "slots": [
+   3
+  ],
+  "offset": 96,
+  "jp": "「アンタうるさいっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304200:0004",
+  "slots": [
+   4,
+   8
+  ],
+  "offset": 123,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304200:0005",
+  "slots": [
+   5
+  ],
+  "offset": 132,
+  "jp": "「八雲、わかっていると思うけど今鳥君を狙うのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304200:0006",
+  "slots": [
+   6,
+   10
+  ],
+  "offset": 187,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304200:0007",
+  "slots": [
+   7
+  ],
+  "offset": 196,
+  "jp": "「でも、今鳥先輩は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304200:0009",
+  "slots": [
+   9
+  ],
+  "offset": 225,
+  "jp": "「そう、確かに彼はバレーが上手よ…\nでも、前の試合の疲労がまだたまっているはず……\nそこが狙い目よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304200:000b",
+  "slots": [
+   11
+  ],
+  "offset": 330,
+  "jp": "「それっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304200:000d",
+  "slots": [
+   13
+  ],
+  "offset": 347,
+  "jp": "「おし、入った！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304200:000e",
+  "slots": [
+   14
+  ],
+  "offset": 370,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304200:000f",
+  "slots": [
+   15
+  ],
+  "offset": 379,
+  "jp": "「あ、来た」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

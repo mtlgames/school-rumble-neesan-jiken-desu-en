@@ -1,0 +1,111 @@
+[
+ {
+  "id": "0a304300:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304300:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「八雲、構えて！　どんなボールが来ても拾うのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304300:0002",
+  "slots": [
+   2
+  ],
+  "offset": 64,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304300:0003",
+  "slots": [
+   3
+  ],
+  "offset": 73,
+  "jp": "「はいっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304300:0004",
+  "slots": [
+   4,
+   6
+  ],
+  "offset": 90,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304300:0005",
+  "slots": [
+   5
+  ],
+  "offset": 99,
+  "jp": "「行くぞ……はっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304300:0007",
+  "slots": [
+   7
+  ],
+  "offset": 124,
+  "jp": "「これでどうだ～～っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304300:0008",
+  "slots": [
+   8
+  ],
+  "offset": 153,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304300:0009",
+  "slots": [
+   9
+  ],
+  "offset": 164,
+  "jp": "「ライン際……外れて！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,261 @@
+[
+ {
+  "id": "0a304080:0000",
+  "slots": [
+   0,
+   24
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「いいわね八雲…播磨君と花井君の間にサーブよ！\n二人の間にサーブを決めて、男の友情に\nヒビを入れてやるのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304080:0002",
+  "slots": [
+   2,
+   4,
+   26
+  ],
+  "offset": 122,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 131,
+  "jp": "「姉さん、悪者じゃないんだから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 172,
+  "jp": "「はっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304080:0006",
+  "slots": [
+   6,
+   10,
+   20
+  ],
+  "offset": 187,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 196,
+  "jp": "「来た！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304080:0008",
+  "slots": [
+   8,
+   12,
+   22
+  ],
+  "offset": 211,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 220,
+  "jp": "「こっちだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 239,
+  "jp": "「俺が受ける！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 260,
+  "jp": "「僕だ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304080:000e",
+  "slots": [
+   14
+  ],
+  "offset": 275,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 284,
+  "jp": "「塚本・八雲ペア、ポイント！\n何やってんだアイツらは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304080:0010",
+  "slots": [
+   16
+  ],
+  "offset": 346,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304080:0011",
+  "slots": [
+   17
+  ],
+  "offset": 355,
+  "jp": "「あーゆーのをお約束って言うのね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304080:0012",
+  "slots": [
+   18
+  ],
+  "offset": 394,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304080:0013",
+  "slots": [
+   19
+  ],
+  "offset": 401,
+  "jp": "「正解」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304080:0015",
+  "slots": [
+   21
+  ],
+  "offset": 414,
+  "jp": "「何やってんだよテメーは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304080:0017",
+  "slots": [
+   23
+  ],
+  "offset": 449,
+  "jp": "「それは僕のセリフだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304080:0019",
+  "slots": [
+   25
+  ],
+  "offset": 480,
+  "jp": "「八雲ナイス！　この調子で行くわよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304080:001b",
+  "slots": [
+   27
+  ],
+  "offset": 523,
+  "jp": "「うん……でも、大丈夫かな？\n播磨さんと花井先輩……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

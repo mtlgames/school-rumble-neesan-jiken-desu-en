@@ -1,0 +1,189 @@
+[
+ {
+  "id": "0a104110:0000",
+  "slots": [
+   0,
+   4
+  ],
+  "offset": 0,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104110:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「あの……私、そろそろ練習に戻らないと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104110:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   18
+  ],
+  "offset": 58,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104110:0003",
+  "slots": [
+   3
+  ],
+  "offset": 67,
+  "jp": "「そっか、いろいろありがとうね。\n部活、がんばって！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104110:0005",
+  "slots": [
+   5
+  ],
+  "offset": 125,
+  "jp": "「うん。塚本さんも捜査がんばってね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104110:0007",
+  "slots": [
+   7
+  ],
+  "offset": 166,
+  "jp": "「うん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104110:0008",
+  "slots": [
+   8,
+   16,
+   20
+  ],
+  "offset": 179,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104110:0009",
+  "slots": [
+   9
+  ],
+  "offset": 188,
+  "jp": "「さて、次はどこに行く？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104110:000b",
+  "slots": [
+   11
+  ],
+  "offset": 219,
+  "jp": "「どこにしよっか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104110:000c",
+  "slots": [
+   12
+  ],
+  "offset": 246,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104110:000d",
+  "slots": [
+   13
+  ],
+  "offset": 257,
+  "jp": "「どこかリラックス出来るところないかな……。\nじっくり考えをまとめたいんだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104110:000f",
+  "slots": [
+   15
+  ],
+  "offset": 345,
+  "jp": "「そうだ、茶道部に行こう！\nあそこなら飲み物もあるし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104110:0011",
+  "slots": [
+   17
+  ],
+  "offset": 403,
+  "jp": "「茶道部？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104110:0013",
+  "slots": [
+   19
+  ],
+  "offset": 420,
+  "jp": "「播磨君、行こっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104110:0015",
+  "slots": [
+   21
+  ],
+  "offset": 445,
+  "jp": "「お、おう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

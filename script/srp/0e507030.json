@@ -1,0 +1,245 @@
+[
+ {
+  "id": "0e507030:0000",
+  "slots": [
+   0,
+   4,
+   6,
+   8
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「頭を冷やした方がいいのかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507030:0002",
+  "slots": [
+   2,
+   12,
+   16,
+   20,
+   22,
+   26,
+   30
+  ],
+  "offset": 48,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507030:0003",
+  "slots": [
+   3,
+   13
+  ],
+  "offset": 57,
+  "jp": "「う……ん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 78,
+  "jp": "「でも、頭のケガは\nやたらに動かしてはいけない、と\nいうし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 145,
+  "jp": "「うちわで風を送るくらいにしておこう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 188,
+  "jp": "「これで、涼しいのかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507030:000a",
+  "slots": [
+   10,
+   14,
+   18,
+   24,
+   28,
+   32
+  ],
+  "offset": 221,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 230,
+  "jp": "「あっ……風が出てきた……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 263,
+  "jp": "「播磨さん……だいじょうぶですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 304,
+  "jp": "「う……こ、ここは……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 335,
+  "jp": "「うちの居間です。播磨さん、二階の姉さんの部屋で\n倒れていたんです。それで……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 419,
+  "jp": "「塚本の部屋……倒れてた……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 454,
+  "jp": "「あ、あれは……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507030:0019",
+  "slots": [
+   25
+  ],
+  "offset": 479,
+  "jp": "「な、何があったんですか、あの部屋で？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507030:001b",
+  "slots": [
+   27
+  ],
+  "offset": 524,
+  "jp": "「……思い出せねぇ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507030:001d",
+  "slots": [
+   29
+  ],
+  "offset": 553,
+  "jp": "「えっ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507030:001f",
+  "slots": [
+   31
+  ],
+  "offset": 572,
+  "jp": "「その部分だけ、ぽっかり\n記憶喪失になっちまったみたいに思い出せねぇんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507030:0021",
+  "slots": [
+   33
+  ],
+  "offset": 650,
+  "jp": "「それは困りました……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,271 @@
+[
+ {
+  "id": "0a501050:0000",
+  "slots": [
+   0,
+   14,
+   16,
+   22,
+   26,
+   37
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「速い！　速いよ、烏丸君！！\nカレーがどんどんなくなっていく！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501050:0002",
+  "slots": [
+   2,
+   4,
+   6,
+   8,
+   10,
+   18,
+   30,
+   32,
+   34
+  ],
+  "offset": 77,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 88,
+  "jp": "「烏丸君、\nまるで……まるで……掃除機みたい！\nいや、ブラックホール？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 163,
+  "jp": "「いやいや、やっぱり違うな。\nだってこのカレーたち、\nまるで烏丸君に食べられたいかのように\n吸い込まれていってるもん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 285,
+  "jp": "「……それにしても、烏丸君がいなかったら\n今ごろわたし、カレーライスに追いつかれて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 377,
+  "jp": "「……あれ？　追いつかれたらどうなるんだろ？\nあのカレーライスたちの目的はなに？\nもしかして襲ってきたんじゃないのかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 502,
+  "jp": "「そうよ、\n『お嬢さん、イヤリングが落ちましたよ』とか\nかもしれないじゃない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501050:000c",
+  "slots": [
+   12,
+   20,
+   24,
+   28
+  ],
+  "offset": 585,
+  "jp": "【烏丸】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 594,
+  "jp": "「ならんで」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 611,
+  "jp": "「ン？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 624,
+  "jp": "「ええええ～～～～～～！？\nカレーが烏丸君に食べられるために\n順番待ちしてる～！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 711,
+  "jp": "「わたしも並んじゃおっかなー！\nなんてね、なんてねっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 771,
+  "jp": "「塚本さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 792,
+  "jp": "「え？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501050:0019",
+  "slots": [
+   25,
+   29
+  ],
+  "offset": 805,
+  "jp": "「…………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 822,
+  "jp": "「な、なに？　烏丸君」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501050:001f",
+  "slots": [
+   31
+  ],
+  "offset": 849,
+  "jp": "「な…なに……？\nなんで何も言わないの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501050:0021",
+  "slots": [
+   33
+  ],
+  "offset": 895,
+  "jp": "「何かとても言いたげだけど……\nどうしたのかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501050:0023",
+  "slots": [
+   35
+  ],
+  "offset": 951,
+  "jp": "「あっ、またカレー食べ始めちゃった！\nどうしよう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501050:0024",
+  "slots": [
+   36
+  ],
+  "offset": 1007,
+  "jp": "カレー食べるの手伝おう\nしばらく様子を見てよう{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

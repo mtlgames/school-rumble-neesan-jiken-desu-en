@@ -1,0 +1,252 @@
+[
+ {
+  "id": "0a401060:0000",
+  "slots": [
+   0,
+   6,
+   12,
+   14,
+   18,
+   22,
+   26
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「レシピだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401060:0002",
+  "slots": [
+   2,
+   20
+  ],
+  "offset": 28,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 37,
+  "jp": "「おっ、塚本にしちゃ、まともな結論じゃねーか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401060:0004",
+  "slots": [
+   4
+  ],
+  "offset": 88,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 95,
+  "jp": "「途中うっとりしてたところで何考えてたのかが気にな\nるけどね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 161,
+  "jp": "「この事件、カレー職人が犯人なら、動機はやっぱりカ\nレーがらみだと思うのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401060:0008",
+  "slots": [
+   8,
+   24
+  ],
+  "offset": 243,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 252,
+  "jp": "「すごい……今の姉さん、とっても論理的」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401060:000a",
+  "slots": [
+   10,
+   16,
+   28
+  ],
+  "offset": 297,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 306,
+  "jp": "「いつまで続くかしらね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 335,
+  "jp": "「わたしが最初に烏丸君を発見したときは、犯人は烏丸\n君のオリジナルスパイスを盗んだだけだったのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 439,
+  "jp": "「でもそのスパイス、味見してみたら恐ろしく\n美味しかった！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 503,
+  "jp": "「それで？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 520,
+  "jp": "「職人なら当然、レシピを知りたくなる！\nそこは職人の性よ、分からなくもない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 600,
+  "jp": "「塚本は職人じゃないけどな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 637,
+  "jp": "「問題はやり方よ！\n烏丸君を誘拐して無理やりレシピを聞き出そうだなんて\nやることが悪党なのよ、悪党！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401060:0019",
+  "slots": [
+   25
+  ],
+  "offset": 742,
+  "jp": "「悪党……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401060:001b",
+  "slots": [
+   27
+  ],
+  "offset": 759,
+  "jp": "「職人なら正々堂々と腕で勝負しなさいっての！\n烏丸君は逃げも隠れもしないんだから！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401060:001d",
+  "slots": [
+   29
+  ],
+  "offset": 847,
+  "jp": "「勝手に宣戦布告してるわ、このコ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

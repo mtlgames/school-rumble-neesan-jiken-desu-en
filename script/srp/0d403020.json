@@ -1,0 +1,63 @@
+[
+ {
+  "id": "0d403020:0000",
+  "slots": [
+   0,
+   4
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「悪い、一条。今、ちょっと忙しいんだ。\n今度にしてくれねーか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403020:0002",
+  "slots": [
+   2
+  ],
+  "offset": 77,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 86,
+  "jp": "「忙しい？　そうは見えませんけど」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 125,
+  "jp": "「いや～、実はいろいろあってな。\nカレー屋巡りをする羽目になっちまったんだよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

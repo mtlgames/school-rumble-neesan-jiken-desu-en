@@ -1,0 +1,336 @@
+[
+ {
+  "id": "0a701040:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   18,
+   46
+  ],
+  "offset": 0,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「ああ～～～～～～っ！！\n恥ずかし～～～～～～～～いっ！！\nわたしってば何てコトをしちゃったんだろ～～っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 124,
+  "jp": "「烏丸君も、今鳥君も、播磨君も、花井君も……\nみんなみんな推理が外れまくって……\n女子高生探偵、失格だわ～～～～～～っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 251,
+  "jp": "「うう……みんな呆れてるだろうな……\n怒っている人もいたりして……\n{T:DC808080}烏丸君とか……烏丸君とか……烏丸君とか……\nああ……っ」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701040:0006",
+  "slots": [
+   6,
+   10,
+   14,
+   20,
+   24,
+   28,
+   30,
+   34,
+   38,
+   42
+  ],
+  "offset": 385,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 394,
+  "jp": "「……誰ぇ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701040:0008",
+  "slots": [
+   8,
+   12,
+   16,
+   22,
+   26,
+   32,
+   36,
+   40,
+   44
+  ],
+  "offset": 417,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701040:0009",
+  "slots": [
+   9,
+   45
+  ],
+  "offset": 426,
+  "jp": "「姉さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 445,
+  "jp": "「八雲……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 462,
+  "jp": "「烏丸さんが、これを……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 493,
+  "jp": "「烏丸君の…スパイス……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 526,
+  "jp": "{T:DD808080}「このスパイスが完成したのは姉さんのおかげだって…\nありがとうって……言ってた」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 618,
+  "jp": "「スパイスをくれるってことは、許してくれるのね……\nありがとう、烏丸君……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 698,
+  "jp": "「八雲っ、このスパイスでカレーを作って」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 743,
+  "jp": "{T:DE808080}「姉さん……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701040:0019",
+  "slots": [
+   25
+  ],
+  "offset": 770,
+  "jp": "「ねっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701040:001b",
+  "slots": [
+   27
+  ],
+  "offset": 785,
+  "jp": "「うん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701040:001d",
+  "slots": [
+   29
+  ],
+  "offset": 798,
+  "jp": "「よーし、材料買いに行かなきゃ！\n行こ、八雲！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701040:001f",
+  "slots": [
+   31
+  ],
+  "offset": 850,
+  "jp": "「うんうん……美味しい、美味しい！\nさすが八雲だね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701040:0021",
+  "slots": [
+   33
+  ],
+  "offset": 908,
+  "jp": "「烏丸さんのスパイスがとてもいいから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701040:0023",
+  "slots": [
+   35
+  ],
+  "offset": 955,
+  "jp": "「それは当然なんだけど、\nやっぱり作るヒトが上手だから美味しいのよ！\nわたしじゃこうはいかないよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701040:0025",
+  "slots": [
+   37
+  ],
+  "offset": 1056,
+  "jp": "「姉さんも作ってみない？\nまだ、スパイス残っているから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701040:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1116,
+  "jp": "「ホント？　やった～～っ！\nしばらくは烏丸君のカレーを食べられるのね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701040:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1192,
+  "jp": "「えっ、毎日カレー？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701040:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1219,
+  "jp": "「うん、八雲よろしくねっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701040:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1252,
+  "jp": "「烏丸君は一生懸命努力して\nこのカレーのスパイスを作ったのね……\nわたしももっとがんばらなきゃ！\nそして、いつか……烏丸君に……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

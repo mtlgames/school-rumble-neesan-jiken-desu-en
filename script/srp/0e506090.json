@@ -1,0 +1,217 @@
+[
+ {
+  "id": "0e506090:0000",
+  "slots": [
+   0,
+   2,
+   14,
+   16,
+   26
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「やっぱり高野先輩が気になる……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 50,
+  "jp": "「ここはひとつ、勇気を出して聞いてみよう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506090:0004",
+  "slots": [
+   4,
+   8,
+   12,
+   20
+  ],
+  "offset": 101,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 110,
+  "jp": "「あ、あの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506090:0006",
+  "slots": [
+   6,
+   10,
+   18,
+   22,
+   24
+  ],
+  "offset": 131,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 138,
+  "jp": "「私のこと、犯人だと思う？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 171,
+  "jp": "「えっ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 186,
+  "jp": "「今回の一連の事件は、\n裏で私が糸を引いているんじゃないか……\nそう推理したのかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 275,
+  "jp": "「い、いえ。そんなことは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 310,
+  "jp": "「すごい……私の考えていたことを\nズバリ言い当てられちゃった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 376,
+  "jp": "「もしかして高野先輩も、私みたいに\n思っていることが見えるのかも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506090:0013",
+  "slots": [
+   19
+  ],
+  "offset": 450,
+  "jp": "「ふっ……顔を見れば一目瞭然だよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506090:0015",
+  "slots": [
+   21
+  ],
+  "offset": 489,
+  "jp": "「えっ？　あ、あの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506090:0017",
+  "slots": [
+   23
+  ],
+  "offset": 518,
+  "jp": "「結論から言えば……答えはＮＯだよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506090:0019",
+  "slots": [
+   25
+  ],
+  "offset": 559,
+  "jp": "「私が裏で糸を引いているのなら、もう少し\nひねった話にするからね。ふふっ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506090:001b",
+  "slots": [
+   27
+  ],
+  "offset": 641,
+  "jp": "「どこまでが本当なのだろう……\nやっぱり、よくわからないな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

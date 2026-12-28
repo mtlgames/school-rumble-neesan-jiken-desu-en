@@ -1,0 +1,124 @@
+[
+ {
+  "id": "0b304220:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304220:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「しまった！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304220:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 30,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304220:0003",
+  "slots": [
+   3
+  ],
+  "offset": 39,
+  "jp": "「……っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304220:0004",
+  "slots": [
+   4,
+   8
+  ],
+  "offset": 56,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304220:0005",
+  "slots": [
+   5
+  ],
+  "offset": 65,
+  "jp": "「お嬢……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304220:0007",
+  "slots": [
+   7
+  ],
+  "offset": 84,
+  "jp": "「……ここまで来て、\n負けるなんてシャクだからね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304220:0009",
+  "slots": [
+   9
+  ],
+  "offset": 138,
+  "jp": "「ああ……そうだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304220:000a",
+  "slots": [
+   10
+  ],
+  "offset": 163,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304220:000b",
+  "slots": [
+   11
+  ],
+  "offset": 172,
+  "jp": "「しのいだ！\nピンチをしのぎました！\n愛理ちゃん、ナイスファイトです！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

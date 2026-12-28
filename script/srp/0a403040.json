@@ -1,0 +1,282 @@
+[
+ {
+  "id": "0a403040:0000",
+  "slots": [
+   0,
+   2,
+   34,
+   37
+  ],
+  "offset": 0,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「おいしかったけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 40,
+  "jp": "「お腹苦しい……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403040:0004",
+  "slots": [
+   4,
+   8,
+   12,
+   16,
+   20,
+   22,
+   24,
+   26,
+   30
+  ],
+  "offset": 65,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 74,
+  "jp": "「塚本君？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403040:0006",
+  "slots": [
+   6,
+   10,
+   14,
+   18,
+   28,
+   32
+  ],
+  "offset": 91,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 100,
+  "jp": "「え？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 113,
+  "jp": "「やっぱり塚本君か！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 140,
+  "jp": "「あー、花井君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 163,
+  "jp": "「いいところで会った！\n八雲君を捜しているのだが、見つからない。\n居場所を教えてくれたまえ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 260,
+  "jp": "「八雲？　八雲なら、どっかのカレー屋さんにいると\n思うんだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 332,
+  "jp": "「そんなあいまいな情報では困る！\n僕は八雲君に急ぎの用事があるのだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 406,
+  "jp": "「そんなこと言われても……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 439,
+  "jp": "「今すぐ八雲君に会う必要があるのだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 482,
+  "jp": "「それはもちろん用事があるからでもあるが、\nそれだけではないぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403040:0019",
+  "slots": [
+   25
+  ],
+  "offset": 552,
+  "jp": "「僕は用事があろうとなかろうと、常に八雲君には会い\nたいのだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403040:001b",
+  "slots": [
+   27
+  ],
+  "offset": 620,
+  "jp": "「塚本君！　八雲君がどこにいるのか教えてくれ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403040:001d",
+  "slots": [
+   29
+  ],
+  "offset": 673,
+  "jp": "「わかった、わかったけど……\nわたしもわかんないんだよぅ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403040:001f",
+  "slots": [
+   31
+  ],
+  "offset": 737,
+  "jp": "「なに、わからないだと！？\n君は一応仮にも八雲君と姉妹だというのに、彼女の居場\n所がわからないと言うのか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403040:0021",
+  "slots": [
+   33
+  ],
+  "offset": 850,
+  "jp": "「ちょ、ちょっと……\n落ち着いてよ花井君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403040:0023",
+  "slots": [
+   35
+  ],
+  "offset": 898,
+  "jp": "「困ったなぁ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403040:0024",
+  "slots": [
+   36
+  ],
+  "offset": 921,
+  "jp": "どうにかしてほしいよ\nとにかく落ち着かせなきゃ{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,76 @@
+[
+ {
+  "id": "0b403080:0000",
+  "slots": [
+   0,
+   4
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「俺たちはな、ひと言じゃ説明できない、\n複雑な関係なんだよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403080:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 75,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 84,
+  "jp": "「へぇ……そうなんだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 115,
+  "jp": "「それに考えてみりゃ、\n他人のオメーに、いちいち説明する義理はないしな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 191,
+  "jp": "「そうよね……。\n別に私だって、別に興味ないし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

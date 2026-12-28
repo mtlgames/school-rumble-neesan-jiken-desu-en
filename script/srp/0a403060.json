@@ -1,0 +1,434 @@
+[
+ {
+  "id": "0a403060:0000",
+  "slots": [
+   0,
+   6,
+   16,
+   20,
+   24,
+   30,
+   34,
+   44,
+   48,
+   52,
+   56
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「姉妹だからって、今どこにいるかまでわかるはずない\nよ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403060:0002",
+  "slots": [
+   2,
+   8,
+   14,
+   26,
+   28,
+   32
+  ],
+  "offset": 71,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 80,
+  "jp": "「どうしてだ！　どうして分からないのだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403060:0004",
+  "slots": [
+   4,
+   10,
+   36,
+   38,
+   40,
+   50
+  ],
+  "offset": 127,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 138,
+  "jp": "「これはそうとう冷静さを失っちゃってるね……\nともかく落ち着かせなきゃ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 214,
+  "jp": "「ちょっと花井君、落ち着いてよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 251,
+  "jp": "{T:B3808080}「八雲君！　八雲君はどこだー！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 296,
+  "jp": "「だめだ……どうしよう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403060:000c",
+  "slots": [
+   12,
+   18,
+   22
+  ],
+  "offset": 329,
+  "jp": "【？？？】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 340,
+  "jp": "「だれか、助けてー！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 367,
+  "jp": "「ん！？　いま何か声がしたか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 404,
+  "jp": "「うん、したね……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 431,
+  "jp": "「だれかー！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 450,
+  "jp": "「ど、どうしよう、花井君……\n助けに行かなきゃ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 504,
+  "jp": "「だれかー！\n{T:B4808080}だれか合気道強い人、助けてー！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403060:0019",
+  "slots": [
+   25
+  ],
+  "offset": 562,
+  "jp": "「ん？　合気道……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403060:001b",
+  "slots": [
+   27
+  ],
+  "offset": 589,
+  "jp": "「合気道に強いといえば、僕しかいないじゃないか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403060:001d",
+  "slots": [
+   29
+  ],
+  "offset": 644,
+  "jp": "{T:B5808080}「仕方ない！　矢神市民のために一肌脱ごう！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403060:001f",
+  "slots": [
+   31
+  ],
+  "offset": 701,
+  "jp": "「ほんと！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403060:0021",
+  "slots": [
+   33
+  ],
+  "offset": 720,
+  "jp": "「行ってくる！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403060:0023",
+  "slots": [
+   35
+  ],
+  "offset": 741,
+  "jp": "「気をつけてね……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403060:0025",
+  "slots": [
+   37
+  ],
+  "offset": 768,
+  "jp": "「なんだろ、今の悲鳴……\nまさか、今度はわたしたちの知らない人がスパイスまみ\nれの被害に！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403060:0027",
+  "slots": [
+   39
+  ],
+  "offset": 865,
+  "jp": "「でも、なんか変だったな。\nまるで花井君を呼んでるみたいな……\n花井君は気にしてなかったみたいだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403060:0029",
+  "slots": [
+   41
+  ],
+  "offset": 974,
+  "jp": "「それにあの声、どっかで聞いたことがあるような……\n気のせいかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403060:002a",
+  "slots": [
+   42,
+   46,
+   54
+  ],
+  "offset": 1048,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403060:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1055,
+  "jp": "「天満、大丈夫？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403060:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1078,
+  "jp": "「え？　晶ちゃん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403060:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1103,
+  "jp": "「さっきの悲鳴、私よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403060:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1130,
+  "jp": "{T:B6808080}「ええっ！？」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403060:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1157,
+  "jp": "「そういえば、晶ちゃんの悲鳴なんて聞いたことないよ\n悲鳴あげてるとこ……見たかったかも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403060:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1253,
+  "jp": "「じゃあ花井君は？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403060:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1278,
+  "jp": "「知らない。きっとその辺捜し回ってるわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403060:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1325,
+  "jp": "「そっか、あははっ。\n花井君には悪いけど、助かったよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

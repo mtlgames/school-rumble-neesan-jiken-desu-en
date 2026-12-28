@@ -1,0 +1,267 @@
+[
+ {
+  "id": "0a204090:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   20,
+   24,
+   28,
+   33
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「それにしても、まさか夏休みに人捜しをするハメにな\nるとはね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204090:0002",
+  "slots": [
+   2,
+   16
+  ],
+  "offset": 75,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 84,
+  "jp": "「まあ、そうボヤくなよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 113,
+  "jp": "「天満、デートをヤメにして手伝ってるんだから、烏丸\n君を見つけたら、何か賞品よこしなさいよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204090:0006",
+  "slots": [
+   6,
+   12,
+   18,
+   22
+  ],
+  "offset": 209,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 216,
+  "jp": "「セコイ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 235,
+  "jp": "「うるさいわね、これはモチベーションの問題なの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204090:000a",
+  "slots": [
+   10,
+   14,
+   26,
+   30
+  ],
+  "offset": 290,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 299,
+  "jp": "「賞品って、例えばどんなの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 334,
+  "jp": "「毛ガニとか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 353,
+  "jp": "「えーっ、カニ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 376,
+  "jp": "「なんでカニなんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204090:0013",
+  "slots": [
+   19
+  ],
+  "offset": 403,
+  "jp": "「愛理はカニが大好物なの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204090:0015",
+  "slots": [
+   21
+  ],
+  "offset": 434,
+  "jp": "「勝手なこと言わないでよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204090:0017",
+  "slots": [
+   23
+  ],
+  "offset": 465,
+  "jp": "「あら、エビの方がよかった？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204090:0019",
+  "slots": [
+   25
+  ],
+  "offset": 500,
+  "jp": "「甲殻類から離れなさいよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204090:001b",
+  "slots": [
+   27
+  ],
+  "offset": 533,
+  "jp": "「そうだ。\n烏丸君を見つけてくれたら、何かご馳走してあげる」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204090:001d",
+  "slots": [
+   29
+  ],
+  "offset": 597,
+  "jp": "「ご馳走？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204090:001f",
+  "slots": [
+   31
+  ],
+  "offset": 614,
+  "jp": "「何をご馳走しようかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204090:0020",
+  "slots": [
+   32
+  ],
+  "offset": 647,
+  "jp": "愛理ちゃんの希望は？\n自分の好みで決める{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

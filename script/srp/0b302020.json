@@ -1,0 +1,263 @@
+[
+ {
+  "id": "0b302020:0000",
+  "slots": [
+   0,
+   20,
+   24
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「うおぉーーーっ！！\nあれこれ考えてるヒマはねぇ～～～っ！！\n愛の力で奇跡を起こしてやるぜーーーっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302020:0002",
+  "slots": [
+   2,
+   4,
+   6,
+   10,
+   14,
+   16,
+   26,
+   28
+  ],
+  "offset": 116,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 127,
+  "jp": "「感じる……！\n俺はたしかに、音速を超えた……！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 183,
+  "jp": "「ああ……なんだかいい気持ちだぜ……。\nこれが『ゾーン体験』ってヤツか……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 265,
+  "jp": "「意識が……遠くなっていく……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302020:0008",
+  "slots": [
+   8
+  ],
+  "offset": 302,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 311,
+  "jp": "「ヒゲ……しっかりしなさいよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 346,
+  "jp": "「お嬢……。\nいまならオメーも許せそうな気がするぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302020:000c",
+  "slots": [
+   12
+  ],
+  "offset": 402,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 411,
+  "jp": "「播磨さん……姉さんを助けてください」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 454,
+  "jp": "「妹さん……任せてくれ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 483,
+  "jp": "「それと、いつも漫画の感想を聞かせてくれて\nサンキューな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302020:0012",
+  "slots": [
+   18
+  ],
+  "offset": 545,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 552,
+  "jp": "「出演料、出るの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 577,
+  "jp": "「……コイツ、なんて名前だっけか？\nつーか、特に言うことはねぇな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302020:0016",
+  "slots": [
+   22
+  ],
+  "offset": 647,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302020:0017",
+  "slots": [
+   23
+  ],
+  "offset": 656,
+  "jp": "「播磨君……助けてっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302020:0019",
+  "slots": [
+   25
+  ],
+  "offset": 687,
+  "jp": "「うおぉーーーっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302020:001b",
+  "slots": [
+   27
+  ],
+  "offset": 714,
+  "jp": "「愛の力に覚醒したいまの俺は、絶対無敵！\nもう誰にも止められないぜーーーっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302020:001d",
+  "slots": [
+   29
+  ],
+  "offset": 798,
+  "jp": "「すぐに助けてやるからな、天満ちゃん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

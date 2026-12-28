@@ -1,0 +1,367 @@
+[
+ {
+  "id": "0c508080:0000",
+  "slots": [
+   0,
+   4,
+   16,
+   20,
+   28
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「今鳥君、あなた\n街中のこと詳しいんじゃない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508080:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   24,
+   30,
+   44
+  ],
+  "offset": 61,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 70,
+  "jp": "「あー、うん。そこそこ分かるよ～？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 111,
+  "jp": "「花井君が事件に巻き込まれたとしたら\nどこに消えたか……勘は働かないかしら？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 193,
+  "jp": "「ええ～っ！？\nそんなの分かるワケないじゃーん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508080:0008",
+  "slots": [
+   8,
+   12,
+   26,
+   32
+  ],
+  "offset": 245,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 254,
+  "jp": "「そーだよ！\nいくら今鳥に土地勘があったって\nそりゃーちょっと無理だ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 329,
+  "jp": "「おろっ？　ん～……この場合、美コちんは\nオレに賛成してくれてる。\nしかし逆に言えば、見くびられてるよーな\n気もする……うーむ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 463,
+  "jp": "「うっ……今鳥が真剣に考えてる？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508080:000e",
+  "slots": [
+   14,
+   18,
+   22,
+   36,
+   40
+  ],
+  "offset": 502,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 509,
+  "jp": "「愛理だって土地勘はある方じゃないの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508080:0011",
+  "slots": [
+   17
+  ],
+  "offset": 552,
+  "jp": "「そうだけど、ほら、花井君は事件以外の理由で\n消えたのかも知れないでしょ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508080:0013",
+  "slots": [
+   19
+  ],
+  "offset": 632,
+  "jp": "「そうね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508080:0015",
+  "slots": [
+   21
+  ],
+  "offset": 647,
+  "jp": "「可能性を考えるなら、男子独特の感性に\n頼ってみるのも、いいんじゃないかなって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508080:0017",
+  "slots": [
+   23
+  ],
+  "offset": 731,
+  "jp": "「なるほど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508080:0019",
+  "slots": [
+   25
+  ],
+  "offset": 752,
+  "jp": "「よし……あそこだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508080:001b",
+  "slots": [
+   27
+  ],
+  "offset": 777,
+  "jp": "「なっ！？　ほんとにマジだったのか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508080:001d",
+  "slots": [
+   29
+  ],
+  "offset": 818,
+  "jp": "「何か思い当たるのね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508080:001f",
+  "slots": [
+   31
+  ],
+  "offset": 847,
+  "jp": "「おう。\nつっても花井がいるとは保証できねーよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508080:0021",
+  "slots": [
+   33
+  ],
+  "offset": 899,
+  "jp": "「そりゃそーだろ……。\nん～……この際だ、付いて行ってみるか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508080:0022",
+  "slots": [
+   34,
+   42
+  ],
+  "offset": 965,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508080:0023",
+  "slots": [
+   35
+  ],
+  "offset": 974,
+  "jp": "「よーし、総員出動～っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508080:0025",
+  "slots": [
+   37
+  ],
+  "offset": 1005,
+  "jp": "「あ……私はここに残るわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508080:0026",
+  "slots": [
+   38
+  ],
+  "offset": 1036,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508080:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1047,
+  "jp": "「あら、反対なのかしら？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508080:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1078,
+  "jp": "「この場所を手薄にはできない。\n私一人でも少しは捜せるし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508080:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1140,
+  "jp": "「さっすが晶ちゃん！\nじゃー、この辺は任せるね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508080:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1194,
+  "jp": "「おーっし、行くよ～っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

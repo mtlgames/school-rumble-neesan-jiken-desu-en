@@ -1,0 +1,246 @@
+[
+ {
+  "id": "0a206010:0000",
+  "slots": [
+   0,
+   34
+  ],
+  "offset": 0,
+  "jp": "晶ちゃんと今鳥君",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206010:0001",
+  "slots": [
+   1,
+   5,
+   9,
+   15,
+   19,
+   27,
+   31
+  ],
+  "offset": 17,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 26,
+  "jp": "「じゃあ、美コちゃん。聞き込みを続けよっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206010:0003",
+  "slots": [
+   3,
+   7,
+   11,
+   17,
+   25,
+   29
+  ],
+  "offset": 73,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206010:0004",
+  "slots": [
+   4,
+   14,
+   22,
+   24
+  ],
+  "offset": 82,
+  "jp": "「…………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 99,
+  "jp": "「美コちゃん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 120,
+  "jp": "「おい、塚本。\nあそこにいるのは……今鳥じゃないか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 178,
+  "jp": "「えっ？　どこどこ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 203,
+  "jp": "「ほら、あそこ。自動販売機の横で女の人と話してる\nヤツだよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206010:000d",
+  "slots": [
+   13,
+   21
+  ],
+  "offset": 267,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 276,
+  "jp": "「あ、本当だ。\nここまで来ると、何かもの凄い情熱を感じるね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 340,
+  "jp": "「ちょっと待った。\n今鳥が声をかけてるのは……高野じゃないか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 408,
+  "jp": "「ええっ！　晶ちゃん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206010:0017",
+  "slots": [
+   23
+  ],
+  "offset": 437,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 444,
+  "jp": "「間違いないだろ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 469,
+  "jp": "「うん、間違いないよ。あれ、晶ちゃんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 514,
+  "jp": "「珍しい組み合わせ、だよな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 551,
+  "jp": "「うん。……あの二人、何を話してるのかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206010:0021",
+  "slots": [
+   33
+  ],
+  "offset": 600,
+  "jp": "今鳥君がナンパしている\n晶ちゃんがナンパしている{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

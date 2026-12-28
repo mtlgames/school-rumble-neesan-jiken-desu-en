@@ -1,0 +1,382 @@
+[
+ {
+  "id": "0e509020:0000",
+  "slots": [
+   0,
+   4,
+   12,
+   18,
+   22,
+   26,
+   32,
+   38,
+   42
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「あの、矢神坂の方に行ってみませんか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509020:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   16
+  ],
+  "offset": 54,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 63,
+  "jp": "「おう、つまりあれか。学校の方に向かうわけだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 116,
+  "jp": "「はい、そうなりますね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 145,
+  "jp": "「よぉし、じゃあ出発だ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509020:0008",
+  "slots": [
+   8,
+   14,
+   28,
+   44,
+   46,
+   48
+  ],
+  "offset": 174,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 185,
+  "jp": "「……姉さんたち、どこに行ったんだろう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 230,
+  "jp": "「待っててくれよ、塚本………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 265,
+  "jp": "「……ふぅ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 282,
+  "jp": "「播磨さん、やっぱり歩くのが早いな……\n気をつけないと、どんどん先に行ってしまう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 368,
+  "jp": "「……む？　あれは──」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 397,
+  "jp": "「あっ……播磨、さん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509020:0014",
+  "slots": [
+   20
+  ],
+  "offset": 426,
+  "jp": "【？？？】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 437,
+  "jp": "「おや……八雲君じゃないか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509020:0017",
+  "slots": [
+   23
+  ],
+  "offset": 470,
+  "jp": "「あっ……刑部先生。こんにちは」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509020:0018",
+  "slots": [
+   24,
+   30,
+   34,
+   36,
+   40
+  ],
+  "offset": 507,
+  "jp": "【絃子】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509020:0019",
+  "slots": [
+   25
+  ],
+  "offset": 516,
+  "jp": "「あのあと部室を覗いたら誰もいなかったんだが……\n何かあったのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509020:001b",
+  "slots": [
+   27
+  ],
+  "offset": 588,
+  "jp": "「そ、それが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509020:001d",
+  "slots": [
+   29
+  ],
+  "offset": 611,
+  "jp": "「困ったな。先生に事情を説明しようにも、私自身\nまだよくわかっていないから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509020:001f",
+  "slots": [
+   31
+  ],
+  "offset": 695,
+  "jp": "「その顔から察するところ、また花井君あたりが\n押しかけてきたのかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509020:0021",
+  "slots": [
+   33
+  ],
+  "offset": 769,
+  "jp": "「そうなんですが……そのあと、いろいろありまして」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509020:0023",
+  "slots": [
+   35
+  ],
+  "offset": 824,
+  "jp": "「ふむ……そうか。まぁ、部活に関しては\nきみたちに任せてあるから、\n私は口出しはしないが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509020:0025",
+  "slots": [
+   37
+  ],
+  "offset": 921,
+  "jp": "「あまりに眼に余るようだったら、私か高野君に\n相談しなさい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509020:0027",
+  "slots": [
+   39
+  ],
+  "offset": 985,
+  "jp": "「わかりました……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509020:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1010,
+  "jp": "「じゃあ、また学校で」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509020:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1037,
+  "jp": "「はい。さようなら」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509020:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1062,
+  "jp": "「播磨さんは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509020:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1085,
+  "jp": "「……いない。見失ってしまったみたい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509020:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1128,
+  "jp": "「姉さんたちも見つからない……播磨さんとも\nはぐれてしまうなんて……困ったな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

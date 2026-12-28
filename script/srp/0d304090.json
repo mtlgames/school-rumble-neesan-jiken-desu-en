@@ -1,0 +1,165 @@
+[
+ {
+  "id": "0d304090:0000",
+  "slots": [
+   0,
+   18
+  ],
+  "offset": 0,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「播磨なんかにやらせたら\n試合にならなくなっちまいそうだし\n今鳥は面倒くさがるだろうし……\nここは、あたしがやるのが一番かもな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304090:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14
+  ],
+  "offset": 141,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 150,
+  "jp": "「分かったよ、高野。あたしが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304090:0004",
+  "slots": [
+   4,
+   8,
+   12,
+   16
+  ],
+  "offset": 189,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 198,
+  "jp": "「僕が引き受けよう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 225,
+  "jp": "「花井！　お前にできるのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 260,
+  "jp": "「失敬な！　僕ほど審判に相応しい人物はいないぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 315,
+  "jp": "「うーん……それもそうだな。よし、任せたよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 366,
+  "jp": "「おう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 381,
+  "jp": "「ただし……八雲ちゃんの水着姿に見とれて、\nジャッジを疎かにするんじゃねーぞっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 465,
+  "jp": "「心配ご無用！\n八雲君に見とれるのが第一の目的だが、\n審判役も完璧にこなしてみせる！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304090:0013",
+  "slots": [
+   19
+  ],
+  "offset": 556,
+  "jp": "「結局、八雲ちゃんが目当てだったのか……\n確かに審判は特等席に座れるよな。\nああ、イマイチ不安だ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

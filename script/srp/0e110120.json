@@ -1,0 +1,280 @@
+[
+ {
+  "id": "0e110120:0000",
+  "slots": [
+   0,
+   34
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110120:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「播磨さんを止めなくちゃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110120:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   18,
+   24
+  ],
+  "offset": 46,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110120:0003",
+  "slots": [
+   3
+  ],
+  "offset": 55,
+  "jp": "「あ、あの、播磨さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110120:0004",
+  "slots": [
+   4,
+   8,
+   12,
+   16,
+   20,
+   22,
+   26,
+   30
+  ],
+  "offset": 86,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110120:0005",
+  "slots": [
+   5
+  ],
+  "offset": 95,
+  "jp": "「おう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110120:0007",
+  "slots": [
+   7
+  ],
+  "offset": 108,
+  "jp": "「ケンカは……止めてください」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110120:0009",
+  "slots": [
+   9
+  ],
+  "offset": 143,
+  "jp": "「あんだって？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110120:000b",
+  "slots": [
+   11
+  ],
+  "offset": 164,
+  "jp": "「播磨さんと花井先輩が争う理由なんてないじゃない\nですか。だから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110120:000d",
+  "slots": [
+   13
+  ],
+  "offset": 238,
+  "jp": "「理由がない、か……確かにそうかもしれねぇな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110120:000f",
+  "slots": [
+   15
+  ],
+  "offset": 289,
+  "jp": "「じゃあ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110120:0011",
+  "slots": [
+   17
+  ],
+  "offset": 308,
+  "jp": "「けどよ……妹さん。女のアンタにはよくわからねぇ\nだろうけど、この勝負、投げるわけにはいかねぇんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110120:0013",
+  "slots": [
+   19
+  ],
+  "offset": 412,
+  "jp": "「そ、それは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110120:0015",
+  "slots": [
+   21
+  ],
+  "offset": 435,
+  "jp": "「アンタから見たらつまんねぇ意地の張り合いにしか\n見えねぇかもしれねぇ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110120:0017",
+  "slots": [
+   23
+  ],
+  "offset": 511,
+  "jp": "「だがな、こんなつまらねぇ意地の張り合いにこそ、\n男の本当の価値は見えるってもんなんだよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110120:0019",
+  "slots": [
+   25
+  ],
+  "offset": 605,
+  "jp": "「は、はあ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110120:001b",
+  "slots": [
+   27
+  ],
+  "offset": 622,
+  "jp": "「悪ぃな……頼みごと、聞けなくて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110120:001c",
+  "slots": [
+   28,
+   32
+  ],
+  "offset": 661,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110120:001d",
+  "slots": [
+   29
+  ],
+  "offset": 670,
+  "jp": "「さっきから何を話している！　八雲君から離れろ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110120:001f",
+  "slots": [
+   31
+  ],
+  "offset": 725,
+  "jp": "「だまれメガネ！　次の一発でカタ付けてやる！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110120:0021",
+  "slots": [
+   33
+  ],
+  "offset": 776,
+  "jp": "「ほざくな！　返り討ちにしてやる！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110120:0023",
+  "slots": [
+   35
+  ],
+  "offset": 819,
+  "jp": "「やっぱりダメ……止められない……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

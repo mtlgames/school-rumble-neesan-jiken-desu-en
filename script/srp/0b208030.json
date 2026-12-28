@@ -1,0 +1,235 @@
+[
+ {
+  "id": "0b208030:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   14,
+   22
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「あー、俺はホラ、塚本を追って街に出たはいいが、\nなんだかんだ邪魔が入ってよ、\n捜査に集中するどころの騒ぎじゃなかったんだ。\n悪いな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208030:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 145,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 154,
+  "jp": "「……ちょっと。\nその邪魔って……もしかして私のこと！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 216,
+  "jp": "「い、いや、そういうワケじゃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 255,
+  "jp": "「じゃあ、誰のことだって言うのよ！？\nキリンをけしかけて\nヒトのこと拉致したくせに、\n邪魔者扱いするなんて、サイッテー！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 381,
+  "jp": "「だから、あれは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208030:000a",
+  "slots": [
+   10
+  ],
+  "offset": 408,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 417,
+  "jp": "「マジ！？\n沢近が怪我でもしたら、\nどーするつもりだったんだ、播磨！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208030:000c",
+  "slots": [
+   12
+  ],
+  "offset": 492,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 501,
+  "jp": "「播磨君……酷いよ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 532,
+  "jp": "「だから、誤解だって！\nピョートルはいいヤツなんだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208030:0010",
+  "slots": [
+   16
+  ],
+  "offset": 590,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 599,
+  "jp": "「播磨さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208030:0012",
+  "slots": [
+   18
+  ],
+  "offset": 620,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 629,
+  "jp": "「やれやれ、女子を怒らせたな。\nこうなると、もう何を言っても無駄だぞ、播磨。\nただの言い訳にしか聞こえなくなるからな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208030:0014",
+  "slots": [
+   20
+  ],
+  "offset": 750,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 759,
+  "jp": "「そーそー。\nテキトーなこと言って誤魔化そうとしたのが、\n間違いだったな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 836,
+  "jp": "「そ、そんなぁ～～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,281 @@
+[
+ {
+  "id": "0a109010:0000",
+  "slots": [
+   0,
+   36
+  ],
+  "offset": 0,
+  "jp": "新展開",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109010:0001",
+  "slots": [
+   1,
+   5,
+   13,
+   17,
+   21,
+   25,
+   29,
+   33
+  ],
+  "offset": 7,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 16,
+  "jp": "「ちょっと待って、播磨君」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109010:0003",
+  "slots": [
+   3,
+   7,
+   11,
+   15,
+   19,
+   23,
+   27,
+   31
+  ],
+  "offset": 47,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 56,
+  "jp": "「どうした、塚本？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 81,
+  "jp": "「教室に入る前に心の準備をさせて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 120,
+  "jp": "「おう、わかったぜ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109010:0009",
+  "slots": [
+   9
+  ],
+  "offset": 149,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 160,
+  "jp": "「変わり果てた烏丸君の姿を見るのは辛いけど……。\n耐えるのよ、天満。事件解決のためなんだから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 262,
+  "jp": "「大丈夫か？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 281,
+  "jp": "「……うん、準備オッケーよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 314,
+  "jp": "{T:88808080}「じゃあ、開けるぜ」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 347,
+  "jp": "「……あれ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 366,
+  "jp": "「どうした？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 385,
+  "jp": "{T:89808080}「ない！\n烏丸君が……烏丸君の死体がなくなってる！！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 451,
+  "jp": "「な、なに、そんなバカな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 486,
+  "jp": "「ほら見て……。\n烏丸君、ここに倒れてた筈なのに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 544,
+  "jp": "{T:8A808080}「ホントだ。\n消えちまってる……一体どうなってんだ？」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 610,
+  "jp": "「教室、間違えてないよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 641,
+  "jp": "「間違いねえよ。ここは俺達の……２－Ｃの教室だぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 696,
+  "jp": "「これって……どういうこと？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109010:0023",
+  "slots": [
+   35
+  ],
+  "offset": 731,
+  "jp": "播磨君に聞く\n自ら推理する{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

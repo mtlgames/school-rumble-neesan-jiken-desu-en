@@ -1,0 +1,126 @@
+[
+ {
+  "id": "0b503020:0000",
+  "slots": [
+   0,
+   8
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「まあ……俺にあるっていえば、そうだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503020:0002",
+  "slots": [
+   2,
+   10,
+   12
+  ],
+  "offset": 54,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 63,
+  "jp": "「ヒゲ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503020:0004",
+  "slots": [
+   4,
+   6
+  ],
+  "offset": 82,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 93,
+  "jp": "「駅前じゃカッとなっちまったが、\n天満ちゃんと間違えて、\nコイツを抱き締めたのはたしかだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 186,
+  "jp": "「それに関しちゃ１００％、俺に非があるからな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 237,
+  "jp": "「そうだろ、お嬢？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 262,
+  "jp": "「何よ……みんなの前だからって、\nカッコつけちゃって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 324,
+  "jp": "「まあ、素直に認めたことに免じて、\nここは引いてあげるわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

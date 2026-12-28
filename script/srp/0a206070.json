@@ -1,0 +1,76 @@
+[
+ {
+  "id": "0a206070:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「んな、バカな……。\nどうして今鳥が烏丸を襲わなきゃならないんだよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206070:0002",
+  "slots": [
+   2,
+   4,
+   6
+  ],
+  "offset": 81,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 90,
+  "jp": "「きっと、理性では抑えきれない破壊衝動が今鳥君を\n突き動かしてるのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 164,
+  "jp": "「そして、今度は晶ちゃんを新たな犠牲者に選んだんだ\nわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 224,
+  "jp": "「いけない。\nグズグズしてたら、晶ちゃんが危ない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

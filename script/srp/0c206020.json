@@ -1,0 +1,76 @@
+[
+ {
+  "id": "0c206020:0000",
+  "slots": [
+   0,
+   4
+  ],
+  "offset": 0,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「まさか……恐怖の大王とか言うのが\n来たんじゃ……つまり……世紀末！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206020:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 87,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 96,
+  "jp": "「うそでしょ……そんな……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 131,
+  "jp": "「……待ってよ……。\n世紀末は過ぎたじゃない……。\n次の世紀末はだいぶ先だし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 216,
+  "jp": "「なんてノンビリ考えてる場合じゃないわ！\nいったい何なの、これ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

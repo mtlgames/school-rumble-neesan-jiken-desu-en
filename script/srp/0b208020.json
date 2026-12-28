@@ -1,0 +1,213 @@
+[
+ {
+  "id": "0b208020:0000",
+  "slots": [
+   0,
+   4,
+   20
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「……スマン！\n烏丸のこと、すっかり忘れてたわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208020:0002",
+  "slots": [
+   2,
+   6,
+   8,
+   22
+  ],
+  "offset": 63,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 72,
+  "jp": "「そんなぁぁ、播磨君まで！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 107,
+  "jp": "「や、その……塚本を見失っちまったからよ、\n烏丸じゃなくて、\n塚本の方を捜すのに夢中になっちまって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 214,
+  "jp": "「！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 225,
+  "jp": "「そっか……そうだよね。\nごめんね、播磨君、心配かけて。\n探偵と助手は一心同体なのに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208020:000a",
+  "slots": [
+   10,
+   12
+  ],
+  "offset": 318,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 329,
+  "jp": "「！！　いっしんどうたい……！？\nて、天満ちゃん……その言葉は……、\n君の本心なのか！？　そうなのか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 438,
+  "jp": "「一心同体……、\n嗚呼……なんて甘美な響きなんだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208020:000e",
+  "slots": [
+   14,
+   16
+  ],
+  "offset": 494,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 503,
+  "jp": "「へ～え」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 518,
+  "jp": "「素直に白状するなんて、\nなかなか潔いじゃない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208020:0012",
+  "slots": [
+   18
+  ],
+  "offset": 570,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 579,
+  "jp": "「じゃ、ずーっと塚本のこと捜してたの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 624,
+  "jp": "「あ、ああ、まあ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b208020:0017",
+  "slots": [
+   23
+  ],
+  "offset": 651,
+  "jp": "「う～、ホントにごめんね、播磨君」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

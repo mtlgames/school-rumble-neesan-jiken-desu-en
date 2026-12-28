@@ -1,0 +1,141 @@
+[
+ {
+  "id": "0a101020:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   14
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「播磨君も補習を受けに来たんでしょ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101020:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   12,
+   16
+  ],
+  "offset": 52,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 61,
+  "jp": "「そ、そうなんだよ、俺もこれから補習なんだ。いや～\n偶然だな。よろしく頼むぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 143,
+  "jp": "「よかった～、教室にわたし一人だったら、どうしよう\nかと思ったけど、播磨君が一緒なら心強いよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 241,
+  "jp": "「わ～っはっはっは……{T:81808080}任せてくれ。補習なら何度も受\nけてるからな、留年しかけたこともある{t}{T:82808080}俺の実力を見せ\nてやるぜ！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 376,
+  "jp": "「{T:83808080}なんだか分からないけど、凄いよ、播磨君！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 433,
+  "jp": "「わっはっはっは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 460,
+  "jp": "「バカでよかったぜ、俺！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 491,
+  "jp": "「なにか言った？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 514,
+  "jp": "「い、いや！　はっはっはっはっ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

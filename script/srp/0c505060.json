@@ -1,0 +1,263 @@
+[
+ {
+  "id": "0c505060:0000",
+  "slots": [
+   0,
+   4,
+   18,
+   28
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「私もヒゲを運ぶわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505060:0002",
+  "slots": [
+   2
+  ],
+  "offset": 36,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 45,
+  "jp": "「おいおい、そりゃムリだ。\n播磨はそーとー重いぞ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 101,
+  "jp": "「でも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505060:0006",
+  "slots": [
+   6,
+   10,
+   14,
+   20,
+   24
+  ],
+  "offset": 118,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 127,
+  "jp": "「沢近、いいんだよ。\nコイツ連れて来たからな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505060:0008",
+  "slots": [
+   8,
+   12,
+   16
+  ],
+  "offset": 177,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 186,
+  "jp": "「あ～っ、もー、何しろっつーのー？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 227,
+  "jp": "「だから播磨を運ぶの手伝えっての！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 268,
+  "jp": "「はああ～？　何だァ～、それ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 305,
+  "jp": "「こーゆー時くらい男を見せろ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 342,
+  "jp": "「……ふぇーい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 367,
+  "jp": "「私も……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 384,
+  "jp": "「いいんだって、男共に任せとけば」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505060:0016",
+  "slots": [
+   22
+  ],
+  "offset": 423,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 430,
+  "jp": "「愛理は少し休んだら？\nショックが大き過ぎるみたいだから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505060:0019",
+  "slots": [
+   25
+  ],
+  "offset": 492,
+  "jp": "「ああ、そーだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505060:001a",
+  "slots": [
+   26
+  ],
+  "offset": 515,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505060:001b",
+  "slots": [
+   27
+  ],
+  "offset": 524,
+  "jp": "「この部屋で良かったら、いていいよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505060:001d",
+  "slots": [
+   29
+  ],
+  "offset": 567,
+  "jp": "「ありがと、みんな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,432 @@
+[
+ {
+  "id": "0a401090:0000",
+  "slots": [
+   0,
+   4,
+   26,
+   36,
+   46
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「それぞれ好きに捜せばいーんじゃない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401090:0002",
+  "slots": [
+   2,
+   10,
+   14,
+   18,
+   24,
+   30,
+   40,
+   42,
+   50,
+   54
+  ],
+  "offset": 54,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 63,
+  "jp": "「んー、じゃあ、そうしよ！\n今鳥君が食べたカレーを参考にして、カレーショップを\n回ってね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 158,
+  "jp": "「りょーかーい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401090:0006",
+  "slots": [
+   6,
+   32,
+   38,
+   44
+  ],
+  "offset": 179,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 186,
+  "jp": "「じゃ、あとで」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401090:0008",
+  "slots": [
+   8,
+   28
+  ],
+  "offset": 207,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 216,
+  "jp": "「またなー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 233,
+  "jp": "「八雲も好きなとこ捜してね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401090:000c",
+  "slots": [
+   12,
+   16,
+   20,
+   34,
+   48,
+   52
+  ],
+  "offset": 268,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 277,
+  "jp": "「姉さんはどこ行くつもり？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 310,
+  "jp": "「わたしはとりあえずメルカドだな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 351,
+  "jp": "「姉さん、なんだか私、いやな予感が……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401090:0013",
+  "slots": [
+   19
+  ],
+  "offset": 396,
+  "jp": "「ほら八雲、早く始めよ！\n烏丸君の命がかかってるんだからね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401090:0015",
+  "slots": [
+   21
+  ],
+  "offset": 462,
+  "jp": "「命は大げさな気がするけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401090:0016",
+  "slots": [
+   22
+  ],
+  "offset": 499,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401090:0017",
+  "slots": [
+   23
+  ],
+  "offset": 510,
+  "jp": "「よし、まずはメルカドだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401090:0019",
+  "slots": [
+   25
+  ],
+  "offset": 543,
+  "jp": "「あれ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401090:001b",
+  "slots": [
+   27
+  ],
+  "offset": 558,
+  "jp": "「あ！　天満も来たわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401090:001d",
+  "slots": [
+   29
+  ],
+  "offset": 587,
+  "jp": "「やっぱり……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401090:001f",
+  "slots": [
+   31
+  ],
+  "offset": 608,
+  "jp": "「なんだぁ～、みんなここに来ちゃったの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401090:0021",
+  "slots": [
+   33
+  ],
+  "offset": 655,
+  "jp": "「考える事はみんな同じだったみたいね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401090:0023",
+  "slots": [
+   35
+  ],
+  "offset": 698,
+  "jp": "「思ったとおり……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401090:0025",
+  "slots": [
+   37
+  ],
+  "offset": 723,
+  "jp": "「あ～あ、これじゃ意味ないわね～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401090:0027",
+  "slots": [
+   39
+  ],
+  "offset": 762,
+  "jp": "「やっぱりちゃんと分担しないとダメみたいね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401090:0029",
+  "slots": [
+   41
+  ],
+  "offset": 811,
+  "jp": "「そだね。ん～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401090:002b",
+  "slots": [
+   43
+  ],
+  "offset": 832,
+  "jp": "「じゃあさ、それぞれの家の周辺ってことにしない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401090:002d",
+  "slots": [
+   45
+  ],
+  "offset": 887,
+  "jp": "「いいわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401090:002f",
+  "slots": [
+   47
+  ],
+  "offset": 904,
+  "jp": "「しょうがないわね～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401090:0031",
+  "slots": [
+   49
+  ],
+  "offset": 931,
+  "jp": "「姉さん、私たちは？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401090:0033",
+  "slots": [
+   51
+  ],
+  "offset": 958,
+  "jp": "「うちの周りは八雲に任せるよ！\nわたしはＹＡＧＡＭＩ銀座のほうに行くから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401090:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1036,
+  "jp": "「わかった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401090:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1053,
+  "jp": "「では、解散～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

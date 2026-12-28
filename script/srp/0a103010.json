@@ -1,0 +1,502 @@
+[
+ {
+  "id": "0a103010:0000",
+  "slots": [
+   0,
+   70
+  ],
+  "offset": 0,
+  "jp": "校内を聞き込み",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:0001",
+  "slots": [
+   1,
+   5,
+   7,
+   11,
+   15,
+   17,
+   21,
+   25,
+   39
+  ],
+  "offset": 15,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 24,
+  "jp": "「どこに行こうか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:0003",
+  "slots": [
+   3,
+   9,
+   13,
+   19,
+   23,
+   31,
+   35,
+   37,
+   41
+  ],
+  "offset": 47,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 56,
+  "jp": "「とりあえず端から教室のぞいて行こうぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 101,
+  "jp": "「オッケー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 118,
+  "jp": "「すいませ～ん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 139,
+  "jp": "「誰もいねえな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 164,
+  "jp": "「次、行ってみよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 189,
+  "jp": "「おう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 202,
+  "jp": "「今度はこの教室ね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 227,
+  "jp": "「こんにちは～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 248,
+  "jp": "「ここも無人か……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 273,
+  "jp": "「意気込んで飛び出したのはいいけど、\nどこの教室も人がいないね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 345,
+  "jp": "「仕方ねぇよ、夏休みだからな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 384,
+  "jp": "「そっか……そうだよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:001b",
+  "slots": [
+   27,
+   29,
+   33,
+   43,
+   45,
+   47,
+   49,
+   51,
+   53,
+   55,
+   57,
+   59,
+   61,
+   63,
+   65,
+   67
+  ],
+  "offset": 413,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 424,
+  "jp": "「どうしよう……これじゃ聞き込みできないよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 473,
+  "jp": "「事件の目撃者を捜さなきゃならないのに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 522,
+  "jp": "「あれ？　あの女……どこ行きやがった？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 567,
+  "jp": "「……諦めちゃダメよ、わたし。\n烏丸君を襲った犯人を見つけるって誓ったんだから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 651,
+  "jp": "「そういや、部活がどうとか言ってたな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 698,
+  "jp": "「まったく、捜査を途中で抜けるなんざ、無責任な女だ\nぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 758,
+  "jp": "「播磨君、考え事するから、静かにして」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:002a",
+  "slots": [
+   42
+  ],
+  "offset": 801,
+  "jp": "「おっと、ワリイワリイ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:002c",
+  "slots": [
+   44
+  ],
+  "offset": 830,
+  "jp": "「名探偵に一番大事なのは推理力。\n聞き込みが出来ないなら、\n推理で犯人を割り出すだけよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:002e",
+  "slots": [
+   46
+  ],
+  "offset": 921,
+  "jp": "「女子高生探偵・塚本天満の実力を見せてやるわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:0030",
+  "slots": [
+   48
+  ],
+  "offset": 974,
+  "jp": "「まずは現場の状況を思い出すのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:0032",
+  "slots": [
+   50
+  ],
+  "offset": 1013,
+  "jp": "「事件の始まりは誰もいない教室……。\nそこに血まみれで倒れている烏丸君……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:0034",
+  "slots": [
+   52
+  ],
+  "offset": 1093,
+  "jp": "「おかしい……。\n何か引っかかるわ……。\nわたしの灰色の脳細胞がしきりに\nシグナルを送ってくる……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:0036",
+  "slots": [
+   54
+  ],
+  "offset": 1195,
+  "jp": "「……そうだ。\nどうして烏丸君は教室にいたんだろう？\n夏休みなのに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:0038",
+  "slots": [
+   56
+  ],
+  "offset": 1270,
+  "jp": "「補習を受けに来たわけじゃないだろうし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:003a",
+  "slots": [
+   58
+  ],
+  "offset": 1319,
+  "jp": "「何か用があったのかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:003c",
+  "slots": [
+   60
+  ],
+  "offset": 1352,
+  "jp": "「もしかしたら、犯人に呼び出されたのかも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:003e",
+  "slots": [
+   62
+  ],
+  "offset": 1403,
+  "jp": "「いや、烏丸君のことだから、\nただ単に散歩の途中で立ち寄っただけかも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:0040",
+  "slots": [
+   64
+  ],
+  "offset": 1481,
+  "jp": "「う～～～ん、これは難問だわ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:0042",
+  "slots": [
+   66
+  ],
+  "offset": 1520,
+  "jp": "「わたしに会いに来てくれたんだったら\nよかったのに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:0044",
+  "slots": [
+   68
+  ],
+  "offset": 1580,
+  "jp": "「それで補習が終わったわたしをデートに誘うの……。\nきゃあ～、恥ずかしい～。\nでも、二人でどこに行こう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103010:0045",
+  "slots": [
+   69
+  ],
+  "offset": 1691,
+  "jp": "やっぱり映画かな？\nそれとも買い物？{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

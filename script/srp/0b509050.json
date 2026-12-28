@@ -1,0 +1,230 @@
+[
+ {
+  "id": "0b509050:0000",
+  "slots": [
+   0,
+   2,
+   24,
+   26,
+   28
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「……ん？\n高野がかけ直してきたのか……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 59,
+  "jp": "「いや……違うな。\n今度はバッチリ携帯番号が表示されてやがる」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509050:0004",
+  "slots": [
+   4,
+   8,
+   14,
+   18
+  ],
+  "offset": 125,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 134,
+  "jp": "「俺はいま、先を急いでるんだ！\nつまらねぇ電話だったら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509050:0006",
+  "slots": [
+   6,
+   10,
+   12,
+   16,
+   20,
+   22
+  ],
+  "offset": 198,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 207,
+  "jp": "「つまらない電話で悪かったわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 244,
+  "jp": "「その声は……お嬢か！？\nどうして、俺の携帯に……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 302,
+  "jp": "「さっき晶に聞いたのよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 335,
+  "jp": "「あ、携帯番号は消去しといてね。\n妙な電話を掛けてきたら、即訴えるから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 411,
+  "jp": "「言われなくても分かってるよ！\nンなことより、今どこにいるんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 481,
+  "jp": "「ちょっと……本気でこっちに合流する気？\nアンタ、怪我の具合は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 553,
+  "jp": "「余計な心配するな、お嬢。\nそれより、早く居場所を……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 613,
+  "jp": "「なによ、せっかく心配してあげたのに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 660,
+  "jp": "「もういいわ。\n思ったより元気そうだし、自力で捜せるでしょ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 726,
+  "jp": "「クソッ！\nもう一度かけ直してみるか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 772,
+  "jp": "「いや……アイツのことだ……。\n俺からの電話は無視する可能性も……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509050:001d",
+  "slots": [
+   29
+  ],
+  "offset": 844,
+  "jp": "「だったら、非通知設定にして……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

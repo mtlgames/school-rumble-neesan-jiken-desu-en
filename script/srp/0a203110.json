@@ -1,0 +1,163 @@
+[
+ {
+  "id": "0a203110:0000",
+  "slots": [
+   0,
+   10,
+   16
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203110:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「そうだな……とりあえず他に手掛かりもないし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203110:0002",
+  "slots": [
+   2,
+   8
+  ],
+  "offset": 60,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203110:0003",
+  "slots": [
+   3
+  ],
+  "offset": 67,
+  "jp": "「それがいい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203110:0004",
+  "slots": [
+   4,
+   14
+  ],
+  "offset": 86,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203110:0005",
+  "slots": [
+   5
+  ],
+  "offset": 95,
+  "jp": "「よしっ、愛理ちゃん。\n烏丸君の目撃現場まで案内して」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203110:0006",
+  "slots": [
+   6,
+   12
+  ],
+  "offset": 153,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203110:0007",
+  "slots": [
+   7
+  ],
+  "offset": 162,
+  "jp": "「しょうがないわね……。\nまったく……夏休みだっていうのに女四人で何やってる\nんだか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203110:0009",
+  "slots": [
+   9
+  ],
+  "offset": 255,
+  "jp": "「探偵ごっこ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203110:000b",
+  "slots": [
+   11
+  ],
+  "offset": 274,
+  "jp": "「コラ！　ごっこいうな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203110:000d",
+  "slots": [
+   13
+  ],
+  "offset": 303,
+  "jp": "「あんた達、ボヤボヤしてると置いてくわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203110:000f",
+  "slots": [
+   15
+  ],
+  "offset": 350,
+  "jp": "「ほら、晶ちゃんも美コちゃんも急いで急いで」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203110:0011",
+  "slots": [
+   17
+  ],
+  "offset": 399,
+  "jp": "「へいへい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

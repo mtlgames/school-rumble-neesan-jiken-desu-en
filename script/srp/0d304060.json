@@ -1,0 +1,137 @@
+[
+ {
+  "id": "0d304060:0000",
+  "slots": [
+   0,
+   6,
+   10
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「よしっ、あたしがサーブを打つ！　いいな、今鳥？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304060:0002",
+  "slots": [
+   2,
+   8
+  ],
+  "offset": 64,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 73,
+  "jp": "「いいよーん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304060:0004",
+  "slots": [
+   4
+  ],
+  "offset": 92,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 99,
+  "jp": "「１回戦、第１試合、開始っ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 132,
+  "jp": "「行くぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 149,
+  "jp": "「美コちん、ナイスサーブっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 182,
+  "jp": "「さんきゅっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304060:000c",
+  "slots": [
+   12
+  ],
+  "offset": 203,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 212,
+  "jp": "「大したサーブじゃねーぜ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,317 @@
+[
+ {
+  "id": "0a507080:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   8,
+   16,
+   20,
+   24,
+   28,
+   36
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「わたしが貸してあげるよ！\n小銭ならいっぱいあるんだ、ほら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 77,
+  "jp": "「あっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 92,
+  "jp": "「ああっ！　お金が！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507080:0006",
+  "slots": [
+   6,
+   14
+  ],
+  "offset": 121,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 130,
+  "jp": "「ちょっと！　何してんのよ、天満！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 171,
+  "jp": "「あ～ん、小銭入れが壊れちゃったぁ～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507080:000a",
+  "slots": [
+   10
+  ],
+  "offset": 216,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 223,
+  "jp": "「坂道だから大変よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507080:000c",
+  "slots": [
+   12,
+   18,
+   32
+  ],
+  "offset": 248,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 257,
+  "jp": "「ともかく、急いで拾わないと！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 294,
+  "jp": "「んも～、天満ったらドジなんだから～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507080:0011",
+  "slots": [
+   17
+  ],
+  "offset": 337,
+  "jp": "「ちがうよ～、今のはお財布が悪いんだよぉ～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507080:0013",
+  "slots": [
+   19
+  ],
+  "offset": 388,
+  "jp": "「あっ！　５００円玉が溝に！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507080:0015",
+  "slots": [
+   21
+  ],
+  "offset": 425,
+  "jp": "「あ～ん！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507080:0016",
+  "slots": [
+   22,
+   26,
+   30,
+   34,
+   38
+  ],
+  "offset": 444,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507080:0017",
+  "slots": [
+   23
+  ],
+  "offset": 453,
+  "jp": "「スライディング！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507080:0019",
+  "slots": [
+   25
+  ],
+  "offset": 480,
+  "jp": "「今鳥君！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507080:001b",
+  "slots": [
+   27
+  ],
+  "offset": 499,
+  "jp": "「取ったぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507080:001d",
+  "slots": [
+   29
+  ],
+  "offset": 518,
+  "jp": "「きゃ～！　ありがとー今鳥君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507080:001f",
+  "slots": [
+   31
+  ],
+  "offset": 555,
+  "jp": "「まかせて、まかせてっ！\nこれで美コちんも、オレに惚れて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507080:0021",
+  "slots": [
+   33
+  ],
+  "offset": 621,
+  "jp": "「ない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507080:0023",
+  "slots": [
+   35
+  ],
+  "offset": 634,
+  "jp": "「う……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507080:0025",
+  "slots": [
+   37
+  ],
+  "offset": 649,
+  "jp": "「だいじょーぶ、だいじょーぶ！\n今鳥君、かっこよかったよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507080:0027",
+  "slots": [
+   39
+  ],
+  "offset": 713,
+  "jp": "「サンキュー\n天満ちゃんは優しいねえ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

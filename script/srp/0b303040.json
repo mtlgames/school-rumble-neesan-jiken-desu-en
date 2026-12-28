@@ -1,0 +1,139 @@
+[
+ {
+  "id": "0b303040:0000",
+  "slots": [
+   0,
+   2,
+   14
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「あるわけねぇ！\nンなことで悩む前に、人命優先だぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 69,
+  "jp": "「きっと天満ちゃんも分かってくれるハズだ。\nそう、きっと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303040:0004",
+  "slots": [
+   4,
+   8,
+   10,
+   12
+  ],
+  "offset": 135,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 144,
+  "jp": "「ありがとう……播磨君。\nわたしのために……その……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303040:0006",
+  "slots": [
+   6
+  ],
+  "offset": 202,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 211,
+  "jp": "「気にすんな、塚本。\nそれより、緊急事態とはいえ……悪かったな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 279,
+  "jp": "「あっ……ううん。\nこっちこそ、播磨君に迷惑かけちゃって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 345,
+  "jp": "「実は……わたし……\nファーストキス、だったの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 401,
+  "jp": "「でも……播磨君でよかったなって……。\nだってわたし、前から播磨君のことが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 485,
+  "jp": "「……ってな具合になぁ！\n後半の展開は気にするな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

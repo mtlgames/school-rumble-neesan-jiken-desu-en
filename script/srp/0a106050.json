@@ -1,0 +1,113 @@
+[
+ {
+  "id": "0a106050:0000",
+  "slots": [
+   0,
+   4,
+   10
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「どう、播磨君。完璧な推理でしょ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106050:0002",
+  "slots": [
+   2,
+   8
+  ],
+  "offset": 48,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 57,
+  "jp": "「でもよ、宿題を見せるのを断られたぐらいで、相手を\n襲うか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 123,
+  "jp": "「襲わないかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106050:0006",
+  "slots": [
+   6
+  ],
+  "offset": 146,
+  "jp": "【姉ヶ崎】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 157,
+  "jp": "「ちょっと無理があるかな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 188,
+  "jp": "「それに烏丸もわざわざ朝一で学校なんか来ないで、電\n話かなんかで断ればいいだろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 272,
+  "jp": "「あ、そっか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

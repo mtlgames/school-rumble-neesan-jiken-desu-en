@@ -1,0 +1,237 @@
+[
+ {
+  "id": "0e105090:0000",
+  "slots": [
+   0,
+   24
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「ここは一応、聞いておいたほうがいいかな……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105090:0002",
+  "slots": [
+   2,
+   4
+  ],
+  "offset": 64,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 71,
+  "jp": "「……ん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 88,
+  "jp": "「八雲、その眼はなにか言いたそうだね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105090:0006",
+  "slots": [
+   6,
+   10
+  ],
+  "offset": 133,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 142,
+  "jp": "「え？　い、いえ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105090:0008",
+  "slots": [
+   8,
+   12,
+   14,
+   20
+  ],
+  "offset": 169,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 178,
+  "jp": "「そっか……誰も知らないんだね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 215,
+  "jp": "「ご、ごめんなさい、姉さん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 248,
+  "jp": "「ううん、気にしないでいいよ、八雲」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 289,
+  "jp": "「それじゃみなさん、お騒がせしました～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105090:0010",
+  "slots": [
+   16
+  ],
+  "offset": 334,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 343,
+  "jp": "「ジャマしたな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105090:0012",
+  "slots": [
+   18,
+   22
+  ],
+  "offset": 364,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105090:0013",
+  "slots": [
+   19
+  ],
+  "offset": 373,
+  "jp": "「いいえ、また来て下さいね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105090:0015",
+  "slots": [
+   21
+  ],
+  "offset": 406,
+  "jp": "「じゃあね、八雲」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105090:0017",
+  "slots": [
+   23
+  ],
+  "offset": 429,
+  "jp": "「行っちゃった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105090:0019",
+  "slots": [
+   25
+  ],
+  "offset": 454,
+  "jp": "「結局高野先輩のこと、姉さんに言えなかったな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

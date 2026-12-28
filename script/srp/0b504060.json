@@ -1,0 +1,219 @@
+[
+ {
+  "id": "0b504060:0000",
+  "slots": [
+   0,
+   2,
+   16,
+   18,
+   20,
+   22,
+   24,
+   26,
+   28
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b504060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「……にしても、夢の空間に迷い込んだトコロで、\n意外とすることってないのな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b504060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 95,
+  "jp": "「はぁ……。\n精神的に、グッと疲れちまったぜ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b504060:0004",
+  "slots": [
+   4,
+   6,
+   8,
+   10,
+   12,
+   14
+  ],
+  "offset": 149,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b504060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 158,
+  "jp": "「ここはひとつ、気持ちを落ち着けよう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b504060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 205,
+  "jp": "「そういえば……烏丸からもらったあれは、\nいい気付け薬になるかもな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b504060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 277,
+  "jp": "「スパイスの刺激で、頭をスッキリさせるか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b504060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 328,
+  "jp": "「烏丸……ありがたくいただくぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b504060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 365,
+  "jp": "「……ん？　なんだ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b504060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 396,
+  "jp": "「ぐは……っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b504060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 419,
+  "jp": "「だ、誰だ……！？\n技の切れ味といい、威力といい……ただ者じゃねぇ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b504060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 495,
+  "jp": "「まさか……コイツが烏丸や今鳥をヤッたヤローか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b504060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 550,
+  "jp": "「ってことは……この家に犯人が……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b504060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 593,
+  "jp": "「ヤベェ……！\n天満ちゃんの身に、危険が……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b504060:0019",
+  "slots": [
+   25
+  ],
+  "offset": 643,
+  "jp": "「おい……どうしたってんだよ！？\nこんなトコで、気絶してる場合か……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b504060:001b",
+  "slots": [
+   27
+  ],
+  "offset": 717,
+  "jp": "「あぁ……でもダメだ……。\n気合いを入れても、体から力が抜けていく……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b504060:001d",
+  "slots": [
+   29
+  ],
+  "offset": 793,
+  "jp": "「すまねぇ……天満ちゃん……。\n俺は君を守ることも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

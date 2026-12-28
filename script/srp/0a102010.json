@@ -1,0 +1,216 @@
+[
+ {
+  "id": "0a102010:0000",
+  "slots": [
+   0,
+   26
+  ],
+  "offset": 0,
+  "jp": "教室にて",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102010:0001",
+  "slots": [
+   1,
+   7,
+   11
+  ],
+  "offset": 9,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 16,
+  "jp": "「それじゃ、どこでもいいから席について」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102010:0003",
+  "slots": [
+   3,
+   17,
+   21
+  ],
+  "offset": 61,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 70,
+  "jp": "「おう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102010:0005",
+  "slots": [
+   5,
+   9,
+   13,
+   15,
+   19,
+   23
+  ],
+  "offset": 83,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 92,
+  "jp": "「は～い」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 107,
+  "jp": "「あら？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 122,
+  "jp": "「どうしたの？　晶ちゃん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 153,
+  "jp": "「天満、来ちゃダメ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 180,
+  "jp": "「へっ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 195,
+  "jp": "「きゃああああっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 222,
+  "jp": "「どうした！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 241,
+  "jp": "「烏丸君が、烏丸君が……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 272,
+  "jp": "「死んでるのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 295,
+  "jp": "「そんな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102010:0019",
+  "slots": [
+   25
+  ],
+  "offset": 314,
+  "jp": "烏丸君を抱き起こす\nドッキリ？{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

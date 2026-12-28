@@ -1,0 +1,274 @@
+[
+ {
+  "id": "0a506080:0000",
+  "slots": [
+   0,
+   6,
+   24,
+   29
+  ],
+  "offset": 0,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「どんな犯人かは知らんが、この花井春樹が\nアッサリ成敗してくれよう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506080:0002",
+  "slots": [
+   2,
+   20
+  ],
+  "offset": 83,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 92,
+  "jp": "「さっすが花井君！\nいざというとき頼りになるわね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506080:0004",
+  "slots": [
+   4,
+   10,
+   14
+  ],
+  "offset": 148,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 157,
+  "jp": "「それに、いざとなったら、あたしが\n助っ人してやるから安心しろ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 227,
+  "jp": "「なに言ってる！　僕一人で充分だ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506080:0008",
+  "slots": [
+   8,
+   12,
+   16
+  ],
+  "offset": 268,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 277,
+  "jp": "「かっこい～。\nねぇ、聞いた聞いた？　美コちん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 331,
+  "jp": "「なにを？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 348,
+  "jp": "「花井のやつ、一人で大丈夫って言ってるから、\nオレらデートしよっか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 422,
+  "jp": "「しない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506080:0011",
+  "slots": [
+   17
+  ],
+  "offset": 437,
+  "jp": "「あ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506080:0012",
+  "slots": [
+   18
+  ],
+  "offset": 452,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506080:0013",
+  "slots": [
+   19
+  ],
+  "offset": 459,
+  "jp": "「まぁがんばってよ、花井君」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506080:0015",
+  "slots": [
+   21
+  ],
+  "offset": 492,
+  "jp": "「頼りにしてるわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506080:0016",
+  "slots": [
+   22
+  ],
+  "offset": 515,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506080:0017",
+  "slots": [
+   23
+  ],
+  "offset": 524,
+  "jp": "「気をつけてください」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506080:0019",
+  "slots": [
+   25
+  ],
+  "offset": 551,
+  "jp": "「うむ、任せてくれたまえ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506080:001a",
+  "slots": [
+   26
+  ],
+  "offset": 584,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506080:001b",
+  "slots": [
+   27
+  ],
+  "offset": 593,
+  "jp": "「じゃあとりあえず、おとり作戦どこで始める？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506080:001c",
+  "slots": [
+   28
+  ],
+  "offset": 644,
+  "jp": "家の中に居よう\n海に行こう{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,304 @@
+[
+ {
+  "id": "0a105070:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   18,
+   22,
+   26
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ねえ、八雲。おねーちゃんのケーキを選んで」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105070:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   28
+  ],
+  "offset": 58,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 67,
+  "jp": "「えっ、うん。……じゃあ、イチゴショートでいい？\n姉さん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 129,
+  "jp": "「オッケー、イチゴショートね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 166,
+  "jp": "「はい、ど～ぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 187,
+  "jp": "「さんきゅー、八雲」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 212,
+  "jp": "「播磨さんは何にしますか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105070:000c",
+  "slots": [
+   12,
+   16,
+   20,
+   24,
+   32,
+   36
+  ],
+  "offset": 245,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 254,
+  "jp": "「俺も塚本と同じヤツで」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 283,
+  "jp": "「イチゴショートですね……はい、どうぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 328,
+  "jp": "「悪いな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 343,
+  "jp": "「う～ん、イチゴおいしい～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 376,
+  "jp": "「じゃあ、俺のイチゴ、塚本にやるよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 417,
+  "jp": "「え、いいの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 438,
+  "jp": "「俺、イチゴはそんなにスキじゃねえし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105070:001b",
+  "slots": [
+   27
+  ],
+  "offset": 481,
+  "jp": "「わ～い、ありがと～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105070:001d",
+  "slots": [
+   29
+  ],
+  "offset": 508,
+  "jp": "「播磨さん、すいません」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105070:001e",
+  "slots": [
+   30
+  ],
+  "offset": 537,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105070:001f",
+  "slots": [
+   31
+  ],
+  "offset": 546,
+  "jp": "「播磨先輩って、優しいんですね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105070:0021",
+  "slots": [
+   33
+  ],
+  "offset": 583,
+  "jp": "「そ、そんなんじゃねーよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105070:0022",
+  "slots": [
+   34
+  ],
+  "offset": 614,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105070:0023",
+  "slots": [
+   35
+  ],
+  "offset": 621,
+  "jp": "「顔が赤い」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105070:0025",
+  "slots": [
+   37
+  ],
+  "offset": 638,
+  "jp": "「う、うるせー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,308 @@
+[
+ {
+  "id": "0d305010:0000",
+  "slots": [
+   0,
+   40,
+   41
+  ],
+  "offset": 0,
+  "jp": "休憩中",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305010:0001",
+  "slots": [
+   1,
+   5,
+   27,
+   37
+  ],
+  "offset": 7,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 18,
+  "jp": "「塚本んとこの姉妹も、いいところあるよな。\nサービスチケットでドリンクおごってくれるなんて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305010:0003",
+  "slots": [
+   3,
+   9,
+   13,
+   17,
+   21,
+   25,
+   29,
+   33
+  ],
+  "offset": 114,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 123,
+  "jp": "「ぷはあ～っ、やっぱコーラの一気飲みは最高だ～っ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 178,
+  "jp": "「おやっ？　何か美味しそうな匂いがするな……\nスパイシーなこの香りは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305010:0007",
+  "slots": [
+   7,
+   11,
+   15,
+   19,
+   23,
+   31,
+   35
+  ],
+  "offset": 256,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 265,
+  "jp": "「美～コちんっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 286,
+  "jp": "「おっ、カレーか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 313,
+  "jp": "「オレ、腹減っちゃってさー。美コちんも食べる？\nあ～んってやったら、食べさせてあげる♪」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 405,
+  "jp": "「いらん！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 424,
+  "jp": "「ちぇっ、残念だな。せっかく二人で\n食べようと思ってたのに」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 488,
+  "jp": "「ならば、ふたつ買って来いっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 523,
+  "jp": "「金、ないもーん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 546,
+  "jp": "「金ないくせに、ジュースまで買ってるじゃんか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 597,
+  "jp": "「これは、天満ちゃんと八雲ちゃんのおごりだよーん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 652,
+  "jp": "「ああ、そうか、そうだった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 689,
+  "jp": "「くそ～何か調子狂うな……\nあれ？　今鳥の頭、タンコブできてるみたいだ。\nああ、あたしが痛めつけちまったせいか……\nちょっとやりすぎたかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 833,
+  "jp": "「なあ、今鳥。頭、痛くねーか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 870,
+  "jp": "「え？　なんで？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 893,
+  "jp": "「いや、その……タンコブできてるから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 940,
+  "jp": "「痛い、痛い！　美コちんの攻撃、すっげー効くもん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 995,
+  "jp": "「ヘラヘラ笑ってるけど……ホントに痛そうだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305010:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1046,
+  "jp": "きちんと謝る\nコブを確認する\n話をそらす{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

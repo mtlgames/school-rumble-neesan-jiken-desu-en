@@ -1,0 +1,89 @@
+[
+ {
+  "id": "0b402040:0000",
+  "slots": [
+   0,
+   6,
+   8
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「………………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402040:0002",
+  "slots": [
+   2,
+   4
+  ],
+  "offset": 30,
+  "jp": "【編集者】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 41,
+  "jp": "「まあ、さぁ……。\nそんな落ち込まないでよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 93,
+  "jp": "「君の作品が、\nまったくダメってワケじゃないんだから。\n少し変えれば、俄然良くなると思うよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 188,
+  "jp": "「あ……すんません……。\n別に落ち込んでいたワケじゃないッス……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 258,
+  "jp": "「ただ……漫画も実生活も、\n俺って独りよがりだなと思って……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

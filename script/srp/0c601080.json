@@ -1,0 +1,152 @@
+[
+ {
+  "id": "0c601080:0000",
+  "slots": [
+   0,
+   4,
+   10,
+   16
+  ],
+  "offset": 0,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「私が出しゃばるコトもないか……。\nみんな揃ってるんだもんね。\n少し様子を見ましょう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601080:0002",
+  "slots": [
+   2,
+   8,
+   14
+  ],
+  "offset": 100,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 109,
+  "jp": "「……姉さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 132,
+  "jp": "「え……八雲？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601080:0006",
+  "slots": [
+   6,
+   12
+  ],
+  "offset": 153,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 162,
+  "jp": "「ん？　何、八雲？　何でも訊きなさい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 205,
+  "jp": "「その推理だけど……自信は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 242,
+  "jp": "「みんなも緊張して話を聞いてる……\n考えてることは同じみたいね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 314,
+  "jp": "「ん？　自信はバッチリ！！\nどーだまいったか！！って感じよー！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 382,
+  "jp": "「そう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601080:0011",
+  "slots": [
+   17
+  ],
+  "offset": 399,
+  "jp": "「…………。\nん……ええーーーっ？\nそれで終わり？　もういいのーーー？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

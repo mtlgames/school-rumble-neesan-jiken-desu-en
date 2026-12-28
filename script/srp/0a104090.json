@@ -1,0 +1,191 @@
+[
+ {
+  "id": "0a104090:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   14,
+   18,
+   22
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「あれ？\nどのポケットだったかな…ドジビロンのマスク……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104090:0002",
+  "slots": [
+   2,
+   12
+  ],
+  "offset": 71,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 80,
+  "jp": "「ドジビロンのマスク？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 109,
+  "jp": "「そう。正義のヒーロードジビロン。\nそのマスクを被れば勇気百倍。\n身体の奥から力が湧いてくるから、デートだってきっと\n緊張しないで済むよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104090:0006",
+  "slots": [
+   6,
+   10,
+   16,
+   20
+  ],
+  "offset": 249,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 258,
+  "jp": "「マスクを被ってデートするんですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 301,
+  "jp": "「そう、心強いでしょ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 328,
+  "jp": "「は、恥ずかしいです……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 359,
+  "jp": "「赤面ものだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 380,
+  "jp": "「大丈夫だよ。\nマスクで顔色は分からないもん。\nちょっと待ってね、今出すから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 465,
+  "jp": "「いえ、あの……気持ちだけで……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104090:0013",
+  "slots": [
+   19
+  ],
+  "offset": 504,
+  "jp": "「えーっ、遠慮しなくてもいいのに」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104090:0015",
+  "slots": [
+   21
+  ],
+  "offset": 543,
+  "jp": "「本当に……結構です」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104090:0017",
+  "slots": [
+   23
+  ],
+  "offset": 570,
+  "jp": "「効果てきめんなのに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

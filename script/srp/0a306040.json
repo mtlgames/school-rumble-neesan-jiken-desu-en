@@ -1,0 +1,152 @@
+[
+ {
+  "id": "0a306040:0000",
+  "slots": [
+   0,
+   6,
+   12
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「わたし、ジュース飲んでない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306040:0002",
+  "slots": [
+   2,
+   10,
+   14
+  ],
+  "offset": 46,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 55,
+  "jp": "「は？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306040:0004",
+  "slots": [
+   4,
+   8,
+   16
+  ],
+  "offset": 68,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 77,
+  "jp": "「塚本……なに言ってんだ、こんな時に……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 124,
+  "jp": "「だって、あのジュースは烏丸君が持ってた\n海の家のサービスチケット・ワリカンバージョンで\n買った物でしょ！　飲まなきゃ、飲まなきゃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 263,
+  "jp": "「いっそのこと飲ました方が落ち着くのかもな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 312,
+  "jp": "「天満、ジュース持ってないわよ。\nさっきの場所に置いて来ちゃったのね。\n新しく買ってくる？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 407,
+  "jp": "「ああ……もう、手遅れなのね……\n烏丸君のチケットで買わなきゃ意味がないわ……\nわたしってば何てコトをしてしまったのかしら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 538,
+  "jp": "「大丈夫そうじゃない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 567,
+  "jp": "「そうだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

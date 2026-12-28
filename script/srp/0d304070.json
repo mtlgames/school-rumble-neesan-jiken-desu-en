@@ -1,0 +1,226 @@
+[
+ {
+  "id": "0d304070:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「あたしがサーブを打つべきか、\n今鳥に打たせるべきか……\nまずは相談してみるか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304070:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14
+  ],
+  "offset": 94,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 103,
+  "jp": "「美コちん、美コちん。\nオレにサーブ打たせてくんね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304070:0004",
+  "slots": [
+   4,
+   8,
+   12,
+   16,
+   18,
+   22
+  ],
+  "offset": 161,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 170,
+  "jp": "「今鳥……アンタ、珍しくやる気じゃん。\n何か秘策でもあるのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 238,
+  "jp": "「もちろん！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 259,
+  "jp": "「自信たっぷりだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 284,
+  "jp": "「そりゃ～もう！　オレがサーバーになれば、\n美コちんの後ろ姿がバッチリ拝めるもん！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 374,
+  "jp": "「ふ～ん、後ろ姿か……。\nそれに、どんな意味が……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 432,
+  "jp": "「決まってんじゃん！　Ｄもいいけどお尻もねっ♪」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 485,
+  "jp": "「どっちも却下だ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 510,
+  "jp": "「あたしが打つ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304070:0014",
+  "slots": [
+   20
+  ],
+  "offset": 533,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 540,
+  "jp": "「１回戦、第１試合、開始っ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 573,
+  "jp": "「行くぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304070:0018",
+  "slots": [
+   24
+  ],
+  "offset": 590,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 599,
+  "jp": "「大したサーブじゃねーぜ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

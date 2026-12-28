@@ -1,0 +1,445 @@
+[
+ {
+  "id": "0a509020:0000",
+  "slots": [
+   0,
+   6,
+   10,
+   14,
+   20,
+   22,
+   30,
+   36,
+   40,
+   44,
+   46,
+   48,
+   52,
+   56
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「聞き込みよ！\n捜査の基本はこれしかない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:0002",
+  "slots": [
+   2,
+   18,
+   26,
+   42
+  ],
+  "offset": 57,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 66,
+  "jp": "「聞き込みねぇ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:0004",
+  "slots": [
+   4,
+   34
+  ],
+  "offset": 87,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 96,
+  "jp": "「それ、天満ちゃんにまかせた～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 133,
+  "jp": "「だめよ、みんなでやるの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:0008",
+  "slots": [
+   8,
+   12,
+   28
+  ],
+  "offset": 166,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 173,
+  "jp": "「どう聞き込みするつもり？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 206,
+  "jp": "「えっと……とりあえず通りすがりの人に、\n四角いめがねの男子高校生を\n見ませんでしたかって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 305,
+  "jp": "「他には？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 322,
+  "jp": "「え？　他に？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:0010",
+  "slots": [
+   16,
+   24,
+   32,
+   50,
+   54
+  ],
+  "offset": 343,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 352,
+  "jp": "「四角いめがねと男子高校生だけで\n見つかったら奇跡よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 410,
+  "jp": "「なんかもっと、花井って判る方法じゃないと」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 459,
+  "jp": "「そっか……それなら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:0017",
+  "slots": [
+   23
+  ],
+  "offset": 490,
+  "jp": "「写真だ！　誰か花井君の写真持ってない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:0019",
+  "slots": [
+   25
+  ],
+  "offset": 537,
+  "jp": "「持ってないわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:001b",
+  "slots": [
+   27
+  ],
+  "offset": 560,
+  "jp": "「持ってるはずないよな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:001d",
+  "slots": [
+   29
+  ],
+  "offset": 589,
+  "jp": "「当然、私も持ってないよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:001f",
+  "slots": [
+   31
+  ],
+  "offset": 620,
+  "jp": "「今鳥君も？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:0021",
+  "slots": [
+   33
+  ],
+  "offset": 639,
+  "jp": "「聞くまでもないんじゃない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:0023",
+  "slots": [
+   35
+  ],
+  "offset": 674,
+  "jp": "「ハハッ、オレそーゆー趣味ねーしな～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:0025",
+  "slots": [
+   37
+  ],
+  "offset": 717,
+  "jp": "「そうだよね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:0026",
+  "slots": [
+   38
+  ],
+  "offset": 740,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:0027",
+  "slots": [
+   39
+  ],
+  "offset": 751,
+  "jp": "「好きな人の写真しか持ち歩かないよね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:0029",
+  "slots": [
+   41
+  ],
+  "offset": 798,
+  "jp": "「じゃあ……似顔絵だ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:002b",
+  "slots": [
+   43
+  ],
+  "offset": 827,
+  "jp": "「誰が描くんだ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:002d",
+  "slots": [
+   45
+  ],
+  "offset": 852,
+  "jp": "「わたし、描いてみる！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:002f",
+  "slots": [
+   47
+  ],
+  "offset": 881,
+  "jp": "「えっと……輪郭はこんな感じで……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:0031",
+  "slots": [
+   49
+  ],
+  "offset": 922,
+  "jp": "「鼻はこうかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:0033",
+  "slots": [
+   51
+  ],
+  "offset": 947,
+  "jp": "「……ねぇ、天満」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:0035",
+  "slots": [
+   53
+  ],
+  "offset": 970,
+  "jp": "「なーに、愛理ちゃん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:0037",
+  "slots": [
+   55
+  ],
+  "offset": 999,
+  "jp": "「へたくそね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509020:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1018,
+  "jp": "「う……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

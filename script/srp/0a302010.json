@@ -1,0 +1,115 @@
+[
+ {
+  "id": "0a302010:0000",
+  "slots": [
+   0,
+   12,
+   13
+  ],
+  "offset": 0,
+  "jp": "みんなを捜そう！",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302010:0001",
+  "slots": [
+   1,
+   5
+  ],
+  "offset": 17,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 26,
+  "jp": "「はっ、みんながいない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302010:0003",
+  "slots": [
+   3,
+   7,
+   9
+  ],
+  "offset": 57,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 68,
+  "jp": "「わたしがカレリンと\n夏の海の再会をしていた間に\n遊びに行っちゃったのね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 147,
+  "jp": "「待っててくれてもいいのに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 184,
+  "jp": "「なんてね。こんな誘惑に満ちた海水浴場で\nじっと待っていてというほうが無理なハナシよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 278,
+  "jp": "「そんなわけで、わたしはみんなを捜すのでした。\nみんなはどーやって夏の海を満喫しているのかしら？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302010:000b",
+  "slots": [
+   11
+  ],
+  "offset": 380,
+  "jp": "愛理ちゃんは？\n美コちゃんは？\n晶ちゃんは？{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

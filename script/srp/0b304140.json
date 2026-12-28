@@ -1,0 +1,74 @@
+[
+ {
+  "id": "0b304140:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304140:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「ど真ん中だ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304140:0002",
+  "slots": [
+   2
+  ],
+  "offset": 32,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304140:0003",
+  "slots": [
+   3
+  ],
+  "offset": 41,
+  "jp": "「さぁ、播磨君の攻撃だ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304140:0004",
+  "slots": [
+   4
+  ],
+  "offset": 72,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304140:0005",
+  "slots": [
+   5
+  ],
+  "offset": 81,
+  "jp": "「うぉぉぉぉぉぉ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

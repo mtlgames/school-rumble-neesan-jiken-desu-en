@@ -1,0 +1,269 @@
+[
+ {
+  "id": "0e506030:0000",
+  "slots": [
+   0,
+   2,
+   14,
+   34
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「そういえば……沢近先輩がひとり遅れて、\n部屋に戻ってきたっけ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 79,
+  "jp": "「ちょっと気になる……話を聞いてみよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506030:0004",
+  "slots": [
+   4,
+   8,
+   16,
+   20,
+   24,
+   28,
+   32
+  ],
+  "offset": 124,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 133,
+  "jp": "「あの、沢近先輩……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506030:0006",
+  "slots": [
+   6,
+   10,
+   12,
+   18,
+   22,
+   26,
+   30
+  ],
+  "offset": 160,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 169,
+  "jp": "「………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 184,
+  "jp": "「あ、あの……先輩」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 209,
+  "jp": "「……ん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 226,
+  "jp": "「ななな、なぁに、八雲……さん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 265,
+  "jp": "「なんだか、ものすごくうろたえている……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 312,
+  "jp": "「あの、先輩は少し遅れて\n部屋に戻ってこられましたけれど、\nどちらにいらしたんですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 403,
+  "jp": "「えっ？　そ、それは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 434,
+  "jp": "「それは……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 455,
+  "jp": "「ちょっと庭に出て、外の空気を吸ってたのよ。\nそれで、集合がかかっているのに気づくのが遅れたの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506030:0019",
+  "slots": [
+   25
+  ],
+  "offset": 555,
+  "jp": "「そ、そうですか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506030:001b",
+  "slots": [
+   27
+  ],
+  "offset": 578,
+  "jp": "「なぁに？　まさか私のこと疑っているの……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506030:001d",
+  "slots": [
+   29
+  ],
+  "offset": 629,
+  "jp": "「い、いえ。そういうわけじゃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506030:001f",
+  "slots": [
+   31
+  ],
+  "offset": 668,
+  "jp": "「第一、私にはあのヒゲを襲う理由がないでしょ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506030:0021",
+  "slots": [
+   33
+  ],
+  "offset": 721,
+  "jp": "「たしかにそうです。ヘンなことを聞いて\nすみませんでした」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506030:0023",
+  "slots": [
+   35
+  ],
+  "offset": 783,
+  "jp": "「たしかに沢近先輩には播磨さんを襲う理由がない。\nでも、何かひっかかる……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

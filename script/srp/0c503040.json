@@ -1,0 +1,165 @@
+[
+ {
+  "id": "0c503040:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   16
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ねえ。美琴は今の、どー思う？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503040:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   18
+  ],
+  "offset": 46,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 55,
+  "jp": "「は？　どーって、そりゃー……\nいくら塚本でも根拠もなく言わねーと\n思うし……詳しく訊いてみねぇとな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 160,
+  "jp": "「うん……えっと～、なんてゆーのかな、\nそりゃねーだろオイ、みたいな意見はない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 246,
+  "jp": "「……いや。\n言いてぇんなら自分で言えば？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 294,
+  "jp": "「な……なるほどね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 323,
+  "jp": "「とりあえず話を聞いてやろーぜ。\n突っ込むのは、それからでもいーだろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 397,
+  "jp": "「……うん、そうね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503040:000e",
+  "slots": [
+   14
+  ],
+  "offset": 422,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 431,
+  "jp": "「そこ！　ムダグチ厳禁よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 462,
+  "jp": "「え……いや、ムダグチって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 499,
+  "jp": "「おい、しかられたじゃねーか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

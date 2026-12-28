@@ -1,0 +1,339 @@
+[
+ {
+  "id": "0a506050:0000",
+  "slots": [
+   0,
+   22,
+   39
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「姉さん、この事件、まだ続くのかもしれない……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506050:0002",
+  "slots": [
+   2,
+   8,
+   20,
+   26,
+   28
+  ],
+  "offset": 62,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 71,
+  "jp": "「え？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506050:0004",
+  "slots": [
+   4
+  ],
+  "offset": 84,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 91,
+  "jp": "「そうね、まだ続きそうね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506050:0006",
+  "slots": [
+   6,
+   12,
+   16,
+   24,
+   32
+  ],
+  "offset": 122,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 131,
+  "jp": "「それって、また同じような被害者が\n出るってことか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 189,
+  "jp": "「そんなぁ～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506050:000a",
+  "slots": [
+   10,
+   14,
+   18
+  ],
+  "offset": 210,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 219,
+  "jp": "「オレ、もう狙われたから一抜け～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 258,
+  "jp": "「お前ってやつは！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 283,
+  "jp": "「そのおかげで、もしも美コちんが狙われたら\nオレが守ってやれるのさ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 357,
+  "jp": "「な……\nお、お前の手助けなんかいらねーよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 407,
+  "jp": "「ちぇ～、少しくらい頼ってくれたって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 454,
+  "jp": "「ねえ！　今まで狙われたのって、\n烏丸君、今鳥君、播磨君……\nいずれもクラスメート男子よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 549,
+  "jp": "「そういえば……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 572,
+  "jp": "「てことは、次狙われるのは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 609,
+  "jp": "「そう、次狙われるのは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506050:001d",
+  "slots": [
+   29
+  ],
+  "offset": 642,
+  "jp": "「花井君、あなたよ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506050:001e",
+  "slots": [
+   30,
+   36
+  ],
+  "offset": 671,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506050:001f",
+  "slots": [
+   31
+  ],
+  "offset": 680,
+  "jp": "「な、なにぃ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506050:0021",
+  "slots": [
+   33
+  ],
+  "offset": 703,
+  "jp": "「てことは、お前が\nおとりになれば\n犯人を捕まえられるってことだな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506050:0022",
+  "slots": [
+   34
+  ],
+  "offset": 776,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506050:0023",
+  "slots": [
+   35
+  ],
+  "offset": 785,
+  "jp": "「良かったじゃない、花井君強いんだし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506050:0025",
+  "slots": [
+   37
+  ],
+  "offset": 828,
+  "jp": "「なんてことを言うのだ！\nおとりなんて僕はイヤだぞ！　断る！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506050:0026",
+  "slots": [
+   38
+  ],
+  "offset": 894,
+  "jp": "わたしが花井君を説得する\n八雲に花井君を説得させる{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

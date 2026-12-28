@@ -1,0 +1,308 @@
+[
+ {
+  "id": "0a405020:0000",
+  "slots": [
+   0,
+   2,
+   16
+  ],
+  "offset": 0,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「あれ？　おかしいな、\nたった今ここに居たのに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 67,
+  "jp": "「とりあえず、座ろ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405020:0004",
+  "slots": [
+   4,
+   8,
+   14,
+   24,
+   28,
+   32,
+   38
+  ],
+  "offset": 96,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 105,
+  "jp": "「わっ！　姉ヶ崎先生！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405020:0006",
+  "slots": [
+   6,
+   10,
+   12,
+   18,
+   20,
+   22,
+   26,
+   30,
+   34,
+   36,
+   40
+  ],
+  "offset": 134,
+  "jp": "【姉ヶ崎】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 145,
+  "jp": "「せっかくだから、ちょっとお話しない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 190,
+  "jp": "「え？　でも、お仕事中じゃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 227,
+  "jp": "「ちょっとくらい大丈夫よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 258,
+  "jp": "「それからここで先生って呼んじゃだめ！\nバレちゃうでしょ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 322,
+  "jp": "「でも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 339,
+  "jp": "「なんて呼べばいいのかな……\n姉ヶ崎先生の下の名前ってなんだっけ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 415,
+  "jp": "「わたしねー、保健室で働くようになってから\nなんだか女子高生時代が懐かしくなっちゃってー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 509,
+  "jp": "「こんなカワイイもんだったかなーって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405020:0017",
+  "slots": [
+   23
+  ],
+  "offset": 552,
+  "jp": "「そうそう、沢近さんてコ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405020:0019",
+  "slots": [
+   25
+  ],
+  "offset": 587,
+  "jp": "「愛理ちゃん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405020:001b",
+  "slots": [
+   27
+  ],
+  "offset": 608,
+  "jp": "「あら、仲良し？　そっかー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405020:001d",
+  "slots": [
+   29
+  ],
+  "offset": 641,
+  "jp": "「愛理ちゃんがどうかしたんですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405020:001f",
+  "slots": [
+   31
+  ],
+  "offset": 682,
+  "jp": "「あのコの好きな人ってさー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405020:0021",
+  "slots": [
+   33
+  ],
+  "offset": 715,
+  "jp": "「え！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405020:0023",
+  "slots": [
+   35
+  ],
+  "offset": 730,
+  "jp": "「あっ！　ヤダ、店長が睨んでるー！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405020:0025",
+  "slots": [
+   37
+  ],
+  "offset": 771,
+  "jp": "「行かなきゃ。じゃ、またあとでネ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405020:0027",
+  "slots": [
+   39
+  ],
+  "offset": 810,
+  "jp": "「え！　待って、先生！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405020:0029",
+  "slots": [
+   41
+  ],
+  "offset": 839,
+  "jp": "「キャンペーンカレーひとつお願いしまーす！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

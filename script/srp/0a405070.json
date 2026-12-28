@@ -1,0 +1,269 @@
+[
+ {
+  "id": "0a405070:0000",
+  "slots": [
+   0,
+   16
+  ],
+  "offset": 0,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「とりあえずカレーをほめてみようかな……\nもしかしたら食べやすいカラさのに換えてくれるかもし\nれないよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405070:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   18,
+   22,
+   26,
+   28,
+   34
+  ],
+  "offset": 122,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 131,
+  "jp": "「姉ヶ崎先生、ここのカレー、けっこうこ\nだわってるんじゃないですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405070:0004",
+  "slots": [
+   4,
+   8,
+   12,
+   20,
+   24,
+   30,
+   32
+  ],
+  "offset": 205,
+  "jp": "【姉ヶ崎】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 216,
+  "jp": "「え？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 229,
+  "jp": "「だってこのじゃがいもの大きさ、カレーのじゃがいも\nの黄金サイズ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 301,
+  "jp": "「そ、そう？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 320,
+  "jp": "「火の通り具合もちょうどいい……\nこれ以上崩れたら台無しって寸前で火を止める、\n寸止めの技術！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 419,
+  "jp": "「一応、今日のカレーはわたしも手伝わせてもらったんだ\nけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 487,
+  "jp": "「やっぱり？\n姉ヶ崎先生って、カレー作りの才能あるんだ～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 551,
+  "jp": "「やった！　これは好都合よ！\nもっとカレーをほめなきゃ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 611,
+  "jp": "「それにこの人参！\n繊維の声を聞いて切りましたって感じの甘い切り口！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 685,
+  "jp": "「……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 698,
+  "jp": "「このお肉も、お口でとろけてジューシーな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 749,
+  "jp": "「何が言いたいのかナ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405070:001b",
+  "slots": [
+   27
+  ],
+  "offset": 778,
+  "jp": "「あ、あの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405070:001d",
+  "slots": [
+   29
+  ],
+  "offset": 799,
+  "jp": "「だからその……素材がいいので、あまりカラすぎない\nほうがおいしく食べられるんじゃないかなって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405070:001f",
+  "slots": [
+   31
+  ],
+  "offset": 903,
+  "jp": "「あははっ、どーも変だと思った！\nそーゆーことかー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405070:0021",
+  "slots": [
+   33
+  ],
+  "offset": 959,
+  "jp": "「仕方ないなあ。じゃあ普通のＢＯＮＧオリジナル\nカレー食べていきなさいよ。ナイショだぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405070:0023",
+  "slots": [
+   35
+  ],
+  "offset": 1053,
+  "jp": "「わ～、先生ありがとー！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

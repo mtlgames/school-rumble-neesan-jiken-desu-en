@@ -1,0 +1,279 @@
+[
+ {
+  "id": "0a106010:0000",
+  "slots": [
+   0,
+   34
+  ],
+  "offset": 0,
+  "jp": "保健室にて",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106010:0001",
+  "slots": [
+   1,
+   5,
+   9,
+   13,
+   15,
+   19,
+   25
+  ],
+  "offset": 11,
+  "jp": "【姉ヶ崎】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 22,
+  "jp": "「ハリオ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106010:0003",
+  "slots": [
+   3,
+   11,
+   17,
+   23,
+   27
+  ],
+  "offset": 39,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 48,
+  "jp": "「わ、バカ。その呼び方やめろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 83,
+  "jp": "「おっと、そうでした。\nどうしたの播磨くん……と塚本さん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106010:0007",
+  "slots": [
+   7,
+   21
+  ],
+  "offset": 145,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 154,
+  "jp": "「姉ヶ崎先生、わたしたち聞き込みをしてるんです」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 207,
+  "jp": "「聞き込み？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 226,
+  "jp": "「そうなんだよ。ちょっと厄介な事件が発生してな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 279,
+  "jp": "「ふ～ん。\nまあ、廊下で立ち話もなんだし、保健室に行きましょ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 345,
+  "jp": "「ところでハリオ……じゃなかった播磨くん、あっちの\n方はどうしてる？　まだちゃんと続けてるの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 445,
+  "jp": "「何の話だ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 464,
+  "jp": "「漫画よ、ま・ん・が」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 491,
+  "jp": "「えっ、漫画がどうしたの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 524,
+  "jp": "「なんでもない、なんでもない……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 563,
+  "jp": "「あれ？　ナイショだったの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 598,
+  "jp": "「何の話だか分からないな～、ははははっ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106010:001d",
+  "slots": [
+   29,
+   31
+  ],
+  "offset": 647,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 658,
+  "jp": "「なんだか播磨君と姉ヶ崎先生の雰囲気がオカシイ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 711,
+  "jp": "「もしかして、この二人って……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106010:0021",
+  "slots": [
+   33
+  ],
+  "offset": 748,
+  "jp": "生き別れの姉弟！？\n恋人同士！？{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

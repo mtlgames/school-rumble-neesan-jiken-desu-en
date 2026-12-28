@@ -1,0 +1,140 @@
+[
+ {
+  "id": "boot:045958",
+  "offset": 285016,
+  "base": 285016,
+  "refs": [
+   581972
+  ],
+  "encoding": "utf-8",
+  "max": 183,
+  "jp": "メモリースティック™が見つかりません。このゲームのデータをセーブするには800KB以上必要です。\nこのままゲームを開始しますか？",
+  "box": "save_os",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:045a10",
+  "offset": 285200,
+  "base": 285200,
+  "refs": [
+   581976
+  ],
+  "encoding": "utf-8",
+  "max": 195,
+  "jp": "メモリースティック™の空き容量が不足しています。このゲームのデータをセーブするには800KB以上必要です。\nこのままゲームを開始しますか？",
+  "box": "save_os",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:045ad4",
+  "offset": 285396,
+  "base": 285396,
+  "refs": [
+   581980
+  ],
+  "encoding": "utf-8",
+  "max": 195,
+  "jp": "メモリースティック™の空き容量が不足しています。このゲームのデータをセーブするには800KB以上必要です。\n不要なデータを削除しますか？",
+  "box": "save_os",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:045b98",
+  "offset": 285592,
+  "base": 285592,
+  "refs": [
+   581984
+  ],
+  "encoding": "utf-8",
+  "max": 75,
+  "jp": "ロードに失敗しました。セーブデータが壊れています。",
+  "box": "save_os",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:045be4",
+  "offset": 285668,
+  "base": 285668,
+  "refs": [
+   581988
+  ],
+  "encoding": "utf-8",
+  "max": 35,
+  "jp": "セーブに失敗しました。",
+  "box": "save_os",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:045c08",
+  "offset": 285704,
+  "base": 285704,
+  "refs": [
+   581992
+  ],
+  "encoding": "utf-8",
+  "max": 35,
+  "jp": "ロードに失敗しました。",
+  "box": "save_os",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:045c2c",
+  "offset": 285740,
+  "base": 285740,
+  "refs": [
+   581996
+  ],
+  "encoding": "utf-8",
+  "max": 75,
+  "jp": "メモリースティック™へのアクセスに失敗しました。",
+  "box": "save_os",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:045c78",
+  "offset": 285816,
+  "base": 285816,
+  "refs": [
+   113112,
+   113116
+  ],
+  "encoding": "utf-8",
+  "max": 55,
+  "jp": "スクールランブル ～姉さん事件です！～",
+  "box": "save_os",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:045cb0",
+  "offset": 285872,
+  "base": 285872,
+  "refs": [
+   113200,
+   113204,
+   113208
+  ],
+  "encoding": "utf-8",
+  "max": 19,
+  "jp": "セーブデータ",
+  "box": "save_os",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

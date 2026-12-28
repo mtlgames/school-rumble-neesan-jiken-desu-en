@@ -1,0 +1,139 @@
+[
+ {
+  "id": "0b601120:0000",
+  "slots": [
+   0,
+   4,
+   6,
+   8,
+   12,
+   14
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601120:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「お、俺が犯人って……、本気で言ってるのかよ？\nハッ！　そ、そうだ！\n俺にはアリバイがあるじゃねーか！\n今鳥が倒れた時、俺は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601120:0002",
+  "slots": [
+   2
+  ],
+  "offset": 143,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601120:0003",
+  "slots": [
+   3
+  ],
+  "offset": 152,
+  "jp": "「そうそう！\nさっすが播磨君、分かってるぅ～♪」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601120:0005",
+  "slots": [
+   5
+  ],
+  "offset": 204,
+  "jp": "「忘れるもんか、\nあの時はずっと天満ちゃんと一緒にいたんだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601120:0007",
+  "slots": [
+   7
+  ],
+  "offset": 270,
+  "jp": "「って、ちょっと待て！\n一緒にいた天満ちゃんが、\nわざわざ俺を犯人扱いするってことは……\n俺のアリバイ不成立！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601120:0009",
+  "slots": [
+   9
+  ],
+  "offset": 386,
+  "jp": "「俺の無実を証明するヤツはいねぇってことか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601120:000a",
+  "slots": [
+   10
+  ],
+  "offset": 439,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601120:000b",
+  "slots": [
+   11
+  ],
+  "offset": 448,
+  "jp": "「ちょっと、そこのヒゲ。\nジュースおかわり」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601120:000d",
+  "slots": [
+   13
+  ],
+  "offset": 496,
+  "jp": "「そうだ……お嬢がいる！\nお嬢が俺のアリバイを証明してくれるハズだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601120:000f",
+  "slots": [
+   15
+  ],
+  "offset": 570,
+  "jp": "「は～、よかったー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

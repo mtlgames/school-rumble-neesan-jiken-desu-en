@@ -1,0 +1,338 @@
+[
+ {
+  "id": "0a508010:0000",
+  "slots": [
+   0,
+   38
+  ],
+  "offset": 0,
+  "jp": "花井君の尾行第２ステージ",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508010:0001",
+  "slots": [
+   1,
+   11,
+   25,
+   31
+  ],
+  "offset": 25,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 34,
+  "jp": "「じゃあ、今度はＹＡＧＡＭＩ銀座で尾行開始ね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508010:0003",
+  "slots": [
+   3,
+   9
+  ],
+  "offset": 87,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 96,
+  "jp": "「今度こそしっかり尾行してくれよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508010:0005",
+  "slots": [
+   5,
+   21,
+   27
+  ],
+  "offset": 137,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 146,
+  "jp": "「まかせとけって！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508010:0007",
+  "slots": [
+   7,
+   13,
+   35
+  ],
+  "offset": 171,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 180,
+  "jp": "「安心して、花井君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 207,
+  "jp": "「いまいち頼りにならんが……たのんだぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 254,
+  "jp": "「今度こそ、犯人現れるかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 291,
+  "jp": "「なんか面白いことあるといいわよね～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508010:000f",
+  "slots": [
+   15,
+   19,
+   23,
+   29
+  ],
+  "offset": 334,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 341,
+  "jp": "「意見の不一致」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508010:0011",
+  "slots": [
+   17
+  ],
+  "offset": 362,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 373,
+  "jp": "「よーし、今度こそ犯人を捕まえるんだから！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 422,
+  "jp": "「そういえば……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 445,
+  "jp": "「なんだ？　高野」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 468,
+  "jp": "「夏休みにやっとけって言われた\n数学のプリント見た？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 526,
+  "jp": "「見てな～い」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 545,
+  "jp": "「２０枚くらいあったよな……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 582,
+  "jp": "「あれね、昨日見たら\n２０枚とも同じプリントだったよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 640,
+  "jp": "「ええっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508010:0021",
+  "slots": [
+   33
+  ],
+  "offset": 659,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 668,
+  "jp": "「ひっで～間違い」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 691,
+  "jp": "「よかったじゃない、楽できて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508010:0025",
+  "slots": [
+   37
+  ],
+  "offset": 726,
+  "jp": "だめだよー\nそーだよね！{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

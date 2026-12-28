@@ -1,0 +1,239 @@
+[
+ {
+  "id": "0a306010:0000",
+  "slots": [
+   0,
+   26,
+   27
+  ],
+  "offset": 0,
+  "jp": "血まみれ今鳥君",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306010:0001",
+  "slots": [
+   1,
+   3,
+   7,
+   9,
+   13,
+   17,
+   23
+  ],
+  "offset": 15,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 24,
+  "jp": "「美コちゃん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 45,
+  "jp": "「みんな……一体何があったの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306010:0005",
+  "slots": [
+   5,
+   15
+  ],
+  "offset": 82,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 91,
+  "jp": "「今鳥のヤツが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 116,
+  "jp": "「今鳥君？　…………ええっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 153,
+  "jp": "「なにこれ！？　どうしちゃったの！　今鳥君？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306010:000b",
+  "slots": [
+   11
+  ],
+  "offset": 204,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 213,
+  "jp": "「天満、落ち着いてよく見て」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 246,
+  "jp": "「あ……カレー！！\n今鳥君カレーを食べて倒れたの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 302,
+  "jp": "「ん……ま、まぁ…そーなるかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 343,
+  "jp": "「これって、烏丸君が倒れていたときと似てる……\nううん、同じよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306010:0013",
+  "slots": [
+   19
+  ],
+  "offset": 413,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 424,
+  "jp": "「……って、あれ？　あれ？　あれれれ！？\nわたしってば、重大なことを忘れていたわ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306010:0015",
+  "slots": [
+   21
+  ],
+  "offset": 514,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 523,
+  "jp": "「姉さん……どうしたの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 554,
+  "jp": "「わたし……思い出したわ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306010:0019",
+  "slots": [
+   25
+  ],
+  "offset": 589,
+  "jp": "チケットのコトを！\nカレーのコトを！\nジュースのコトを！{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

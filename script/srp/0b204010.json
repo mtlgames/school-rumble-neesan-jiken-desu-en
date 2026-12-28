@@ -1,0 +1,433 @@
+[
+ {
+  "id": "0b204010:0000",
+  "slots": [
+   0,
+   46,
+   47,
+   49,
+   51,
+   53
+  ],
+  "offset": 0,
+  "jp": "天満ちゃんはいずこ？",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204010:0001",
+  "slots": [
+   1,
+   3,
+   5,
+   7,
+   13,
+   17,
+   21,
+   23,
+   27,
+   33,
+   37
+  ],
+  "offset": 21,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 30,
+  "jp": "「はっ、はっ、はっ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 59,
+  "jp": "「むっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 76,
+  "jp": "「烏丸の血痕がここで途切れてる……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 117,
+  "jp": "「クソッ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204010:0009",
+  "slots": [
+   9,
+   41,
+   43
+  ],
+  "offset": 134,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 145,
+  "jp": "「……あのメガネが邪魔しなけりゃ、\n今ごろは天満ちゃんと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204010:000b",
+  "slots": [
+   11,
+   15
+  ],
+  "offset": 211,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 220,
+  "jp": "「播磨君、見て見て、あのお店！\nショーウィンドーにウェディングドレスが\n飾ってあるよ！　ステキだね～……\nわたしもいつか着たいな～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 354,
+  "jp": "「可愛い夢、持ってるじゃねぇか。\nいいぜ、俺が今すぐその夢、叶えてやる」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 430,
+  "jp": "「えっ、それってまさか――」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 463,
+  "jp": "「塚本、俺と――」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204010:0013",
+  "slots": [
+   19,
+   25,
+   29,
+   31,
+   35,
+   39
+  ],
+  "offset": 486,
+  "jp": "【絃子】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 495,
+  "jp": "「ケッコンがどうしたって？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 528,
+  "jp": "「うおっ！？　絃子っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 559,
+  "jp": "「ななな、なんでもねぇ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 590,
+  "jp": "「なんでもない？\n坂道のど真ん中でニヤケた顔でボーッとしているから、\n私はまたお前が妄想でも繰り広げているのかと\n思ったぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 716,
+  "jp": "「く、くだらねーこと言ってんじゃねーよ！\nテメーこそ、なんでこんなとこにいるんだよ？\n学校にいたハズじゃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 829,
+  "jp": "「なに、ちょっと野暮用さ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 860,
+  "jp": "「それより、事件の捜査は進んでるのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 905,
+  "jp": "「！　そうだ、そうだった！\nなぁ、塚本を見なかったか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 965,
+  "jp": "「いや、学校で会って以来、見かけないが……。\nどうした？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 1027,
+  "jp": "「ちょっとはぐれちまってな。\n見てねーんなら、それでいい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 1089,
+  "jp": "「そうか。……なにか困ったことがあったら、\nいつでも職員室に来るといい。じゃあな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204010:002a",
+  "slots": [
+   42
+  ],
+  "offset": 1175,
+  "jp": "「さてと……これからどうする？\n闇雲に捜し回っても、\n天満ちゃんを見つけられるかどうか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204010:002c",
+  "slots": [
+   44
+  ],
+  "offset": 1270,
+  "jp": "「……そうだ！　こういう時は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204010:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1309,
+  "jp": "烏丸の血痕を探そう\nとりあえず聞き込みだ\nひとまず休憩するか{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204010:0030",
+  "slots": [
+   48
+  ],
+  "offset": 1372,
+  "jp": "とりあえず聞き込みだ\nひとまず休憩するか{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204010:0032",
+  "slots": [
+   50
+  ],
+  "offset": 1416,
+  "jp": "烏丸の血痕を探そう\nひとまず休憩するか{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204010:0034",
+  "slots": [
+   52
+  ],
+  "offset": 1458,
+  "jp": "烏丸の血痕を探そう\nとりあえず聞き込みだ{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204010:0036",
+  "slots": [
+   54
+  ],
+  "offset": 1502,
+  "jp": "ひとまず休憩するか{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204010:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1525,
+  "jp": "とりあえず聞き込みだ{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204010:0038",
+  "slots": [
+   56
+  ],
+  "offset": 1550,
+  "jp": "烏丸の血痕を探そう{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

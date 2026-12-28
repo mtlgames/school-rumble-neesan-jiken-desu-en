@@ -1,0 +1,396 @@
+[
+ {
+  "id": "0b301050:0000",
+  "slots": [
+   0,
+   51,
+   52
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「もういいわ！\n私はあっちで泳いでるから、\n天満にはよろしく言っといて！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301050:0002",
+  "slots": [
+   2,
+   8,
+   12,
+   20,
+   30,
+   36
+  ],
+  "offset": 86,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 95,
+  "jp": "「ああ、ヨロシク伝えとくぜ。\nもう忘れたけどな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301050:0004",
+  "slots": [
+   4,
+   6,
+   24,
+   32,
+   38,
+   40,
+   46,
+   48
+  ],
+  "offset": 147,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 158,
+  "jp": "「よっしゃ！\n結果的に、天満ちゃんと二人っきりコースに\nまた一歩近づいたぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 239,
+  "jp": "「さーて、こうしちゃいられねぇ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 280,
+  "jp": "「塚本、待たせたな。問題は片づいたぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301050:000a",
+  "slots": [
+   10,
+   14,
+   16,
+   18,
+   22,
+   26,
+   42,
+   44
+  ],
+  "offset": 323,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 332,
+  "jp": "「でも、愛理ちゃん……どうしたんだろ？\n急にあっちへ行っちゃったけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 410,
+  "jp": "{T:FD808080}「さあな……。\nシーモンキーでも捕まえに行ったんじゃねーか？」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 484,
+  "jp": "「う～ん……。\nでも、これで愛理ちゃんまで別行動かぁ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 542,
+  "jp": "「美コちゃんと今鳥君は\nしばらく動けないみたいだし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 602,
+  "jp": "「花井君は、\n二人のためにホットコーヒー買いに行ってるし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 664,
+  "jp": "「ってことは、いまここにいるのって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 709,
+  "jp": "「うん、わたしと播磨君……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 742,
+  "jp": "「……の二人きり！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 767,
+  "jp": "「……と、八雲だけなの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301050:001c",
+  "slots": [
+   28,
+   34
+  ],
+  "offset": 796,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301050:001d",
+  "slots": [
+   29
+  ],
+  "offset": 805,
+  "jp": "{T:FE808080}「ど、どうも……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301050:001f",
+  "slots": [
+   31
+  ],
+  "offset": 836,
+  "jp": "「やあ、いもうとさんではないですか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301050:0021",
+  "slots": [
+   33
+  ],
+  "offset": 877,
+  "jp": "「おいおい……どこまで続くよ、マイロード。\n俺にゴールさせないつもりかい……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301050:0023",
+  "slots": [
+   35
+  ],
+  "offset": 961,
+  "jp": "「姉さん……私は向こうで見てるから、\n播磨さんと二人で遊びに行っていいよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301050:0025",
+  "slots": [
+   37
+  ],
+  "offset": 1043,
+  "jp": "「えっ……？　それってつまり……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301050:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1082,
+  "jp": "「播磨選手、栄光のゴーーール！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301050:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1121,
+  "jp": "「ナイスアシスト、妹さん！\nお姉さんのことは俺に任せて、\n浜辺で優雅に過ごしていてくれ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301050:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1212,
+  "jp": "「八雲ったら、まだそんなこと言って～。\n若いんだから、たまには弾けてみなよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301050:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1292,
+  "jp": "{T:FF808080}「ね、播磨君もそう思うでしょ？」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301050:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1337,
+  "jp": "「ぐはっ！！\n天満ちゃん、そこで俺に振るか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301050:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1389,
+  "jp": "「だが、これが二人きりになる最後の関門だ……。\nどう答えるべきか……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301050:0032",
+  "slots": [
+   50
+  ],
+  "offset": 1465,
+  "jp": "引っ張り回さない方が……\n弾けるばかりが能じゃない\n二人きりじゃダメか？{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

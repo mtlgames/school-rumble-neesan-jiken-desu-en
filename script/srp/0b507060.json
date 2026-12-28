@@ -1,0 +1,204 @@
+[
+ {
+  "id": "0b507060:0000",
+  "slots": [
+   0,
+   4,
+   6,
+   12,
+   20
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「俺を襲ったヤツが、\n次に塚本を狙うかもしれないんだよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507060:0002",
+  "slots": [
+   2,
+   8,
+   10,
+   16,
+   18
+  ],
+  "offset": 71,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 80,
+  "jp": "「えっ！？　姉さんを……！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 115,
+  "jp": "「ああ……。\nあの部屋にいた俺を、塚本と間違えて\n襲ってきたのが何よりの証拠さ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 198,
+  "jp": "「さっきは不覚を取っちまったが……\n塚本は必ず守ってみせるぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 266,
+  "jp": "「播磨さん……。\nそこまで姉さんのことを……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 316,
+  "jp": "「でも……犯人が慌てていたとしても、\n播磨さんを姉さんと間違えるでしょうか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 398,
+  "jp": "「うっ……！　たしかに、そう言われれば……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507060:000e",
+  "slots": [
+   14,
+   22,
+   24
+  ],
+  "offset": 447,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 458,
+  "jp": "「痛いトコついてくるぜ……妹さん。\n鋭いのは、漫画を見る目だけじゃないんだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 540,
+  "jp": "「あ……でも、\n播磨さんは姉さんの助手をしていたから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 602,
+  "jp": "「事件が解決するのを恐れた犯人が、\nまず播磨さんから狙ったってことも\n考えられますよね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 697,
+  "jp": "「そう、それだよ！\n俺もいま、そう言おうかな～って思ってたンだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 767,
+  "jp": "「ふぅ……。\n妹さんの頭の回転が速くて、助かったぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507060:0019",
+  "slots": [
+   25
+  ],
+  "offset": 823,
+  "jp": "「これで心おきなく、天満ちゃんを追うことができる」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

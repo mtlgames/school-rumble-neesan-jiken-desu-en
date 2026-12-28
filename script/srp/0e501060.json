@@ -1,0 +1,321 @@
+[
+ {
+  "id": "0e501060:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   14,
+   22,
+   26,
+   30,
+   34,
+   38,
+   42
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「あの……やっぱり自分で敷きます」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501060:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   20,
+   24,
+   28,
+   36,
+   40
+  ],
+  "offset": 48,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 57,
+  "jp": "「そ、そうか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 76,
+  "jp": "「あの、播磨さんこそお疲れでしょうから、\nちょっと休んでいてください。\nこれが終わったらお茶をお出ししますから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 191,
+  "jp": "「いや、俺の方は疲れてなんかいねぇから、\n気ぃ遣わないでくれや」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 259,
+  "jp": "「いえ、そういうわけには……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 294,
+  "jp": "「それより、ジャマになっちゃいけねぇから、\n廊下で待ってるぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 360,
+  "jp": "「あ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 375,
+  "jp": "「なんか、かえって\n気を遣わせちゃったかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501060:0010",
+  "slots": [
+   16,
+   18,
+   32
+  ],
+  "offset": 427,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 438,
+  "jp": "「……お布団はこれでよし、と」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 473,
+  "jp": "「姉さん、結構汗かいているから、\n着替えさせた方がいいかな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 537,
+  "jp": "「おう。布団、敷いたか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 568,
+  "jp": "「はい。これから着替えを取ってきます」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501060:0019",
+  "slots": [
+   25
+  ],
+  "offset": 611,
+  "jp": "「き、着替え……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501060:001b",
+  "slots": [
+   27
+  ],
+  "offset": 636,
+  "jp": "「はい……あの、なにか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501060:001d",
+  "slots": [
+   29
+  ],
+  "offset": 667,
+  "jp": "「い、いや、何でもねぇ！　早く取ってきてくれ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501060:001f",
+  "slots": [
+   31
+  ],
+  "offset": 718,
+  "jp": "「は、はい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501060:0021",
+  "slots": [
+   33
+  ],
+  "offset": 735,
+  "jp": "「えっと、着替えは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501060:0023",
+  "slots": [
+   35
+  ],
+  "offset": 764,
+  "jp": "「……ただいま戻りました」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501060:0025",
+  "slots": [
+   37
+  ],
+  "offset": 795,
+  "jp": "「お、おう。早かったじゃねぇか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501060:0027",
+  "slots": [
+   39
+  ],
+  "offset": 832,
+  "jp": "「今から姉さんを着替えさせますから、もう少しだけ\nここに待っていてもらえますか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501060:0029",
+  "slots": [
+   41
+  ],
+  "offset": 918,
+  "jp": "「お、おお。じゃあ頼むわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501060:002b",
+  "slots": [
+   43
+  ],
+  "offset": 949,
+  "jp": "「さて、と……着替えさせないと」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

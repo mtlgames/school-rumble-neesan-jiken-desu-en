@@ -1,0 +1,339 @@
+[
+ {
+  "id": "0a304060:0000",
+  "slots": [
+   0,
+   26
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「八雲、わかっているわね！\n花井君にサーブよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304060:0002",
+  "slots": [
+   2,
+   4
+  ],
+  "offset": 61,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 70,
+  "jp": "「わかった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 87,
+  "jp": "「それっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304060:0006",
+  "slots": [
+   6,
+   8,
+   12,
+   18,
+   36
+  ],
+  "offset": 104,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 113,
+  "jp": "「来た！　こ、今度こそ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 148,
+  "jp": "「八雲君のサーブを受ける！　愛のレシーブだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304060:000a",
+  "slots": [
+   10,
+   30,
+   34
+  ],
+  "offset": 199,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 208,
+  "jp": "「レシーブした！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 231,
+  "jp": "「播磨！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304060:000e",
+  "slots": [
+   14,
+   16,
+   20,
+   22,
+   24,
+   38
+  ],
+  "offset": 246,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 255,
+  "jp": "「お、おうっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 276,
+  "jp": "「どうした俺！？　さっき誓ったろーが！\nマジに戦うって！　だが、どこに打つ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 358,
+  "jp": "「播磨、早く打て！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 383,
+  "jp": "「ヤベエ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 400,
+  "jp": "「とにかくまず打て！　でなきゃ、何も始まらねえ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304060:0019",
+  "slots": [
+   25
+  ],
+  "offset": 455,
+  "jp": "「あ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304060:001b",
+  "slots": [
+   27
+  ],
+  "offset": 470,
+  "jp": "「ああっ！　やられた……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304060:001c",
+  "slots": [
+   28
+  ],
+  "offset": 501,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304060:001d",
+  "slots": [
+   29
+  ],
+  "offset": 510,
+  "jp": "「播磨・花井ペア、ポイント！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304060:001f",
+  "slots": [
+   31
+  ],
+  "offset": 545,
+  "jp": "「フェイントなんて、やるじゃない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304060:0020",
+  "slots": [
+   32
+  ],
+  "offset": 584,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304060:0021",
+  "slots": [
+   33
+  ],
+  "offset": 591,
+  "jp": "「人生は全てフェイントよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304060:0023",
+  "slots": [
+   35
+  ],
+  "offset": 622,
+  "jp": "「またワケわかんないこと言って」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304060:0025",
+  "slots": [
+   37
+  ],
+  "offset": 659,
+  "jp": "「フェイントとは考えたな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304060:0027",
+  "slots": [
+   39
+  ],
+  "offset": 690,
+  "jp": "「ま、まあな……初めからそれが狙いよ！\nそう、狙い、狙いだったんだよ！　はははは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

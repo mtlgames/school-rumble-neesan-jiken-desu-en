@@ -1,0 +1,291 @@
+[
+ {
+  "id": "0d601010:0000",
+  "slots": [
+   0,
+   34,
+   35
+  ],
+  "offset": 0,
+  "jp": "烏丸事件の真相",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601010:0001",
+  "slots": [
+   1
+  ],
+  "offset": 15,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 24,
+  "jp": "「全員そろったよ、姉さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601010:0003",
+  "slots": [
+   3,
+   9,
+   13,
+   17,
+   19,
+   23,
+   25,
+   29
+  ],
+  "offset": 59,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 68,
+  "jp": "「ごくろう、八雲君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601010:0005",
+  "slots": [
+   5,
+   11,
+   15,
+   21,
+   31
+  ],
+  "offset": 95,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 106,
+  "jp": "「塚本のヤツ、また何かになりきっているよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601010:0007",
+  "slots": [
+   7
+  ],
+  "offset": 157,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 166,
+  "jp": "「いったい、何を始めるつもりなんだ、塚本君？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 217,
+  "jp": "「諸君に集まってもらったのは、他でもないっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 266,
+  "jp": "「おっ、いきなり名探偵モードだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 307,
+  "jp": "「今から、２年Ｃ組男子連続殺人事件の\n真相をお話ししよう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 371,
+  "jp": "「誰も死んでねーって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 402,
+  "jp": "「２－Ｃのビンが示すのは、\n間違いなくこの教室だわ。\nなぜなら、ここは第一の犯行が\n行われた場所でもあるからよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 516,
+  "jp": "「そして、被害者は男子ばかり。\nだから、犯人も男子に違いないわ！\nこれで、容疑者は四人に絞られた！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 621,
+  "jp": "「思いっ切り、説得力に欠けるぞ、それ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 668,
+  "jp": "「血まみれで倒れている烏丸君を発見したのは、\nわたしと晶ちゃんと播磨君。\nつまり、播磨君は犯人じゃない……。\nと、いうことは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 800,
+  "jp": "「烏丸君をあんな目に遭わせた犯人は……あなたよ！\n今鳥君っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601010:001b",
+  "slots": [
+   27
+  ],
+  "offset": 868,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 877,
+  "jp": "「えっ？　オレっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 904,
+  "jp": "「そうよ！\nあなたは夏休み中の教室で悪さをしようと\n企んでいたのを烏丸君に知られて、\n口止めのために……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 1012,
+  "jp": "「な、なんだ、そりゃ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601010:0021",
+  "slots": [
+   33
+  ],
+  "offset": 1043,
+  "jp": "花井は容疑者ではないの？\n悪だくみって何だ？\n面白いから黙っている{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

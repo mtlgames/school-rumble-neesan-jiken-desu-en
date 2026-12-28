@@ -1,0 +1,317 @@
+[
+ {
+  "id": "0c510070:0000",
+  "slots": [
+   0,
+   8
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「みんな、冷静になりましょうよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510070:0002",
+  "slots": [
+   2,
+   10,
+   18,
+   24,
+   28,
+   32,
+   36
+  ],
+  "offset": 48,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 57,
+  "jp": "「うえ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510070:0004",
+  "slots": [
+   4,
+   22,
+   26,
+   30
+  ],
+  "offset": 72,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 81,
+  "jp": "「どーした？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510070:0006",
+  "slots": [
+   6,
+   12,
+   34
+  ],
+  "offset": 100,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 109,
+  "jp": "「ナンだ……俺はいつも冷静だぜ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 148,
+  "jp": "「ゼッタイ違ーう！\nえっと……ここはまず天満の推理を訊かない？\n何だかんだ言っても、\n一番情報を持ってるのは天満だと思うの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 274,
+  "jp": "「愛理ちゃん……わたし感激……嬉しいよー！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 323,
+  "jp": "「むう……俺もまったく同じ意見だ。\nいいこと言うじゃねェか、お嬢……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510070:000e",
+  "slots": [
+   14,
+   20,
+   38
+  ],
+  "offset": 397,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 408,
+  "jp": "「ん……？　ヒゲが私を褒めた？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510070:0010",
+  "slots": [
+   16
+  ],
+  "offset": 445,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 454,
+  "jp": "「姉さん、お言葉に甘えて\n推理してみたら……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 506,
+  "jp": "「それが……あうう～っ。\n感激し過ぎて推理できないよーっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 570,
+  "jp": "「えええっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 591,
+  "jp": "「……なんだそりゃ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 616,
+  "jp": "「ちょっと待って。\n今、深呼吸して落ち着くから\nすう～、はあ～、すう～、はあ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510070:001b",
+  "slots": [
+   27
+  ],
+  "offset": 699,
+  "jp": "「……どーだ、落ち着いたのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510070:001d",
+  "slots": [
+   29,
+   33
+  ],
+  "offset": 736,
+  "jp": "「すう～、はあ～、すう～、はあ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510070:001f",
+  "slots": [
+   31
+  ],
+  "offset": 775,
+  "jp": "「ま、まだかよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510070:0023",
+  "slots": [
+   35
+  ],
+  "offset": 800,
+  "jp": "「ぬう～！　今後に期待するぜ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510070:0025",
+  "slots": [
+   37
+  ],
+  "offset": 839,
+  "jp": "「すう～、はあ～、みんなごめんね～！\nすう～、はあ～、もーちょっとだから！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510070:0027",
+  "slots": [
+   39
+  ],
+  "offset": 919,
+  "jp": "「天満ったら～……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

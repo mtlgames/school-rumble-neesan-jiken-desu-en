@@ -1,0 +1,603 @@
+[
+ {
+  "id": "0e104010:0000",
+  "slots": [
+   0,
+   82,
+   83
+  ],
+  "offset": 0,
+  "jp": "刑部先生がやってくる",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:0001",
+  "slots": [
+   1,
+   7,
+   13,
+   17,
+   21,
+   25,
+   27,
+   33
+  ],
+  "offset": 21,
+  "jp": "【絃子】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 30,
+  "jp": "「おはよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:0003",
+  "slots": [
+   3,
+   11,
+   15,
+   23,
+   31,
+   35,
+   43,
+   49,
+   59,
+   67,
+   69,
+   77
+  ],
+  "offset": 47,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 56,
+  "jp": "「あ、おはようございます」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:0005",
+  "slots": [
+   5,
+   9,
+   19,
+   29,
+   41,
+   45,
+   55,
+   63
+  ],
+  "offset": 87,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 96,
+  "jp": "「おはようございます、刑部先生」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 133,
+  "jp": "「ん？　部長はまだ来ていないのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 174,
+  "jp": "「ええ、そうなんです……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 205,
+  "jp": "「いつもなら真っ先に来ているのに」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 244,
+  "jp": "「ふむ。めずらしいこともあるものだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 287,
+  "jp": "「あ、座ってください先生。今お茶をいれます」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 336,
+  "jp": "「ああ、それなんだが……実はこれから、急に\n補習授業をやることになってしまったんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 424,
+  "jp": "「あ……そうなんですか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 453,
+  "jp": "「まったく、困った連中だよ。どこから聞いたのか\n知らないが、私が今日部活で登校するのを聞きつけて\n補習を申し出てきたんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 578,
+  "jp": "「ふぅん、みなさん勉強熱心なんですね～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 625,
+  "jp": "「ま、本当に熱心な理由は違うところにあるようだが\nね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 687,
+  "jp": "「とにかく補習が終わったらまた来るから、そのときに\nお願いするとしよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 763,
+  "jp": "「はい、わかりました。お待ちしています」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 808,
+  "jp": "「いってらっしゃい、先生」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 839,
+  "jp": "「じゃあ、あとはよろしく」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 870,
+  "jp": "「刑部先生も大変だねぇ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:0025",
+  "slots": [
+   37,
+   73,
+   79
+  ],
+  "offset": 899,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 910,
+  "jp": "「姉さんはたしか数学の補習だったから、刑部先生の\n担当じゃないんだよね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:0027",
+  "slots": [
+   39,
+   47,
+   51,
+   53,
+   57,
+   61,
+   65,
+   71,
+   75
+  ],
+  "offset": 990,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 997,
+  "jp": "「……おはよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:002a",
+  "slots": [
+   42
+  ],
+  "offset": 1018,
+  "jp": "「あ、高野先輩、おはようございます」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:002c",
+  "slots": [
+   44
+  ],
+  "offset": 1059,
+  "jp": "「おはようございます、先輩」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:002e",
+  "slots": [
+   46
+  ],
+  "offset": 1092,
+  "jp": "「あの、刑部先生とは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:0030",
+  "slots": [
+   48
+  ],
+  "offset": 1123,
+  "jp": "「ああ、今そこで会ったよ。あとはよろしく、と」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:0032",
+  "slots": [
+   50
+  ],
+  "offset": 1174,
+  "jp": "「今日は珍しいですね。先輩が遅刻するなんて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:0034",
+  "slots": [
+   52
+  ],
+  "offset": 1223,
+  "jp": "「今日はちょっと野暮用があってね……。\n待たせて悪かったね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:0036",
+  "slots": [
+   54
+  ],
+  "offset": 1287,
+  "jp": "「お詫びのしるしに、珍しいインドの茶葉が手に入った\nから、みんなにもおすそわけしよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:0038",
+  "slots": [
+   56
+  ],
+  "offset": 1377,
+  "jp": "「珍しい茶葉ですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:003a",
+  "slots": [
+   58
+  ],
+  "offset": 1404,
+  "jp": "「ああ、インド奥地のベラマッチャ地方にのみ伝わると\nいう、幻の茶葉らしい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:003c",
+  "slots": [
+   60
+  ],
+  "offset": 1482,
+  "jp": "「うーん、聞いたことのない産地ですねぇ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:003e",
+  "slots": [
+   62
+  ],
+  "offset": 1527,
+  "jp": "「私も味わったことはないんだけど」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:0040",
+  "slots": [
+   64
+  ],
+  "offset": 1566,
+  "jp": "「はい？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:0042",
+  "slots": [
+   66
+  ],
+  "offset": 1581,
+  "jp": "「いや、ひとりごと」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:0044",
+  "slots": [
+   68
+  ],
+  "offset": 1606,
+  "jp": "「じゃあさっそく、入れてきますね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:0046",
+  "slots": [
+   70
+  ],
+  "offset": 1645,
+  "jp": "「で、できました……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:0048",
+  "slots": [
+   72
+  ],
+  "offset": 1672,
+  "jp": "「ほう、これはまた……未知の香りだね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:004a",
+  "slots": [
+   74
+  ],
+  "offset": 1715,
+  "jp": "「こ、これは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:004c",
+  "slots": [
+   76
+  ],
+  "offset": 1738,
+  "jp": "「では、さっそくテイスティングしてみよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:004e",
+  "slots": [
+   78
+  ],
+  "offset": 1785,
+  "jp": "「は、はい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:0050",
+  "slots": [
+   80
+  ],
+  "offset": 1806,
+  "jp": "「こ、この味は、なんといっていいのか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104010:0051",
+  "slots": [
+   81
+  ],
+  "offset": 1853,
+  "jp": "意外といける\nこれはちょっと……\n………{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

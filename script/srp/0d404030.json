@@ -1,0 +1,152 @@
+[
+ {
+  "id": "0d404030:0000",
+  "slots": [
+   0,
+   4,
+   17
+  ],
+  "offset": 0,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「こいつのアマレス技に捕まりさえしなければ、なんと\nかなる！　平和的に話し合うためにも、こっちから手出\nしはできねーぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404030:0002",
+  "slots": [
+   2,
+   6,
+   8,
+   12
+  ],
+  "offset": 134,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 143,
+  "jp": "「やあぁぁぁぁぁぁっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 174,
+  "jp": "「なんのっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 193,
+  "jp": "「甘い！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 208,
+  "jp": "「やりますね、周防さん。私の技を受け止めるなんて。\nだけど、守ってばかりじゃ、私には勝てませんよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404030:000a",
+  "slots": [
+   10,
+   14
+  ],
+  "offset": 310,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 319,
+  "jp": "「あたしはアンタと戦いたくねーんだよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 362,
+  "jp": "「まだ、そんなことを……！\nあなたの実力で私をねじ伏せたらどうなんです？\nそれとも、自信がないんですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 471,
+  "jp": "「くっ、言ってくれるじゃんか……。\nあんまり気が進まないんだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404030:0010",
+  "slots": [
+   16
+  ],
+  "offset": 545,
+  "jp": "闘志に火がついた\n平和的に話し合いたい{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

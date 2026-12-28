@@ -1,0 +1,137 @@
+[
+ {
+  "id": "0c203020:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「隠すこともないわね……よし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203020:0002",
+  "slots": [
+   2,
+   8
+  ],
+  "offset": 46,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 55,
+  "jp": "「私、見たわよ。烏丸君」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203020:0004",
+  "slots": [
+   4,
+   12
+  ],
+  "offset": 84,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 93,
+  "jp": "「なっ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203020:0006",
+  "slots": [
+   6,
+   10
+  ],
+  "offset": 108,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 117,
+  "jp": "「どっ、どこでどこで！？\nいつ見たのいつ見たの！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 173,
+  "jp": "「つ、ついさっきよ。\nＹＡＧＡＭＩ銀座でチラッと」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 227,
+  "jp": "「え～っ？？？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 248,
+  "jp": "「……マジか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

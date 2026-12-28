@@ -1,0 +1,254 @@
+[
+ {
+  "id": "0a509030:0000",
+  "slots": [
+   0,
+   6,
+   12,
+   16,
+   18,
+   20,
+   22,
+   26,
+   30
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「張り込みよ！\n捜査の基本は現場に出ること！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509030:0002",
+  "slots": [
+   2,
+   10,
+   28
+  ],
+  "offset": 59,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 68,
+  "jp": "「張り込みって……\nなんか勘違いしてないか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509030:0004",
+  "slots": [
+   4,
+   8,
+   24
+  ],
+  "offset": 118,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 127,
+  "jp": "「そうよ、張り込みってゆーのは、\n犯人のアジトとか浮気現場とかに身を隠して、\n相手が出てくるのを待つって方法よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 242,
+  "jp": "「言い方はどうでもいいの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 275,
+  "jp": "「よくないわよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 298,
+  "jp": "「だよな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 313,
+  "jp": "「つまり、動かないで、花井君が出てくるのを\n待つのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509030:000e",
+  "slots": [
+   14
+  ],
+  "offset": 373,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 380,
+  "jp": "「どこで？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 397,
+  "jp": "「例えば、その電柱の陰に隠れて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 438,
+  "jp": "「親分、やつの気配はありやせんぜ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 481,
+  "jp": "「てめぇ、もうちょっとちゃんと見やがれ！\nこの辺に出るに決まってんだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 557,
+  "jp": "「へ、へい！\nすいません、親分！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509030:0019",
+  "slots": [
+   25
+  ],
+  "offset": 595,
+  "jp": "「時代劇ごっこに付き合うんなら帰るわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509030:001b",
+  "slots": [
+   27
+  ],
+  "offset": 640,
+  "jp": "「あー、待って待って！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509030:001d",
+  "slots": [
+   29
+  ],
+  "offset": 669,
+  "jp": "「なんにしたって、待ってるだけで\n花井が出てくるなんて、都合のいいこと\n考えないほうがいいぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509030:001f",
+  "slots": [
+   31
+  ],
+  "offset": 766,
+  "jp": "「やっぱりそうかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

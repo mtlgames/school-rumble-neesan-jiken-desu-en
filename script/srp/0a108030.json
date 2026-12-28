@@ -1,0 +1,336 @@
+[
+ {
+  "id": "0a108030:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   18,
+   22,
+   26,
+   30,
+   34,
+   38,
+   42,
+   46
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「この絵の中に犯人のヒントが隠されてるに\n違いないわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108030:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   16,
+   20,
+   24,
+   28,
+   32,
+   36,
+   40,
+   44
+  ],
+  "offset": 69,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 78,
+  "jp": "「よし、じゃあ、手分けして怪しげな絵をピックアップ\nしていこうぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 148,
+  "jp": "「おっと、早速見つけたわよ。\n播磨君、この絵、ちょっとおかしいと思わない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 228,
+  "jp": "「どれどれ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 249,
+  "jp": "「みんなが石膏像を描いてる中、一人だけ花瓶を描い\nてる」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 309,
+  "jp": "「うーん、単に話を聞いてなかっただけじゃねえのか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 364,
+  "jp": "「あ、なるほど」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 385,
+  "jp": "「こっちには自作の四コマ漫画描いてる奴もいるぜ。\nしかも、面白くねえ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 459,
+  "jp": "「大体、展開が平凡なんだよな。\nそれにオチもありきたりだし……。\nもっとパンチの効いた作品じゃねえと俺のハートを震わ\nせることは出来ないぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 601,
+  "jp": "「きゃっ、何この絵……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 630,
+  "jp": "「どうした！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 649,
+  "jp": "「石膏像のム、ムネが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108030:0019",
+  "slots": [
+   25
+  ],
+  "offset": 680,
+  "jp": "「胸と尻が異様にスケールアップされてるな……。\n作者は……今鳥か」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108030:001b",
+  "slots": [
+   27
+  ],
+  "offset": 750,
+  "jp": "「き、気を取り直して、次の絵を調べましょう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108030:001d",
+  "slots": [
+   29
+  ],
+  "offset": 799,
+  "jp": "「あ、ああ……そうだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108030:001f",
+  "slots": [
+   31
+  ],
+  "offset": 828,
+  "jp": "「あっ！　この絵は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108030:0021",
+  "slots": [
+   33
+  ],
+  "offset": 857,
+  "jp": "「今度はなんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108030:0023",
+  "slots": [
+   35
+  ],
+  "offset": 880,
+  "jp": "「これは怪しい。怪しすぎるわ。\n何か尋常じゃない怪しいオーラが漂ってる気がする」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108030:0025",
+  "slots": [
+   37
+  ],
+  "offset": 964,
+  "jp": "「確かにデッサンも崩れまくってるし、ここまで酷い絵\nにはなかなかお目にかかれないな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108030:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1056,
+  "jp": "「この絵の作者は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108030:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1083,
+  "jp": "「誰だ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108030:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1098,
+  "jp": "「わ、わたしだぁ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108030:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1123,
+  "jp": "「あー、その、なんだ……。\nいくら絵を分析しても犯人のヒントにはならねえな。\nあははははっ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108030:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1222,
+  "jp": "「そ、そうだよね。あはははっ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

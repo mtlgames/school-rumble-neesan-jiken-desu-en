@@ -1,0 +1,317 @@
+[
+ {
+  "id": "0c204020:0000",
+  "slots": [
+   0,
+   6,
+   8,
+   10,
+   16
+  ],
+  "offset": 0,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「うん……せっかくだから私の\n思うように決めさせてもらおう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204020:0002",
+  "slots": [
+   2,
+   18,
+   22,
+   30,
+   38
+  ],
+  "offset": 75,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 84,
+  "jp": "「じゃあ私が決めるわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204020:0004",
+  "slots": [
+   4,
+   14,
+   24,
+   28,
+   34
+  ],
+  "offset": 113,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 122,
+  "jp": "「おう、いいぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 145,
+  "jp": "「……心配なのは天満ね……。\n張り切りすぎて危なっかしいから、\n一人にさせたくない……\nってことは住宅街か……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 259,
+  "jp": "「誰と組ませよう……？\nまず私……。私は住宅街より、\nこの辺りを回った方がいいわ。\nきっと、みんなより詳しいものね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 377,
+  "jp": "「晶は……天満がムチャしそうな時\n押さえられるかしら……？\nそれより晶には、自分のペースで\nやってもらった方が良さそうね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204020:000c",
+  "slots": [
+   12,
+   26,
+   32
+  ],
+  "offset": 501,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 510,
+  "jp": "「……愛理ちゃん、すごーい。\n真剣に考えてるよ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 564,
+  "jp": "「ああ。静かにしてろよ、塚本」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 599,
+  "jp": "「……そう、この感じよ！\n天満と組むのは美琴がベストね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 659,
+  "jp": "「じゃあ、まず学校周辺は晶に任せるわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204020:0014",
+  "slots": [
+   20,
+   36
+  ],
+  "offset": 702,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 709,
+  "jp": "「学校ね、いいわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204020:0017",
+  "slots": [
+   23
+  ],
+  "offset": 734,
+  "jp": "「それから住宅街は美琴と天満！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204020:0019",
+  "slots": [
+   25
+  ],
+  "offset": 771,
+  "jp": "「お、塚本とペアか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204020:001b",
+  "slots": [
+   27
+  ],
+  "offset": 798,
+  "jp": "「よろしくね、美コちゃん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204020:001d",
+  "slots": [
+   29
+  ],
+  "offset": 831,
+  "jp": "「おう！　遅れねーように付いて来いよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204020:001f",
+  "slots": [
+   31
+  ],
+  "offset": 876,
+  "jp": "「そして私は、このＹＡＧＡＭＩ銀座を\n受け持つ。……それでいいかしら？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204020:0021",
+  "slots": [
+   33
+  ],
+  "offset": 952,
+  "jp": "「あんなに一生懸命、考えてくれたんだもん。\n大賛成に決まってるよ～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204020:0023",
+  "slots": [
+   35
+  ],
+  "offset": 1026,
+  "jp": "「あたしもそー思う！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204020:0025",
+  "slots": [
+   37
+  ],
+  "offset": 1053,
+  "jp": "「さすがだわ、愛理」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204020:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1078,
+  "jp": "「ふふっ。ありがとう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

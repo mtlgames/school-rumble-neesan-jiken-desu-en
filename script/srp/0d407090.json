@@ -1,0 +1,254 @@
+[
+ {
+  "id": "0d407090:0000",
+  "slots": [
+   0,
+   4,
+   6,
+   12,
+   16,
+   20,
+   26
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「何！？　ケータイに！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407090:0002",
+  "slots": [
+   2,
+   22,
+   28
+  ],
+  "offset": 40,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 51,
+  "jp": "「ん？　播磨……？　\n八雲ちゃんに近寄って、何をしようってんだろう？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 125,
+  "jp": "「俺がかけるぜ、妹さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 158,
+  "jp": "「心配いらねー。\nてん……いや、お姉さんのケータイを貸してくれれば、\n大丈夫っ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407090:0008",
+  "slots": [
+   8,
+   24
+  ],
+  "offset": 241,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 250,
+  "jp": "「そ、それは、ちょっと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407090:000a",
+  "slots": [
+   10,
+   14,
+   18,
+   30
+  ],
+  "offset": 283,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 292,
+  "jp": "「播磨！　八雲君を困らせるんじゃない！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 339,
+  "jp": "「誰が妹さんを困らせてるってんだ、こらぁ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 390,
+  "jp": "「貴様しか、おらんだろーが！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 425,
+  "jp": "「知らねーよ。俺は塚本のケータイを、ちょっと触って\nみたかっただけだ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407090:0013",
+  "slots": [
+   19
+  ],
+  "offset": 503,
+  "jp": "「……どういう意味なのだ？\n塚本君のケータイには特別な機能でもあるのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407090:0015",
+  "slots": [
+   21
+  ],
+  "offset": 581,
+  "jp": "「いっけね～……口が滑った……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407090:0017",
+  "slots": [
+   23
+  ],
+  "offset": 618,
+  "jp": "「何をパニクッてんだ、播磨……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407090:0019",
+  "slots": [
+   25
+  ],
+  "offset": 657,
+  "jp": "「あ、あの……連絡とれました。\n高野先輩、直接うちに来るそうです……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407090:001b",
+  "slots": [
+   27
+  ],
+  "offset": 731,
+  "jp": "「あ……そーですか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407090:001d",
+  "slots": [
+   29
+  ],
+  "offset": 760,
+  "jp": "「時々、訳分かんねぇ反応をするよな、播磨って」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407090:001f",
+  "slots": [
+   31
+  ],
+  "offset": 811,
+  "jp": "「では、これより塚本君のお宅にお邪魔しに行くことと\nする！　よろしいかな、諸君！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

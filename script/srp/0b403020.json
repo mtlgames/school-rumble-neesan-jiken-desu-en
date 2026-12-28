@@ -1,0 +1,63 @@
+[
+ {
+  "id": "0b403020:0000",
+  "slots": [
+   0,
+   4
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「今回も妹さんのお世話になるか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403020:0002",
+  "slots": [
+   2
+  ],
+  "offset": 50,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 61,
+  "jp": "「……駅前で待ってます、と。\nタイトルは、『路線変更』で伝わるだろ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 137,
+  "jp": "「じゃ、送信……と」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

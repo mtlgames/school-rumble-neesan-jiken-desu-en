@@ -1,0 +1,257 @@
+[
+ {
+  "id": "0a108010:0000",
+  "slots": [
+   0,
+   34
+  ],
+  "offset": 0,
+  "jp": "美術室にて",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108010:0001",
+  "slots": [
+   1,
+   5,
+   9,
+   13,
+   17,
+   21,
+   25,
+   27,
+   31
+  ],
+  "offset": 11,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 20,
+  "jp": "「失礼しま～す」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108010:0003",
+  "slots": [
+   3,
+   7,
+   11,
+   15,
+   19,
+   23,
+   29
+  ],
+  "offset": 41,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 50,
+  "jp": "「誰もいないみてえだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 79,
+  "jp": "「美術の笹倉先生はお休みかな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 114,
+  "jp": "「ちょうどいい。\n絃子……じゃなかった、刑部に見つかると、\n補習補習うるせーから、しばらくここに隠れてようぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 227,
+  "jp": "「そうだね。ちょっと休憩……。\nあっ、こんなところにみんなの描いた絵があるよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 309,
+  "jp": "「ん？　ああ、この前の授業で描かされた\n石膏像の絵だな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 369,
+  "jp": "「みんな同じものを見て描いたはずなのに、随分デキが\n違うね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 433,
+  "jp": "「絵は描き手の心が出るからな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 472,
+  "jp": "「描き手の心が出るか……。\n播磨君、絵に詳しいの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 528,
+  "jp": "「い、いや、全然詳しくねえよ。\n何となくそんな気がしただけだぜ……あはははっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 610,
+  "jp": "「そうだ！\nみんなの絵を調べれば事件のことが何か分かるかもしれ\nないよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 685,
+  "jp": "「どういうことだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 710,
+  "jp": "「さっき播磨君が言ったじゃない。絵には描き手の心が\n出るって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 780,
+  "jp": "「ということは、もしクラスメートの中に犯人が\nいるとしたら、絵に何か心の闇が投影されているかも\nしれない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 891,
+  "jp": "「なるほど。\n絵から心理分析をしようっていうんだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 947,
+  "jp": "「そうよ。きっとこの絵の中に……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108010:0021",
+  "slots": [
+   33
+  ],
+  "offset": 986,
+  "jp": "事件のヒントが！\n犯人のヒントが！{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

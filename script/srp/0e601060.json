@@ -1,0 +1,63 @@
+[
+ {
+  "id": "0e601060:0000",
+  "slots": [
+   0,
+   4
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「……姉さんを、追いかけなくちゃ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601060:0002",
+  "slots": [
+   2
+  ],
+  "offset": 50,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 59,
+  "jp": "「どこへ行ったんだろう、姉さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e601060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 100,
+  "jp": "「あ、もしかしたら……あそこかも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

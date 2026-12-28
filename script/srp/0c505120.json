@@ -1,0 +1,189 @@
+[
+ {
+  "id": "0c505120:0000",
+  "slots": [
+   0,
+   6,
+   8,
+   20
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505120:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「もしかしたら……\n自分で作ったんじゃないかしら？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505120:0002",
+  "slots": [
+   2,
+   12
+  ],
+  "offset": 65,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505120:0003",
+  "slots": [
+   3
+  ],
+  "offset": 74,
+  "jp": "「ええっ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505120:0004",
+  "slots": [
+   4,
+   10,
+   16
+  ],
+  "offset": 91,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505120:0005",
+  "slots": [
+   5
+  ],
+  "offset": 100,
+  "jp": "「なんで作る必要があるんだよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505120:0007",
+  "slots": [
+   7
+  ],
+  "offset": 137,
+  "jp": "「欲しいからよ。\n苦心して作ってようやく完成して、\nこっそりこの部屋でペロペロ味見した。\nでも思ってた以上に辛すぎた……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505120:0009",
+  "slots": [
+   9
+  ],
+  "offset": 261,
+  "jp": "「私たちがカレー屋巡りをしてる間\nヒゲのアリバイって、ある？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505120:000b",
+  "slots": [
+   11
+  ],
+  "offset": 327,
+  "jp": "「いや、そー言われると、まぁ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505120:000d",
+  "slots": [
+   13
+  ],
+  "offset": 366,
+  "jp": "「愛理ちゃん……実は探偵じゃないの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505120:000e",
+  "slots": [
+   14,
+   18
+  ],
+  "offset": 409,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505120:000f",
+  "slots": [
+   15
+  ],
+  "offset": 416,
+  "jp": "「でも播磨君って、食べる方はともかく\n料理するのかしら？\nスパイスの調合だって専門知識は必要よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505120:0011",
+  "slots": [
+   17
+  ],
+  "offset": 515,
+  "jp": "「うん……そーだよな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505120:0013",
+  "slots": [
+   19
+  ],
+  "offset": 542,
+  "jp": "「根気があるようにも見えないし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505120:0015",
+  "slots": [
+   21
+  ],
+  "offset": 579,
+  "jp": "「そうね……じゃあ違うのかしら」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

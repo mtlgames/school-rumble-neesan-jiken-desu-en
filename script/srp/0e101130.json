@@ -1,0 +1,230 @@
+[
+ {
+  "id": "0e101130:0000",
+  "slots": [
+   0,
+   4,
+   6,
+   8,
+   12,
+   16,
+   18,
+   22,
+   26
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101130:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「……あ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101130:0002",
+  "slots": [
+   2,
+   10,
+   14,
+   20,
+   24
+  ],
+  "offset": 24,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101130:0003",
+  "slots": [
+   3
+  ],
+  "offset": 33,
+  "jp": "「ん？　どうしたの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101130:0005",
+  "slots": [
+   5
+  ],
+  "offset": 60,
+  "jp": "「さっきの続きが書いてある」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101130:0007",
+  "slots": [
+   7
+  ],
+  "offset": 93,
+  "jp": "「えっと……『しかし問題はあなたよりむしろ、\nあなたの家族にあるのです』？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101130:0009",
+  "slots": [
+   9
+  ],
+  "offset": 173,
+  "jp": "「『今日はあなたの家族に何かとんでもないことが\n起きます。これは絶対です』……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101130:000b",
+  "slots": [
+   11
+  ],
+  "offset": 259,
+  "jp": "「た、たいへん！　家族ってお姉さんのことだよね！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101130:000d",
+  "slots": [
+   13
+  ],
+  "offset": 316,
+  "jp": "「『あなたが支えてあげれば、被害は最小限で食い止\nめられます。{T:B6828080}がんばりましょう』……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101130:000f",
+  "slots": [
+   15
+  ],
+  "offset": 414,
+  "jp": "「お姉さん、今日はどこにいるの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101130:0011",
+  "slots": [
+   17
+  ],
+  "offset": 453,
+  "jp": "「そ、それが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101130:0013",
+  "slots": [
+   19
+  ],
+  "offset": 476,
+  "jp": "「今日は補習で……さっきいっしょに学校に来たの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101130:0015",
+  "slots": [
+   21
+  ],
+  "offset": 529,
+  "jp": "「そっか……じゃあ、何かあってもすぐに駆けつけら\nれるね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101130:0017",
+  "slots": [
+   23
+  ],
+  "offset": 591,
+  "jp": "{T:B7828080}「う、うん……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101130:0019",
+  "slots": [
+   25
+  ],
+  "offset": 620,
+  "jp": "「そ、それにホラ、こういうのは当たるもポッケ、\n当たらぬもポッケっていうでしょう？　気にしちゃ\nダメだよ……ね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101130:001b",
+  "slots": [
+   27
+  ],
+  "offset": 737,
+  "jp": "「う、うん……そうだね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101130:001c",
+  "slots": [
+   28
+  ],
+  "offset": 766,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101130:001d",
+  "slots": [
+   29
+  ],
+  "offset": 777,
+  "jp": "「それから、サラ。それをいうなら{T:B8828080}『当たるも八卦、\n当たらぬも八卦』なんだけどな……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

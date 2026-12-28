@@ -1,0 +1,418 @@
+[
+ {
+  "id": "0b304390:0000",
+  "slots": [
+   0,
+   32,
+   38,
+   44,
+   51,
+   52
+  ],
+  "offset": 0,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304390:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ここまでの流れは、塚本君ペアが優勢！\nこのまま決まってしまうのか！？\nおーっと！　播磨ペアにチャンス到来か！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304390:0002",
+  "slots": [
+   2,
+   14,
+   46
+  ],
+  "offset": 126,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304390:0003",
+  "slots": [
+   3
+  ],
+  "offset": 135,
+  "jp": "「チャンスよ、ヒゲ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304390:0004",
+  "slots": [
+   4,
+   16,
+   24,
+   28,
+   48
+  ],
+  "offset": 162,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304390:0005",
+  "slots": [
+   5
+  ],
+  "offset": 171,
+  "jp": "「ああ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304390:0006",
+  "slots": [
+   6,
+   8,
+   20,
+   30
+  ],
+  "offset": 190,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304390:0007",
+  "slots": [
+   7
+  ],
+  "offset": 201,
+  "jp": "「このまま行けば、天満ちゃんたちの勝ちだ。\nだが……あまりに点差がつくと、\n俺がイカサマしてることがバレちまう恐れがある。\nここはちょっとだけ良いところを見せるか……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304390:0009",
+  "slots": [
+   9
+  ],
+  "offset": 373,
+  "jp": "「狙うは……ここだっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304390:000a",
+  "slots": [
+   10,
+   18,
+   22,
+   26,
+   40
+  ],
+  "offset": 402,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304390:000b",
+  "slots": [
+   11,
+   49
+  ],
+  "offset": 411,
+  "jp": "「！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304390:000c",
+  "slots": [
+   12,
+   42
+  ],
+  "offset": 424,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304390:000d",
+  "slots": [
+   13
+  ],
+  "offset": 431,
+  "jp": "「……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304390:000f",
+  "slots": [
+   15
+  ],
+  "offset": 444,
+  "jp": "「その調子よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304390:0011",
+  "slots": [
+   17
+  ],
+  "offset": 465,
+  "jp": "「おう。……ん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304390:0013",
+  "slots": [
+   19
+  ],
+  "offset": 488,
+  "jp": "「……び、びっくりしたぁ～～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304390:0015",
+  "slots": [
+   21
+  ],
+  "offset": 523,
+  "jp": "「し、しまった！　やり過ぎた！\n天満ちゃんのこと……怖がらせちまったか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304390:0017",
+  "slots": [
+   23
+  ],
+  "offset": 603,
+  "jp": "「……燃えてきた」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304390:0019",
+  "slots": [
+   25
+  ],
+  "offset": 626,
+  "jp": "「は」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304390:001b",
+  "slots": [
+   27
+  ],
+  "offset": 637,
+  "jp": "「燃えてきたわーっ！\n絶対に負けないわよ、播磨君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304390:001d",
+  "slots": [
+   29
+  ],
+  "offset": 693,
+  "jp": "「お、おうよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304390:001f",
+  "slots": [
+   31
+  ],
+  "offset": 714,
+  "jp": "「俺だって負けねぇよ、天満ちゃん。\n君を想う気持ちは、誰にも負けねぇ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304390:0021",
+  "slots": [
+   33
+  ],
+  "offset": 794,
+  "jp": "「ところで、八雲君。\nあとで一緒にお茶でも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304390:0022",
+  "slots": [
+   34
+  ],
+  "offset": 846,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304390:0023",
+  "slots": [
+   35
+  ],
+  "offset": 855,
+  "jp": "「あの、でも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304390:0024",
+  "slots": [
+   36
+  ],
+  "offset": 878,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304390:0025",
+  "slots": [
+   37
+  ],
+  "offset": 887,
+  "jp": "「花井、いい加減にしなさいよ！\nほら、実況はどうしたの！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304390:0027",
+  "slots": [
+   39
+  ],
+  "offset": 951,
+  "jp": "「ん？　あ、ああ……。ゴホン。\nえーと、試合は相変わらず塚本君ペアが有利！\n攻撃のペースをすっかり掴んでいる！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304390:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1066,
+  "jp": "「頼むよ、晶ちゃん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304390:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1093,
+  "jp": "「……ふぅ……疲れた……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304390:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1124,
+  "jp": "「播磨ペア、またもやピンチだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304390:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1161,
+  "jp": "「来るわっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304390:0032",
+  "slots": [
+   50
+  ],
+  "offset": 1180,
+  "jp": "あー、太陽が眩しいなー\n天満ちゃん…！\nおや、カニが…{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

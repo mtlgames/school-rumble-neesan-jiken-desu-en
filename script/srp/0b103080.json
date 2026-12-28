@@ -1,0 +1,100 @@
+[
+ {
+  "id": "0b103080:0000",
+  "slots": [
+   0,
+   8
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「よ、よし、言うぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103080:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 38,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 47,
+  "jp": "「な、なぁ、今度、二人でどっか遊びに行かねぇか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103080:0004",
+  "slots": [
+   4
+  ],
+  "offset": 102,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 111,
+  "jp": "「すみませーん、\nちょっと聞きたいことがあるんですけど」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 171,
+  "jp": "「早！\nもう隣の教室行っちまったのかよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 217,
+  "jp": "「クッ……、だが、まだチャンスは来る！\nその時こそは……！\n待ってろよ、天満ちゃんっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

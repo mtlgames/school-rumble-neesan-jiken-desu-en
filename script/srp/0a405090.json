@@ -1,0 +1,167 @@
+[
+ {
+  "id": "0a405090:0000",
+  "slots": [
+   0,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14,
+   16,
+   18,
+   21
+  ],
+  "offset": 0,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「よかったぁ、普通のカレーにしてもらえて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405090:0002",
+  "slots": [
+   2
+  ],
+  "offset": 58,
+  "jp": "【姉ヶ崎】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 69,
+  "jp": "「じゃあ、ゆっくりしてってね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 108,
+  "jp": "「……わがまま言っといてなんだけど、もうカレーは見\nるだけで苦しいんだよね……。\nでも、ちゃんと食べなきゃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 223,
+  "jp": "「いただきま～す……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 250,
+  "jp": "「……これも、ちがう……あーあ、いつになったら犯人\nに辿り着けるんだろ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 330,
+  "jp": "「でもこのお店の人が犯人じゃなくて良かったかも。\nだって、姉ヶ崎先生がグルだったりしたらショックだも\nんね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 441,
+  "jp": "「う……もうダメ～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 468,
+  "jp": "「まだあと半分くらいあるけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 507,
+  "jp": "「せっかく激辛のやつと取り替えてくれたのに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405090:0013",
+  "slots": [
+   19
+  ],
+  "offset": 560,
+  "jp": "「どうしようかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405090:0014",
+  "slots": [
+   20
+  ],
+  "offset": 587,
+  "jp": "全部食べる\n少し残す{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

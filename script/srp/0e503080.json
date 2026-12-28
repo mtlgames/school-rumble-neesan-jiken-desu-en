@@ -1,0 +1,193 @@
+[
+ {
+  "id": "0e503080:0000",
+  "slots": [
+   0,
+   24
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「播磨さんあんなに落ち込んで……なんだかちょっと\nかわいそうだな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503080:0002",
+  "slots": [
+   2,
+   6,
+   8,
+   12,
+   14,
+   18,
+   22
+  ],
+  "offset": 85,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503080:0003",
+  "slots": [
+   3,
+   21
+  ],
+  "offset": 94,
+  "jp": "「………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503080:0004",
+  "slots": [
+   4,
+   10,
+   16,
+   20
+  ],
+  "offset": 109,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 118,
+  "jp": "「あ、あの、播磨さん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 145,
+  "jp": "「えっ……あ、ああ、妹さん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 178,
+  "jp": "「ど、どうした？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 201,
+  "jp": "「あの……落ち込まないで、がんばってくださいね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 254,
+  "jp": "「え……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 269,
+  "jp": "「な、何を言ってるんだ妹さん。お、俺ぁ\n何にも落ち込んだりなんかしてねぇぞ、うん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503080:0011",
+  "slots": [
+   17
+  ],
+  "offset": 355,
+  "jp": "「いえ、でも、あそこまでわかりやすく\n落ち込んでいるのは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503080:0013",
+  "slots": [
+   19
+  ],
+  "offset": 421,
+  "jp": "「ぬ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503080:0017",
+  "slots": [
+   23
+  ],
+  "offset": 436,
+  "jp": "「と、とにかく俺はなんともねぇから、心配無用だぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503080:0019",
+  "slots": [
+   25
+  ],
+  "offset": 491,
+  "jp": "「播磨さんを気遣うつもりが、\nかえって悪いことしちゃったみたいだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

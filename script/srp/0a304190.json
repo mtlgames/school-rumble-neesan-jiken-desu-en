@@ -1,0 +1,189 @@
+[
+ {
+  "id": "0a304190:0000",
+  "slots": [
+   0,
+   18
+  ],
+  "offset": 0,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304190:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「八雲君、華麗なサーブを見せてくれたまえ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304190:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14
+  ],
+  "offset": 58,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304190:0003",
+  "slots": [
+   3
+  ],
+  "offset": 67,
+  "jp": "「八雲、聞いて、花井君の期待に応えるためにも、\nこのサーブを決めるのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304190:0004",
+  "slots": [
+   4,
+   8,
+   12,
+   16
+  ],
+  "offset": 145,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304190:0005",
+  "slots": [
+   5
+  ],
+  "offset": 154,
+  "jp": "「姉さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304190:0007",
+  "slots": [
+   7
+  ],
+  "offset": 173,
+  "jp": "「冗談よ。狙い目は……美コちゃんよ！　今鳥君は\n前の試合で見たとおりバレーがとっても上手いわ、\n少しでもポイントの取れる確率の高い方を\n攻めるのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304190:0009",
+  "slots": [
+   9
+  ],
+  "offset": 325,
+  "jp": "「わかった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304190:000b",
+  "slots": [
+   11
+  ],
+  "offset": 342,
+  "jp": "「勝負って非情なものね…\n友達を攻撃しないといけないなんて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304190:000d",
+  "slots": [
+   13
+  ],
+  "offset": 410,
+  "jp": "「姉さん、ちょっと変よ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304190:000f",
+  "slots": [
+   15
+  ],
+  "offset": 443,
+  "jp": "「とにかく頼んだわよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304190:0011",
+  "slots": [
+   17
+  ],
+  "offset": 472,
+  "jp": "「えいっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304190:0013",
+  "slots": [
+   19
+  ],
+  "offset": 489,
+  "jp": "「八雲君、美しい……しかし、ボールは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304190:0014",
+  "slots": [
+   20
+  ],
+  "offset": 536,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304190:0015",
+  "slots": [
+   21
+  ],
+  "offset": 545,
+  "jp": "「来た！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

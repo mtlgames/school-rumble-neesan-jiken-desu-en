@@ -1,0 +1,184 @@
+[
+ {
+  "id": "0b304250:0000",
+  "slots": [
+   0,
+   15,
+   16
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304250:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「白熱の第一試合も最終局面を迎えました！\n勝利の女神は果たしてどちらに微笑むのか！？\n解説の八雲サン、どちらが勝つと思いますか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304250:0002",
+  "slots": [
+   2
+  ],
+  "offset": 142,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304250:0003",
+  "slots": [
+   3
+  ],
+  "offset": 151,
+  "jp": "「ええと……どちらもがんばってください」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304250:0004",
+  "slots": [
+   4
+  ],
+  "offset": 196,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304250:0005",
+  "slots": [
+   5
+  ],
+  "offset": 205,
+  "jp": "「ふぁぁ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304250:0006",
+  "slots": [
+   6
+  ],
+  "offset": 222,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304250:0007",
+  "slots": [
+   7
+  ],
+  "offset": 229,
+  "jp": "「どちらが勝つかは、すぐに分かるわ。\nほら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304250:0008",
+  "slots": [
+   8
+  ],
+  "offset": 281,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304250:0009",
+  "slots": [
+   9
+  ],
+  "offset": 290,
+  "jp": "「ヒゲ！\nこのサーブで決めなさいよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304250:000a",
+  "slots": [
+   10
+  ],
+  "offset": 332,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304250:000b",
+  "slots": [
+   11
+  ],
+  "offset": 341,
+  "jp": "「っしゃ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304250:000c",
+  "slots": [
+   12
+  ],
+  "offset": 358,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304250:000d",
+  "slots": [
+   13
+  ],
+  "offset": 369,
+  "jp": "「これが最後の攻撃だ！\nビシッと決めるぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304250:000e",
+  "slots": [
+   14
+  ],
+  "offset": 417,
+  "jp": "やっぱり様子見で\n全力で打つべし！\nここはフェイントで{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

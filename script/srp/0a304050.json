@@ -1,0 +1,301 @@
+[
+ {
+  "id": "0a304050:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   26,
+   30,
+   33,
+   34
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「やったね八雲、ナイスサーブ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304050:0002",
+  "slots": [
+   2,
+   6,
+   28
+  ],
+  "offset": 46,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 55,
+  "jp": "「うん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 72,
+  "jp": "「どうしたの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 93,
+  "jp": "「播磨さんと花井先輩、なにかおかしい…」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 138,
+  "jp": "「え？　なにか、作戦でも考えているのかしら……\n気を引き締めていくわよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304050:000a",
+  "slots": [
+   10,
+   14,
+   18
+  ],
+  "offset": 216,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 225,
+  "jp": "「恋する女と戦うことが\nこんなにキツイとはな……\nどうする俺！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304050:000c",
+  "slots": [
+   12,
+   16
+  ],
+  "offset": 294,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 303,
+  "jp": "「うおぉぉぉぉぉぉぉぉぉぉぉ～～～～っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 352,
+  "jp": "「なんだなんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 375,
+  "jp": "「僕は決めた！　愛する者だからこそ\n真剣に戦わなければならないんだ！\nそれが愛する者への礼儀なんだ！\n八雲君、僕は全力でキミと戦い…そして勝つ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 523,
+  "jp": "「そっか……そう言う考えもあるか……\nいわば愛する者同士だからこそ成り立つ儀式！\n愛ある戦いなんだ！\n俺も決めたぜ！　天満ちゃん…俺の愛でキミに勝つ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304050:0014",
+  "slots": [
+   20
+  ],
+  "offset": 677,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 686,
+  "jp": "「アイツら\nたかがゲームに\nなに燃えてるのかしら」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304050:0016",
+  "slots": [
+   22
+  ],
+  "offset": 739,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 746,
+  "jp": "「第二次性徴期の男子の悲しい性ね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304050:0018",
+  "slots": [
+   24
+  ],
+  "offset": 785,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 794,
+  "jp": "「ちょっと違う気がするけど……\nはい、塚本・八雲ペアのサーブね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 864,
+  "jp": "「八雲、頼むわよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304050:001d",
+  "slots": [
+   29
+  ],
+  "offset": 889,
+  "jp": "「うん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304050:001f",
+  "slots": [
+   31
+  ],
+  "offset": 902,
+  "jp": "「次はね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304050:0020",
+  "slots": [
+   32
+  ],
+  "offset": 921,
+  "jp": "花井君にサーブよ！\n播磨君にサーブよ！\n二人の間にサーブよ！{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

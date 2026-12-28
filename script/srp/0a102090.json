@@ -1,0 +1,139 @@
+[
+ {
+  "id": "0a102090:0000",
+  "slots": [
+   0,
+   4,
+   14
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「播磨君、聞き込みするの手伝ってくれないかな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102090:0002",
+  "slots": [
+   2,
+   6,
+   10
+  ],
+  "offset": 60,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 69,
+  "jp": "「も、もちろんだぜ。こんな俺でよければ何だってやら\nせてくれ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 135,
+  "jp": "「ありがとう。優しいね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 164,
+  "jp": "「やめろよ、照れるじゃねえか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102090:0008",
+  "slots": [
+   8,
+   12
+  ],
+  "offset": 199,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 206,
+  "jp": "「天満、気をつけてね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 233,
+  "jp": "「俺がついてるんだ、心配ねえぜ。大船に乗ったつもり\nで安心してくれ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 305,
+  "jp": "「それが心配なんだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 338,
+  "jp": "「じゃあ、さっそく聞き込み開始！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

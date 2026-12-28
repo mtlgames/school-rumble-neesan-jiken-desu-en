@@ -1,0 +1,191 @@
+[
+ {
+  "id": "0b204040:0000",
+  "slots": [
+   0,
+   2,
+   6,
+   10,
+   14,
+   18
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ひとまず休憩するか。\n焦っても仕方ねぇもんな。\nもしかしたら、天満ちゃんも\nその辺で休んでるかも知れねぇし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 125,
+  "jp": "「ん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204040:0004",
+  "slots": [
+   4,
+   8,
+   12,
+   16,
+   20
+  ],
+  "offset": 138,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 147,
+  "jp": "「よぉ、播磨じゃん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 172,
+  "jp": "「今鳥」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 185,
+  "jp": "「何やってんだ？　制服なんか着て……。\nああ、あれか。今日から夏休みだってこと忘れて、\n学校行ったか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 290,
+  "jp": "「補習だ、補習。ほっとけ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 321,
+  "jp": "「フーン。……あ、オレもなんかの補習\n受けなきゃいけなかったような……？\nま、いいか。メンドくせーし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 430,
+  "jp": "「そうだ、お前、塚本、見なかったか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 473,
+  "jp": "「天満ちゃん？　いいや」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 502,
+  "jp": "「そうか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 521,
+  "jp": "「んじゃ、またなー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204040:0016",
+  "slots": [
+   22
+  ],
+  "offset": 546,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 557,
+  "jp": "「ああ……天満ちゃん……。\n君は一体どこへ行っちまったんだ？\n俺はどうすれば……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

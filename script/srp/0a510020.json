@@ -1,0 +1,308 @@
+[
+ {
+  "id": "0a510020:0000",
+  "slots": [
+   0,
+   16,
+   40
+  ],
+  "offset": 0,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「よし、ここは何かいいアイディアをくれそうな\n晶ちゃんに聞いてみよう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510020:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   18,
+   22,
+   26,
+   30,
+   34,
+   38
+  ],
+  "offset": 87,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 96,
+  "jp": "「ねえ、晶ちゃん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510020:0004",
+  "slots": [
+   4,
+   8,
+   12,
+   20,
+   24,
+   28,
+   32,
+   36
+  ],
+  "offset": 121,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 128,
+  "jp": "「なに？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 143,
+  "jp": "「晶ちゃんはどう思う？　今回の花井君の事件」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 192,
+  "jp": "「これまでと同じ状況よね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 223,
+  "jp": "「うん、そーだね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 250,
+  "jp": "「ショックを受けて気絶してるだけだから、\nほっとけば目を覚ますと思うけど」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 328,
+  "jp": "「そっか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 347,
+  "jp": "「あんまり深刻に考えてないみたい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 390,
+  "jp": "「スパイスは？　これは何なんだと思う？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 435,
+  "jp": "「スパイスに何か秘密があるのよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510020:0017",
+  "slots": [
+   23
+  ],
+  "offset": 474,
+  "jp": "「うん、絶対そうだよ！　……なんだろ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510020:0019",
+  "slots": [
+   25
+  ],
+  "offset": 523,
+  "jp": "「……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510020:001b",
+  "slots": [
+   27
+  ],
+  "offset": 536,
+  "jp": "「ん～～～、ン？\nもしかして晶ちゃん、何か知ってるんじゃない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510020:001d",
+  "slots": [
+   29
+  ],
+  "offset": 604,
+  "jp": "「え、何を？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510020:001f",
+  "slots": [
+   31
+  ],
+  "offset": 623,
+  "jp": "「スパイスの秘密よ！\nなんだか……なんだか分かんないけど、怪しい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510020:0021",
+  "slots": [
+   33
+  ],
+  "offset": 695,
+  "jp": "「そう？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510020:0023",
+  "slots": [
+   35
+  ],
+  "offset": 710,
+  "jp": "「それよ！　その落ち着き方！\n友達がスパイスまみれで気絶してるのに\nどうしてそんなに平然としてるの！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510020:0025",
+  "slots": [
+   37
+  ],
+  "offset": 817,
+  "jp": "「大したことないってことは、今鳥君が元気なのを\n見ればわかるでしょ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510020:0027",
+  "slots": [
+   39
+  ],
+  "offset": 889,
+  "jp": "「でも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510020:0029",
+  "slots": [
+   41
+  ],
+  "offset": 906,
+  "jp": "「なんか怪しいよ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

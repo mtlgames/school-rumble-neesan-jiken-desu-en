@@ -1,0 +1,100 @@
+[
+ {
+  "id": "0b601110:0000",
+  "slots": [
+   0,
+   4
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601110:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「えーっと……俺の記憶が確かならば、\nそんなことはしてねぇハズだが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601110:0002",
+  "slots": [
+   2
+  ],
+  "offset": 85,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601110:0003",
+  "slots": [
+   3
+  ],
+  "offset": 94,
+  "jp": "「しらばっくれても無駄よ、播磨君。\nわたしにはお見通しなの。いいから話の続きを聞いて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601110:0005",
+  "slots": [
+   5
+  ],
+  "offset": 184,
+  "jp": "「…………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601110:0006",
+  "slots": [
+   6,
+   8
+  ],
+  "offset": 201,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601110:0007",
+  "slots": [
+   7
+  ],
+  "offset": 212,
+  "jp": "「ていうか、俺にはアリバイがあるじゃねーか！\n今鳥が倒れた時、俺は天満ちゃんと一緒にいただろ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601110:0009",
+  "slots": [
+   9
+  ],
+  "offset": 312,
+  "jp": "「まさか、その時のこと……\nすっからかんに忘れてんじゃねぇだろうな、\n天満ちゃん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

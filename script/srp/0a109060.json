@@ -1,0 +1,128 @@
+[
+ {
+  "id": "0a109060:0000",
+  "slots": [
+   0,
+   4,
+   6,
+   10,
+   14
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「例えば……そこのカーテンの裏とか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109060:0002",
+  "slots": [
+   2,
+   8,
+   12
+  ],
+  "offset": 50,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 59,
+  "jp": "「な、なんだと！　そんなに近くに！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 100,
+  "jp": "「うまく隠れたつもりでしょうけど……わたしの目はご\nまかせないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 170,
+  "jp": "「そこよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 187,
+  "jp": "「誰もいない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 206,
+  "jp": "「さ、さては……こっちのカーテンね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 247,
+  "jp": "「いない……な」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 268,
+  "jp": "「おっかしーな。\n絶好の隠れ場所だと思ったんだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

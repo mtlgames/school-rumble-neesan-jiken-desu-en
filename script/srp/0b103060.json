@@ -1,0 +1,100 @@
+[
+ {
+  "id": "0b103060:0000",
+  "slots": [
+   0,
+   8
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「よ、よし、言うぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103060:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 38,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 47,
+  "jp": "「俺は、休みの間もお前と過ごせて……\nう、う、うれし――……、\nあれ？　塚本？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103060:0004",
+  "slots": [
+   4
+  ],
+  "offset": 130,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 139,
+  "jp": "「おーい、何やってるの、播磨君。\n次行くよ、次！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 193,
+  "jp": "「……はーい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 216,
+  "jp": "「クッ……！\n完璧にタイミング外しちまった……。\nつ、次こそは……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,245 @@
+[
+ {
+  "id": "0e111010:0000",
+  "slots": [
+   0,
+   32,
+   33
+  ],
+  "offset": 0,
+  "jp": "勝者は誰だ",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111010:0001",
+  "slots": [
+   1,
+   5,
+   11,
+   29
+  ],
+  "offset": 11,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 22,
+  "jp": "「ダメ……もう、見ていられない──」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111010:0003",
+  "slots": [
+   3,
+   19,
+   25
+  ],
+  "offset": 63,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111010:0004",
+  "slots": [
+   4,
+   8,
+   10
+  ],
+  "offset": 72,
+  "jp": "「………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 87,
+  "jp": "「……どっちが勝ったの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111010:0007",
+  "slots": [
+   7,
+   13,
+   17
+  ],
+  "offset": 118,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111010:0009",
+  "slots": [
+   9,
+   15,
+   21,
+   23,
+   27
+  ],
+  "offset": 127,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 136,
+  "jp": "「あれ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 155,
+  "jp": "「……けっ、ちったぁやるじゃねぇか、メガネ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 204,
+  "jp": "「ふっ……貴様こそ、よく僕の必殺技を受けたな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 255,
+  "jp": "「アホぬかせ。ちっともきいちゃいねぇ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 302,
+  "jp": "「は、播磨さん！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 327,
+  "jp": "「勝った……僕は、勝ったぞ──！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 368,
+  "jp": "「……うっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 389,
+  "jp": "「は、花井先輩！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 414,
+  "jp": "「う～ん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 433,
+  "jp": "「大変、二人とも倒れてしまった……早く介抱しなく\nちゃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111010:001f",
+  "slots": [
+   31
+  ],
+  "offset": 497,
+  "jp": "播磨さんを介抱する\n花井先輩を介抱する\n二人を介抱する{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

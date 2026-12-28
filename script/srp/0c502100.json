@@ -1,0 +1,228 @@
+[
+ {
+  "id": "0c502100:0000",
+  "slots": [
+   0,
+   8
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「天満の意見から聞きたいわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502100:0002",
+  "slots": [
+   2,
+   6,
+   12,
+   16,
+   22,
+   24
+  ],
+  "offset": 44,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 53,
+  "jp": "「さすが！\nそー来ると思ったわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502100:0004",
+  "slots": [
+   4,
+   10,
+   14,
+   20,
+   26
+  ],
+  "offset": 91,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 100,
+  "jp": "「感心できる意見なんだろーな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 137,
+  "jp": "「もちのろんよ。\n実はわたし、真犯人が分かってるの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 193,
+  "jp": "「え、うそ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502100:000b",
+  "slots": [
+   11
+  ],
+  "offset": 214,
+  "jp": "「マジ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502100:000d",
+  "slots": [
+   13
+  ],
+  "offset": 233,
+  "jp": "「でも今のままでは立証が難しいの。\n立証のために必要なピース。\nそれは……レシピよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502100:000f",
+  "slots": [
+   15
+  ],
+  "offset": 322,
+  "jp": "「レシピって……スパイスのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502100:0011",
+  "slots": [
+   17
+  ],
+  "offset": 359,
+  "jp": "「そう思うでしょ？\n違うわ……スパイスはもう完成してるもの。\n必要なのはカレーそのもののレシピ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502100:0012",
+  "slots": [
+   18
+  ],
+  "offset": 460,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502100:0013",
+  "slots": [
+   19
+  ],
+  "offset": 471,
+  "jp": "「ええ～？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502100:0015",
+  "slots": [
+   21
+  ],
+  "offset": 488,
+  "jp": "「……な、なんと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502100:0017",
+  "slots": [
+   23
+  ],
+  "offset": 515,
+  "jp": "「盲点よね。スパイスばかりに気を取られて\nいたら、この発想はあり得ない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502100:0019",
+  "slots": [
+   25
+  ],
+  "offset": 591,
+  "jp": "「みんなにわざわざカレー食べ歩きを\nしてもらったのは、すでにわたしが\nこのことを予期していたからなの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502100:001b",
+  "slots": [
+   27
+  ],
+  "offset": 698,
+  "jp": "「ほんとかぁ～？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

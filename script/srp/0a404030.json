@@ -1,0 +1,126 @@
+[
+ {
+  "id": "0a404030:0000",
+  "slots": [
+   0,
+   2,
+   10,
+   12
+  ],
+  "offset": 0,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「あのカップル……\n２人で１つの傘差して仲良さそう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 71,
+  "jp": "「わたしも烏丸君とあんな風に……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404030:0004",
+  "slots": [
+   4,
+   6
+  ],
+  "offset": 110,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 119,
+  "jp": "「烏丸君、雨降ってるけど\nわたし傘忘れちゃったんだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 179,
+  "jp": "「だから良かったら一緒に……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404030:0008",
+  "slots": [
+   8
+  ],
+  "offset": 214,
+  "jp": "【烏丸】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 223,
+  "jp": "「そう、じゃあこれ貸してあげる」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 260,
+  "jp": "「そうだった！\n烏丸君はこういう場合、合羽と間違っていると思われる\n河童の雨よけセットを貸してくれるんだったよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a404030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 377,
+  "jp": "「ん～、何かいい方法を考えないと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

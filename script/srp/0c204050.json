@@ -1,0 +1,396 @@
+[
+ {
+  "id": "0c204050:0000",
+  "slots": [
+   0,
+   14,
+   20,
+   30,
+   36,
+   51,
+   52
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「これで振り分けは決まりだな。\nんじゃ早速、取り掛かるとすっか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204050:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   18,
+   26,
+   34
+  ],
+  "offset": 77,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 86,
+  "jp": "「さーて、烏丸君は果たして\n見つかるのでしょうか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204050:0004",
+  "slots": [
+   4,
+   8,
+   22,
+   28,
+   38,
+   42
+  ],
+  "offset": 144,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 151,
+  "jp": "「見つからない方に５０００点」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 186,
+  "jp": "「そ、そんなぁ～っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 213,
+  "jp": "「さらに倍！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 232,
+  "jp": "「どへーーーーーっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204050:000c",
+  "slots": [
+   12,
+   16,
+   24,
+   32,
+   40
+  ],
+  "offset": 259,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 268,
+  "jp": "「何よ、５０００点って……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 301,
+  "jp": "「いやー。冗談抜きで、本気でやらねーとな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 348,
+  "jp": "「確かにね。\nそれにこう言うと何だけど……烏丸君って\n人込みに紛れて分かんないような気がして」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 445,
+  "jp": "「わたしには分かるわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 474,
+  "jp": "「塚本はそーだろうけどさ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 505,
+  "jp": "「じゃ、天満先生の『なるほど烏丸君講座・初級編』を\n聞く？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 569,
+  "jp": "「……え？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 586,
+  "jp": "「いーね！　それ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204050:001d",
+  "slots": [
+   29
+  ],
+  "offset": 611,
+  "jp": "「できれば『実践編』までこなすと完璧」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204050:001f",
+  "slots": [
+   31
+  ],
+  "offset": 654,
+  "jp": "「ははっ。今度にしよ、今度に。\nっつーか、そんな講座あんのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204050:0021",
+  "slots": [
+   33
+  ],
+  "offset": 722,
+  "jp": "「ほらほら。遊んでないで\n早く始めないと、手掛かりも何も\n見つけられないわよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204050:0023",
+  "slots": [
+   35
+  ],
+  "offset": 805,
+  "jp": "「あっ、ホントだ！　みんな、捜査開始よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204050:0025",
+  "slots": [
+   37
+  ],
+  "offset": 852,
+  "jp": "「よし、行くぞ、塚本！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204050:0027",
+  "slots": [
+   39
+  ],
+  "offset": 881,
+  "jp": "「愛理……しっかりね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204050:0029",
+  "slots": [
+   41
+  ],
+  "offset": 908,
+  "jp": "「任せなさい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204050:002b",
+  "slots": [
+   43
+  ],
+  "offset": 927,
+  "jp": "「うん。……じゃ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204050:002c",
+  "slots": [
+   44,
+   46,
+   48
+  ],
+  "offset": 950,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204050:002d",
+  "slots": [
+   45
+  ],
+  "offset": 961,
+  "jp": "「さてと……ＹＡＧＡＭＩ銀座か。\nよく知ってるとこでも\n聞き込み捜査となると、\nどう歩けばいいのか迷うわね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204050:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1075,
+  "jp": "「どこかで区切ると分かりやすいわ。\nまずはここ、表通り。それと裏通り。\nメルカドから向こう側もあるわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204050:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1182,
+  "jp": "「うーん、\nどこから行ってみようかしら？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204050:0032",
+  "slots": [
+   50
+  ],
+  "offset": 1228,
+  "jp": "裏通りから捜す\n表通りから捜す\nメルカド近辺から捜す{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

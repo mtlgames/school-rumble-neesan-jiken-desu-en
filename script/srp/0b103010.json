@@ -1,0 +1,89 @@
+[
+ {
+  "id": "0b103010:0000",
+  "slots": [
+   0,
+   8,
+   9
+  ],
+  "offset": 0,
+  "jp": "天満ちゃんと校内の聞き込み",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103010:0001",
+  "slots": [
+   1,
+   5
+  ],
+  "offset": 27,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 36,
+  "jp": "「それで……まずはどこへ行く？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103010:0003",
+  "slots": [
+   3
+  ],
+  "offset": 73,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 82,
+  "jp": "「もちろん、現場周辺の聞き込みよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 123,
+  "jp": "「周辺っていうと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103010:0007",
+  "slots": [
+   7
+  ],
+  "offset": 150,
+  "jp": "２－Ａか？\n２－Ｂか？\n廊下か？{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

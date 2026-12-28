@@ -1,0 +1,191 @@
+[
+ {
+  "id": "0c601110:0000",
+  "slots": [
+   0,
+   4,
+   10,
+   16,
+   22
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601110:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ねえ、天満！\nどこでもいいから、旅行に行こうよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601110:0002",
+  "slots": [
+   2,
+   6,
+   12,
+   18
+  ],
+  "offset": 65,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601110:0003",
+  "slots": [
+   3
+  ],
+  "offset": 74,
+  "jp": "「……旅行？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601110:0005",
+  "slots": [
+   5
+  ],
+  "offset": 93,
+  "jp": "「そう！\nやっぱり夏だから泳ごうよ。海とか！\n……ハッ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601110:0007",
+  "slots": [
+   7
+  ],
+  "offset": 156,
+  "jp": "「……海はしばらくいい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601110:0008",
+  "slots": [
+   8,
+   14
+  ],
+  "offset": 189,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601110:0009",
+  "slots": [
+   9,
+   15
+  ],
+  "offset": 198,
+  "jp": "「沢近……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601110:000b",
+  "slots": [
+   11
+  ],
+  "offset": 215,
+  "jp": "「山にしよーか、それがいーよね！\nテント張ってカレーライス作って……はっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601110:000d",
+  "slots": [
+   13
+  ],
+  "offset": 295,
+  "jp": "「……カレーライスもしばらくいい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601110:0011",
+  "slots": [
+   17
+  ],
+  "offset": 338,
+  "jp": "「旅行はやめて、またお泊まり会しようか。\n今度は天満の部屋で……ハッ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601110:0013",
+  "slots": [
+   19
+  ],
+  "offset": 416,
+  "jp": "「……あぅ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601110:0014",
+  "slots": [
+   20
+  ],
+  "offset": 437,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601110:0015",
+  "slots": [
+   21
+  ],
+  "offset": 444,
+  "jp": "「わざと？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601110:0017",
+  "slots": [
+   23
+  ],
+  "offset": 461,
+  "jp": "「ち、違うのよ～！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

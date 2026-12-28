@@ -1,0 +1,200 @@
+[
+ {
+  "id": "0c503020:0000",
+  "slots": [
+   0,
+   8,
+   12,
+   20
+  ],
+  "offset": 0,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「……待って……\n取りあえず賛成しておけば、話は混乱しないかも\nうん、きっとそーよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503020:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 100,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 109,
+  "jp": "「私もそう思うわ！\nえっと……ほら、犯人は身近な所にいたりするし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503020:0004",
+  "slots": [
+   4,
+   14
+  ],
+  "offset": 179,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 188,
+  "jp": "「ふむ。同意見だな、沢近君」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 221,
+  "jp": "「え……そーね。うふふ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 254,
+  "jp": "「いや……違うわ、多分……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503020:000a",
+  "slots": [
+   10,
+   18
+  ],
+  "offset": 287,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 296,
+  "jp": "「応援ありがと、愛理ちゃん！\nただし愛理ちゃんも『この中』の一人だけど」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 372,
+  "jp": "「……えっ？\n私も疑われてるの？\nてことは私……容疑者なの！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 439,
+  "jp": "「面白い……。\nこの僕も犯人かも知れんということだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503020:0010",
+  "slots": [
+   16
+  ],
+  "offset": 495,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 504,
+  "jp": "「嬉しーのかよ……花井」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 533,
+  "jp": "「そう！\nあなたの隣に犯人が座ってるかもよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 583,
+  "jp": "「あおってどーするのよ～？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

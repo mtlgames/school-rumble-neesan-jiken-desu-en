@@ -1,0 +1,369 @@
+[
+ {
+  "id": "0c204040:0000",
+  "slots": [
+   0,
+   18,
+   24,
+   34
+  ],
+  "offset": 0,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「……そもそも天満がみんなを\n呼び出したのよね……だったら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204040:0002",
+  "slots": [
+   2,
+   6,
+   16,
+   42
+  ],
+  "offset": 79,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 88,
+  "jp": "「天満が決めれば\nいいんじゃないかしら？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204040:0004",
+  "slots": [
+   4,
+   12,
+   14,
+   20,
+   26,
+   30,
+   32,
+   38,
+   46
+  ],
+  "offset": 134,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 143,
+  "jp": "「え、わたしが？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 166,
+  "jp": "「だって天満は\nさっきまで聞き込みしてたんだから、\n少しは要領が分かってるでしょ？\nうまく振り分けられると思うんだけど」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204040:0008",
+  "slots": [
+   8,
+   28,
+   44
+  ],
+  "offset": 288,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 295,
+  "jp": "「……それは言えるわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204040:000a",
+  "slots": [
+   10,
+   22,
+   36,
+   40
+  ],
+  "offset": 324,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 333,
+  "jp": "「経験値ってやつだな。そーしろよ、塚本」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 378,
+  "jp": "「よ、よし、がんばる！\nえーっとね……まずＹＡＧＡＭＩ銀座に\n一番詳しいのは……えーっと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 475,
+  "jp": "「そっか、愛理ちゃんだ！\n愛理ちゃんがこの辺りの担当ね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 537,
+  "jp": "「わ、分かったわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 560,
+  "jp": "「そうね……詳しいと言うか\n退屈しないで済みそうと言うか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 626,
+  "jp": "「あっ、美コちゃんは頑丈だから\n広い住宅街でもバッチリだよね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 694,
+  "jp": "「が、頑丈って……\nまあいいや。住宅街な、オッケーだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204040:0019",
+  "slots": [
+   25
+  ],
+  "offset": 754,
+  "jp": "「なるほど……私も美琴を選ぶかも」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204040:001b",
+  "slots": [
+   27
+  ],
+  "offset": 793,
+  "jp": "「あと、晶ちゃんは、この中でただ一人\n部活してるし、しかも部長！！\n学校周辺に知り合いも多いんじゃない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204040:001d",
+  "slots": [
+   29
+  ],
+  "offset": 902,
+  "jp": "「うーん……部活が関係してるか\nどうかはともかく……大丈夫だと思う」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204040:001f",
+  "slots": [
+   31
+  ],
+  "offset": 974,
+  "jp": "「よーし、けってーい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204040:0021",
+  "slots": [
+   33
+  ],
+  "offset": 1003,
+  "jp": "「……あれっ？　わたしはどこ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204040:0023",
+  "slots": [
+   35
+  ],
+  "offset": 1040,
+  "jp": "「えっ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204040:0025",
+  "slots": [
+   37
+  ],
+  "offset": 1055,
+  "jp": "「あのな……住宅街は二人がかりだってこと\nもう忘れたのか？　あたしと一緒だよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204040:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1139,
+  "jp": "「あ、そっか！　よろしくね、美コちゃん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204040:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1184,
+  "jp": "「ははは……頼むぜ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204040:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1211,
+  "jp": "「ま、まあ……\nうまく決まったんじゃないかしらね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204040:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1265,
+  "jp": "「うん。そうね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204040:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1286,
+  "jp": "「えっへへ～っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

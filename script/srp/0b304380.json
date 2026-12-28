@@ -1,0 +1,135 @@
+[
+ {
+  "id": "0b304380:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304380:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「ここは優しくフェイントで……。\nほっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304380:0002",
+  "slots": [
+   2
+  ],
+  "offset": 57,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304380:0003",
+  "slots": [
+   3
+  ],
+  "offset": 66,
+  "jp": "「とおっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304380:0004",
+  "slots": [
+   4
+  ],
+  "offset": 83,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304380:0005",
+  "slots": [
+   5
+  ],
+  "offset": 90,
+  "jp": "「……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304380:0006",
+  "slots": [
+   6,
+   10
+  ],
+  "offset": 105,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304380:0007",
+  "slots": [
+   7
+  ],
+  "offset": 114,
+  "jp": "「えっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304380:0008",
+  "slots": [
+   8
+  ],
+  "offset": 131,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304380:0009",
+  "slots": [
+   9
+  ],
+  "offset": 140,
+  "jp": "「おっと、時間差だ！\n播磨ペアの裏をかいた、素晴らしい攻撃！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304380:000b",
+  "slots": [
+   11
+  ],
+  "offset": 206,
+  "jp": "「……やるわね、晶」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

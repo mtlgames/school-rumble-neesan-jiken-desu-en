@@ -1,0 +1,339 @@
+[
+ {
+  "id": "0d601170:0000",
+  "slots": [
+   0,
+   8,
+   12,
+   16,
+   20,
+   34
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601170:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「大丈夫かな、塚本……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601170:0002",
+  "slots": [
+   2,
+   24,
+   28,
+   32
+  ],
+  "offset": 40,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601170:0003",
+  "slots": [
+   3
+  ],
+  "offset": 49,
+  "jp": "「はい……烏丸さんがついていてくれれば、\n大丈夫だと思います」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601170:0004",
+  "slots": [
+   4,
+   30
+  ],
+  "offset": 115,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601170:0005",
+  "slots": [
+   5
+  ],
+  "offset": 124,
+  "jp": "「そうね。烏丸君って、とらえどころがないけど、\n妙にしっかりしているし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601170:0006",
+  "slots": [
+   6
+  ],
+  "offset": 204,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601170:0007",
+  "slots": [
+   7
+  ],
+  "offset": 211,
+  "jp": "「たぶん、問題はない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601170:0009",
+  "slots": [
+   9
+  ],
+  "offset": 238,
+  "jp": "{T:AA828080}「そうだな」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601170:000a",
+  "slots": [
+   10,
+   14,
+   18
+  ],
+  "offset": 263,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601170:000b",
+  "slots": [
+   11
+  ],
+  "offset": 272,
+  "jp": "「ねぇねぇ、美コちん。もう帰ってもいい？\nオレ、疲れちゃったよー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601170:000d",
+  "slots": [
+   13
+  ],
+  "offset": 342,
+  "jp": "「……どこ触ろうとしながら喋ってんだ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601170:000f",
+  "slots": [
+   15
+  ],
+  "offset": 389,
+  "jp": "「決まってんじゃん、美コちんのＤ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601170:0011",
+  "slots": [
+   17
+  ],
+  "offset": 432,
+  "jp": "「とっとと帰らんか～～いっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601170:0013",
+  "slots": [
+   19
+  ],
+  "offset": 469,
+  "jp": "{T:AB828080}「２学期になったら、会おうね～～っ」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601170:0015",
+  "slots": [
+   21
+  ],
+  "offset": 518,
+  "jp": "「会いたくねーわ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601170:0016",
+  "slots": [
+   22,
+   38
+  ],
+  "offset": 545,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601170:0017",
+  "slots": [
+   23
+  ],
+  "offset": 554,
+  "jp": "「俺……天満ちゃんを……傷つけちまった……のか……\nくそっ、何てこった！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601170:0019",
+  "slots": [
+   25
+  ],
+  "offset": 632,
+  "jp": "「播磨さん、そんなに気にしなくても……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601170:001a",
+  "slots": [
+   26,
+   36
+  ],
+  "offset": 677,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601170:001b",
+  "slots": [
+   27
+  ],
+  "offset": 686,
+  "jp": "「放っておきたまえ、八雲君っ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601170:001d",
+  "slots": [
+   29
+  ],
+  "offset": 721,
+  "jp": "「でも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601170:001f",
+  "slots": [
+   31
+  ],
+  "offset": 738,
+  "jp": "「心配することないわ。\nそのうち、勝手に立ち直るから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601170:0021",
+  "slots": [
+   33
+  ],
+  "offset": 796,
+  "jp": "「そ、そうですか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601170:0023",
+  "slots": [
+   35
+  ],
+  "offset": 823,
+  "jp": "「いつまでも教室にいても意味ないし、\nそろそろ帰るとするか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601170:0025",
+  "slots": [
+   37
+  ],
+  "offset": 887,
+  "jp": "「うむっ、それがよかろう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601170:0027",
+  "slots": [
+   39
+  ],
+  "offset": 920,
+  "jp": "「くぅっ……{T:AC828080}俺ってヤツは……ひどすぎるぜぇ……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

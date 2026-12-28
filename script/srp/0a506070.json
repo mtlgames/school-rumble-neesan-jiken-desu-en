@@ -1,0 +1,395 @@
+[
+ {
+  "id": "0a506070:0000",
+  "slots": [
+   0,
+   16,
+   20,
+   24,
+   28,
+   48
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「花井君、おねがい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506070:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   34,
+   38,
+   42,
+   44
+  ],
+  "offset": 36,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 45,
+  "jp": "「誰がなんと言っても断るぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506070:0004",
+  "slots": [
+   4,
+   8,
+   46
+  ],
+  "offset": 80,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 89,
+  "jp": "「やってやんなよ、\nお前しかおとりになれないんだしさ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 147,
+  "jp": "「そう簡単に言うけどな、もし失敗したら\nスパイスまみれで気絶させられるんだぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 231,
+  "jp": "「だからお前がいいんだろ？　強えーんだし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 278,
+  "jp": "「イヤだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506070:000c",
+  "slots": [
+   12,
+   14,
+   50
+  ],
+  "offset": 295,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 306,
+  "jp": "「花井君、なんて頑固なの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 339,
+  "jp": "「こうなったらもう、この手を使うしかない……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 390,
+  "jp": "「八雲。おねがい、花井君を説得して！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506070:0012",
+  "slots": [
+   18,
+   22,
+   26,
+   30,
+   32,
+   36,
+   40
+  ],
+  "offset": 433,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 442,
+  "jp": "「え？　私が……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 467,
+  "jp": "「そうよ！\n八雲が頼めばたいていのことは\n聞いてくれるはずなんだから！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 542,
+  "jp": "「そんなこと私にやらせるの……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 581,
+  "jp": "「おねがい！　八雲だけが頼りなの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506070:001b",
+  "slots": [
+   27
+  ],
+  "offset": 622,
+  "jp": "「でも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506070:001d",
+  "slots": [
+   29
+  ],
+  "offset": 639,
+  "jp": "「ひとこと、\n『花井先輩、おとりになって！』って\n言ってくれればいいのよ！　ね？\nおねがい、八雲！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506070:001f",
+  "slots": [
+   31
+  ],
+  "offset": 741,
+  "jp": "「……わかった……\n言ってみる……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506070:0021",
+  "slots": [
+   33
+  ],
+  "offset": 781,
+  "jp": "「あの……花井先輩？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506070:0023",
+  "slots": [
+   35
+  ],
+  "offset": 808,
+  "jp": "「なんだぃ！？　八雲君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506070:0025",
+  "slots": [
+   37
+  ],
+  "offset": 839,
+  "jp": "「あの……おとりになってください！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506070:0027",
+  "slots": [
+   39
+  ],
+  "offset": 880,
+  "jp": "「なに！？\n八雲君も僕におとりになってほしいのか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506070:0029",
+  "slots": [
+   41
+  ],
+  "offset": 938,
+  "jp": "「ごめんなさい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506070:002b",
+  "slots": [
+   43
+  ],
+  "offset": 963,
+  "jp": "「よし、わかった！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506070:002d",
+  "slots": [
+   45
+  ],
+  "offset": 988,
+  "jp": "「安心したまえ、八雲君！\n僕がおとりになって、犯人を捕まえてみせるぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506070:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1064,
+  "jp": "「ずいぶんゲンキンなやつだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506070:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1099,
+  "jp": "「ほんと！？　ありがとー、花井君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506070:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1140,
+  "jp": "「ありがと、八雲！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

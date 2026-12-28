@@ -1,0 +1,191 @@
+[
+ {
+  "id": "0a406100:0000",
+  "slots": [
+   0,
+   2,
+   6,
+   12,
+   14,
+   16,
+   20
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a406100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「え……！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a406100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 28,
+  "jp": "「え……えええええ～～～～～～っ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a406100:0004",
+  "slots": [
+   4,
+   8,
+   10,
+   18
+  ],
+  "offset": 71,
+  "jp": "【烏丸】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a406100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 80,
+  "jp": "「なんだ、塚本さんか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a406100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 107,
+  "jp": "「か、か、烏丸君！　どうしてここに！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a406100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 152,
+  "jp": "「それは僕が……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a406100:000b",
+  "slots": [
+   11
+  ],
+  "offset": 175,
+  "jp": "「カレー職人だから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a406100:000d",
+  "slots": [
+   13
+  ],
+  "offset": 200,
+  "jp": "「えええ～～～！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a406100:000f",
+  "slots": [
+   15
+  ],
+  "offset": 225,
+  "jp": "「烏丸君を誘拐したのはカレー職人で、カレー職人は烏\n丸君で、それで烏丸君は……？？？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a406100:0011",
+  "slots": [
+   17
+  ],
+  "offset": 315,
+  "jp": "「いったいどーゆーことなの～～～！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a406100:0013",
+  "slots": [
+   19
+  ],
+  "offset": 358,
+  "jp": "「……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a406100:0015",
+  "slots": [
+   21
+  ],
+  "offset": 371,
+  "jp": "「わけわかんないけど……でも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a406100:0016",
+  "slots": [
+   22
+  ],
+  "offset": 410,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a406100:0017",
+  "slots": [
+   23
+  ],
+  "offset": 421,
+  "jp": "「コック姿の烏丸君も、すき～～～！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,174 @@
+[
+ {
+  "id": "0c503080:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「……ここは私が全力で突っ込むべきだわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503080:0002",
+  "slots": [
+   2,
+   6,
+   16
+  ],
+  "offset": 58,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 67,
+  "jp": "「ねえ、天満。\n犯人はどうして烏丸君に目を付けたのかしら？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503080:0004",
+  "slots": [
+   4,
+   8,
+   14
+  ],
+  "offset": 131,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 140,
+  "jp": "「それはホラァ、烏丸君だからよ～。\n烏丸君の魅力が分かってる犯人なのね～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 218,
+  "jp": "「え……それって天満が犯人ってコト？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 261,
+  "jp": "「ちょっとちょっとー。\nそれおかしいでしょー。わたしが探偵なのに～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503080:000a",
+  "slots": [
+   10
+  ],
+  "offset": 333,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 340,
+  "jp": "「探偵や刑事が実は真犯人……割とよくあるオチね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503080:000c",
+  "slots": [
+   12
+  ],
+  "offset": 393,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 402,
+  "jp": "「パターン破りが、いつの間にかパターン化してな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 455,
+  "jp": "「とにかく真犯人は分かってるの！\nわたしは犯人じゃないの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503080:0011",
+  "slots": [
+   17
+  ],
+  "offset": 519,
+  "jp": "「……わがままね～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

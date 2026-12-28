@@ -1,0 +1,139 @@
+[
+ {
+  "id": "0b509060:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   6
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「……って、ウダウダ考えてる時間がもったいねぇ！\nバカな俺には、体力勝負しかねーだろ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 103,
+  "jp": "「天満ちゃん……感じてくれ……。\n君を求める、俺の想いを……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 171,
+  "jp": "「そして……一瞬でもいい！\n俺っていう存在を求めてくれ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 237,
+  "jp": "「そうすれば、すぐにでも君の元へ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509060:0008",
+  "slots": [
+   8
+  ],
+  "offset": 280,
+  "jp": "【？？？】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 291,
+  "jp": "「いやぁーーーっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509060:000a",
+  "slots": [
+   10,
+   12,
+   14
+  ],
+  "offset": 318,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 327,
+  "jp": "「この声は……！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 352,
+  "jp": "「犯人のヤロー……\nやっぱり、天満ちゃんを狙ってやがったな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 418,
+  "jp": "「待ってろよ、天満ちゃん！　いま助けにいくぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,230 @@
+[
+ {
+  "id": "0a205130:0000",
+  "slots": [
+   0,
+   4,
+   22
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205130:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「やっぱりデートは絶対ダメ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205130:0002",
+  "slots": [
+   2,
+   8,
+   12,
+   16,
+   20,
+   26
+  ],
+  "offset": 42,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205130:0003",
+  "slots": [
+   3
+  ],
+  "offset": 51,
+  "jp": "「えーっ、なんで？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205130:0005",
+  "slots": [
+   5
+  ],
+  "offset": 76,
+  "jp": "「捜査のために美コちゃんを犠牲にするわけにはいかな\nいもん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205130:0006",
+  "slots": [
+   6,
+   10,
+   14,
+   18,
+   24,
+   28
+  ],
+  "offset": 140,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205130:0007",
+  "slots": [
+   7
+  ],
+  "offset": 149,
+  "jp": "「そうそう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205130:0009",
+  "slots": [
+   9
+  ],
+  "offset": 166,
+  "jp": "「犠牲だなんて……。\nきっと楽しいデートになると思うんだけどな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205130:000b",
+  "slots": [
+   11
+  ],
+  "offset": 238,
+  "jp": "「デートできれば相手は誰でもいいんだろ、お前は」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205130:000d",
+  "slots": [
+   13
+  ],
+  "offset": 291,
+  "jp": "「それは誤解だよ。オレだって、相手は選ぶよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205130:000f",
+  "slots": [
+   15
+  ],
+  "offset": 340,
+  "jp": "「そ、そうなのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205130:0011",
+  "slots": [
+   17
+  ],
+  "offset": 365,
+  "jp": "「そう。Ｄカップ以上の持ち主じゃないとダメ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205130:0013",
+  "slots": [
+   19
+  ],
+  "offset": 414,
+  "jp": "「はいはい、そんなことだと思ったよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205130:0015",
+  "slots": [
+   21
+  ],
+  "offset": 455,
+  "jp": "「だから、ごめんね天満ちゃん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205130:0017",
+  "slots": [
+   23
+  ],
+  "offset": 490,
+  "jp": "「えっ、なになに？　どういうこと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205130:0019",
+  "slots": [
+   25
+  ],
+  "offset": 533,
+  "jp": "「なんでもない、気にするな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205130:001b",
+  "slots": [
+   27
+  ],
+  "offset": 566,
+  "jp": "「ねえ～、美コちん、デートしようよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205130:001d",
+  "slots": [
+   29
+  ],
+  "offset": 607,
+  "jp": "「却下だ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

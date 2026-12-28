@@ -1,0 +1,328 @@
+[
+ {
+  "id": "0a503030:0000",
+  "slots": [
+   0,
+   4,
+   26
+  ],
+  "offset": 0,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「なんだとぉ！？\n播磨！！　お前いったいどういうつもりだ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503030:0002",
+  "slots": [
+   2,
+   10,
+   14,
+   24,
+   38
+  ],
+  "offset": 75,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 84,
+  "jp": "「へ？　だからちょっと相談を……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 123,
+  "jp": "「相談と偽って八雲君をナンパしたんだな！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503030:0006",
+  "slots": [
+   6,
+   12,
+   18,
+   20,
+   22,
+   36
+  ],
+  "offset": 172,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 181,
+  "jp": "「ええっ！？　ナンパ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503030:0008",
+  "slots": [
+   8,
+   16
+  ],
+  "offset": 212,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 221,
+  "jp": "「そうよ！　この男、ナンパよ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 260,
+  "jp": "「なっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 277,
+  "jp": "「そうなの？　播磨君……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 308,
+  "jp": "「え！？　ち、違う！！\n信じてく……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 350,
+  "jp": "「信じちゃダメよ、天満！！\nこーゆー男なのよ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 404,
+  "jp": "「そうなんだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 427,
+  "jp": "「播磨君、そうゆーつもりで八雲を誘ったんだ……\n純粋に相談にのってもらいたかったわけじゃ\nなかったんだね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 536,
+  "jp": "「がっかりだよ、播磨君……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503030:0019",
+  "slots": [
+   25
+  ],
+  "offset": 569,
+  "jp": "「つ、塚本！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503030:001b",
+  "slots": [
+   27
+  ],
+  "offset": 590,
+  "jp": "「許せんぞ～～～！！\n播磨、勝負だ！　表に出たまえ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503030:001c",
+  "slots": [
+   28,
+   30
+  ],
+  "offset": 650,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503030:001d",
+  "slots": [
+   29
+  ],
+  "offset": 659,
+  "jp": "「姉さん、誤解してる……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503030:001f",
+  "slots": [
+   31
+  ],
+  "offset": 690,
+  "jp": "「播磨さんいなかったら、\nここまで運んでもらえなかったんだから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503030:0020",
+  "slots": [
+   32,
+   34
+  ],
+  "offset": 762,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503030:0021",
+  "slots": [
+   33
+  ],
+  "offset": 773,
+  "jp": "「八雲、あなたはなんて優しいコなの！\nナンパのターゲットにされたというのに\nお姉ちゃんを運んでくれたからって理由で\n播磨君をかばってるのね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503030:0023",
+  "slots": [
+   35
+  ],
+  "offset": 917,
+  "jp": "「わかったよ、八雲！\nここはひとまずお礼言わなきゃね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503030:0025",
+  "slots": [
+   37
+  ],
+  "offset": 977,
+  "jp": "「とにかく、播磨君と八雲が来てくれてよかったよ。\nありがと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503030:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1045,
+  "jp": "「え……？　いや別に……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

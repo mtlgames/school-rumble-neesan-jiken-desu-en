@@ -1,0 +1,178 @@
+[
+ {
+  "id": "0b303020:0000",
+  "slots": [
+   0,
+   16,
+   18,
+   20
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「正直、ちょっとだけなら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303020:0002",
+  "slots": [
+   2,
+   4,
+   8,
+   12
+  ],
+  "offset": 46,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 55,
+  "jp": "「播磨君……ヒドイよ……。\nわたしが寝ている間に……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 113,
+  "jp": "「わたし……ファーストキスだったんだよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303020:0006",
+  "slots": [
+   6,
+   10,
+   14
+  ],
+  "offset": 160,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 169,
+  "jp": "「すまねえ……。\nどんな罪も、甘んじて受けるぜ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 225,
+  "jp": "「責任取って……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 248,
+  "jp": "「責任……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 267,
+  "jp": "「そう……。\nファーストキスを奪った播磨君には、\nわたしと結婚してもらいます！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 350,
+  "jp": "「マジっすか～～～っ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 381,
+  "jp": "「な～んて上手くいくハズねーよな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 420,
+  "jp": "「……っても、\n他に天満ちゃんを助ける方法がねぇ以上、\n俺はやるぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 493,
+  "jp": "「ああ、地獄にでも堕ちてやるさ！\nそれで彼女が助かるなら、本望だぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

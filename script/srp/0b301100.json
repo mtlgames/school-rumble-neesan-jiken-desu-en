@@ -1,0 +1,165 @@
+[
+ {
+  "id": "0b301100:0000",
+  "slots": [
+   0,
+   6,
+   8,
+   12,
+   18
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「塚本、腹減ってねーか？\nダイビングの前に、腹ごしらえといこうぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301100:0002",
+  "slots": [
+   2,
+   4
+  ],
+  "offset": 79,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 90,
+  "jp": "「さすがの天満ちゃんでも、\n腹一杯の状態でダイビングするほど\n無謀じゃないだろ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 177,
+  "jp": "「ま、既成事実ってヤツだ。\nメシを食わせちまえば、\nいくらでも危険を訴えられるからな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 266,
+  "jp": "「そういや、高野がバイトしてる海の家が、\nこの辺にあるはずだよな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 338,
+  "jp": "「なんでもおごってやるから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301100:000a",
+  "slots": [
+   10,
+   14,
+   16
+  ],
+  "offset": 375,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301100:000b",
+  "slots": [
+   11
+  ],
+  "offset": 384,
+  "jp": "「えっ、おごってくれるの？\nやったぁ！　播磨君って太っ腹だねぇ♪」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301100:000d",
+  "slots": [
+   13
+  ],
+  "offset": 454,
+  "jp": "「そうと決まれば……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301100:000f",
+  "slots": [
+   15
+  ],
+  "offset": 481,
+  "jp": "「さっそく、ダイビングにゴー！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301100:0011",
+  "slots": [
+   17
+  ],
+  "offset": 518,
+  "jp": "「いや～、播磨君のおかげで、\nダイビングのあとの楽しみができたよ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301100:0013",
+  "slots": [
+   19
+  ],
+  "offset": 590,
+  "jp": "「あの……塚本サン。\nお話、聞いてました……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

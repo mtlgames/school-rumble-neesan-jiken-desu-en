@@ -1,0 +1,178 @@
+[
+ {
+  "id": "0a104020:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   16
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「な、なるほど……さすが塚本、ブッ飛んだ推理だぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104020:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   18
+  ],
+  "offset": 64,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 73,
+  "jp": "「ねっ、完璧でしょ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 100,
+  "jp": "「ただよ……。\nうちの学校、ラジオ体操はやってねえんじゃねえのか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 170,
+  "jp": "「えっ、やってないの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 199,
+  "jp": "「万が一、やっていたとしてもだ。\nそれなら校庭でやるはずだろ。\nけど、烏丸が襲われたのは教室だぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 300,
+  "jp": "「あっ……そうだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 323,
+  "jp": "「ていうかよ、\nラジオ体操なんてやるのは小学生までだろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 383,
+  "jp": "「烏丸君ならラジオ体操に参加すると貰えるシールを\n密かに集めてるかもって、思ったんだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 481,
+  "jp": "「その推理には無理があるな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 514,
+  "jp": "「が～～～ん。完璧だと思ったのに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104020:0014",
+  "slots": [
+   20
+  ],
+  "offset": 557,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 566,
+  "jp": "「塚本さん、元気出して」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,228 @@
+[
+ {
+  "id": "0a301020:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   16,
+   20
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「えっと…播磨君、どうかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301020:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   18
+  ],
+  "offset": 44,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 53,
+  "jp": "「えっ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 68,
+  "jp": "「だから、誰が一番カワイイと思う？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 109,
+  "jp": "「そりゃあ、おまえ……決まってんじゃねーかよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 164,
+  "jp": "「え？　だれだれ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 189,
+  "jp": "「ええっ！　いや、あのよ……こんな\nあらたまったカタチで言えっかよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 265,
+  "jp": "「言って、言って！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 290,
+  "jp": "{T:A0808080}「う……しまった、追いつめられている！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 343,
+  "jp": "「播磨君、言ってよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 370,
+  "jp": "「が……該当者、ナシ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 401,
+  "jp": "「なんだぁ～～残念～～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301020:0016",
+  "slots": [
+   22,
+   26
+  ],
+  "offset": 430,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301020:0017",
+  "slots": [
+   23
+  ],
+  "offset": 439,
+  "jp": "{T:A1808080}「さんざん引っぱってナシかよ～」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301020:0018",
+  "slots": [
+   24
+  ],
+  "offset": 484,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301020:0019",
+  "slots": [
+   25
+  ],
+  "offset": 491,
+  "jp": "「播磨君、{T:A2808080}この短い間にとてつもない葛藤が\nあったみたいよ」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301020:001b",
+  "slots": [
+   27
+  ],
+  "offset": 561,
+  "jp": "{T:A3808080}「まぁ別にいいけど。すでに水着チェックじゃ\nなくなってるし……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

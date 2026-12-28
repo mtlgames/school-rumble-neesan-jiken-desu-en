@@ -1,0 +1,152 @@
+[
+ {
+  "id": "0d406010:0000",
+  "slots": [
+   0,
+   16,
+   17
+  ],
+  "offset": 0,
+  "jp": "花井と歩く帰り道",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406010:0001",
+  "slots": [
+   1,
+   5,
+   9,
+   13
+  ],
+  "offset": 17,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 26,
+  "jp": "「怪我はないか、周防？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406010:0003",
+  "slots": [
+   3,
+   7
+  ],
+  "offset": 55,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 64,
+  "jp": "「あ……あたしは大丈夫だけど……。\n花井の方こそ、痛かったんじゃないのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 144,
+  "jp": "「痛い？　何がだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 169,
+  "jp": "「あたしの正拳、手で受け止めただろ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 212,
+  "jp": "「はっはっはっはっはっ……。\nあの程度の拳、どうということはない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406010:000b",
+  "slots": [
+   11
+  ],
+  "offset": 282,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 293,
+  "jp": "「むっ！　あたしの渾身の一撃を、あの程度、だと！？\nしかも、笑って……何かムカつく……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 385,
+  "jp": "「しかし、なぜ一条君と果たし合いなど？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406010:000f",
+  "slots": [
+   15
+  ],
+  "offset": 430,
+  "jp": "訳が解らない\nただケンカを買っただけ\nあれはスパーリングだ{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,431 @@
+[
+ {
+  "id": "0a304130:0000",
+  "slots": [
+   0,
+   2,
+   44,
+   50,
+   53,
+   54
+  ],
+  "offset": 0,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304130:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「晶・愛理ペア対美琴・今鳥ペアの試合は\n最終局面を迎えていた……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304130:0003",
+  "slots": [
+   3
+  ],
+  "offset": 81,
+  "jp": "「もうこうなるとどっちが勝っても\n不思議じゃないわね。愛理ちゃんたちに\nアドバイスをする必要もなくなったわ……\nでも、そうなるとちょっと退屈ね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304130:0004",
+  "slots": [
+   4,
+   8,
+   12,
+   16,
+   20,
+   24,
+   34,
+   38,
+   42
+  ],
+  "offset": 231,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304130:0005",
+  "slots": [
+   5
+  ],
+  "offset": 240,
+  "jp": "「よし、決めた」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304130:0006",
+  "slots": [
+   6,
+   10,
+   14,
+   18,
+   22,
+   26,
+   36,
+   40
+  ],
+  "offset": 261,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304130:0007",
+  "slots": [
+   7
+  ],
+  "offset": 270,
+  "jp": "「姉さん、何を決めたの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304130:0009",
+  "slots": [
+   9
+  ],
+  "offset": 301,
+  "jp": "「次にポイントを取られた方にアドバイスする！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304130:000b",
+  "slots": [
+   11
+  ],
+  "offset": 352,
+  "jp": "「やめた方がいいと思うけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304130:000d",
+  "slots": [
+   13
+  ],
+  "offset": 389,
+  "jp": "「だって退屈なんだもんっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304130:000f",
+  "slots": [
+   15
+  ],
+  "offset": 420,
+  "jp": "「姉さん…」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304130:0011",
+  "slots": [
+   17
+  ],
+  "offset": 437,
+  "jp": "「八雲、これは大切なことなの。わたしたちは\nこの試合で勝った方と決勝戦で戦うのよ、\nそのためにもアドバイスすることが必要なのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304130:0013",
+  "slots": [
+   19
+  ],
+  "offset": 568,
+  "jp": "「意味がわからない……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304130:0015",
+  "slots": [
+   21
+  ],
+  "offset": 597,
+  "jp": "「つまりわたしたちのためなの。\nアドバイスすることによって\nわたしたちは強くなるのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304130:0017",
+  "slots": [
+   23
+  ],
+  "offset": 688,
+  "jp": "「全然わからない…」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304130:0019",
+  "slots": [
+   25
+  ],
+  "offset": 713,
+  "jp": "「八雲は若いから仕方ないわね。\n見てらっしゃい、\n天満流勝利の方程式を見せてあげるわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304130:001b",
+  "slots": [
+   27
+  ],
+  "offset": 802,
+  "jp": "「結局、口出ししたいだけなのね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304130:001c",
+  "slots": [
+   28,
+   48
+  ],
+  "offset": 839,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304130:001d",
+  "slots": [
+   29
+  ],
+  "offset": 848,
+  "jp": "「それっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304130:001e",
+  "slots": [
+   30
+  ],
+  "offset": 865,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304130:001f",
+  "slots": [
+   31
+  ],
+  "offset": 874,
+  "jp": "「くっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304130:0020",
+  "slots": [
+   32
+  ],
+  "offset": 889,
+  "jp": "【審判】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304130:0021",
+  "slots": [
+   33
+  ],
+  "offset": 898,
+  "jp": "「美琴・今鳥ペア、ポイント！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304130:0023",
+  "slots": [
+   35
+  ],
+  "offset": 933,
+  "jp": "「さあ、わたしの出番よ！\n愛理ちゃんと晶ちゃんに\nズバッとアドバイスしちゃうわよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304130:0025",
+  "slots": [
+   37
+  ],
+  "offset": 1020,
+  "jp": "「姉さん、ホントにやめた方がいいわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304130:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1063,
+  "jp": "「え～～なんでぇ～～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304130:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1090,
+  "jp": "「どっちも凄く集中しているから、\nジャマになっちゃ悪いよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304130:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1152,
+  "jp": "「あっ、始まっちゃった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304130:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1185,
+  "jp": "「こうなったら、プレイ中に\nアドバイスするしかないわ……\nタイミングが大切よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304130:002e",
+  "slots": [
+   46
+  ],
+  "offset": 1268,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304130:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1277,
+  "jp": "「よっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304130:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1292,
+  "jp": "「ナイス！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304130:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1309,
+  "jp": "「ボールがネット際に高く上がった……今よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304130:0034",
+  "slots": [
+   52
+  ],
+  "offset": 1358,
+  "jp": "愛理ちゃんブロックよ！\n愛理ちゃんスパイクよ！\n愛理ちゃんレシーブよ！{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

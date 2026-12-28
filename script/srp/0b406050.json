@@ -1,0 +1,200 @@
+[
+ {
+  "id": "0b406050:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「う～～～ん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406050:0002",
+  "slots": [
+   2,
+   4,
+   6,
+   10
+  ],
+  "offset": 32,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 41,
+  "jp": "「たいへん……！\n早くどこかで休ませないと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 93,
+  "jp": "「あの……播磨さん……。\nこんなことをお願いするのは心苦しいですけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 171,
+  "jp": "「姉さんを家まで運ぶの、手伝ってもらえませんか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406050:0008",
+  "slots": [
+   8,
+   12,
+   18
+  ],
+  "offset": 226,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 235,
+  "jp": "「ああ、任せな！\n塚本は俺に任せて、妹さんは道案内を頼むぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 299,
+  "jp": "「ありがとうございます……！\nこのご恩は一生忘れません」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 359,
+  "jp": "「あ……いや……\nそこまでかしこまらんでも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406050:000e",
+  "slots": [
+   14,
+   16
+  ],
+  "offset": 411,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 422,
+  "jp": "「こんな姉思いの妹さんがいるなんて、\n天満ちゃんは幸せモノだぜ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 494,
+  "jp": "「ま、天満ちゃんの家に行けるっつーコトで、\n俺もすっげェ幸せモノだけどな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 576,
+  "jp": "「じゃあな、烏丸。\n言いたいことは山ほどあるが、\nカレーは美味かったぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406050:0014",
+  "slots": [
+   20
+  ],
+  "offset": 651,
+  "jp": "【烏丸】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 660,
+  "jp": "「ありがとうございました」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "id": "0a601080:0000",
+  "slots": [
+   0,
+   6,
+   14,
+   18,
+   22
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「犯人は……実は\nわたしです！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601080:0002",
+  "slots": [
+   2,
+   8,
+   20
+  ],
+  "offset": 45,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 54,
+  "jp": "「……だって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601080:0004",
+  "slots": [
+   4,
+   12,
+   16
+  ],
+  "offset": 73,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 82,
+  "jp": "「犯人も分かったことだし、帰るか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 121,
+  "jp": "「あれれ？　みんな……あの……みんな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 166,
+  "jp": "「せっかくだから、なんか食べていかない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601080:000a",
+  "slots": [
+   10
+  ],
+  "offset": 213,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 222,
+  "jp": "「オレ、いい店知ってるよ～～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 257,
+  "jp": "「じゃ、そこ行くか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 284,
+  "jp": "「みんな、ごめん～～っ！\nちゃんとやるから\nゆるして～～～～っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601080:0011",
+  "slots": [
+   17
+  ],
+  "offset": 353,
+  "jp": "「ちゃんとやれよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601080:0013",
+  "slots": [
+   19
+  ],
+  "offset": 378,
+  "jp": "「はい……犯人は……この中にいます……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601080:0015",
+  "slots": [
+   21
+  ],
+  "offset": 423,
+  "jp": "「本当なんでしょうね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601080:0017",
+  "slots": [
+   23
+  ],
+  "offset": 454,
+  "jp": "「はい、ちゃんと説明させていただきます～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

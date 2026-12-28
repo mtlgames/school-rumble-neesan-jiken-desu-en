@@ -1,0 +1,980 @@
+[
+ {
+  "id": "0e501100:0000",
+  "slots": [
+   0,
+   4,
+   10,
+   14,
+   18,
+   22,
+   26,
+   34,
+   40,
+   46,
+   54,
+   70,
+   88,
+   98,
+   110,
+   116,
+   128,
+   138
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「落ち着きましたか、播磨さん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0002",
+  "slots": [
+   2,
+   8,
+   12,
+   16,
+   20,
+   24,
+   28,
+   30,
+   38,
+   48,
+   60,
+   64,
+   82,
+   94,
+   102,
+   108,
+   112,
+   120,
+   124,
+   130,
+   134,
+   140
+  ],
+  "offset": 46,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 55,
+  "jp": "「ああ……悪かったな、妹さん。\nらしくもないとこ、見せちまって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 123,
+  "jp": "「いえ、気になさらないでください」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0006",
+  "slots": [
+   6
+  ],
+  "offset": 162,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0007",
+  "slots": [
+   7,
+   13,
+   15,
+   21
+  ],
+  "offset": 171,
+  "jp": "「………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 186,
+  "jp": "「しかし……天満ちゃん、本当に起きる気配もねぇな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:000b",
+  "slots": [
+   11,
+   19
+  ],
+  "offset": 241,
+  "jp": "「はい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0011",
+  "slots": [
+   17
+  ],
+  "offset": 258,
+  "jp": "「……暑いな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0017",
+  "slots": [
+   23
+  ],
+  "offset": 277,
+  "jp": "「あっ……すみません。お客様にお茶も出さないで」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0019",
+  "slots": [
+   25
+  ],
+  "offset": 330,
+  "jp": "「あ。い、いや、そういう意味じゃなくてだな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:001b",
+  "slots": [
+   27
+  ],
+  "offset": 383,
+  "jp": "「あの、今、用意をしてきますから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:001d",
+  "slots": [
+   29
+  ],
+  "offset": 422,
+  "jp": "「そんな、気ぃ遣わなくていいから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:001f",
+  "slots": [
+   31
+  ],
+  "offset": 465,
+  "jp": "「ん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0020",
+  "slots": [
+   32,
+   36,
+   66,
+   114
+  ],
+  "offset": 478,
+  "jp": "【？？？】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0021",
+  "slots": [
+   33
+  ],
+  "offset": 489,
+  "jp": "「おーい、塚本ぉ～生きてるかぁ～？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0023",
+  "slots": [
+   35
+  ],
+  "offset": 530,
+  "jp": "「周防先輩……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0025",
+  "slots": [
+   37
+  ],
+  "offset": 551,
+  "jp": "「ちょっと美琴、声が大きいわよ！\n天満が眠っていたらどうするのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0027",
+  "slots": [
+   39
+  ],
+  "offset": 621,
+  "jp": "「げっ、お嬢……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0029",
+  "slots": [
+   41
+  ],
+  "offset": 644,
+  "jp": "「みなさん来たようですね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:002a",
+  "slots": [
+   42,
+   52,
+   58,
+   86,
+   90
+  ],
+  "offset": 675,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:002b",
+  "slots": [
+   43
+  ],
+  "offset": 684,
+  "jp": "「よっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:002c",
+  "slots": [
+   44,
+   50,
+   56,
+   62,
+   104
+  ],
+  "offset": 699,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:002d",
+  "slots": [
+   45
+  ],
+  "offset": 708,
+  "jp": "「こ、こんにちは」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:002f",
+  "slots": [
+   47
+  ],
+  "offset": 731,
+  "jp": "「こんにちは」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0031",
+  "slots": [
+   49
+  ],
+  "offset": 750,
+  "jp": "「おう、遅ぇぞ、おまえら」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0033",
+  "slots": [
+   51
+  ],
+  "offset": 781,
+  "jp": "「あら、アンタたちが私たちを置いて、\nさっさと先に行っちゃうからじゃない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0035",
+  "slots": [
+   53
+  ],
+  "offset": 859,
+  "jp": "「で、どう、塚本の調子は」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0037",
+  "slots": [
+   55
+  ],
+  "offset": 890,
+  "jp": "「えっと、まだ起きなくて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0039",
+  "slots": [
+   57
+  ],
+  "offset": 925,
+  "jp": "「ホラ見なさい。\nまったく美琴はもう少しデリカシーってものを……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:003b",
+  "slots": [
+   59
+  ],
+  "offset": 995,
+  "jp": "「あんだって……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:003d",
+  "slots": [
+   61
+  ],
+  "offset": 1020,
+  "jp": "「……うるせぇぞ、お前ら」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:003f",
+  "slots": [
+   63
+  ],
+  "offset": 1051,
+  "jp": "「あら、あんたもいたんだっけ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0041",
+  "slots": [
+   65
+  ],
+  "offset": 1088,
+  "jp": "「天満ちゃ……塚本をここまで運んできたのは\n妹さんとこの俺じゃねぇか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0043",
+  "slots": [
+   67
+  ],
+  "offset": 1164,
+  "jp": "「な、なにぃ！？　貴様、八雲君といっしょに……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0044",
+  "slots": [
+   68,
+   74,
+   118,
+   122,
+   126,
+   132,
+   136
+  ],
+  "offset": 1219,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0045",
+  "slots": [
+   69
+  ],
+  "offset": 1228,
+  "jp": "「ぬぬぬ……播磨、貴様……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0047",
+  "slots": [
+   71
+  ],
+  "offset": 1263,
+  "jp": "「花井先輩……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0048",
+  "slots": [
+   72,
+   76,
+   106
+  ],
+  "offset": 1284,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0049",
+  "slots": [
+   73
+  ],
+  "offset": 1291,
+  "jp": "「はいはい、よその家で叫ばないように」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:004b",
+  "slots": [
+   75
+  ],
+  "offset": 1334,
+  "jp": "「ぬおおお～っ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:004d",
+  "slots": [
+   77
+  ],
+  "offset": 1359,
+  "jp": "「八雲のこととなると、見境が無いな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:004e",
+  "slots": [
+   78,
+   80,
+   84,
+   92,
+   96,
+   100
+  ],
+  "offset": 1400,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:004f",
+  "slots": [
+   79
+  ],
+  "offset": 1409,
+  "jp": "「ちーす」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0051",
+  "slots": [
+   81
+  ],
+  "offset": 1424,
+  "jp": "「ふーん、ここが天満ちゃんちなんだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0053",
+  "slots": [
+   83
+  ],
+  "offset": 1469,
+  "jp": "「今鳥、お前まだついてくるのかよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0055",
+  "slots": [
+   85
+  ],
+  "offset": 1508,
+  "jp": "「ああ、美コちんについてきたら\nここまで来ちまった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0057",
+  "slots": [
+   87
+  ],
+  "offset": 1564,
+  "jp": "「今鳥、あんたねぇ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0059",
+  "slots": [
+   89
+  ],
+  "offset": 1593,
+  "jp": "「と、とにかくみなさん……立ち話もなんですから、\nどうぞ上がってください」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:005b",
+  "slots": [
+   91
+  ],
+  "offset": 1671,
+  "jp": "「あ、そう？　じゃあ、おじゃましまーす」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:005d",
+  "slots": [
+   93
+  ],
+  "offset": 1716,
+  "jp": "「オレもおじゃましまーす」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:005f",
+  "slots": [
+   95
+  ],
+  "offset": 1747,
+  "jp": "「野郎は出入り禁止だ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0061",
+  "slots": [
+   97
+  ],
+  "offset": 1776,
+  "jp": "「あん？　な、なんだよそりゃあ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0063",
+  "slots": [
+   99
+  ],
+  "offset": 1813,
+  "jp": "「あ、あの、みなさんでどうぞ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0065",
+  "slots": [
+   101
+  ],
+  "offset": 1852,
+  "jp": "「さんきゅー、八雲ちゃん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0067",
+  "slots": [
+   103
+  ],
+  "offset": 1883,
+  "jp": "「……けっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0069",
+  "slots": [
+   105
+  ],
+  "offset": 1900,
+  "jp": "「それじゃあ、私たちも失礼して」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:006b",
+  "slots": [
+   107
+  ],
+  "offset": 1937,
+  "jp": "「……おじゃまします」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:006d",
+  "slots": [
+   109
+  ],
+  "offset": 1964,
+  "jp": "「いいのかよ、妹さん。こんなに家に上げちまって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:006f",
+  "slots": [
+   111
+  ],
+  "offset": 2017,
+  "jp": "「暑い中来て下さったみなさんを、\nここで追い返すわけには行きませんよね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0071",
+  "slots": [
+   113
+  ],
+  "offset": 2095,
+  "jp": "「そ、そりゃあそうだが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0073",
+  "slots": [
+   115
+  ],
+  "offset": 2128,
+  "jp": "「や、八雲君──！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0075",
+  "slots": [
+   117
+  ],
+  "offset": 2153,
+  "jp": "「あっ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0077",
+  "slots": [
+   119
+  ],
+  "offset": 2170,
+  "jp": "「僕を忘れないでくれたまえ、八雲君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0079",
+  "slots": [
+   121
+  ],
+  "offset": 2213,
+  "jp": "「ちょい待てや、メガネ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:007b",
+  "slots": [
+   123
+  ],
+  "offset": 2242,
+  "jp": "「ええい、そこをどけ！　播磨！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:007d",
+  "slots": [
+   125
+  ],
+  "offset": 2279,
+  "jp": "「おめーは\nぜってー出入り禁止だ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:007f",
+  "slots": [
+   127
+  ],
+  "offset": 2317,
+  "jp": "「な、なんだと！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0081",
+  "slots": [
+   129
+  ],
+  "offset": 2342,
+  "jp": "「あ、あの……花井先輩も\nどうぞ上がってください」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0083",
+  "slots": [
+   131
+  ],
+  "offset": 2396,
+  "jp": "「妹さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0085",
+  "slots": [
+   133
+  ],
+  "offset": 2415,
+  "jp": "「はっはっは！　さあ、そこをどきたまえ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0087",
+  "slots": [
+   135
+  ],
+  "offset": 2462,
+  "jp": "「……ほらよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:0089",
+  "slots": [
+   137
+  ],
+  "offset": 2481,
+  "jp": "「いやあ\nお構いなく、八雲君！\nはっはっは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:008b",
+  "slots": [
+   139
+  ],
+  "offset": 2532,
+  "jp": "「ふぅ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501100:008d",
+  "slots": [
+   141
+  ],
+  "offset": 2549,
+  "jp": "「あの連中がやってきて、\n何にも起きなきゃいいけどな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

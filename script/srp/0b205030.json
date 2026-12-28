@@ -1,0 +1,76 @@
+[
+ {
+  "id": "0b205030:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b205030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「播磨くーーーん！\n次はキミが鬼だよーーー！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b205030:0002",
+  "slots": [
+   2,
+   4,
+   6
+  ],
+  "offset": 59,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b205030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 70,
+  "jp": "「……って、\nなに鬼ごっこしてんだよ、俺！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b205030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 120,
+  "jp": "「もっと他にあんだろ！\nめくるめく、夢のような展開が！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b205030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 180,
+  "jp": "「そう、たとえば……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

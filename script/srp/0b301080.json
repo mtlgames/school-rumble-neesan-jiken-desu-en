@@ -1,0 +1,150 @@
+[
+ {
+  "id": "0b301080:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「なあ、塚本……。\n二人きりじゃ、ダメなのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301080:0002",
+  "slots": [
+   2,
+   6,
+   8,
+   14
+  ],
+  "offset": 61,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 70,
+  "jp": "「うん、ダメなの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301080:0004",
+  "slots": [
+   4,
+   10
+  ],
+  "offset": 93,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 104,
+  "jp": "「そ、即答かよっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 131,
+  "jp": "「わたしと八雲だけで一緒になったら、\nいつもと同じでしょ？\nやっぱり、播磨君もいないと」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 222,
+  "jp": "「八雲って、人見知りなトコがあるから。\n姉としては、心配だったりするのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 300,
+  "jp": "「なんだ……脅かすなよ、天満ちゃん。\n危うく大海原へ旅立っちまうトコだったぜ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301080:000c",
+  "slots": [
+   12
+  ],
+  "offset": 386,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 395,
+  "jp": "「姉さん、私は本当に一人で大丈夫だから。\nできればここで、海を見ていたいの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 475,
+  "jp": "「八雲はそういう時間の過ごし方、好きだよねぇ……。\nまたこれが、絵になるんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

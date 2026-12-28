@@ -1,0 +1,89 @@
+[
+ {
+  "id": "0c206030:0000",
+  "slots": [
+   0,
+   6,
+   8
+  ],
+  "offset": 0,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「空に浮いてる……ってことは……\nまさかとは思うけど……ＵＦＯ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206030:0002",
+  "slots": [
+   2,
+   4
+  ],
+  "offset": 83,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 92,
+  "jp": "「ええっ！　私、さらわれちゃうの！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 135,
+  "jp": "「って、なに考えてるのよ……。\nそんなこと、あり得ないじゃない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 205,
+  "jp": "「と言っても……こうして空に\n浮いてること自体、あり得ないけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 277,
+  "jp": "「だいたい、ＵＦＯだったら\nあんなに揺れたりしないわよね。\nじゃあ……何？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

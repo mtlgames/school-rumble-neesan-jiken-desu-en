@@ -1,0 +1,176 @@
+[
+ {
+  "id": "0b401070:0000",
+  "slots": [
+   0,
+   4,
+   16
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「そんなことはねェ！\n天満ちゃんだって、俺のことが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401070:0002",
+  "slots": [
+   2,
+   14,
+   18
+  ],
+  "offset": 69,
+  "jp": "【絃子】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 78,
+  "jp": "「好きだったとでも？\nそれは直接、アプローチがあったのかい？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 144,
+  "jp": "「それは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401070:0006",
+  "slots": [
+   6,
+   10
+  ],
+  "offset": 163,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 172,
+  "jp": "「播磨君……窓閉めよっか？\nすきま風が吹き込んでるし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401070:0008",
+  "slots": [
+   8,
+   12
+  ],
+  "offset": 230,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 241,
+  "jp": "「なにっ！？　『播磨君（中略）すき』だって！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 294,
+  "jp": "「播磨君……\n日本最大のスキー場って知ってる？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 346,
+  "jp": "「うおぉっ！？　『播磨君、大好き』だってぇ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 399,
+  "jp": "「どうだい？\n塚本君は、キミに脈があるのかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 451,
+  "jp": "「……ない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 468,
+  "jp": "「つまりは、すべて拳児君の妄想……と」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,63 @@
+[
+ {
+  "id": "0b110040:0000",
+  "slots": [
+   0,
+   4
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「塚本、見なかったか？\nちょっとはぐれちまってよ……。\n多分、あっちの方行ったと思うんだが」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110040:0002",
+  "slots": [
+   2
+  ],
+  "offset": 104,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 113,
+  "jp": "「え、姉さんですか？\nさっき部室で会ってからは、\n見かけませんけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 188,
+  "jp": "「そうか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,254 @@
+[
+ {
+  "id": "0a104050:0000",
+  "slots": [
+   0,
+   6,
+   10,
+   14,
+   22,
+   31
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「大丈夫。これくらいじゃ、へこたれないわ。\nところでカレリン、夏休みはずっと練習なの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104050:0002",
+  "slots": [
+   2,
+   8,
+   12,
+   16,
+   20,
+   26
+  ],
+  "offset": 101,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 110,
+  "jp": "「うん、試合も近いし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104050:0004",
+  "slots": [
+   4,
+   18,
+   24
+  ],
+  "offset": 137,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 146,
+  "jp": "「このクソ暑いのによくやるな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 181,
+  "jp": "「一日くらい休めないの？\n今度、みんなを誘ってプールにでも行こうかななんて、\n思ってるんだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 284,
+  "jp": "「ごめんなさい……。\n今、ちょうど追い込みの時期だから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 348,
+  "jp": "「そっか。\nでも、それだと今鳥君とあんまり会えないね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 406,
+  "jp": "「えっ、あの……その……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 437,
+  "jp": "「もう何度もデートしてるの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 472,
+  "jp": "「いえ、まだ、その……こ、声が大きい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 519,
+  "jp": "「ん、何の話をしてるんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 552,
+  "jp": "「な、なんでもないです」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 581,
+  "jp": "「そうそう、一般的な恋愛についてのお話」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 626,
+  "jp": "「恋愛か……難しい問題だな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 659,
+  "jp": "「そうですよね。私、そういうの苦手で……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104050:001c",
+  "slots": [
+   28
+  ],
+  "offset": 706,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104050:001d",
+  "slots": [
+   29
+  ],
+  "offset": 717,
+  "jp": "「もう、カレリンったら、じれったいなぁ……。\nここはわたしが一肌脱いであげなきゃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104050:001e",
+  "slots": [
+   30
+  ],
+  "offset": 807,
+  "jp": "デートの攻略法を伝授\n男心をアドバイス{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

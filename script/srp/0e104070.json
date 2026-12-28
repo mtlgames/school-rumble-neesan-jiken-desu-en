@@ -1,0 +1,163 @@
+[
+ {
+  "id": "0e104070:0000",
+  "slots": [
+   0,
+   10
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「……あの、やっぱりいいです」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104070:0002",
+  "slots": [
+   2,
+   6,
+   14
+  ],
+  "offset": 44,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 51,
+  "jp": "「ふっ……賢明な判断だね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104070:0004",
+  "slots": [
+   4,
+   8,
+   12
+  ],
+  "offset": 82,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 91,
+  "jp": "「えーっ、どうして？　八雲は知りたくないの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 142,
+  "jp": "「『Ｃｕｒｉｏｃｉｔｙ　ｋｉｌｌｅｄ　ｔｈｅ　\nＣａｔ』だよ、サラ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 214,
+  "jp": "「は、はあ……そうですか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 245,
+  "jp": "「サラ、どういう意味？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 274,
+  "jp": "「うーん……『好奇心は猫を殺す』つまり、世の中に\nは知らなくてもいいことがあるって意味」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 366,
+  "jp": "「そういうこと……ふふっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104070:0010",
+  "slots": [
+   16
+  ],
+  "offset": 397,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 408,
+  "jp": "「結局うやむやにされちゃった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

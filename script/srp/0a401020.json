@@ -1,0 +1,404 @@
+[
+ {
+  "id": "0a401020:0000",
+  "slots": [
+   0,
+   8,
+   16,
+   22,
+   26,
+   34,
+   38,
+   44,
+   48
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「カレーよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401020:0002",
+  "slots": [
+   2
+  ],
+  "offset": 28,
+  "jp": "【全員】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 37,
+  "jp": "「……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401020:0004",
+  "slots": [
+   4,
+   28
+  ],
+  "offset": 50,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 59,
+  "jp": "「犯人は……カレー？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401020:0006",
+  "slots": [
+   6,
+   14,
+   36,
+   40
+  ],
+  "offset": 86,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 93,
+  "jp": "「天満……一体どういう推理をしてしまったの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 144,
+  "jp": "「あのね、カレーがこの地球上をカレーだらけにしてし\nまおうと企んでるの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401020:000a",
+  "slots": [
+   10,
+   24,
+   32,
+   42,
+   46
+  ],
+  "offset": 222,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 231,
+  "jp": "「……な、なに言ってるの？　このコは」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401020:000c",
+  "slots": [
+   12,
+   20,
+   30
+  ],
+  "offset": 274,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 283,
+  "jp": "「烏丸が消えたショックが大きすぎたのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 330,
+  "jp": "「……で？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 347,
+  "jp": "「烏丸君はその手先として誘拐されたのよ！\nなんたって、烏丸君は大のカレー好きだもんね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401020:0012",
+  "slots": [
+   18
+  ],
+  "offset": 439,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 450,
+  "jp": "「カレーの陰謀に利用される前に、必ずわたしが捜し出\nしてみせるわ、烏丸君！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 532,
+  "jp": "「で、その犯人のカレーはどうやれば\n捕まえられんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401020:0017",
+  "slots": [
+   23
+  ],
+  "offset": 590,
+  "jp": "「え？　それは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401020:0019",
+  "slots": [
+   25
+  ],
+  "offset": 615,
+  "jp": "「そうよ、犯人ったって『人』じゃなくて『カレー』な\nんでしょ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401020:001b",
+  "slots": [
+   27
+  ],
+  "offset": 683,
+  "jp": "「え、えとね、それはその……カレー星人てのがいてね\nその母船に行って……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401020:001d",
+  "slots": [
+   29
+  ],
+  "offset": 761,
+  "jp": "「姉さん、無理しないで……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401020:001f",
+  "slots": [
+   31
+  ],
+  "offset": 794,
+  "jp": "「な、現実的じゃないだろ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401020:0021",
+  "slots": [
+   33
+  ],
+  "offset": 827,
+  "jp": "「あ～あ、天満の変な妄想に付き合ってないでデートに\nでも行こうかしら」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401020:0023",
+  "slots": [
+   35
+  ],
+  "offset": 901,
+  "jp": "「あ～ん、待ってよ愛理ちゃーん！\nもうちょっとで犯人わかりそうなんだから～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401020:0025",
+  "slots": [
+   37
+  ],
+  "offset": 983,
+  "jp": "「そうでもなさそうだけど」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401020:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1014,
+  "jp": "「ううん、もうちょっとなのよ！\nカレーがらみだってことは間違いないんだから！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401020:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1096,
+  "jp": "「まぁ、そこだけは間違っていないみたいね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401020:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1143,
+  "jp": "「カレーがらみなら、カレー職人とかじゃーないのー？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401020:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1200,
+  "jp": "「それだあ～～～！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401020:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1227,
+  "jp": "「え？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401020:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1240,
+  "jp": "「愛理ちゃん、でかした！！\n犯人はカレー職人よ！　間違いないわ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

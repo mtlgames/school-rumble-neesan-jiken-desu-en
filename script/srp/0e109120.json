@@ -1,0 +1,462 @@
+[
+ {
+  "id": "0e109120:0000",
+  "slots": [
+   0,
+   24,
+   32,
+   62
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「……やっぱり、高野先輩が言っていた通りこのまま\nにしておいた方がいいかも」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:0002",
+  "slots": [
+   2,
+   6,
+   8,
+   12,
+   16,
+   28,
+   36,
+   40,
+   46,
+   52,
+   58
+  ],
+  "offset": 91,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:0003",
+  "slots": [
+   3
+  ],
+  "offset": 100,
+  "jp": "「しばらく起きそうにないから、このまま寝かせてお\nいてあげよ、サラ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:0004",
+  "slots": [
+   4,
+   10,
+   20,
+   44,
+   50,
+   56
+  ],
+  "offset": 172,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:0005",
+  "slots": [
+   5
+  ],
+  "offset": 181,
+  "jp": "「うん、そうだね。冬じゃないから、凍死する心配も\nないしね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:0007",
+  "slots": [
+   7,
+   53
+  ],
+  "offset": 245,
+  "jp": "「う、うん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:0009",
+  "slots": [
+   9
+  ],
+  "offset": 266,
+  "jp": "「一応、花井先輩が部室にいることを刑部先生に報告\nしてから、帰ろう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:000b",
+  "slots": [
+   11
+  ],
+  "offset": 338,
+  "jp": "「うん、そうだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:000d",
+  "slots": [
+   13
+  ],
+  "offset": 363,
+  "jp": "「サラ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:000e",
+  "slots": [
+   14
+  ],
+  "offset": 382,
+  "jp": "【？？？】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:000f",
+  "slots": [
+   15
+  ],
+  "offset": 393,
+  "jp": "「ヤークーモーン……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:0011",
+  "slots": [
+   17
+  ],
+  "offset": 420,
+  "jp": "「は、花井先輩……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:0012",
+  "slots": [
+   18,
+   22,
+   26,
+   30,
+   34,
+   38,
+   42,
+   48,
+   54,
+   60
+  ],
+  "offset": 447,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:0013",
+  "slots": [
+   19
+  ],
+  "offset": 456,
+  "jp": "「ヤークーモーン……どーこーだぁぁぁ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:0015",
+  "slots": [
+   21
+  ],
+  "offset": 503,
+  "jp": "「で、出たぁぁぁっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:0017",
+  "slots": [
+   23
+  ],
+  "offset": 532,
+  "jp": "「……ぬ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:0019",
+  "slots": [
+   25
+  ],
+  "offset": 549,
+  "jp": "「あっ……眼が合っちゃった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:001b",
+  "slots": [
+   27
+  ],
+  "offset": 586,
+  "jp": "「そこにいたのかぁ、ヤ・ク・モン♪」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:001d",
+  "slots": [
+   29
+  ],
+  "offset": 627,
+  "jp": "「あ、あの……おはようございます」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:001f",
+  "slots": [
+   31
+  ],
+  "offset": 666,
+  "jp": "「ああ、おはよう、八雲君」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:0021",
+  "slots": [
+   33
+  ],
+  "offset": 697,
+  "jp": "「よかった……花井先輩、元に戻って……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:0023",
+  "slots": [
+   35
+  ],
+  "offset": 742,
+  "jp": "「……じゃあ、さっきの続きをしようか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:0025",
+  "slots": [
+   37
+  ],
+  "offset": 787,
+  "jp": "「えっ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:0027",
+  "slots": [
+   39
+  ],
+  "offset": 806,
+  "jp": "「さあ、八雲君！！　今再び、僕のあふれんばかりの\n愛を、その身体で受け止めて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:0029",
+  "slots": [
+   41
+  ],
+  "offset": 892,
+  "jp": "「──きゃっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:002b",
+  "slots": [
+   43
+  ],
+  "offset": 915,
+  "jp": "「……ん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:002d",
+  "slots": [
+   45
+  ],
+  "offset": 932,
+  "jp": "「八雲っ！　早く逃げてっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:002f",
+  "slots": [
+   47
+  ],
+  "offset": 965,
+  "jp": "「サ、サラ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:0031",
+  "slots": [
+   49
+  ],
+  "offset": 986,
+  "jp": "「な、何をするんだね、サラ君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1023,
+  "jp": "「話がややこしくなる前に、早く……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1066,
+  "jp": "「離したまえ、サラ君。僕はだな、八雲君に用が……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1121,
+  "jp": "「先輩、そんなつれないこと言わないで、私とお話し\nましょうよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:003b",
+  "slots": [
+   59
+  ],
+  "offset": 1187,
+  "jp": "「えっと……お先に失礼します……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:003d",
+  "slots": [
+   61
+  ],
+  "offset": 1228,
+  "jp": "「ああっ、待ちたまえ、八雲君……！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109120:003f",
+  "slots": [
+   63
+  ],
+  "offset": 1271,
+  "jp": "「ごめんね、サラ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

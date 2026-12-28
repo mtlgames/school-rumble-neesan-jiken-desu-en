@@ -1,0 +1,128 @@
+[
+ {
+  "id": "0d404040:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   15
+  ],
+  "offset": 0,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「話し合うためにも、一度ねじ伏せねーとな。\nだが、こいつのアマレス技を見極められなければ、勝機\nはない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404040:0002",
+  "slots": [
+   2,
+   6,
+   10
+  ],
+  "offset": 120,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 129,
+  "jp": "「やあぁぁぁぁぁぁっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 160,
+  "jp": "「なんのっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 179,
+  "jp": "「甘い！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 194,
+  "jp": "「か、かわすだけで精一杯だ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 231,
+  "jp": "「やりますね、周防さん。私の技をかわすなんて。\nだけど、逃げてばかりじゃ、私には勝てませんよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 329,
+  "jp": "「くっ、言ってくれるじゃんか……。\nあんまり気が進まないんだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404040:000e",
+  "slots": [
+   14
+  ],
+  "offset": 403,
+  "jp": "闘志に火がついた\n平和的に話し合いたい{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

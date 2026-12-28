@@ -1,0 +1,638 @@
+[
+ {
+  "id": "0e506110:0000",
+  "slots": [
+   0,
+   44,
+   54,
+   64,
+   85
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「とにかくここは一度落ち着こう、みんな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0002",
+  "slots": [
+   2,
+   34,
+   40,
+   52,
+   56,
+   60
+  ],
+  "offset": 54,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0003",
+  "slots": [
+   3
+  ],
+  "offset": 63,
+  "jp": "「ああ、周防の言うとおり、今回の一連の事件を\nもう一度整理してみよう。\n新たな発見があるかもしれん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0004",
+  "slots": [
+   4,
+   26,
+   66,
+   82
+  ],
+  "offset": 166,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0005",
+  "slots": [
+   5
+  ],
+  "offset": 177,
+  "jp": "「その通りだ。こういうときは原点に戻って、\n全体を見直す必要があるよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0006",
+  "slots": [
+   6,
+   10,
+   14,
+   18,
+   22,
+   28,
+   32,
+   38,
+   42,
+   46,
+   50,
+   58,
+   62,
+   68,
+   72,
+   76,
+   80
+  ],
+  "offset": 253,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0007",
+  "slots": [
+   7
+  ],
+  "offset": 262,
+  "jp": "「えっとじゃあ、これまで被害に遭ったのは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0008",
+  "slots": [
+   8,
+   12,
+   16,
+   24,
+   30
+  ],
+  "offset": 313,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0009",
+  "slots": [
+   9
+  ],
+  "offset": 322,
+  "jp": "「烏丸君、今鳥君、それにヒゲ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:000b",
+  "slots": [
+   11
+  ],
+  "offset": 361,
+  "jp": "「この三人に何か共通することは？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:000d",
+  "slots": [
+   13
+  ],
+  "offset": 400,
+  "jp": "「三人とも男……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:000f",
+  "slots": [
+   15
+  ],
+  "offset": 423,
+  "jp": "「……そうよ！　それよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0011",
+  "slots": [
+   17
+  ],
+  "offset": 454,
+  "jp": "「な、なによ天満、いきなり」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0013",
+  "slots": [
+   19
+  ],
+  "offset": 487,
+  "jp": "「三人の共通点は同じクラスの男子……ということは」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0014",
+  "slots": [
+   20,
+   48,
+   70,
+   74,
+   78
+  ],
+  "offset": 542,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0015",
+  "slots": [
+   21
+  ],
+  "offset": 551,
+  "jp": "「ということは……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0017",
+  "slots": [
+   23
+  ],
+  "offset": 578,
+  "jp": "「この次襲われるのは、わたしたちのクラスの\n男子だってことよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0019",
+  "slots": [
+   25
+  ],
+  "offset": 646,
+  "jp": "「うっ……なんかいきなり説得力ある意見が出たわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:001b",
+  "slots": [
+   27
+  ],
+  "offset": 701,
+  "jp": "「そ、そうかな……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:001d",
+  "slots": [
+   29
+  ],
+  "offset": 728,
+  "jp": "「そして、この中で\nいまだに襲われていない男子は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:001f",
+  "slots": [
+   31
+  ],
+  "offset": 786,
+  "jp": "「ま、まさか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0021",
+  "slots": [
+   33
+  ],
+  "offset": 809,
+  "jp": "「……そう、花井君、あなたなのよ──！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0023",
+  "slots": [
+   35
+  ],
+  "offset": 856,
+  "jp": "「な、なんだってぇぇぇ──っ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0024",
+  "slots": [
+   36
+  ],
+  "offset": 895,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0025",
+  "slots": [
+   37
+  ],
+  "offset": 904,
+  "jp": "「しっかりしろ、花井！　傷は浅いぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0027",
+  "slots": [
+   39
+  ],
+  "offset": 947,
+  "jp": "「……となれば、わたしたちの取るべき作戦は、\nただひとつ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1009,
+  "jp": "「そ、それはいったいなんだと言うんだ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1056,
+  "jp": "「つまり……花井君をおとりにして、\n犯行現場を抑えるのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1120,
+  "jp": "「おおっ！　冴えてるじゃん、塚本！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1161,
+  "jp": "「ふっふっふ……ここで汚名挽回よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1200,
+  "jp": "「姉さん。それは『汚名返上』だよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1239,
+  "jp": "「というわけで花井君、おとりになってね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1284,
+  "jp": "「断る！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1299,
+  "jp": "「早っ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1316,
+  "jp": "「この花井春樹、おめおめと\nおとりになるなど\n末代までの恥を自ら進んで受けたくない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:003b",
+  "slots": [
+   59
+  ],
+  "offset": 1405,
+  "jp": "「えーっ、そんなぁ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:003d",
+  "slots": [
+   61
+  ],
+  "offset": 1432,
+  "jp": "「そんなにおとりが必要なら、他の男子を\n呼べばいいではないか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:003f",
+  "slots": [
+   63
+  ],
+  "offset": 1498,
+  "jp": "「でも、でも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0041",
+  "slots": [
+   65
+  ],
+  "offset": 1521,
+  "jp": "「着眼点はよかったんだけどねぇ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0043",
+  "slots": [
+   67
+  ],
+  "offset": 1562,
+  "jp": "「たしかに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0045",
+  "slots": [
+   69
+  ],
+  "offset": 1583,
+  "jp": "「ねぇねぇ、八雲、八雲」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0047",
+  "slots": [
+   71
+  ],
+  "offset": 1612,
+  "jp": "「はい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0049",
+  "slots": [
+   73
+  ],
+  "offset": 1625,
+  "jp": "「ねぇ、八雲からも花井君にお願いしてみてよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:004b",
+  "slots": [
+   75
+  ],
+  "offset": 1674,
+  "jp": "「わ、私が？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:004d",
+  "slots": [
+   77
+  ],
+  "offset": 1693,
+  "jp": "「きっと八雲のお願いなら、花井君だって\nウンって言ってくれると思うんだ。だから……ね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:004f",
+  "slots": [
+   79
+  ],
+  "offset": 1785,
+  "jp": "「でも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0051",
+  "slots": [
+   81
+  ],
+  "offset": 1802,
+  "jp": "「困っているお姉ちゃんを助けて……お願いっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0053",
+  "slots": [
+   83
+  ],
+  "offset": 1851,
+  "jp": "「姉さんからのお願い……どうしよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506110:0054",
+  "slots": [
+   84
+  ],
+  "offset": 1892,
+  "jp": "お願いする\nお願いしない{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

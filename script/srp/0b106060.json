@@ -1,0 +1,189 @@
+[
+ {
+  "id": "0b106060:0000",
+  "slots": [
+   0,
+   2,
+   20
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「塚本……\n烏丸はそんな繊細な神経の持ち主じゃないと思うぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 73,
+  "jp": "「つーか、神経自体がないような……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106060:0004",
+  "slots": [
+   4,
+   6,
+   14,
+   18
+  ],
+  "offset": 114,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 123,
+  "jp": "「そんなことないよ！\n烏丸君はああ見えて、デリケートな人なんだから！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 197,
+  "jp": "「それに……\nクラスメートにそんなヒドイこと言うなんて、\nわたしは好きじゃないな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106060:0008",
+  "slots": [
+   8,
+   10
+  ],
+  "offset": 282,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 293,
+  "jp": "「しまったぁ！\n天満ちゃんは、人の悪口が嫌いだった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 353,
+  "jp": "「……にしても、\nそんなムキにならなくても……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106060:000c",
+  "slots": [
+   12,
+   16
+  ],
+  "offset": 405,
+  "jp": "【姉ヶ崎】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 416,
+  "jp": "「はーい！\n塚本さん、いいですかー？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 458,
+  "jp": "「はいっ、姉ヶ崎先生」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 485,
+  "jp": "「わたしはハリオの意見に賛成でーす」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 526,
+  "jp": "「えっ！？\nこれで多数決、２対１……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 570,
+  "jp": "「俺の意見に賛同してくれるのは\nありがたいッスけど……\n根拠はあるんッスか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

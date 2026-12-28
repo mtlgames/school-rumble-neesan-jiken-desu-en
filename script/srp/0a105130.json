@@ -1,0 +1,239 @@
+[
+ {
+  "id": "0a105130:0000",
+  "slots": [
+   0,
+   14,
+   18,
+   22
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105130:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「んじゃ、そろそろ行くか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105130:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   20
+  ],
+  "offset": 40,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105130:0003",
+  "slots": [
+   3
+  ],
+  "offset": 49,
+  "jp": "「捜査再開！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105130:0004",
+  "slots": [
+   4,
+   8
+  ],
+  "offset": 68,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105130:0005",
+  "slots": [
+   5
+  ],
+  "offset": 75,
+  "jp": "「いってらっしゃい。気をつけて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105130:0007",
+  "slots": [
+   7
+  ],
+  "offset": 112,
+  "jp": "「え、晶ちゃんは行かないの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105130:0009",
+  "slots": [
+   9
+  ],
+  "offset": 145,
+  "jp": "「私は本部に残るわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105130:000b",
+  "slots": [
+   11
+  ],
+  "offset": 170,
+  "jp": "「了解。\nじゃあ、わたしと播磨君は聞き込みに行くね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105130:000c",
+  "slots": [
+   12,
+   16,
+   24
+  ],
+  "offset": 226,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105130:000d",
+  "slots": [
+   13
+  ],
+  "offset": 235,
+  "jp": "「播磨さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105130:000f",
+  "slots": [
+   15
+  ],
+  "offset": 256,
+  "jp": "「ん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105130:0011",
+  "slots": [
+   17
+  ],
+  "offset": 269,
+  "jp": "「姉さんをよろしくお願いします」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105130:0013",
+  "slots": [
+   19
+  ],
+  "offset": 306,
+  "jp": "「任せとけ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105130:0015",
+  "slots": [
+   21
+  ],
+  "offset": 323,
+  "jp": "「それじゃあ、行ってくるね～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105130:0017",
+  "slots": [
+   23
+  ],
+  "offset": 358,
+  "jp": "「ケーキ、うまかったぜ。\nじゃあな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105130:0019",
+  "slots": [
+   25
+  ],
+  "offset": 402,
+  "jp": "「気をつけて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105130:001a",
+  "slots": [
+   26
+  ],
+  "offset": 425,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105130:001b",
+  "slots": [
+   27
+  ],
+  "offset": 434,
+  "jp": "「いってらっしゃい～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

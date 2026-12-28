@@ -1,0 +1,177 @@
+[
+ {
+  "id": "0e110010:0000",
+  "slots": [
+   0,
+   20
+  ],
+  "offset": 0,
+  "jp": "私は逃亡者",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110010:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 20,
+  "jp": "「はあ、はあ、はあ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110010:0003",
+  "slots": [
+   3,
+   5,
+   7,
+   11,
+   15,
+   17
+  ],
+  "offset": 49,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 60,
+  "jp": "「どうして私、こんなに必死に逃げているんだろ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 117,
+  "jp": "「花井先輩の気持ちが私に見えるっていうことは、\n少なからず好意を持ってくれているんだろうし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 217,
+  "jp": "「本当はすごくいい人なのかも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110010:0009",
+  "slots": [
+   9,
+   13
+  ],
+  "offset": 256,
+  "jp": "【？？？】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 267,
+  "jp": "「八雲くーん！　どこだ？　どこにいる～！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 316,
+  "jp": "「でも、やっぱり……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 343,
+  "jp": "「我がいとしの八雲君～！　どこにいるんだ～！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 396,
+  "jp": "「この先は昇降口だけど……二方向に分かれている……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 453,
+  "jp": "「どっちから行こう……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110010:0013",
+  "slots": [
+   19
+  ],
+  "offset": 484,
+  "jp": "右へ曲がる\n左へ曲がる{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

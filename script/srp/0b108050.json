@@ -1,0 +1,453 @@
+[
+ {
+  "id": "0b108050:0000",
+  "slots": [
+   0,
+   4,
+   6,
+   18,
+   20,
+   24,
+   30,
+   34,
+   42,
+   44,
+   48,
+   50,
+   62
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「うん！　播磨君の言うとおりだ。\n一度や二度の失敗でメゲてちゃ、ダメだよね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:0002",
+  "slots": [
+   2,
+   22,
+   26,
+   28,
+   32,
+   36,
+   46,
+   60,
+   64
+  ],
+  "offset": 91,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 100,
+  "jp": "「そうだぜ、塚本。\n正確に言やぁ、四度の失敗くらいで……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 162,
+  "jp": "「も～～～っ！\n播磨君ってば、キッチリ数えないでよ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 220,
+  "jp": "「イジワル言うと、助手をクビにしちゃうゾ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:0008",
+  "slots": [
+   8,
+   10,
+   12,
+   14,
+   16,
+   38,
+   40,
+   52,
+   54,
+   56,
+   58
+  ],
+  "offset": 269,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 280,
+  "jp": "「うぉ～～～っ！　可愛いすぎるぜコンチクショー！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 335,
+  "jp": "「天満ちゃん、君はもう逮捕してるぜ……\n俺のハートをな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 397,
+  "jp": "「にしても、\nなんかイイ雰囲気じゃねーか、これって？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 455,
+  "jp": "「そういや、聞いたことがあるぜ……。\n深く傷ついた女は、\n励ましてくれる男に惚れるって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 546,
+  "jp": "「つーことは、\n天満ちゃんはもう、俺にメロメロモードかよ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 612,
+  "jp": "「播磨く～～～ん♪\nわたし、やっと本当の気持ちに気づいたの～～～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 682,
+  "jp": "「あなたが好き～～～っ！\nむしろ大好き～～～っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 736,
+  "jp": "「塚本、俺もだぜ！\nさあ、この胸に飛び込んでくるんだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 796,
+  "jp": "「あはははは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:001b",
+  "slots": [
+   27,
+   29
+  ],
+  "offset": 819,
+  "jp": "「わはははは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:001f",
+  "slots": [
+   31
+  ],
+  "offset": 842,
+  "jp": "「おーい、播磨くーん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:0021",
+  "slots": [
+   33
+  ],
+  "offset": 871,
+  "jp": "「……っと！\nど、どうしたんだ、塚本！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:0023",
+  "slots": [
+   35
+  ],
+  "offset": 917,
+  "jp": "「どうした……は播磨君の方だよ。\nなにか面白いことでもあったの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:0025",
+  "slots": [
+   37
+  ],
+  "offset": 987,
+  "jp": "「あっ、いや……その……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1018,
+  "jp": "「し、しまった～～～！\n塚本の前で、惚けたツラ見せちまったぜ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1088,
+  "jp": "「せっかくポイント稼いでたのに……\nチクショー！　これで台無しだよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1162,
+  "jp": "「よく分からないけど、\n播磨君、すっごく幸せそうな顔してたね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1230,
+  "jp": "「もしかして、\n好きな人のことでも考えてたのかなぁ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1292,
+  "jp": "「か、からかうんじゃねーよ……ったく！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1337,
+  "jp": "「ふふっ……さっきのお返しだよ～♪」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1378,
+  "jp": "「でも、播磨君が好きな人って、\nちょっと気になるかも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1440,
+  "jp": "「うっ……！？\n気になるって……天満ちゃん、\n俺の気持ちを探ってるのか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1519,
+  "jp": "「間違いねぇ、あの目は確かにこう語ってた……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1570,
+  "jp": "「播磨君の好きな人って、もしかして私？\nでも、そんなこと直接聞けないし……ってな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:003b",
+  "slots": [
+   59
+  ],
+  "offset": 1658,
+  "jp": "「オッケー！\n俺の気持ちを伝えるぜ、天満ちゃん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:003d",
+  "slots": [
+   61
+  ],
+  "offset": 1714,
+  "jp": "「塚本、実は俺……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:003f",
+  "slots": [
+   63
+  ],
+  "offset": 1739,
+  "jp": "「播磨く～ん！\nわたし、先に教室に戻ってるから～～～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108050:0041",
+  "slots": [
+   65
+  ],
+  "offset": 1797,
+  "jp": "「……なにやってんだ、俺？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

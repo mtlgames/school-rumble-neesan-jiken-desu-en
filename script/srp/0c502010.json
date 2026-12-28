@@ -1,0 +1,556 @@
+[
+ {
+  "id": "0c502010:0000",
+  "slots": [
+   0,
+   68,
+   69
+  ],
+  "offset": 0,
+  "jp": "塚本家を訪問",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:0001",
+  "slots": [
+   1,
+   5,
+   11,
+   21,
+   43,
+   47,
+   51,
+   57,
+   61,
+   65
+  ],
+  "offset": 13,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 22,
+  "jp": "「おじゃましまーす」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:0003",
+  "slots": [
+   3,
+   7,
+   41,
+   55
+  ],
+  "offset": 47,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 58,
+  "jp": "「あ、みんなの靴……キチンと並んでるわね。\nきっと八雲が揃えたんだわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 132,
+  "jp": "「みんなは居間かな……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 163,
+  "jp": "{T:E5818080}「天満ったら大丈夫かしら……。\nもし万が一……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:0009",
+  "slots": [
+   9,
+   13,
+   17,
+   45,
+   49,
+   53,
+   59,
+   63
+  ],
+  "offset": 223,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 232,
+  "jp": "「あっ、愛理ちゃーん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 261,
+  "jp": "「て、天満……！？\nげ……元気そうね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 305,
+  "jp": "「ごめーん。\nちょっと気がドーテンしちゃって～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:000f",
+  "slots": [
+   15,
+   29
+  ],
+  "offset": 357,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 366,
+  "jp": "「ちょうど今、目ぇ覚ましたとこなんだ。\n播磨が運んでくれたんで助かったよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 444,
+  "jp": "「播磨君、その節はどーもお世話になりました！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:0013",
+  "slots": [
+   19
+  ],
+  "offset": 495,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 504,
+  "jp": "「い……いや……。\nどってことねぇよ……あれぐれー……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 564,
+  "jp": "「そう……良かったわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:0017",
+  "slots": [
+   23,
+   27,
+   33
+  ],
+  "offset": 591,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 600,
+  "jp": "{T:E6818080}「オレ、見てー番組あんだけど～」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:0019",
+  "slots": [
+   25,
+   35
+  ],
+  "offset": 645,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 654,
+  "jp": "「ちょっとは遠慮しろ、今鳥！\n八雲君のお宅にお邪魔してるとゆーことを\nゆめゆめ忘れるべからずだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 755,
+  "jp": "「ちっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 768,
+  "jp": "「おい、花井の言う通りだぞ。\nまー、ちょっと偏った理屈だけどな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:001f",
+  "slots": [
+   31,
+   39
+  ],
+  "offset": 836,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 845,
+  "jp": "「あの……見て下さって結構です。\n他の部屋にもテレビありますから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 919,
+  "jp": "「わ～い」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 934,
+  "jp": "「しょーがないテレビッ子だな。\nいちおー僕が見張ってやる！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:0025",
+  "slots": [
+   37
+  ],
+  "offset": 998,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 1005,
+  "jp": "「お茶の仕度、手伝おうか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 1038,
+  "jp": "「あ、助かります。高野先輩……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:002a",
+  "slots": [
+   42
+  ],
+  "offset": 1075,
+  "jp": "{T:E7818080}「……さっきのこと……謝らないと……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:002c",
+  "slots": [
+   44
+  ],
+  "offset": 1126,
+  "jp": "「あの……天満」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:002e",
+  "slots": [
+   46
+  ],
+  "offset": 1147,
+  "jp": "「なに？　愛理ちゃん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:0030",
+  "slots": [
+   48
+  ],
+  "offset": 1174,
+  "jp": "「……さっきは子どもみたいなコト言って……\nごめんなさい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:0032",
+  "slots": [
+   50
+  ],
+  "offset": 1238,
+  "jp": "「え？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:0034",
+  "slots": [
+   52
+  ],
+  "offset": 1251,
+  "jp": "「だから……カレー屋さん調べて歩くのが\nいやだなんて、わがまま言ったこと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:0036",
+  "slots": [
+   54
+  ],
+  "offset": 1333,
+  "jp": "「……あー、そー言えばそーだっけ？\nえへへ。それ、忘れてたよォ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:0038",
+  "slots": [
+   56
+  ],
+  "offset": 1401,
+  "jp": "「え……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:003a",
+  "slots": [
+   58
+  ],
+  "offset": 1418,
+  "jp": "「えっと……\n{T:E8818080}ちゃんと謝ってなかったと思うから\n……ご、ごめんなさい」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:003c",
+  "slots": [
+   60
+  ],
+  "offset": 1499,
+  "jp": "「やーだなぁ。\nぜんぜん気にしてないわよ！\n友だちじゃなーい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:003e",
+  "slots": [
+   62
+  ],
+  "offset": 1564,
+  "jp": "「天満……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:0040",
+  "slots": [
+   64
+  ],
+  "offset": 1581,
+  "jp": "「あっ、そーだ！\n愛理ちゃんが出て行った時、すっごく\n雨が降ってたでしょ。濡れなかった？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:0042",
+  "slots": [
+   66
+  ],
+  "offset": 1674,
+  "jp": "「えっとね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502010:0043",
+  "slots": [
+   67
+  ],
+  "offset": 1695,
+  "jp": "濡れたけど悪いのは自分\nもう少しいれば良かった\n傘を買ったから平気{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

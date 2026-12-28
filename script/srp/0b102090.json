@@ -1,0 +1,139 @@
+[
+ {
+  "id": "0b102090:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   8,
+   12
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b102090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「もちろん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b102090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 28,
+  "jp": "「待っててね、烏丸君！\n絶対に犯人を見つけ出すからっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b102090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 88,
+  "jp": "「さぁ、播磨君！\n捜査を始めようっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b102090:0006",
+  "slots": [
+   6,
+   14
+  ],
+  "offset": 130,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b102090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 141,
+  "jp": "「はっ！　そ、そうか……！\n二人で捜査、それすなわち、二人でデート！\nこのチャンス……絶対モノにしてみせる！\nそしてあわよくば告白を……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b102090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 283,
+  "jp": "「播磨君？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b102090:000a",
+  "slots": [
+   10
+  ],
+  "offset": 300,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b102090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 309,
+  "jp": "「おう！\n行くぜ、塚本！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b102090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 339,
+  "jp": "「うん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b102090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 354,
+  "jp": "「こうして、俺たちの初デートが始まった！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

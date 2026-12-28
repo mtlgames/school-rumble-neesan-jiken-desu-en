@@ -1,0 +1,87 @@
+[
+ {
+  "id": "0b305030:0000",
+  "slots": [
+   0,
+   6
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「ノリノリで決めるぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305030:0002",
+  "slots": [
+   2
+  ],
+  "offset": 40,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 49,
+  "jp": "「そうだな、また遊びに来ようぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305030:0004",
+  "slots": [
+   4
+  ],
+  "offset": 86,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 95,
+  "jp": "「いいの！？　やったー！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 126,
+  "jp": "「喜んでくれている……！\n天満ちゃんが、俺の一言で、\nこんなにもはしゃいで……！\n播磨拳児、我が人生に一片の悔い無し！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

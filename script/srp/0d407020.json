@@ -1,0 +1,111 @@
+[
+ {
+  "id": "0d407020:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「とうとう、塚本まで犠牲になったのか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407020:0002",
+  "slots": [
+   2
+  ],
+  "offset": 56,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 65,
+  "jp": "「ぎ、犠牲だと……！？\n何かあるとは思っていたが、てん……いや塚本は、悪党\nどもの悪巧みに巻き込まれていたのか……可哀想に」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407020:0004",
+  "slots": [
+   4,
+   8
+  ],
+  "offset": 192,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 203,
+  "jp": "「悪党どもって誰だよ、悪党どもって！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407020:0006",
+  "slots": [
+   6
+  ],
+  "offset": 246,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 255,
+  "jp": "「おのれ、悪党め！　八雲君の大切な家族を手にかける\nとは、許せん、許せんぞ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 339,
+  "jp": "「だから、誰が悪党なんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

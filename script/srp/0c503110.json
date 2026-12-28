@@ -1,0 +1,267 @@
+[
+ {
+  "id": "0c503110:0000",
+  "slots": [
+   0,
+   30
+  ],
+  "offset": 0,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503110:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「身近なトコで見繕っておくか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503110:0002",
+  "slots": [
+   2,
+   8,
+   18,
+   24,
+   32
+  ],
+  "offset": 50,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503110:0003",
+  "slots": [
+   3
+  ],
+  "offset": 59,
+  "jp": "「じゃー犯人は美琴で」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503110:0004",
+  "slots": [
+   4,
+   12,
+   16,
+   22,
+   28
+  ],
+  "offset": 86,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503110:0005",
+  "slots": [
+   5
+  ],
+  "offset": 95,
+  "jp": "「何だ～？\nやる気なさそーな言い方だなー。\nま、とりあえず……\nえー、あたしかよー！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503110:0006",
+  "slots": [
+   6,
+   10,
+   14,
+   20,
+   26
+  ],
+  "offset": 185,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503110:0007",
+  "slots": [
+   7
+  ],
+  "offset": 194,
+  "jp": "「残念ながら違うわ……。\nでも、どうしてそー思ったの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503110:0009",
+  "slots": [
+   9
+  ],
+  "offset": 254,
+  "jp": "「え？\nべ、別に理由なんて考えてないわよ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503110:000b",
+  "slots": [
+   11
+  ],
+  "offset": 302,
+  "jp": "「惜しいけど違うわね。\n確かに美コちゃんは被疑者の一人だったの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503110:000d",
+  "slots": [
+   13
+  ],
+  "offset": 370,
+  "jp": "「えっ！？\nい、今のはマジ驚いたぞ。\nどーしてあたしが被疑者なんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503110:000f",
+  "slots": [
+   15
+  ],
+  "offset": 443,
+  "jp": "「この犯行にはある程度、体力が必要よ。\nその点で美コちゃんはピッタリ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503110:0011",
+  "slots": [
+   17
+  ],
+  "offset": 519,
+  "jp": "「えー……それだけ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503110:0013",
+  "slots": [
+   19
+  ],
+  "offset": 550,
+  "jp": "「じゃあ……美琴が真犯人じゃないって\n断定できる理由は？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503110:0015",
+  "slots": [
+   21
+  ],
+  "offset": 612,
+  "jp": "「美コちゃんは今日、学校に行ってない！\n行かないと烏丸君を襲うことは不可能！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503110:0017",
+  "slots": [
+   23
+  ],
+  "offset": 694,
+  "jp": "「た、確かに行ってはいねーな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503110:0019",
+  "slots": [
+   25
+  ],
+  "offset": 733,
+  "jp": "「どーして登校してないって言えるの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503110:001b",
+  "slots": [
+   27
+  ],
+  "offset": 776,
+  "jp": "「だって今日わたし、\n学校で美コちゃんと会わなかったもん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503110:001d",
+  "slots": [
+   29
+  ],
+  "offset": 840,
+  "jp": "「え……まぁ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503110:001f",
+  "slots": [
+   31
+  ],
+  "offset": 863,
+  "jp": "「これ以上突っ込んでも意味なさそうね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503110:0021",
+  "slots": [
+   33
+  ],
+  "offset": 910,
+  "jp": "「えっと……じゃあ真犯人は……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

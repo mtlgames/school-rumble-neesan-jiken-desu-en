@@ -1,0 +1,70 @@
+[
+ {
+  "id": "00000000:0000",
+  "slots": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   9,
+   10
+  ],
+  "offset": 0,
+  "jp": "１章\n２章\n３章\n次へ{K}{L}",
+  "box": "debug",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "00000000:0004",
+  "slots": [
+   4
+  ],
+  "offset": 24,
+  "jp": "４章\n５章\n６章\n次へ{K}{L}",
+  "box": "debug",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "00000000:0008",
+  "slots": [
+   8
+  ],
+  "offset": 48,
+  "jp": "バストアップ鑑賞\nスタッフロール\n戻る{K}{L}",
+  "box": "debug",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "00000000:000b",
+  "slots": [
+   11
+  ],
+  "offset": 89,
+  "jp": "5人立ち{K}{L}",
+  "box": "debug",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "00000000:000c",
+  "slots": [
+   12
+  ],
+  "offset": 101,
+  "jp": "{W:80808080}{V:8A80}{K}{L}",
+  "box": "debug",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

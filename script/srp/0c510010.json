@@ -1,0 +1,212 @@
+[
+ {
+  "id": "0c510010:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "花井君散る",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510010:0001",
+  "slots": [
+   1,
+   7,
+   15
+  ],
+  "offset": 11,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 20,
+  "jp": "「ああっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510010:0003",
+  "slots": [
+   3,
+   11
+  ],
+  "offset": 39,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 48,
+  "jp": "「うっ……まさか、こんな！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510010:0005",
+  "slots": [
+   5,
+   19
+  ],
+  "offset": 83,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 92,
+  "jp": "「は、花井君が……花井君が～っ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 129,
+  "jp": "「はっ……犯人は！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510010:0009",
+  "slots": [
+   9,
+   21
+  ],
+  "offset": 156,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 167,
+  "jp": "「怪しい人影はないわね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 200,
+  "jp": "「せっかく\nおとりになってもらったってのに、\nははっ……シャレにもならねぇ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510010:000d",
+  "slots": [
+   13,
+   17
+  ],
+  "offset": 279,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 286,
+  "jp": "「……これは？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 307,
+  "jp": "「晶！　ごめん、間に合わなかったわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 348,
+  "jp": "「それは私も同じよ。\nそれより……まず花井君の容態を確認しないと」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 418,
+  "jp": "「こここここは落ち着いて現場検証よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 461,
+  "jp": "「……どうしようかしら？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

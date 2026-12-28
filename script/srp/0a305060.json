@@ -1,0 +1,191 @@
+[
+ {
+  "id": "0a305060:0000",
+  "slots": [
+   0,
+   6,
+   12,
+   18
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「播磨君て……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305060:0002",
+  "slots": [
+   2,
+   8,
+   14,
+   22
+  ],
+  "offset": 30,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 39,
+  "jp": "「…………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305060:0004",
+  "slots": [
+   4,
+   10,
+   16,
+   20
+  ],
+  "offset": 56,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 65,
+  "jp": "「……………………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 90,
+  "jp": "「不思議くんだよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 115,
+  "jp": "「はあ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 130,
+  "jp": "「不思議くん……？？？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 159,
+  "jp": "「たまに考え込んでたり、と思ったら\n叫んだり、走り出したり、うずくまったり……\n想像もつかないコトを急にするんだよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 280,
+  "jp": "「そういうのを挙動不審っていうのね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 321,
+  "jp": "「挙動不審……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 342,
+  "jp": "「でも、そんな播磨君を見るのって\nとっても楽しかったりするんだよね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 418,
+  "jp": "「……塚本……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 439,
+  "jp": "「そういう見方ができるって、幸せなのかもね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

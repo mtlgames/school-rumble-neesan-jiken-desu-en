@@ -1,0 +1,126 @@
+[
+ {
+  "id": "0d406090:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「一条の相手で精一杯で、沢近に愚痴られたことなんか\n今の今まで忘れていたよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406090:0002",
+  "slots": [
+   2,
+   6,
+   10
+  ],
+  "offset": 91,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 100,
+  "jp": "「やっぱり……許してもらえないかしら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406090:0004",
+  "slots": [
+   4,
+   8,
+   12
+  ],
+  "offset": 147,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 156,
+  "jp": "「別に気にしてねーよ。\nってゆーか、ほとんど忘れてたし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 220,
+  "jp": "「な、何、それ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 245,
+  "jp": "「あ、いや……とにかく、あれだ。\n愚痴を聞くっていうのも、友達の特権ってヤツさ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 329,
+  "jp": "「調子いいのね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 350,
+  "jp": "「まぁな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

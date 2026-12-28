@@ -1,0 +1,154 @@
+[
+ {
+  "id": "0a108050:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   16
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「これは計画的犯行ね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108050:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   18
+  ],
+  "offset": 36,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 45,
+  "jp": "「どうして分かるんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 74,
+  "jp": "「死因が毒殺なら、前もって毒を用意しなきゃならない\nもの。\nまさか、いつも毒を持ち歩いているような人はいないだ\nろうし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 200,
+  "jp": "「なるほど、そうだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 227,
+  "jp": "「怪しい人間を見たって目撃証言もないし、きっと犯人\nはよっぽど綿密な計画を立てていたに違いないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 329,
+  "jp": "「てことは、犯人はかなり頭のいいヤツだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 376,
+  "jp": "「そうね。生徒の中にいるとしたら、きっと成績も優秀\nなはずだわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 444,
+  "jp": "「クラス委員の花井なんか怪しいんじゃねえか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 493,
+  "jp": "「花井君は成績優秀だけど、他にも頭のいい人はいるし\n先生が犯人だって可能性もあるから、彼に断定するこ\nとはできないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 614,
+  "jp": "「確かに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

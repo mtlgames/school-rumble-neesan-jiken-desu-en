@@ -1,0 +1,50 @@
+[
+ {
+  "id": "0b105070:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「悪いのは、見回りの教師だぜ。\nちゃんと確認すれば、\n烏丸のことにだって気づいただろうによ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105070:0002",
+  "slots": [
+   2
+  ],
+  "offset": 104,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 113,
+  "jp": "「それでも……。\nわたしがもう少し早起きしていれば……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

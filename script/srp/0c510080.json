@@ -1,0 +1,302 @@
+[
+ {
+  "id": "0c510080:0000",
+  "slots": [
+   0,
+   8,
+   12,
+   16,
+   22,
+   28
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「みんな、落ち着いて！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510080:0002",
+  "slots": [
+   2,
+   10
+  ],
+  "offset": 38,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 47,
+  "jp": "「うえ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510080:0004",
+  "slots": [
+   4,
+   24,
+   30
+  ],
+  "offset": 62,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 71,
+  "jp": "「ん……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510080:0006",
+  "slots": [
+   6,
+   18,
+   26
+  ],
+  "offset": 88,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 97,
+  "jp": "「ナンだ……俺はいつも冷静だぜ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 136,
+  "jp": "「よくゆーわね！\nえっと～……私たち、\nこんなに気持ちがバラバラになったら、\nいけないと思うの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 234,
+  "jp": "「そーよね、愛理ちゃん！\nそこでわたしの推理を……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 290,
+  "jp": "「え、いや、それは後程……。\nえー……一度みんなの意思統一を図って、\n物証捜しに取り組むというのは、どーかしら？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510080:000e",
+  "slots": [
+   14,
+   32
+  ],
+  "offset": 407,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 414,
+  "jp": "「あ、物証捜しは私が……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510080:0011",
+  "slots": [
+   17
+  ],
+  "offset": 445,
+  "jp": "「それをみんなでやるのよ。\nみんな今、気持ちが高ぶってるわ。\nそーゆー地道な作業に打ち込むことで、\n少し自分を取り戻せるんじゃないかしら」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510080:0013",
+  "slots": [
+   19
+  ],
+  "offset": 585,
+  "jp": "「なるほどな。しかし俺にはお嬢の方が\nよっぽど高ぶってるよーに見えるが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510080:0014",
+  "slots": [
+   20,
+   34
+  ],
+  "offset": 665,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510080:0015",
+  "slots": [
+   21
+  ],
+  "offset": 676,
+  "jp": "「ええ～っ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510080:0017",
+  "slots": [
+   23
+  ],
+  "offset": 699,
+  "jp": "「えっと……その物証捜しと一緒に\n今鳥君も捜しましょうよ。\n今いないでしょ、彼？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510080:0019",
+  "slots": [
+   25
+  ],
+  "offset": 784,
+  "jp": "「そーなんだよ！\nでもまーそのうち、帰って来るだろ。\n播磨もいるし、当面、男手には困らねーよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510080:001b",
+  "slots": [
+   27
+  ],
+  "offset": 881,
+  "jp": "「おう、頼りにしろや」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510080:001d",
+  "slots": [
+   29
+  ],
+  "offset": 908,
+  "jp": "「な……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510080:001f",
+  "slots": [
+   31
+  ],
+  "offset": 923,
+  "jp": "「で、どーする？\n物証捜し、するのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510080:0021",
+  "slots": [
+   33
+  ],
+  "offset": 967,
+  "jp": "「やりたい人、集まれ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510080:0023",
+  "slots": [
+   35
+  ],
+  "offset": 994,
+  "jp": "「……言わなきゃ良かったかも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

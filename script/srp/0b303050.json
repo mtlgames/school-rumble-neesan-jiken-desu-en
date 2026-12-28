@@ -1,0 +1,425 @@
+[
+ {
+  "id": "0b303050:0000",
+  "slots": [
+   0,
+   10,
+   12,
+   20,
+   28,
+   46,
+   52
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「塚本……いま助けてやるぜ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303050:0002",
+  "slots": [
+   2,
+   4,
+   36,
+   38,
+   40,
+   42,
+   54,
+   56,
+   58
+  ],
+  "offset": 46,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 57,
+  "jp": "「目標まで、距離３０……２０……１５……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 104,
+  "jp": "「つ、ついに……この瞬間が……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303050:0006",
+  "slots": [
+   6,
+   8,
+   14,
+   16,
+   18,
+   22,
+   24,
+   26,
+   30,
+   32,
+   34,
+   44,
+   48,
+   50
+  ],
+  "offset": 141,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 150,
+  "jp": "「ぷはぁ～～～っ！　苦しかったぁ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 193,
+  "jp": "「あ……播磨君……？\n大丈夫？　そんなトコに尻餅ついて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 257,
+  "jp": "「気にすんな……。\n軽く腰を抜かしただけだから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 313,
+  "jp": "「それより、塚本の方こそ大丈夫なのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 358,
+  "jp": "「わたしが……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 381,
+  "jp": "「…………？？？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 404,
+  "jp": "「あれれ……？　ここ、どこなの……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 447,
+  "jp": "「もしかして、何も覚えていないのかよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 492,
+  "jp": "「えーと……\nたしかわたし……ダイビングして……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 546,
+  "jp": "「あっ、思い出した！\n息が急に苦しくなって、海の水を飲んじゃったんだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 622,
+  "jp": "「それで……頭がボ～ッとしちゃって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303050:001d",
+  "slots": [
+   29
+  ],
+  "offset": 667,
+  "jp": "「ああ、気を失ったみてーだな。\nなかなか浮き上がってこないから、心配したぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303050:001f",
+  "slots": [
+   31
+  ],
+  "offset": 747,
+  "jp": "「そうだったんだ……。\n播磨君、わたしのこと助けてくれたんだね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303050:0021",
+  "slots": [
+   33
+  ],
+  "offset": 817,
+  "jp": "「心配させちゃって、ゴメンなさい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303050:0023",
+  "slots": [
+   35
+  ],
+  "offset": 860,
+  "jp": "「それから……播磨君、ありがとう……♪」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303050:0025",
+  "slots": [
+   37
+  ],
+  "offset": 905,
+  "jp": "「その無垢な笑顔は、俺だけに向けられたもの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303050:0027",
+  "slots": [
+   39
+  ],
+  "offset": 958,
+  "jp": "「俺はいま、世界一の幸せ者だぜ！\nこの一瞬だけは、\n天満ちゃんを独占してるんだからな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303050:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1049,
+  "jp": "「ま、ラッキーチャンスは逃しちまったが、\nそれはそれでよかったかもしれねぇ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303050:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1133,
+  "jp": "「やっぱ、フライングじゃ意味ねぇし。\nああいうことは、告白してからだろ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303050:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1211,
+  "jp": "「う～～～ん！　空気が美味しいよぉ♪」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303050:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1254,
+  "jp": "「本当に大丈夫か？　あまり無理すんなよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303050:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1303,
+  "jp": "「無理なんてしてないよ～。\n体力だけには自信があるんだから！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303050:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1369,
+  "jp": "「それじゃ、みんなのトコに戻ろうか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303050:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1412,
+  "jp": "「ああ、そうだな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303050:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1439,
+  "jp": "「さっきのハプニングで、\n二人の距離は確実に縮まったはず……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303050:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1505,
+  "jp": "「たとえその他大勢と合流しても、\n俺たちの関係は揺るがないぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303050:003b",
+  "slots": [
+   59
+  ],
+  "offset": 1573,
+  "jp": "「待ってろよ、おめーら！\n二人の進化した関係を見せつけてやるからよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

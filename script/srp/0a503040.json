@@ -1,0 +1,249 @@
+[
+ {
+  "id": "0a503040:0000",
+  "slots": [
+   0,
+   25,
+   26
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「それにしても、天満ったらほんと呆れるわね～、\n倒れるまで食べるなんて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503040:0002",
+  "slots": [
+   2
+  ],
+  "offset": 89,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 98,
+  "jp": "「他に方法思いつかなかったのか？\n色で判断するとかさあ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503040:0004",
+  "slots": [
+   4,
+   10,
+   16,
+   18,
+   20,
+   22
+  ],
+  "offset": 162,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 171,
+  "jp": "「思いつかなかったんだよぅ～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503040:0006",
+  "slots": [
+   6
+  ],
+  "offset": 208,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 217,
+  "jp": "「ハハッ、おもしろいね～、天満ちゃんは」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503040:0008",
+  "slots": [
+   8
+  ],
+  "offset": 262,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 271,
+  "jp": "「スパイスなんだから、香りで判断するのが\nいいと思うがな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 333,
+  "jp": "「そんなに鼻きかないもん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503040:000c",
+  "slots": [
+   12
+  ],
+  "offset": 366,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 373,
+  "jp": "「まぁ、ひたすら食べるってのが天満らしいけど」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503040:000e",
+  "slots": [
+   14
+  ],
+  "offset": 424,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 435,
+  "jp": "「ハッ！！　そんなことよりも！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 474,
+  "jp": "「そうよ！　事件の解明を急がなくちゃ！\nどんどん謎が増えていってるのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 552,
+  "jp": "「まずは烏丸君が教室で倒れていた事！\n次は今鳥君が襲われた事！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 620,
+  "jp": "「そして今度は、犯人であるはずのカレー職人が\n烏丸君自身であった事！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 694,
+  "jp": "「これはひとつひとつ、きちんと整理して\n考える必要がありそうね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503040:0018",
+  "slots": [
+   24
+  ],
+  "offset": 764,
+  "jp": "烏丸君スパイスまみれ事件\n今鳥君スパイスまみれ事件\n烏丸君カレー職人変身事件{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

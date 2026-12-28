@@ -1,0 +1,139 @@
+[
+ {
+  "id": "0b207030:0000",
+  "slots": [
+   0,
+   4,
+   12
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「俺があんなことしたのは、お前が初めてだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207030:0002",
+  "slots": [
+   2,
+   8,
+   14
+  ],
+  "offset": 56,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 65,
+  "jp": "「えっ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 84,
+  "jp": "「俺がのべつまくなしに、\nあんなことしてるなんて思うんじゃねぇぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207030:0006",
+  "slots": [
+   6,
+   10
+  ],
+  "offset": 154,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 165,
+  "jp": "「とりあえずクギ刺しておかねーと、\nコイツは天満ちゃんに告げ口しそうだからな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 247,
+  "jp": "「初めてなのは……\nアンタだけじゃないんだからね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 305,
+  "jp": "「あーあ、天満ちゃんだと思って期待した分、\n余計にガッカリだぜ……。\nだいたい、この女とは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 404,
+  "jp": "「……ん？\nいま、なにか言ったか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b207030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 444,
+  "jp": "「な、なんでもないわよ！\nまったく……なんでこんな男なんかに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

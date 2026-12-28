@@ -1,0 +1,332 @@
+[
+ {
+  "id": "0e101020:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   10,
+   12,
+   26,
+   42
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「……うん。少し待ってみよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101020:0002",
+  "slots": [
+   2,
+   6,
+   16,
+   20,
+   22,
+   30,
+   34,
+   38
+  ],
+  "offset": 46,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 55,
+  "jp": "「…………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 72,
+  "jp": "「……今日も暑くなりそうだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 107,
+  "jp": "「……ふあ……ふ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 134,
+  "jp": "「……いけない。眠くなってきちゃった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 177,
+  "jp": "「昨日姉さんに付き合って遅くまでテレビで時代劇を\n見ていたから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 249,
+  "jp": "「こんなところで、寝ちゃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101020:000e",
+  "slots": [
+   14,
+   18
+  ],
+  "offset": 284,
+  "jp": "【？？？】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 295,
+  "jp": "「……くも、やくも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 324,
+  "jp": "「……ん……っ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 345,
+  "jp": "「やくも……八雲……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 372,
+  "jp": "「…………あっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101020:0017",
+  "slots": [
+   23
+  ],
+  "offset": 393,
+  "jp": "「……サラ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101020:0018",
+  "slots": [
+   24,
+   28,
+   32,
+   36,
+   40
+  ],
+  "offset": 412,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101020:0019",
+  "slots": [
+   25
+  ],
+  "offset": 421,
+  "jp": "「おはよ、八雲」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101020:001b",
+  "slots": [
+   27
+  ],
+  "offset": 442,
+  "jp": "「やだ、私ったら──」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101020:001d",
+  "slots": [
+   29
+  ],
+  "offset": 469,
+  "jp": "「ふふっ、お目覚めですか、お姫様」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101020:001f",
+  "slots": [
+   31
+  ],
+  "offset": 508,
+  "jp": "「えっ？　あ、その……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101020:0021",
+  "slots": [
+   33
+  ],
+  "offset": 537,
+  "jp": "「ごめんね、途中でお茶菓子を買ってたら、遅くなっ\nちゃって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101020:0023",
+  "slots": [
+   35
+  ],
+  "offset": 601,
+  "jp": "「ううん、私こそ誰もいないからって、ついうたたね\nしちゃって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101020:0025",
+  "slots": [
+   37
+  ],
+  "offset": 667,
+  "jp": "「八雲はホントにいつもよく寝ているよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101020:0027",
+  "slots": [
+   39
+  ],
+  "offset": 712,
+  "jp": "「うっ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101020:0029",
+  "slots": [
+   41
+  ],
+  "offset": 729,
+  "jp": "「えっと、こういうのを『寝る子は育つ』っていうん\nだよね？　すごいよね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101020:002b",
+  "slots": [
+   43
+  ],
+  "offset": 807,
+  "jp": "「それ、微妙に使い方間違ってると思う……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

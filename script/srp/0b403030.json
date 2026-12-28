@@ -1,0 +1,152 @@
+[
+ {
+  "id": "0b403030:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「お姉さんのお世話になるか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403030:0002",
+  "slots": [
+   2,
+   12,
+   14,
+   16
+  ],
+  "offset": 46,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 57,
+  "jp": "「いや、待てよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403030:0004",
+  "slots": [
+   4,
+   6,
+   8,
+   10
+  ],
+  "offset": 82,
+  "jp": "【姉ヶ崎】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 93,
+  "jp": "「う～ん……。\nハリオ、あのコにフラれちゃったんだね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 151,
+  "jp": "「それでそんな暗い顔してるんだ？\nでも、深刻に考えるコトないよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 223,
+  "jp": "「だって……恋なんていくらでもできるんだから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 274,
+  "jp": "「どう……？\n目の前に、キミに興味津々の女子がいるんだけど？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 340,
+  "jp": "「いや……やめとこう。\nお姉さんはなぜか親身になってくれるが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 410,
+  "jp": "「こんな漫画見せたら、\nいまの状況をさらけ出すみてーなもんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 476,
+  "jp": "「ま、ここはいつも通り妹さんに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

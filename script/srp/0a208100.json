@@ -1,0 +1,404 @@
+[
+ {
+  "id": "0a208100:0000",
+  "slots": [
+   0,
+   4,
+   14,
+   24,
+   36,
+   44
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「愛理ちゃん、ケンカを止めて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208100:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   16,
+   42,
+   46,
+   48
+  ],
+  "offset": 48,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 57,
+  "jp": "「いいのよ、やりたいようにやらせておけば」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 104,
+  "jp": "「えっ、でも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 127,
+  "jp": "「さあ、乱暴な人達は放っておいて、私達は場所を変え\nましょうか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208100:0008",
+  "slots": [
+   8
+  ],
+  "offset": 195,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 204,
+  "jp": "「男どもはどうするんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208100:000b",
+  "slots": [
+   11
+  ],
+  "offset": 235,
+  "jp": "「知らないわ、さあ晶も行くわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208100:000c",
+  "slots": [
+   12,
+   18
+  ],
+  "offset": 272,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208100:000d",
+  "slots": [
+   13
+  ],
+  "offset": 279,
+  "jp": "「了解」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208100:000f",
+  "slots": [
+   15
+  ],
+  "offset": 292,
+  "jp": "「どこに行くの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208100:0011",
+  "slots": [
+   17
+  ],
+  "offset": 315,
+  "jp": "「静かなところだったらどこでもいいわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208100:0013",
+  "slots": [
+   19
+  ],
+  "offset": 358,
+  "jp": "「八雲、行くわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208100:0014",
+  "slots": [
+   20
+  ],
+  "offset": 381,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208100:0015",
+  "slots": [
+   21
+  ],
+  "offset": 390,
+  "jp": "「あ、待ってください……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208100:0016",
+  "slots": [
+   22,
+   30,
+   34,
+   40
+  ],
+  "offset": 421,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208100:0017",
+  "slots": [
+   23
+  ],
+  "offset": 430,
+  "jp": "「や、八雲君……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208100:0019",
+  "slots": [
+   25
+  ],
+  "offset": 453,
+  "jp": "「じゃあ、わたしも行こうかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208100:001a",
+  "slots": [
+   26,
+   28,
+   32,
+   38
+  ],
+  "offset": 492,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208100:001b",
+  "slots": [
+   27
+  ],
+  "offset": 501,
+  "jp": "「塚本……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208100:001d",
+  "slots": [
+   29
+  ],
+  "offset": 518,
+  "jp": "「おい、メガネ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208100:001f",
+  "slots": [
+   31
+  ],
+  "offset": 543,
+  "jp": "「なんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208100:0021",
+  "slots": [
+   33
+  ],
+  "offset": 558,
+  "jp": "「……一時休戦にしようぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208100:0023",
+  "slots": [
+   35
+  ],
+  "offset": 589,
+  "jp": "「……よかろう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208100:0025",
+  "slots": [
+   37
+  ],
+  "offset": 610,
+  "jp": "「よかった、ケンカ止めてくれたのね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208100:0027",
+  "slots": [
+   39
+  ],
+  "offset": 651,
+  "jp": "「ああ、やっぱ、乱暴はよくねえなーと思ってよ……。\nあはははっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208100:0029",
+  "slots": [
+   41
+  ],
+  "offset": 719,
+  "jp": "「そ、そうさ。平和が一番だ……わっはははは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208100:002b",
+  "slots": [
+   43
+  ],
+  "offset": 772,
+  "jp": "「うふふ……うまくいったわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208100:002d",
+  "slots": [
+   45
+  ],
+  "offset": 807,
+  "jp": "「さすが、愛理ちゃん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208100:002f",
+  "slots": [
+   47
+  ],
+  "offset": 834,
+  "jp": "「男なんて、ちょろいもんよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208100:0031",
+  "slots": [
+   49
+  ],
+  "offset": 867,
+  "jp": "「ところで天満、\n事件の手掛かりは何か見つかったの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,178 @@
+[
+ {
+  "id": "0a107040:0000",
+  "slots": [
+   0,
+   12,
+   14,
+   16,
+   18,
+   21
+  ],
+  "offset": 0,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「うーっ、全然信じてくれないよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107040:0002",
+  "slots": [
+   2,
+   4,
+   8
+  ],
+  "offset": 48,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 57,
+  "jp": "「マズイな……。\nこれじゃあ、聞き込みどころじゃねえぞ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 121,
+  "jp": "「ヘタしたら、無理やり補習を受けるハメになるかもし\nれねえ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107040:0006",
+  "slots": [
+   6,
+   10
+  ],
+  "offset": 185,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 194,
+  "jp": "「そしたら、捜査出来なくなっちゃうよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 237,
+  "jp": "「どうしたもんか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 264,
+  "jp": "「どうして信じてくれないのかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 305,
+  "jp": "「ま、まさか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 328,
+  "jp": "「刑部先生はわたし達に捜査させないようにするため、\nワザと嫌がらせをしてるんじゃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 418,
+  "jp": "「なぜなら……。\n烏丸君を襲った犯人が刑部先生だから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 480,
+  "jp": "「でも、そんなことって、あり得るかしら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107040:0014",
+  "slots": [
+   20
+  ],
+  "offset": 529,
+  "jp": "播磨君に意見を聞く\nさらに推理する{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

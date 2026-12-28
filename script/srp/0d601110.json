@@ -1,0 +1,124 @@
+[
+ {
+  "id": "0d601110:0000",
+  "slots": [
+   0,
+   6
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601110:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「しかしなあ、花井はウソがつけない男だぞ。\n何しろ不器用だからな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601110:0002",
+  "slots": [
+   2
+  ],
+  "offset": 83,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601110:0003",
+  "slots": [
+   3
+  ],
+  "offset": 92,
+  "jp": "「お前には言われたくないぞ、周防……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601110:0004",
+  "slots": [
+   4,
+   8
+  ],
+  "offset": 135,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601110:0005",
+  "slots": [
+   5
+  ],
+  "offset": 144,
+  "jp": "「花井君、あなたはひどい人なのね！\n幼なじみの美コちゃんを、ずっと騙してきたんだから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601110:0007",
+  "slots": [
+   7
+  ],
+  "offset": 234,
+  "jp": "「騙してきた……って？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601110:0009",
+  "slots": [
+   9
+  ],
+  "offset": 263,
+  "jp": "「ずっと正直者のふりをしてきたのよ！\nほら、よく言うじゃない？\nウソをついたことがないっていうのが\n最高の大ウソだって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601110:000a",
+  "slots": [
+   10
+  ],
+  "offset": 385,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601110:000b",
+  "slots": [
+   11
+  ],
+  "offset": 396,
+  "jp": "「いや、こいつはホントに\nウソがつけないんだ……。\nそれはあたしが一番よく知ってるよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

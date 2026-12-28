@@ -1,0 +1,343 @@
+[
+ {
+  "id": "0a507030:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   16,
+   34,
+   38
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「八雲はすぐに来るって言ってたよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507030:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   18,
+   24,
+   28,
+   32,
+   40
+  ],
+  "offset": 50,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 59,
+  "jp": "「ウソだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 76,
+  "jp": "「ウソじゃないよ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 101,
+  "jp": "「八雲君は、気絶した播磨と一緒に\n留守番しているんだろう？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 165,
+  "jp": "「まぁ、今はそうだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 198,
+  "jp": "「播磨が目を覚ましたらどうするんだ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 243,
+  "jp": "「２人でこっちに来るよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 274,
+  "jp": "「その前に、家の中で２人きりになって\nしまうじゃないか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 336,
+  "jp": "「そうだね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 353,
+  "jp": "「そうだね、じゃな～い！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507030:0014",
+  "slots": [
+   20,
+   22,
+   36
+  ],
+  "offset": 386,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 395,
+  "jp": "「そうね、あの男と２人きりにさせとくのは危ないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 450,
+  "jp": "「それに、今は夏！\n何が起こってもおかしくない夏！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507030:0019",
+  "slots": [
+   25
+  ],
+  "offset": 506,
+  "jp": "「そんなことは許さん！！\n今すぐ引き返すぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507030:001a",
+  "slots": [
+   26,
+   30
+  ],
+  "offset": 556,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507030:001b",
+  "slots": [
+   27
+  ],
+  "offset": 563,
+  "jp": "「播磨君なら大丈夫よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507030:001d",
+  "slots": [
+   29
+  ],
+  "offset": 590,
+  "jp": "「なぜだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507030:001f",
+  "slots": [
+   31
+  ],
+  "offset": 607,
+  "jp": "「シビレ薬を飲ませてきたから、目が覚めても\n今日一日は動けない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507030:0021",
+  "slots": [
+   33
+  ],
+  "offset": 675,
+  "jp": "「なに！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507030:0023",
+  "slots": [
+   35
+  ],
+  "offset": 692,
+  "jp": "「ええっ！？　ほんとなの、晶ちゃん！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507030:0025",
+  "slots": [
+   37
+  ],
+  "offset": 737,
+  "jp": "「天満、冗談に決まってるじゃない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507030:0027",
+  "slots": [
+   39
+  ],
+  "offset": 778,
+  "jp": "「そ、そうだよね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507030:0029",
+  "slots": [
+   41
+  ],
+  "offset": 805,
+  "jp": "「そうか……それならば安心だ。\n八雲君、早くこちらへ来てくれよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507030:002a",
+  "slots": [
+   42
+  ],
+  "offset": 875,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507030:002b",
+  "slots": [
+   43
+  ],
+  "offset": 884,
+  "jp": "「こいつはすっかり信じてるよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

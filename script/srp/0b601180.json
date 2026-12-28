@@ -1,0 +1,200 @@
+[
+ {
+  "id": "0b601180:0000",
+  "slots": [
+   0,
+   6,
+   10,
+   18
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601180:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ビーチバレーで、美コちゃんと花井君のペアは\n播磨君たちに負けたわよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601180:0002",
+  "slots": [
+   2,
+   4,
+   12,
+   16
+  ],
+  "offset": 85,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601180:0003",
+  "slots": [
+   3
+  ],
+  "offset": 94,
+  "jp": "「ああ……。けど、それとこれとなんの関係が？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601180:0005",
+  "slots": [
+   5
+  ],
+  "offset": 145,
+  "jp": "「！！\n塚本……まさか、花井が負けた腹いせに\n播磨を襲ったとか言うつもりじゃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601180:0007",
+  "slots": [
+   7
+  ],
+  "offset": 230,
+  "jp": "「あ～っ、言っちゃダメだよ！\nずるい、美コちゃん！\n先に言うなんて反則ー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601180:0008",
+  "slots": [
+   8
+  ],
+  "offset": 307,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601180:0009",
+  "slots": [
+   9
+  ],
+  "offset": 318,
+  "jp": "「って、図星なのかよ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601180:000b",
+  "slots": [
+   11
+  ],
+  "offset": 349,
+  "jp": "「推理したのは\nわたしなんだから！\n証人は発言を慎みなさいっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601180:000d",
+  "slots": [
+   13
+  ],
+  "offset": 414,
+  "jp": "「塚本、あんた……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601180:000e",
+  "slots": [
+   14
+  ],
+  "offset": 439,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601180:000f",
+  "slots": [
+   15
+  ],
+  "offset": 448,
+  "jp": "「……美琴、もういいじゃない。\n天満の気の済むまでやらせてあげたら？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601180:0011",
+  "slots": [
+   17
+  ],
+  "offset": 522,
+  "jp": "「けどさー……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601180:0013",
+  "slots": [
+   19
+  ],
+  "offset": 543,
+  "jp": "「そこっ！　私語は慎むっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601180:0014",
+  "slots": [
+   20
+  ],
+  "offset": 576,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601180:0015",
+  "slots": [
+   21
+  ],
+  "offset": 585,
+  "jp": "「先輩方、ごめんなさい、姉が迷惑をかけて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

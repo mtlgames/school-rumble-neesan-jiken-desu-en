@@ -1,0 +1,204 @@
+[
+ {
+  "id": "0d403010:0000",
+  "slots": [
+   0,
+   24,
+   25
+  ],
+  "offset": 0,
+  "jp": "一条と遭遇",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403010:0001",
+  "slots": [
+   1,
+   21
+  ],
+  "offset": 11,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 22,
+  "jp": "「こうして食べ比べてみると、カレーの味ってホントに\n違うものなんだなぁ。\nさて、次の店は……ああ、ここだここだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403010:0003",
+  "slots": [
+   3,
+   7,
+   11,
+   15,
+   19
+  ],
+  "offset": 137,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 146,
+  "jp": "「周防さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403010:0005",
+  "slots": [
+   5,
+   9,
+   13,
+   17
+  ],
+  "offset": 167,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 176,
+  "jp": "「ん？　何だ、一条じゃねーか。\nトレーニング中か？　相変わらず熱心だな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 252,
+  "jp": "「あの……折り入ってお願いがあるんだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 303,
+  "jp": "「え？　まぁ、あたしにできることだったら……。\nあ、でも、カレーをおごるのだけはカンベンな。\nいろいろあって、今月、ピンチなんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 436,
+  "jp": "「そんなことじゃないです。\n実は……私と……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 486,
+  "jp": "「え？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 499,
+  "jp": "「スパーリングしてほしいんです！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 540,
+  "jp": "「す、すぱー……？　な、何で？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 577,
+  "jp": "「ぜひっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 594,
+  "jp": "「いつもの一条とは違うぞ…。\n何だ、殺気にも似た、このオーラは……！？\nしかし、カレー屋巡りもしなきゃならねーし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403010:0017",
+  "slots": [
+   23
+  ],
+  "offset": 715,
+  "jp": "忙しいから断る\n怖いから断る\n理由を訊く{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

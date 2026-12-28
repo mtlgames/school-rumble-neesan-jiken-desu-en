@@ -1,0 +1,76 @@
+[
+ {
+  "id": "0b507040:0000",
+  "slots": [
+   0,
+   4,
+   6
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「もしかして、妹さんか……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507040:0002",
+  "slots": [
+   2
+  ],
+  "offset": 46,
+  "jp": "【？？？】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 57,
+  "jp": "「お薬は……湿布でいいのかな？\n塗り薬はしみて痛そうだし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 123,
+  "jp": "「ああ、やっぱり妹さんだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 158,
+  "jp": "「でも、薬って何のコトだ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

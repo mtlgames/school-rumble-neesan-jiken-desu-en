@@ -1,0 +1,103 @@
+[
+ {
+  "id": "0a109040:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   11,
+   12
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「きっと、証拠隠滅を狙ったんだわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109040:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 48,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 57,
+  "jp": "「俺達がこの教室を離れたのはそんなに長い時間じゃな\nかったよな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 125,
+  "jp": "「ええ、犯人はまだ近くにいる可能性があるわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 174,
+  "jp": "「もしかしたら……死体と一緒にすぐ近くに隠れてるの\nかもしれねえな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 246,
+  "jp": "「あるいは、この教室のどこかに\n潜んでいるかも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109040:000a",
+  "slots": [
+   10
+  ],
+  "offset": 302,
+  "jp": "ロッカーの中を調べる\nカーテンの裏を調べる\n教卓の下を調べる{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,424 @@
+[
+ {
+  "id": "0a106040:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   16,
+   22,
+   44,
+   57,
+   58
+  ],
+  "offset": 0,
+  "jp": "【姉ヶ崎】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「さっきから事件がどうとか言ってたけど、何かあった\nの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106040:0002",
+  "slots": [
+   2,
+   20,
+   34,
+   38
+  ],
+  "offset": 73,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 82,
+  "jp": "「うちのクラスに烏丸って、ぼーっとしたヘンな野郎が\nいるだろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 148,
+  "jp": "「烏丸くんね、知ってるわ。\n彼がどうしたの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106040:0006",
+  "slots": [
+   6,
+   10,
+   14,
+   18,
+   24,
+   32,
+   36,
+   40,
+   42,
+   46,
+   48,
+   50,
+   52,
+   54
+  ],
+  "offset": 198,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 207,
+  "jp": "「今日ここに来ませんでしたか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 244,
+  "jp": "「今日？\nいいえ、来てないわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 280,
+  "jp": "「そうですか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 303,
+  "jp": "「彼がどうかしたの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 330,
+  "jp": "「実は……かくかくしかじかで……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 369,
+  "jp": "「うちの学校でそんなことが……怖いわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 414,
+  "jp": "「それでわたしと播磨君で犯人を捜しているんです」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 467,
+  "jp": "「そういうことだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 490,
+  "jp": "「でも、犯人はどうして烏丸くんを襲ったのかしら？\n動機が不明ね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106040:0019",
+  "slots": [
+   25
+  ],
+  "offset": 558,
+  "jp": "「動機……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106040:001a",
+  "slots": [
+   26,
+   28,
+   30
+  ],
+  "offset": 577,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106040:001b",
+  "slots": [
+   27
+  ],
+  "offset": 588,
+  "jp": "「いわれてみれば確かにそうだわ。\nどうして犯人は烏丸君を襲ったんだろう？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106040:001d",
+  "slots": [
+   29
+  ],
+  "offset": 666,
+  "jp": "「今のところ分かってることは三つ。\n夏休みと早朝と教室……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106040:001f",
+  "slots": [
+   31
+  ],
+  "offset": 730,
+  "jp": "「ここから導き出される推理は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106040:0021",
+  "slots": [
+   33
+  ],
+  "offset": 769,
+  "jp": "「わかった！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106040:0023",
+  "slots": [
+   35
+  ],
+  "offset": 788,
+  "jp": "「な、何がわかったんだ、塚本」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106040:0025",
+  "slots": [
+   37
+  ],
+  "offset": 823,
+  "jp": "「動機よ。\nどうして犯人が烏丸君を襲ったかがわかったわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106040:0027",
+  "slots": [
+   39
+  ],
+  "offset": 883,
+  "jp": "「おお！　ホントか。犯人はなんで犯行に及んだんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106040:0029",
+  "slots": [
+   41
+  ],
+  "offset": 938,
+  "jp": "「それは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106040:002b",
+  "slots": [
+   43
+  ],
+  "offset": 957,
+  "jp": "「それは宿題よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106040:002d",
+  "slots": [
+   45
+  ],
+  "offset": 980,
+  "jp": "「宿題？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106040:002f",
+  "slots": [
+   47
+  ],
+  "offset": 995,
+  "jp": "「そう。犯人は烏丸君に夏休みの宿題を見せてもらおう\nとして、教室に呼び出したのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106040:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1081,
+  "jp": "「朝早く呼び出したのは、犯人がそのことを他の人に知\nられたくなかったからだわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106040:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1163,
+  "jp": "「でも、烏丸君は誠実な人だから、宿題を見せることを\n断った……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106040:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1231,
+  "jp": "「それで犯人は怒って、烏丸君を……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106040:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1272,
+  "jp": "「これが事件の全てよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106040:0038",
+  "slots": [
+   56
+  ],
+  "offset": 1299,
+  "jp": "播磨君に感想を聞く\n姉ヶ崎先生に感想を聞く\n自分の推理を自画自賛する{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

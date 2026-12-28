@@ -1,0 +1,139 @@
+[
+ {
+  "id": "0c505110:0000",
+  "slots": [
+   0,
+   8,
+   14
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505110:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「そうすると……\nやっぱりヒゲが真犯人なのかしら？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505110:0002",
+  "slots": [
+   2,
+   6,
+   10
+  ],
+  "offset": 65,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505110:0003",
+  "slots": [
+   3
+  ],
+  "offset": 74,
+  "jp": "「そーそー、そーよ！\n忘れてた！\n播磨君が真犯人よ、やっぱり！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505110:0004",
+  "slots": [
+   4,
+   12
+  ],
+  "offset": 141,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505110:0005",
+  "slots": [
+   5
+  ],
+  "offset": 150,
+  "jp": "「ちょっと待った。\n真犯人が大事なスパイスなめて\n失神したっつーことか？\nんなドジ踏まねーぞ、フツー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505110:0007",
+  "slots": [
+   7
+  ],
+  "offset": 254,
+  "jp": "「鴨南蛮かも知れないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505110:0009",
+  "slots": [
+   9
+  ],
+  "offset": 283,
+  "jp": "「カモフラージュでしょ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505110:000b",
+  "slots": [
+   11
+  ],
+  "offset": 312,
+  "jp": "「そう、それそれ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505110:000d",
+  "slots": [
+   13
+  ],
+  "offset": 335,
+  "jp": "「カモフラージュ？\n播磨にそんな知恵あっかなー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505110:000f",
+  "slots": [
+   15
+  ],
+  "offset": 387,
+  "jp": "「うーん……確かに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

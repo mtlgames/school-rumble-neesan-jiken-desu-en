@@ -1,0 +1,76 @@
+[
+ {
+  "id": "0b204080:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「……仕方ねぇ。\nあまりこの手は使いたくなかったが……\nこうなったら話は別だ。\nアイツに協力してもらうしかない……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204080:0002",
+  "slots": [
+   2,
+   4,
+   6
+  ],
+  "offset": 129,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 138,
+  "jp": "「よし。アイツを呼ぼう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 167,
+  "jp": "「来てくれたか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 192,
+  "jp": "「ピョートル！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

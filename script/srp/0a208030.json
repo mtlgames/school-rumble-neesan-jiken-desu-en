@@ -1,0 +1,113 @@
+[
+ {
+  "id": "0a208030:0000",
+  "slots": [
+   0,
+   2,
+   4
+  ],
+  "offset": 0,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「残念だけど……ここは涙を飲んで万石を諦めよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 64,
+  "jp": "「いくら好きな時代劇でも、捜査には代えられないよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 119,
+  "jp": "「ごめんね……万石」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208030:0006",
+  "slots": [
+   6,
+   10
+  ],
+  "offset": 144,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 151,
+  "jp": "「天満、大丈夫？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208030:0008",
+  "slots": [
+   8
+  ],
+  "offset": 174,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 183,
+  "jp": "「お、おい……どうした塚本、元気出せよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 228,
+  "jp": "「本当に見たかったのね、時代劇」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

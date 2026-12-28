@@ -1,0 +1,189 @@
+[
+ {
+  "id": "0d401020:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   18
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「何でカレー職人が犯人なんだ？　意味解んねー！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401020:0002",
+  "slots": [
+   2,
+   16
+  ],
+  "offset": 64,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 73,
+  "jp": "「現場にカレーのスパイスがあったから？\nでも、どうしてカレー職人が烏丸君と今鳥君を襲ったり\nするわけ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 180,
+  "jp": "「あいつら、カレー屋で悪さでも働いたんか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401020:0006",
+  "slots": [
+   6,
+   10,
+   14,
+   20
+  ],
+  "offset": 229,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 238,
+  "jp": "「烏丸君が悪さなんかするはずないじゃない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 287,
+  "jp": "「あ、わりぃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 310,
+  "jp": "「烏丸君は最高の被害者よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401020:000c",
+  "slots": [
+   12
+  ],
+  "offset": 343,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 352,
+  "jp": "「姉さん、その表現、ヘン……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 387,
+  "jp": "「えっ、言わないの？\n最高の被害者って、ふつー言わないの！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 453,
+  "jp": "「どーでもいいから、説明してよ、天満。\nカレー職人が犯人だっていう理由を……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 535,
+  "jp": "「そうだよ。結局、わけ解んねーし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 578,
+  "jp": "「ならば、解説してあげましょう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

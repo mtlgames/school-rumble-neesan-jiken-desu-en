@@ -1,0 +1,165 @@
+[
+ {
+  "id": "0e506100:0000",
+  "slots": [
+   0,
+   2,
+   18
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「やっぱり高野先輩が気になる……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 50,
+  "jp": "「……いや、人を疑うなんて恥ずかしいことだ。\nやめておこう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506100:0004",
+  "slots": [
+   4,
+   8,
+   14
+  ],
+  "offset": 114,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 121,
+  "jp": "「ねぇ、八雲」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506100:0006",
+  "slots": [
+   6,
+   10,
+   12,
+   16
+  ],
+  "offset": 140,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 149,
+  "jp": "「は、はい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 166,
+  "jp": "「もし私が今回の一連の事件の黒幕だったら……\nキミは、どう思う？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506100:000b",
+  "slots": [
+   11
+  ],
+  "offset": 236,
+  "jp": "「えっ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506100:000d",
+  "slots": [
+   13
+  ],
+  "offset": 251,
+  "jp": "「そ、それは、その……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506100:000f",
+  "slots": [
+   15
+  ],
+  "offset": 280,
+  "jp": "「ふふっ、冗談だよ、冗談」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506100:0011",
+  "slots": [
+   17
+  ],
+  "offset": 311,
+  "jp": "「せ、先輩……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506100:0013",
+  "slots": [
+   19
+  ],
+  "offset": 332,
+  "jp": "「どこまでが冗談なのだろう……\nやっぱり、よくわからないな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

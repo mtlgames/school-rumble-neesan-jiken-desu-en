@@ -1,0 +1,152 @@
+[
+ {
+  "id": "0b305020:0000",
+  "slots": [
+   0,
+   6,
+   16
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「ニヒルに決めるぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305020:0002",
+  "slots": [
+   2,
+   8,
+   12
+  ],
+  "offset": 38,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 47,
+  "jp": "「……ま、確かにこういうのも悪くねぇよな。\n俺もつい……童心に返っちまう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305020:0004",
+  "slots": [
+   4,
+   10,
+   14
+  ],
+  "offset": 125,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 134,
+  "jp": "「だよね～！\nやっぱり夏は思いっきり遊ばなくっちゃ！\n一度きりしかないんだもん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 217,
+  "jp": "「そうだろ、そうだろ！？\nよし、言うぞ……『次はいつにしようか』って。\nあくまでさりげなく、スマートにスラッと言うんだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 342,
+  "jp": "「次は……いつにしようか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 373,
+  "jp": "「えっ……播磨君……\nまた一緒に来てくれるの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 425,
+  "jp": "「ああ……お互いの都合が合えばの話しだけどよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 476,
+  "jp": "「……ありがとう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 501,
+  "jp": "「よっしゃーーーーーーーー！\n良い雰囲気醸し出してねぇか、俺ら！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

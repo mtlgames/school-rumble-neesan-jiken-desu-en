@@ -1,0 +1,178 @@
+[
+ {
+  "id": "0b104020:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「だがよ……天満ちゃん。\nその推理には、決定的な穴があるぜ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104020:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   16
+  ],
+  "offset": 79,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 88,
+  "jp": "「さぁ～て！\n真相も解けたし、早く教室に戻らないと」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104020:0004",
+  "slots": [
+   4,
+   8,
+   12,
+   18,
+   20
+  ],
+  "offset": 144,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 153,
+  "jp": "「ちょっと待ってくれ、塚本」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 186,
+  "jp": "「ふぇ！？\nどうしたの、播磨君？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 224,
+  "jp": "「よく思い出すんだ。\n烏丸はどんな格好で倒れていた？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 282,
+  "jp": "「えっと、たしかうつぶせになって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 325,
+  "jp": "「で、ジャーマン決めた奴は、\nどうやって倒れるよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 381,
+  "jp": "「えーーーと。\nこうなって、ああなって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 429,
+  "jp": "「あーーーっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 452,
+  "jp": "「気が付いたか？\n塚本の推理通りなら、\nフツー仰向けになってるだろ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 525,
+  "jp": "「それに、アマレスごっこをしてたにしちゃ、\n教室の机はきれいに並びすぎてたぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

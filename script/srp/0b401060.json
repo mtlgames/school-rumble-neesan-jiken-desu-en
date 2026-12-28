@@ -1,0 +1,87 @@
+[
+ {
+  "id": "0b401060:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「絃子の言うとおり、\n俺は天満ちゃんとの距離を少しでも縮めようと\n必死だった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401060:0002",
+  "slots": [
+   2,
+   4
+  ],
+  "offset": 96,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 105,
+  "jp": "「だがな……たとえこの想いが一方通行でも、\n構いやしねぇんだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 173,
+  "jp": "「天満ちゃんを想う気持ちさえ確かなら、\n独り相撲でも虚しくなんかねぇ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401060:0006",
+  "slots": [
+   6
+  ],
+  "offset": 249,
+  "jp": "【絃子】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 258,
+  "jp": "「ほう……それはまた、潔いね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

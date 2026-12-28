@@ -1,0 +1,282 @@
+[
+ {
+  "id": "0a301030:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   20,
+   26
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「今鳥君、誰が一番セクシーだと思う？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301030:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   16,
+   22,
+   28,
+   32,
+   36
+  ],
+  "offset": 52,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 61,
+  "jp": "「いなーい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 78,
+  "jp": "「これまたあっさり。いないの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 115,
+  "jp": "「セクシーってトシじゃないだろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 152,
+  "jp": "「それもそうね。さすが今鳥君」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 187,
+  "jp": "「でも、他の一番ならいるぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 220,
+  "jp": "「ほほう、それは……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 249,
+  "jp": "「それは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 268,
+  "jp": "「美コち～～ん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301030:0012",
+  "slots": [
+   18,
+   24,
+   30,
+   34
+  ],
+  "offset": 291,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 300,
+  "jp": "「えっ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 315,
+  "jp": "「ううっ……\n今鳥君の一番はやっぱり美コちゃんか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 373,
+  "jp": "「一番♪　一番♪　美コちんはイッチバン！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301030:0019",
+  "slots": [
+   25
+  ],
+  "offset": 420,
+  "jp": "「えっ…そ、そーなのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301030:001b",
+  "slots": [
+   27
+  ],
+  "offset": 451,
+  "jp": "「それで、どんなトコが一番なの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301030:001d",
+  "slots": [
+   29
+  ],
+  "offset": 490,
+  "jp": "「胸がいっちば～～ん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301030:001f",
+  "slots": [
+   31
+  ],
+  "offset": 519,
+  "jp": "「いいっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301030:0021",
+  "slots": [
+   33
+  ],
+  "offset": 538,
+  "jp": "「大きさはもちろんのこと、\nカタチでしょ、ハリでしょ、\nそれにそれに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301030:0023",
+  "slots": [
+   35
+  ],
+  "offset": 615,
+  "jp": "「もうええちゅーんじゃ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301030:0025",
+  "slots": [
+   37
+  ],
+  "offset": 646,
+  "jp": "「怒った顔もいっちば～～ん！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

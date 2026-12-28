@@ -1,0 +1,357 @@
+[
+ {
+  "id": "0b601090:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   14,
+   18,
+   22,
+   28,
+   45,
+   46
+  ],
+  "offset": 0,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「へ～、そりゃまたどうして？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601090:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   12,
+   20,
+   24,
+   26,
+   32,
+   36
+  ],
+  "offset": 44,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 53,
+  "jp": "「あなた……今日、色んな女の人たちに\n声をかけてたでしょう？\n{T:AF818080}それがなによりの証拠よ！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 152,
+  "jp": "「……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 167,
+  "jp": "「あなたは……烏丸君に弱みを握られていると\n思い込んでいたの。\nいつかその弱みをみんなにバラされるかもしれない、\nそんな恐怖を一人勝手に抱いていた……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 321,
+  "jp": "「ふんふん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 338,
+  "jp": "「そして、今日、あなたは学校に\n烏丸君を呼び出して、犯行に及んだ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 414,
+  "jp": "「犯行後、目の上のタンコブがなくなって\nすっかりご機嫌になったあなたは、\n調子に乗って色んな女の人に声をかけた……\nというわけよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 546,
+  "jp": "「……………………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601090:0010",
+  "slots": [
+   16,
+   42
+  ],
+  "offset": 571,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 582,
+  "jp": "「天満ちゃん……今鳥のアレは\n別に昨日今日始まったことじゃねぇ。\nありゃ病気だ。\nま、ピュアな君は知らなくていいことだが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601090:0013",
+  "slots": [
+   19
+  ],
+  "offset": 710,
+  "jp": "「ふーん……。だけどさぁ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601090:0015",
+  "slots": [
+   21
+  ],
+  "offset": 745,
+  "jp": "「シッ。……言い分は後で聞きます。\n今はわたしの話を聞いて。続きはまだあるの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601090:0017",
+  "slots": [
+   23
+  ],
+  "offset": 827,
+  "jp": "{T:B0818080}「……ま、いっか。\nなんか知んねーけど面白そうだし」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601090:0019",
+  "slots": [
+   25
+  ],
+  "offset": 891,
+  "jp": "「コホン。\n次に、第二の事件は、海で起こりました」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601090:001b",
+  "slots": [
+   27
+  ],
+  "offset": 945,
+  "jp": "「その時の被害者は、今鳥君……。\n第一の事件の犯人です」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601090:001d",
+  "slots": [
+   29
+  ],
+  "offset": 1005,
+  "jp": "「あの時は\nひでー目にあったぜ。\n目が覚めたら、みんな帰っちゃって\n誰もいねーし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601090:001e",
+  "slots": [
+   30
+  ],
+  "offset": 1089,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601090:001f",
+  "slots": [
+   31
+  ],
+  "offset": 1098,
+  "jp": "「ははっ、ごめんって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601090:0021",
+  "slots": [
+   33
+  ],
+  "offset": 1125,
+  "jp": "「今鳥君をあんな目に遭わせた言語道断な犯人……\nそれは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601090:0022",
+  "slots": [
+   34,
+   38,
+   40
+  ],
+  "offset": 1189,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601090:0023",
+  "slots": [
+   35
+  ],
+  "offset": 1198,
+  "jp": "「それは……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601090:0025",
+  "slots": [
+   37
+  ],
+  "offset": 1219,
+  "jp": "「播磨君！　あなたよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601090:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1248,
+  "jp": "{T:B1818080}「…………………………………………………………」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601090:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1309,
+  "jp": "「…………俺？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601090:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1330,
+  "jp": "{T:B2818080}「俺かよぉぉぉぉ！？」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601090:002c",
+  "slots": [
+   44
+  ],
+  "offset": 1365,
+  "jp": "て、天満ちゃん…\n記憶にございません\nアリバイあるんですけど{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,215 @@
+[
+ {
+  "id": "0a107100:0000",
+  "slots": [
+   0,
+   14,
+   18,
+   24
+  ],
+  "offset": 0,
+  "jp": "【絃子】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「まったく。\nそんな荒唐無稽な作り話をしてまで、補習をサボろうと\nするとは……嘆かわしいな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107100:0002",
+  "slots": [
+   2,
+   4
+  ],
+  "offset": 104,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 115,
+  "jp": "「どうしよう……。\nこんなところで足止めを食ってたら、犯人に逃げられ\nちゃうよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 198,
+  "jp": "「こうなったら……最後の手段よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107100:0006",
+  "slots": [
+   6,
+   10,
+   16,
+   20
+  ],
+  "offset": 235,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 244,
+  "jp": "「播磨君、ちょっと耳貸して」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107100:0008",
+  "slots": [
+   8,
+   12,
+   22
+  ],
+  "offset": 277,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 286,
+  "jp": "「お、おう。なんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107100:000b",
+  "slots": [
+   11
+  ],
+  "offset": 313,
+  "jp": "「わたしが合図するから、そしたら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107100:000d",
+  "slots": [
+   13
+  ],
+  "offset": 356,
+  "jp": "「わかったぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107100:000f",
+  "slots": [
+   15
+  ],
+  "offset": 375,
+  "jp": "「またナイショ話か？\nもう作り話は勘弁してくれよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107100:0011",
+  "slots": [
+   17
+  ],
+  "offset": 429,
+  "jp": "「あの、刑部先生……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107100:0013",
+  "slots": [
+   19
+  ],
+  "offset": 456,
+  "jp": "「ん？　なんだい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107100:0015",
+  "slots": [
+   21
+  ],
+  "offset": 479,
+  "jp": "「ごめんなさーい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107100:0017",
+  "slots": [
+   23
+  ],
+  "offset": 504,
+  "jp": "「サラバだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107100:0019",
+  "slots": [
+   25
+  ],
+  "offset": 523,
+  "jp": "「こ、こら！　逃げるなぁ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

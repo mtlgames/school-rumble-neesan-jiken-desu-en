@@ -1,0 +1,126 @@
+[
+ {
+  "id": "0d404150:0000",
+  "slots": [
+   0,
+   4,
+   8
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404150:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「喰らえ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404150:0002",
+  "slots": [
+   2,
+   6,
+   10
+  ],
+  "offset": 28,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404150:0003",
+  "slots": [
+   3
+  ],
+  "offset": 37,
+  "jp": "「うっ！！　くっ　くう………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404150:0005",
+  "slots": [
+   5
+  ],
+  "offset": 72,
+  "jp": "「お、おい！　大丈夫か？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404150:0007",
+  "slots": [
+   7
+  ],
+  "offset": 103,
+  "jp": "「こ、これしきのことで……！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404150:0009",
+  "slots": [
+   9
+  ],
+  "offset": 140,
+  "jp": "「なあ、もうやめにしないか？\nあたしにはアンタとやり合う理由がないんだから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404150:000b",
+  "slots": [
+   11
+  ],
+  "offset": 220,
+  "jp": "「周防さんになくても、私にはある！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404150:000c",
+  "slots": [
+   12
+  ],
+  "offset": 261,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404150:000d",
+  "slots": [
+   13
+  ],
+  "offset": 272,
+  "jp": "「いったい、何なんだよ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

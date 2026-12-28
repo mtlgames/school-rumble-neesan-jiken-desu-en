@@ -1,0 +1,229 @@
+[
+ {
+  "id": "0b110050:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   12,
+   16,
+   20,
+   27,
+   28
+  ],
+  "offset": 0,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「や～～くも～く～～ん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 40,
+  "jp": "「や、八雲君ッ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 65,
+  "jp": "「播磨ァァ～～！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110050:0006",
+  "slots": [
+   6,
+   10,
+   14,
+   18
+  ],
+  "offset": 90,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 99,
+  "jp": "「うああっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110050:0008",
+  "slots": [
+   8
+  ],
+  "offset": 120,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 129,
+  "jp": "「播磨さん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 148,
+  "jp": "「ってーな……。\nいきなり何しやがる、このメガネ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 204,
+  "jp": "「それは僕のセリフだ！\n播磨……八雲君になんてことを！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 264,
+  "jp": "「あん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 279,
+  "jp": "「見損なったぞ、播磨！\nまさか君がこんな破廉恥な真似をするなんて……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 355,
+  "jp": "「何のことだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 376,
+  "jp": "「とぼけるな！\n僕は見た！　しっかりこの目で見たぞ！\n君が八雲君を……お、おお、お、押し倒している\nところを！　幻だとは言わせないっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110050:0016",
+  "slots": [
+   22,
+   24
+  ],
+  "offset": 514,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 525,
+  "jp": "「はー……。なんだか知らねぇが、\nメガネの逆鱗に触れちまったらしいな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 599,
+  "jp": "「だが、今は天満ちゃんを\n追いかけなくちゃなんねぇし……、\nかといって殴られっぱなしじゃ\n癪に障るし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110050:001a",
+  "slots": [
+   26
+  ],
+  "offset": 707,
+  "jp": "うるせーな、やるか？\nうるせーな、そこを退け！\nうるせーな、誤解だ！{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

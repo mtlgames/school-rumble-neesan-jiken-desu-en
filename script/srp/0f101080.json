@@ -1,0 +1,302 @@
+[
+ {
+  "id": "0f101080:0000",
+  "slots": [
+   0,
+   22,
+   34
+  ],
+  "offset": 0,
+  "jp": "【サラ★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「本当は紅茶の採れた産地の名前だけど……\nわざと間違えて、面白くしてみようかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101080:0002",
+  "slots": [
+   2,
+   12,
+   16,
+   20,
+   28
+  ],
+  "offset": 99,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 108,
+  "jp": "「ずばり、カレーの名前からとった！\nやっぱりインドといえばカレーですよね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101080:0004",
+  "slots": [
+   4,
+   10,
+   14
+  ],
+  "offset": 188,
+  "jp": "【絃子】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 197,
+  "jp": "「５点」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101080:0006",
+  "slots": [
+   6,
+   24
+  ],
+  "offset": 210,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 217,
+  "jp": "「３点。八雲は？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101080:0008",
+  "slots": [
+   8,
+   26,
+   30
+  ],
+  "offset": 240,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 249,
+  "jp": "「え？　点数ってなんのコトですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 290,
+  "jp": "「ボケにしてはイマイチだったな……似合わないことは\nしないことだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 360,
+  "jp": "「はい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 377,
+  "jp": "「じゃ、仕事があるんで、後は自由に」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101080:0011",
+  "slots": [
+   17
+  ],
+  "offset": 418,
+  "jp": "「さようなら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101080:0012",
+  "slots": [
+   18,
+   32
+  ],
+  "offset": 441,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101080:0013",
+  "slots": [
+   19
+  ],
+  "offset": 450,
+  "jp": "「たのもう！\n今度こそ、茶道部に入部させてもらおうか！\nどんなテストでも合格してみせる！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101080:0015",
+  "slots": [
+   21
+  ],
+  "offset": 543,
+  "jp": "「花井先輩……ようこそ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101080:0017",
+  "slots": [
+   23
+  ],
+  "offset": 576,
+  "jp": "「花井先輩の入部テストって、これで何回目かな……\n高野先輩は絶対に入部を認めないだろうし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101080:0019",
+  "slots": [
+   25
+  ],
+  "offset": 674,
+  "jp": "「本日の部活動は終了いたしました。\n八雲は天満と約束があるって言ってたわね。\n途中まで一緒に帰りましょ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101080:001b",
+  "slots": [
+   27
+  ],
+  "offset": 781,
+  "jp": "「えっ、あの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101080:001d",
+  "slots": [
+   29
+  ],
+  "offset": 804,
+  "jp": "「行って八雲」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101080:001f",
+  "slots": [
+   31
+  ],
+  "offset": 823,
+  "jp": "「うん、またね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101080:0021",
+  "slots": [
+   33
+  ],
+  "offset": 844,
+  "jp": "「あ、送ろう！　八雲君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101080:0023",
+  "slots": [
+   35
+  ],
+  "offset": 875,
+  "jp": "「ふう……まるでハリケーンみたい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

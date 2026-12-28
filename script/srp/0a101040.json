@@ -1,0 +1,152 @@
+[
+ {
+  "id": "0a101040:0000",
+  "slots": [
+   0,
+   6,
+   10,
+   17
+  ],
+  "offset": 0,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 7,
+  "jp": "「おはよう、天満、播磨君」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101040:0002",
+  "slots": [
+   2,
+   14
+  ],
+  "offset": 38,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 47,
+  "jp": "「あ、晶ちゃん。おはよ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101040:0004",
+  "slots": [
+   4,
+   8,
+   12
+  ],
+  "offset": 78,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 87,
+  "jp": "「ち、せっかくいいムードだったのによ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 134,
+  "jp": "「あら、お邪魔だったかしら」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 167,
+  "jp": "「な、なんでもねぇ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 192,
+  "jp": "「フッ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 209,
+  "jp": "「……こいつ油断ならねえ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 244,
+  "jp": "「ねえねえ晶ちゃん、今日はどうしたの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101040:0010",
+  "slots": [
+   16
+  ],
+  "offset": 289,
+  "jp": "もしかして補習？\nやっぱり部活？{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

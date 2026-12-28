@@ -1,0 +1,243 @@
+[
+ {
+  "id": "0a405110:0000",
+  "slots": [
+   0,
+   2,
+   24
+  ],
+  "offset": 0,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405110:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「苦しい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405110:0003",
+  "slots": [
+   3
+  ],
+  "offset": 30,
+  "jp": "「全部食べたいと思うけど……\nやっぱり無理かも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405110:0004",
+  "slots": [
+   4,
+   6,
+   10,
+   14,
+   18,
+   20,
+   22,
+   26,
+   28
+  ],
+  "offset": 86,
+  "jp": "【姉ヶ崎】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405110:0005",
+  "slots": [
+   5
+  ],
+  "offset": 97,
+  "jp": "「ンン？　なんだなんだ、全然減ってないじゃない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405110:0007",
+  "slots": [
+   7
+  ],
+  "offset": 152,
+  "jp": "「若いんだからもりもり食べて元気つけなきゃ、恋もで\nきないぞー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405110:0008",
+  "slots": [
+   8,
+   12,
+   16,
+   30
+  ],
+  "offset": 220,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405110:0009",
+  "slots": [
+   9
+  ],
+  "offset": 229,
+  "jp": "「あの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405110:000b",
+  "slots": [
+   11
+  ],
+  "offset": 246,
+  "jp": "「なあに？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405110:000d",
+  "slots": [
+   13
+  ],
+  "offset": 263,
+  "jp": "「お腹が苦しくなっちゃって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405110:000f",
+  "slots": [
+   15
+  ],
+  "offset": 300,
+  "jp": "「ええ！？　半分しか食べてないのに？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405110:0011",
+  "slots": [
+   17
+  ],
+  "offset": 343,
+  "jp": "「実はここに来るまでにもうカレーを何皿も……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405110:0013",
+  "slots": [
+   19
+  ],
+  "offset": 394,
+  "jp": "「なにそれ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405110:0015",
+  "slots": [
+   21
+  ],
+  "offset": 415,
+  "jp": "「どーしてそんなことやってんのか\n分かんないけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405110:0017",
+  "slots": [
+   23
+  ],
+  "offset": 473,
+  "jp": "「お腹いっぱいだと分かってるならお店に来るもんじゃ\nないわねー。\n自分が注文したんだから、ちゃんと食べなさい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405110:0019",
+  "slots": [
+   25
+  ],
+  "offset": 588,
+  "jp": "「ど、どうしよう……\n姉ヶ崎先生ってこんな厳しい時もあるんだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405110:001b",
+  "slots": [
+   27
+  ],
+  "offset": 658,
+  "jp": "「ちょっと厳しく言いすぎたかナ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405110:001d",
+  "slots": [
+   29
+  ],
+  "offset": 699,
+  "jp": "「カレーがかわいそうだから、ガンバって食べてあげて\nね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a405110:001f",
+  "slots": [
+   31
+  ],
+  "offset": 761,
+  "jp": "「はい、ごめんなさい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

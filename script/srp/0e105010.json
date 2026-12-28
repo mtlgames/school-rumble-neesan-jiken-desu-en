@@ -1,0 +1,394 @@
+[
+ {
+  "id": "0e105010:0000",
+  "slots": [
+   0,
+   50
+  ],
+  "offset": 0,
+  "jp": "姉さんがやってきた",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105010:0001",
+  "slots": [
+   1,
+   5,
+   11,
+   19,
+   23,
+   27,
+   29,
+   33,
+   37,
+   41,
+   43
+  ],
+  "offset": 19,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 28,
+  "jp": "「おっじゃましまーす♪」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105010:0003",
+  "slots": [
+   3,
+   7,
+   15,
+   21,
+   25,
+   31,
+   35,
+   45
+  ],
+  "offset": 57,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 66,
+  "jp": "「ね、姉さん……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 91,
+  "jp": "「やっほー八雲、遊びに来たよっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 128,
+  "jp": "「ね、姉さん、補習は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105010:0009",
+  "slots": [
+   9,
+   13
+  ],
+  "offset": 159,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 168,
+  "jp": "「こんにちは、お姉さん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 197,
+  "jp": "「サラちゃんこんにちは～。今日もお人形さんみたい\nにかわいいねぇ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 269,
+  "jp": "「あははっ、どうも」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 294,
+  "jp": "「姉さんってば……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105010:0011",
+  "slots": [
+   17,
+   39
+  ],
+  "offset": 319,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 326,
+  "jp": "「おはよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 343,
+  "jp": "「うんうん、晶ちゃんも、おはよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 382,
+  "jp": "「……姉さん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 401,
+  "jp": "「え……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 418,
+  "jp": "「姉さん、まさか補習をサボってきたんじゃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 469,
+  "jp": "「えーっと、それが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 498,
+  "jp": "「補習は、中止になりました～♪」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 535,
+  "jp": "「はあ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 548,
+  "jp": "「実はね、わたし、補習に出なくてもよかったん\nだって！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 608,
+  "jp": "「えっ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 623,
+  "jp": "「それが先生の記録ミスで、わたしの成績なら補習に\n出なくてもだいじょうぶだったんだって！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 717,
+  "jp": "「はて、そうだったかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105010:002a",
+  "slots": [
+   42
+  ],
+  "offset": 750,
+  "jp": "「と、と、とにかく、出なくていいんだからこうして\n遊びに来たってわけなの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105010:002c",
+  "slots": [
+   44
+  ],
+  "offset": 830,
+  "jp": "「八雲ぉ、お姉ちゃんがウソつくように見える？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105010:002e",
+  "slots": [
+   46
+  ],
+  "offset": 881,
+  "jp": "「うっ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105010:002f",
+  "slots": [
+   47
+  ],
+  "offset": 898,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105010:0030",
+  "slots": [
+   48
+  ],
+  "offset": 909,
+  "jp": "「ど、どうしたらいいかな……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105010:0031",
+  "slots": [
+   49
+  ],
+  "offset": 946,
+  "jp": "ツッコミを入れる\nツッコミを入れない{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,189 @@
+[
+ {
+  "id": "0e111070:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   20
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「行ってしまった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 38,
+  "jp": "「それにしても……あの播磨さんが、私なんかに頭を\n下げて謝るなんて、思いもしなかったな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 130,
+  "jp": "「やっぱり播磨さん、悪い人じゃないんだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111070:0006",
+  "slots": [
+   6
+  ],
+  "offset": 179,
+  "jp": "【？？？】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 190,
+  "jp": "「う……んんっ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111070:0008",
+  "slots": [
+   8,
+   12,
+   16
+  ],
+  "offset": 215,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 224,
+  "jp": "「あ……花井先輩」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111070:000a",
+  "slots": [
+   10,
+   14,
+   18
+  ],
+  "offset": 247,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 256,
+  "jp": "「や、やくも……くん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 287,
+  "jp": "「だいじょうぶですか、先輩？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 322,
+  "jp": "「八雲君、どこにいるんだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 357,
+  "jp": "「あの、ここにいます……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 388,
+  "jp": "「そ、そうか……よかった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 423,
+  "jp": "「こんな状況でも、私のことを心配をしてくれている\nんだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

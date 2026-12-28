@@ -1,0 +1,350 @@
+[
+ {
+  "id": "0c503130:0000",
+  "slots": [
+   0,
+   4,
+   6,
+   12,
+   26,
+   34
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503130:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ご期待に応えて発表するわ！\n真犯人は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503130:0002",
+  "slots": [
+   2,
+   8,
+   36
+  ],
+  "offset": 57,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503130:0003",
+  "slots": [
+   3
+  ],
+  "offset": 66,
+  "jp": "「真犯人は……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503130:0005",
+  "slots": [
+   5
+  ],
+  "offset": 89,
+  "jp": "「播磨君、あなたよ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503130:0007",
+  "slots": [
+   7
+  ],
+  "offset": 118,
+  "jp": "「……って、あれっ！？\n播磨君、どこっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503130:0009",
+  "slots": [
+   9
+  ],
+  "offset": 166,
+  "jp": "「ヒゲなら、さっきからいないわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503130:000a",
+  "slots": [
+   10,
+   22,
+   32
+  ],
+  "offset": 205,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503130:000b",
+  "slots": [
+   11
+  ],
+  "offset": 214,
+  "jp": "「気にもしてねーから気付かなかったな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503130:000d",
+  "slots": [
+   13
+  ],
+  "offset": 257,
+  "jp": "「逃げたわね……播磨君！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503130:000e",
+  "slots": [
+   14,
+   18,
+   30
+  ],
+  "offset": 290,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503130:000f",
+  "slots": [
+   15
+  ],
+  "offset": 299,
+  "jp": "「そーだ、逃げたに違いない！\nかくなる上は家捜しだな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503130:0010",
+  "slots": [
+   16,
+   20
+  ],
+  "offset": 359,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503130:0011",
+  "slots": [
+   17
+  ],
+  "offset": 368,
+  "jp": "「あんれ～、何バタバタしてんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503130:0013",
+  "slots": [
+   19
+  ],
+  "offset": 407,
+  "jp": "「ん……今鳥、いたのか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503130:0015",
+  "slots": [
+   21
+  ],
+  "offset": 440,
+  "jp": "「おー、テレビ見てた」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503130:0017",
+  "slots": [
+   23
+  ],
+  "offset": 467,
+  "jp": "「またかー！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503130:0018",
+  "slots": [
+   24
+  ],
+  "offset": 486,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503130:0019",
+  "slots": [
+   25
+  ],
+  "offset": 495,
+  "jp": "「姉さん、私はお台所を……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503130:001b",
+  "slots": [
+   27
+  ],
+  "offset": 528,
+  "jp": "「うん、頼むわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503130:001c",
+  "slots": [
+   28
+  ],
+  "offset": 551,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503130:001d",
+  "slots": [
+   29
+  ],
+  "offset": 558,
+  "jp": "「２階は天満の部屋があるから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503130:001f",
+  "slots": [
+   31
+  ],
+  "offset": 597,
+  "jp": "「八雲君の部屋もあるんだな？\n僕に一任してくれて構わんぞッ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503130:0021",
+  "slots": [
+   33
+  ],
+  "offset": 663,
+  "jp": "「オメーが一番危険なんだよっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503130:0023",
+  "slots": [
+   35
+  ],
+  "offset": 700,
+  "jp": "「とりあえず２階は、愛理ちゃんお願い！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503130:0025",
+  "slots": [
+   37
+  ],
+  "offset": 745,
+  "jp": "「えっ……うん、分かったわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503130:0026",
+  "slots": [
+   38
+  ],
+  "offset": 778,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503130:0027",
+  "slots": [
+   39
+  ],
+  "offset": 789,
+  "jp": "「……また人捜し……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

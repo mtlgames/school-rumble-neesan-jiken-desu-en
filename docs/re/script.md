@@ -1,6 +1,7 @@
 # Script: `USRDIR/sclrmbl.srp`
 
-Parser: `tools/srp.py`. 1110 blocks, 35,983 messages (16,125 unique, about 440k Japanese characters).
+Parser: `tools/srp.py`. 1,110 blocks, 35,983 table entries, 22,238 stored strings
+(16,211 distinct byte strings including command arguments).
 
 ## Index (file offset 0, 0x4000 bytes) — verified from the loader at EBOOT 0x2878c
 
@@ -55,13 +56,42 @@ and carry 7 bits each, so they are never NUL.
 | Code | Total bytes | In the script |
 |---|---|---|
 | `//` | 2 (literal `/`) | no |
-| `/K`, `/L` | 2 | 17,775 each, ends most lines (`/K/L`) |
-| `/T` + 4 | 6 | 271 |
-| `/t` | 2 | 271, closes `/T` |
+| `/K`, `/L` | 2 | 17,729 each, ends most lines (`/K/L`) |
+| `/T` + 4 | 6 | 359 |
+| `/t` | 2 | 359, closes `/T` |
 | `/V` + 2 | 4 | 1 |
 | `/W` + 4 | 6 | 1 |
 | `/C` + 1 | 3 | no |
 | `/A`, `/a`, `/c`, `/v`, `/w`, `/z` | 2 | no |
 | `/N` + 2, `/Z` + 4 | — | no (lengths not checked) |
 
-86 messages fail a plain cp932 decode because of `/T` argument bytes: the extractor must tokenize codes first.
+Counts above are per physical string, including those with non-CP932 command bytes.
+
+## Extraction and verification
+
+`python -X utf8 tools/extract.py dump` creates only missing files under `script/`. The separate
+`check` command regenerates the originals from the SHA-1-verified disc in memory, checks the source
+fields and file set against JSON, and compares the re-encoded pools and the repacked SRP byte for byte.
+The check rejects gaps, interior pointers and unreferenced trailing text. All 910,279 bytes including
+NULs are accounted for. Six chapter-flow blocks have empty tables and empty JSON arrays.
+
+- Each `script/srp/<key>.json` row represents one pool offset. The ID uses hex block key and first
+  table index, both in hex. For `warp.py --string` use a hex key and a **decimal** message number.
+  For example, `0a101010:000a` becomes `0a101010:10`.
+- `slots` lists decimal table positions in order. Reuse the original ID at each position. In 437
+  positions after slot zero the original pair is (0,0), so regenerating IDs from positions is unsafe.
+  Expand by slot to recover the order of alternating speaker and dialogue messages. Equal Japanese
+  at separate offsets keeps separate IDs for context. The six-digit BOOT IDs are file offsets.
+- The table codec in `tools/extract.py` reads command bytes before CP932, retaining raw arguments
+  as hex in tokens such as `{T:81808080}`. LF is a real newline. No unknown-byte escapes were needed.
+  `jp` includes spaces and codes. Edit `en`, `status` and `notes`. Leave `data` alone (command-only
+  or blank fields). `keep` marks existing English, numeric track labels and format templates.
+- The initial box groups are guesses from syntax. There are 4,388 bracketed names, 121 scene
+  titles, 17,724 dialogue rows and five root debug rows including one command-only row.
+  The SRP text length limit applies to the pool, so there is no per-row byte limit here.
+
+The unmasked bytecode scan found no multi-character cast name hits and only two-character kana-like
+runs (125 hits, e.g. repeated incrementing operand pairs). Of the 1,010 decompressed GPPK members,
+1,005 are TIM2, three T2FP and one PNG. The remaining member at 0x10c000 has no kana/name scan hits.
+Printed graphics remain in the separate graphics survey. The extraction test cannot detect glyphs
+assembled at runtime or prove any row's visibility or box size.

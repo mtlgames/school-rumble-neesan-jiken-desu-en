@@ -1,0 +1,176 @@
+[
+ {
+  "id": "0b510060:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   18
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「ったく、ワケ分かんねぇ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 46,
+  "jp": "「……ん？　今度はメールか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 83,
+  "jp": "「絃子か……それとも妹さんか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510060:0006",
+  "slots": [
+   6
+  ],
+  "offset": 120,
+  "jp": "【メッセージ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 135,
+  "jp": "「もう許してあげるって言ったのよ！\n以上、終わりっ！\nＢＹ　アンタの天敵」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510060:0008",
+  "slots": [
+   8,
+   14
+  ],
+  "offset": 212,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 221,
+  "jp": "「俺の天敵って……まさか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510060:000a",
+  "slots": [
+   10,
+   12,
+   16
+  ],
+  "offset": 256,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 265,
+  "jp": "「アドレスも晶に教えてもらったの！\n余計な誤解は絶対しないで」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 331,
+  "jp": "「あと……アンタからのメールは禁止！\nなにか文句ある……！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 397,
+  "jp": "「別に文句はねーけどよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 430,
+  "jp": "「だったら、天満のトコロに行くわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 471,
+  "jp": "「やっぱ、ワケ分かんねー女だよな。\nま、厄介事が片づいたのはよかったけどよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

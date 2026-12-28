@@ -1,0 +1,295 @@
+[
+ {
+  "id": "0e501070:0000",
+  "slots": [
+   0,
+   36,
+   39
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「……さて、と。着替えも終わったし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501070:0002",
+  "slots": [
+   2,
+   8,
+   12,
+   18,
+   22,
+   26,
+   30
+  ],
+  "offset": 52,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 61,
+  "jp": "「播磨さん、入ってもだいじょうぶですよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501070:0004",
+  "slots": [
+   4,
+   6,
+   10,
+   14,
+   16,
+   20,
+   24,
+   28,
+   32,
+   34
+  ],
+  "offset": 106,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 115,
+  "jp": "「おお……入るぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 138,
+  "jp": "「どうだい、様子は」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 163,
+  "jp": "「はい。まだ眠っています」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 194,
+  "jp": "「ホント、ぐっすり眠っているな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 231,
+  "jp": "「ええ。私が着替えさせているときも、\n全然起きませんでした」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 295,
+  "jp": "「そうか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 314,
+  "jp": "「なんか、無性に心配になってきたぜ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 359,
+  "jp": "「えっ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 374,
+  "jp": "「天満ちゃ……いや、塚本がこのまま\n眼を覚まさなかったら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 440,
+  "jp": "「そんなことないです。ただの食べすぎですから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 495,
+  "jp": "「いや、ここまで起きないのは\n何か他に原因があるに間違いねぇ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501070:001b",
+  "slots": [
+   27
+  ],
+  "offset": 563,
+  "jp": "「そ、そんなおおげさな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501070:001d",
+  "slots": [
+   29
+  ],
+  "offset": 596,
+  "jp": "「くっそぉ……なんで俺ぁ\n塚本を助けられなかったんだよぉ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501070:001f",
+  "slots": [
+   31
+  ],
+  "offset": 662,
+  "jp": "「播磨さん……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501070:0021",
+  "slots": [
+   33
+  ],
+  "offset": 685,
+  "jp": "「う、う、うおおおお──っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501070:0023",
+  "slots": [
+   35
+  ],
+  "offset": 722,
+  "jp": "「もし塚本の身に何かあったら、\n俺ぁどうしたらいいんだよぉぉぉ──っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501070:0025",
+  "slots": [
+   37
+  ],
+  "offset": 800,
+  "jp": "「は、播磨さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501070:0026",
+  "slots": [
+   38
+  ],
+  "offset": 825,
+  "jp": "このままにしておく\n落ち着かせる{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

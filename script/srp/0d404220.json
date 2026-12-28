@@ -1,0 +1,126 @@
+[
+ {
+  "id": "0d404220:0000",
+  "slots": [
+   0,
+   8,
+   12
+  ],
+  "offset": 0,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404220:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「もう！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404220:0002",
+  "slots": [
+   2,
+   6,
+   10
+  ],
+  "offset": 28,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404220:0003",
+  "slots": [
+   3
+  ],
+  "offset": 37,
+  "jp": "「また逃げてごまかすんですか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404220:0004",
+  "slots": [
+   4
+  ],
+  "offset": 76,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404220:0005",
+  "slots": [
+   5
+  ],
+  "offset": 85,
+  "jp": "「だから、戦いたくねーんだって！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404220:0007",
+  "slots": [
+   7
+  ],
+  "offset": 126,
+  "jp": "「まだ、そんなことを……！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404220:0009",
+  "slots": [
+   9
+  ],
+  "offset": 161,
+  "jp": "「くそ～っ、本気でやるしかねーのか！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404220:000b",
+  "slots": [
+   11
+  ],
+  "offset": 206,
+  "jp": "「かかって来ないのなら、こっちから攻めつづける\nだけです！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404220:000d",
+  "slots": [
+   13
+  ],
+  "offset": 270,
+  "jp": "「仕方ねー……こっちからも行くぞっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

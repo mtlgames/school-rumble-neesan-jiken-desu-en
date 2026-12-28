@@ -1,0 +1,267 @@
+[
+ {
+  "id": "0e104040:0000",
+  "slots": [
+   0,
+   8,
+   22,
+   26
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「…………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104040:0002",
+  "slots": [
+   2,
+   16,
+   32
+  ],
+  "offset": 26,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 37,
+  "jp": "「……困ったな。なんて言えばいいんだろう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104040:0004",
+  "slots": [
+   4,
+   12,
+   20,
+   30
+  ],
+  "offset": 84,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 93,
+  "jp": "「……うーん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104040:0006",
+  "slots": [
+   6,
+   10,
+   14,
+   18,
+   24,
+   28
+  ],
+  "offset": 116,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 123,
+  "jp": "「ふっ……その様子では、二人とも未知の味に戸惑って\nいるようね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 191,
+  "jp": "「えっ？　あの、それは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 224,
+  "jp": "「無理もないか。実はこのお茶の中には……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 271,
+  "jp": "「中には……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 292,
+  "jp": "「実はホレ薬の成分が含まれていてね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 337,
+  "jp": "「ホ、ホレ薬……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 362,
+  "jp": "「飲んだあと、最初に見た人に恋心を抱くようになって\nいるのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 428,
+  "jp": "「えっ？　ええーっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 457,
+  "jp": "「せ、先輩……！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104040:0019",
+  "slots": [
+   25
+  ],
+  "offset": 482,
+  "jp": "「……うっそぴょーん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104040:001b",
+  "slots": [
+   27
+  ],
+  "offset": 509,
+  "jp": "「えっ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104040:001d",
+  "slots": [
+   29
+  ],
+  "offset": 524,
+  "jp": "{T:B9828080}「だいじょうぶ。ただの紅茶だから」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104040:001f",
+  "slots": [
+   31
+  ],
+  "offset": 571,
+  "jp": "「……もう、{T:BA828080}おどかさないでくださいよ、先輩」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104040:0021",
+  "slots": [
+   33
+  ],
+  "offset": 628,
+  "jp": "{T:BB828080}「び、びっくりした……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

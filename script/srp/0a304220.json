@@ -1,0 +1,454 @@
+[
+ {
+  "id": "0a304220:0000",
+  "slots": [
+   0,
+   4,
+   6,
+   8,
+   14,
+   16,
+   24,
+   28,
+   55
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「今鳥、ネットへ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:0002",
+  "slots": [
+   2,
+   10,
+   12,
+   26
+  ],
+  "offset": 34,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:0003",
+  "slots": [
+   3
+  ],
+  "offset": 43,
+  "jp": "「ハイヨ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:0005",
+  "slots": [
+   5
+  ],
+  "offset": 58,
+  "jp": "「行くぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:0007",
+  "slots": [
+   7
+  ],
+  "offset": 75,
+  "jp": "「はっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:0009",
+  "slots": [
+   9
+  ],
+  "offset": 90,
+  "jp": "「今鳥、頼む！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:000b",
+  "slots": [
+   11
+  ],
+  "offset": 111,
+  "jp": "「まかせて～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:000d",
+  "slots": [
+   13
+  ],
+  "offset": 130,
+  "jp": "「よっと！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:000f",
+  "slots": [
+   15
+  ],
+  "offset": 147,
+  "jp": "「よし！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:0011",
+  "slots": [
+   17
+  ],
+  "offset": 162,
+  "jp": "「はあっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:0012",
+  "slots": [
+   18,
+   20,
+   48,
+   50,
+   52
+  ],
+  "offset": 179,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:0013",
+  "slots": [
+   19
+  ],
+  "offset": 188,
+  "jp": "「きゃっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:0015",
+  "slots": [
+   21
+  ],
+  "offset": 205,
+  "jp": "「あ～ん、やられた～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:0016",
+  "slots": [
+   22
+  ],
+  "offset": 232,
+  "jp": "【審判】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:0017",
+  "slots": [
+   23
+  ],
+  "offset": 241,
+  "jp": "「美琴・今鳥ペア、ポイント！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:0019",
+  "slots": [
+   25
+  ],
+  "offset": 276,
+  "jp": "「やったな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:001b",
+  "slots": [
+   27
+  ],
+  "offset": 295,
+  "jp": "「美コちん、ご褒美～～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:001d",
+  "slots": [
+   29
+  ],
+  "offset": 324,
+  "jp": "「あははははは……勝ったらな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:001e",
+  "slots": [
+   30,
+   34,
+   38,
+   42
+  ],
+  "offset": 363,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:001f",
+  "slots": [
+   31
+  ],
+  "offset": 372,
+  "jp": "「スゴイじゃない……美琴と今鳥君」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:0020",
+  "slots": [
+   32,
+   36,
+   40
+  ],
+  "offset": 411,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:0021",
+  "slots": [
+   33
+  ],
+  "offset": 418,
+  "jp": "「なかなかのコンビネーションね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:0023",
+  "slots": [
+   35
+  ],
+  "offset": 455,
+  "jp": "「たまたまってこともあるけどね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:0025",
+  "slots": [
+   37
+  ],
+  "offset": 492,
+  "jp": "「大丈夫よ、仲が良いのは今だけだから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:0027",
+  "slots": [
+   39
+  ],
+  "offset": 535,
+  "jp": "「な、なに言ってんのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:0029",
+  "slots": [
+   41
+  ],
+  "offset": 566,
+  "jp": "「それにしても結構いい試合ね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:002b",
+  "slots": [
+   43
+  ],
+  "offset": 601,
+  "jp": "「なんかごまかしてない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:002c",
+  "slots": [
+   44
+  ],
+  "offset": 632,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:002d",
+  "slots": [
+   45
+  ],
+  "offset": 643,
+  "jp": "「うう…愛理ちゃんと、晶ちゃん…\nいろいろ言ってるけど、\nわたしのコトも、もっと言って欲しいなぁ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:002e",
+  "slots": [
+   46
+  ],
+  "offset": 744,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:002f",
+  "slots": [
+   47
+  ],
+  "offset": 753,
+  "jp": "「姉さんっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:0031",
+  "slots": [
+   49
+  ],
+  "offset": 772,
+  "jp": "「えっ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:0033",
+  "slots": [
+   51
+  ],
+  "offset": 787,
+  "jp": "「しまったっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:0035",
+  "slots": [
+   53
+  ],
+  "offset": 808,
+  "jp": "「ああ……ボールがネット際に……八雲！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304220:0036",
+  "slots": [
+   54
+  ],
+  "offset": 855,
+  "jp": "スパイクで決めて！\n私がスパイクで決める！{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

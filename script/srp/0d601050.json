@@ -1,0 +1,164 @@
+[
+ {
+  "id": "0d601050:0000",
+  "slots": [
+   0,
+   6,
+   17,
+   18
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「でも……烏丸君の次の被害者は\n今鳥君だったわよね？\nそれはどう説明するの、天満？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601050:0002",
+  "slots": [
+   2,
+   4,
+   8,
+   12
+  ],
+  "offset": 96,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 105,
+  "jp": "「それは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 124,
+  "jp": "「烏丸君を手にかけた人とは別に犯人がいるのよ。\n烏丸君の事件と同一犯と思わせるのが犯人の目的。\nそのために同じ手口を使ったんだわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 257,
+  "jp": "「じゃあ、この事件の犯人は誰なの！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 300,
+  "jp": "「今鳥君を倒した犯人は……あなたよ！\n播磨君っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601050:000a",
+  "slots": [
+   10
+  ],
+  "offset": 356,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 365,
+  "jp": "「俺か！　俺なのか！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 394,
+  "jp": "「そうよ！\nあなたは、倒れている烏丸君の姿を見ている。\nつまり、犯行の手口を熟知していたんだわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601050:000e",
+  "slots": [
+   14
+  ],
+  "offset": 495,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 506,
+  "jp": "「ま、また、無理な推理を……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601050:0010",
+  "slots": [
+   16
+  ],
+  "offset": 541,
+  "jp": "簡単に手口が分かるか？\n播磨は塚本と一緒にいた\n面白いから続けさせよう{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

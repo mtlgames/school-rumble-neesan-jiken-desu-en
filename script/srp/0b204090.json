@@ -1,0 +1,114 @@
+[
+ {
+  "id": "0b204090:0000",
+  "slots": [
+   0,
+   11,
+   12
+  ],
+  "offset": 0,
+  "jp": "【女性】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「きゃあああっ！　キ、キリン～～～！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204090:0002",
+  "slots": [
+   2
+  ],
+  "offset": 54,
+  "jp": "【男性】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 63,
+  "jp": "「な、なんだありゃ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204090:0004",
+  "slots": [
+   4,
+   6,
+   8
+  ],
+  "offset": 92,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 101,
+  "jp": "「ピョートル……悪いな、呼び出して。\nお前に協力してもらいたいことがあってな……。\n頼んでもいいか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 206,
+  "jp": "「……そうか。\n頼まれてくれるか、ありがとうな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 258,
+  "jp": "「今、人を捜してるんだ。\n塚本天満っていう名前で……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204090:000a",
+  "slots": [
+   10
+  ],
+  "offset": 316,
+  "jp": "俺の…好きな子だ\n笑顔の可愛い子だ\n心の優しい子だ{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

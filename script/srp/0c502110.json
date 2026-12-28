@@ -1,0 +1,152 @@
+[
+ {
+  "id": "0c502110:0000",
+  "slots": [
+   0,
+   10,
+   14
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502110:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「美琴の意見から聞かせてくれる？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502110:0002",
+  "slots": [
+   2,
+   6,
+   12
+  ],
+  "offset": 48,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502110:0003",
+  "slots": [
+   3
+  ],
+  "offset": 57,
+  "jp": "「あたしぃ？　弱ったな……\n考えが整理できてねーんだけど」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502110:0004",
+  "slots": [
+   4,
+   8,
+   16
+  ],
+  "offset": 119,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502110:0005",
+  "slots": [
+   5
+  ],
+  "offset": 128,
+  "jp": "「かえって斬新な意見とも言えるわ。\n遠慮なく言ってみて！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502110:0007",
+  "slots": [
+   7
+  ],
+  "offset": 190,
+  "jp": "「えぇーっ、プレッシャーかけんなよ……。\nえっと……例えば現場の写真とかさ、\nそーゆーのが不足してるんじゃねーかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502110:0009",
+  "slots": [
+   9
+  ],
+  "offset": 311,
+  "jp": "「あっ、するどい！\nほんとだよねー。どーしてないの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502110:000b",
+  "slots": [
+   11
+  ],
+  "offset": 369,
+  "jp": "「いや、そう訊かれても……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502110:000d",
+  "slots": [
+   13
+  ],
+  "offset": 402,
+  "jp": "「こーしてる間にも大切な手掛かりが\nなくなってる可能性もあるかなーって、な……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502110:000f",
+  "slots": [
+   15
+  ],
+  "offset": 486,
+  "jp": "「うん。そう思うわ、私も」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502110:0011",
+  "slots": [
+   17
+  ],
+  "offset": 517,
+  "jp": "「訊いて良かったぁ～。これは大きな前進よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,239 @@
+[
+ {
+  "id": "0c601040:0000",
+  "slots": [
+   0,
+   2,
+   8,
+   12,
+   18,
+   26
+  ],
+  "offset": 0,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「……そもそも最初っからヒゲが悪いのよ。\nキリンを使ったり抱きついたりして……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 95,
+  "jp": "「天満の部屋のコトは私の勘違いもあるけど……\nそれまでの成り行きを考えたら仕方ないじゃない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601040:0004",
+  "slots": [
+   4,
+   14
+  ],
+  "offset": 191,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 200,
+  "jp": "「播磨さん……まだ頭痛が？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601040:0006",
+  "slots": [
+   6,
+   10,
+   16
+  ],
+  "offset": 233,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 242,
+  "jp": "「な、なに大丈夫……どうってコトねェよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 287,
+  "jp": "「うん……やっぱり私は悪くないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 326,
+  "jp": "「しかし……思い出せねぇ……。\n引っ掛かるんだよな……。\n意識が飛ぶ寸前に、なんか見えたんだが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 429,
+  "jp": "「わわっ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 448,
+  "jp": "「……そうですか……つらいでしょうね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 495,
+  "jp": "「ん……いや。\nたいしたこっちゃねぇから忘れてくれ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 551,
+  "jp": "「ふん……なにカッコ付けてんのよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601040:0014",
+  "slots": [
+   20,
+   24
+  ],
+  "offset": 594,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 603,
+  "jp": "「沢近……さっきからスゲー形相だぞ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601040:0016",
+  "slots": [
+   22
+  ],
+  "offset": 648,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 657,
+  "jp": "「えっ！？　や、やだなー。\nそんなことないでしょー？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601040:0019",
+  "slots": [
+   25
+  ],
+  "offset": 715,
+  "jp": "「あん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601040:001b",
+  "slots": [
+   27
+  ],
+  "offset": 730,
+  "jp": "「……んもー、全部ヒゲのせいよ～……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

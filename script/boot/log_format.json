@@ -1,0 +1,34 @@
+[
+ {
+  "id": "boot:04608c",
+  "offset": 286860,
+  "base": 286860,
+  "refs": [
+   158592,
+   158596
+  ],
+  "encoding": "cp932",
+  "max": 7,
+  "jp": "%s\n%s",
+  "box": "log_format",
+  "en": "",
+  "status": "keep",
+  "notes": ""
+ },
+ {
+  "id": "boot:046094",
+  "offset": 286868,
+  "base": 286868,
+  "refs": [
+   158688,
+   158696
+  ],
+  "encoding": "cp932",
+  "max": 19,
+  "jp": "□□□　%s　□□□",
+  "box": "log_format",
+  "en": "",
+  "status": "keep",
+  "notes": ""
+ }
+]

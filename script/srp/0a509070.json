@@ -1,0 +1,265 @@
+[
+ {
+  "id": "0a509070:0000",
+  "slots": [
+   0,
+   2,
+   20,
+   31
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「だあ～、だめだめ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 36,
+  "jp": "「こんな特殊能力使った方法があたしたちに\nできるわけねーだろ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509070:0004",
+  "slots": [
+   4,
+   10
+  ],
+  "offset": 104,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 113,
+  "jp": "「とゆーより、捜査の目的忘れちゃってない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509070:0006",
+  "slots": [
+   6,
+   14,
+   24
+  ],
+  "offset": 162,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 173,
+  "jp": "「ハッ！　そうよ！\n早く花井君を見つけ出さないと！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509070:0008",
+  "slots": [
+   8,
+   12,
+   16,
+   22,
+   26,
+   28
+  ],
+  "offset": 229,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 238,
+  "jp": "「花井君、大丈夫かな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 269,
+  "jp": "「何かあってるとしたら、もー手遅れよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 314,
+  "jp": "「やだ、そんなの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 339,
+  "jp": "「たとえまだ無事だったとしても、こうしている間に\n事件が起こっちゃうかもしれないんだよね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 435,
+  "jp": "「早く、捜さなきゃ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509070:0012",
+  "slots": [
+   18
+  ],
+  "offset": 462,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 471,
+  "jp": "「だからさー、ふつーに捜せばいいんじゃん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 520,
+  "jp": "「そうだな。とりあえずこの辺の路地を\n片っ端からのぞいてみるとか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 594,
+  "jp": "「そっか！　それいいね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 625,
+  "jp": "「そうよ、ここは住宅地だもん！\n隠れる路地ならいくらでもあるんだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509070:001b",
+  "slots": [
+   27
+  ],
+  "offset": 697,
+  "jp": "「よし！　じゃあ、路地裏捜査始めよう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509070:001d",
+  "slots": [
+   29
+  ],
+  "offset": 742,
+  "jp": "「まずは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509070:001e",
+  "slots": [
+   30
+  ],
+  "offset": 761,
+  "jp": "右の路地裏\n左の路地裏{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

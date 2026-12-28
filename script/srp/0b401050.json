@@ -1,0 +1,192 @@
+[
+ {
+  "id": "0b401050:0000",
+  "slots": [
+   0,
+   4,
+   6,
+   18,
+   23,
+   24
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「やっぱここは、潔く身を引かせるべきだな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401050:0002",
+  "slots": [
+   2,
+   8,
+   12,
+   14,
+   16
+  ],
+  "offset": 60,
+  "jp": "【絃子】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 69,
+  "jp": "「ふむ……。\nその前に、男同士の修羅場が欲しいトコロだね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 131,
+  "jp": "「そっか……その手もあったな。\nどうせフィクションだし、いっそのこと烏丸を……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 215,
+  "jp": "「……って、おい！？\n部屋から出てったんじゃなかったのかよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 281,
+  "jp": "「と思って油断していたから、\nキミの力作、じっくり読ませてもらったよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401050:000a",
+  "slots": [
+   10,
+   20
+  ],
+  "offset": 355,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 366,
+  "jp": "「コイツに見られちまった～～～っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 409,
+  "jp": "「それにしても、虚しい内容だね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 450,
+  "jp": "「全編に渡って、ヒロインとの距離を縮めようとする\n主人公の姿がイタすぎるな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 534,
+  "jp": "「で、最後は別の男が登場して、\n物語は主人公の完全な独り相撲でした……かい？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 616,
+  "jp": "「ひ、独り相撲……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 641,
+  "jp": "「これまでのことは全部、\n俺の独り相撲だったって言うのか……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401050:0016",
+  "slots": [
+   22
+  ],
+  "offset": 709,
+  "jp": "事実を認める\n頑なに認めない\nだったらどうすればいい？{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

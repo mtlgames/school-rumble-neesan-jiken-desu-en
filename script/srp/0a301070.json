@@ -1,0 +1,243 @@
+[
+ {
+  "id": "0a301070:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   18,
+   22
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「……よかったら、今鳥君呼ぶけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301070:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   20,
+   24
+  ],
+  "offset": 52,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 61,
+  "jp": "「えっ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 78,
+  "jp": "「一緒に来てるんだ。\nせっかくだから、今鳥君と\n夏の海をエンジョイしちゃわない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 163,
+  "jp": "「で…でも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 184,
+  "jp": "「トレーニングが大切なのもわかるけど、\n夏の海を男の子と満喫するのも\n大切だと思うなぁ……\nましてや好きな男の子なら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 308,
+  "jp": "「……私は……いいです……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 341,
+  "jp": "「え？　でも……ん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301070:000e",
+  "slots": [
+   14,
+   16,
+   26,
+   28,
+   30
+  ],
+  "offset": 368,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 379,
+  "jp": "「カレリンなんか遠くの方を見ているような……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 430,
+  "jp": "「あ……今鳥君、美コちゃんに声かけてる……\nあれって……そうだよね、なにを話しているのか\n聞こえないけど……{T:A4808080}今鳥君は美コちゃんのことが……\nはっ、カレリン！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 598,
+  "jp": "「あ、あのねカレリン……わたし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 639,
+  "jp": "「……ありがとう塚本さん…私、行きますね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 690,
+  "jp": "「あ…うん、トレーニングがんばってね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 737,
+  "jp": "「はいっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301070:001b",
+  "slots": [
+   27
+  ],
+  "offset": 752,
+  "jp": "「……ああっ、もおっ！\nわたしのばかっ！！　鈍感！\nいくら夏の海をステキに満喫しているからって……\nこんな大切なことを忘れるなんて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301070:001d",
+  "slots": [
+   29
+  ],
+  "offset": 890,
+  "jp": "{T:A5808080}「……夏の海、恐るべし！！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301070:001f",
+  "slots": [
+   31
+  ],
+  "offset": 931,
+  "jp": "{T:A6808080}「これは、気を引き締めてエンジョイしないと……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

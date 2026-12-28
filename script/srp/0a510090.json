@@ -1,0 +1,261 @@
+[
+ {
+  "id": "0a510090:0000",
+  "slots": [
+   0,
+   6,
+   8,
+   16,
+   26
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ねぇ、播磨君はどう思う？\nこの２－Ｃのビン……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510090:0002",
+  "slots": [
+   2,
+   4
+  ],
+  "offset": 63,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 72,
+  "jp": "「う～む……\n２－Ｃのために用意してあった入れ物……かな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 138,
+  "jp": "「つまり、化学の実験とかで使う物だ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 179,
+  "jp": "「あ～なるほどね！\nそっかぁ、授業用のってクラス名書いてあるよね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 251,
+  "jp": "「播磨君、かしこい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510090:000a",
+  "slots": [
+   10,
+   12
+  ],
+  "offset": 278,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 289,
+  "jp": "「でも……そうだとすると……\n犯人は先生かもしれないってこと！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 359,
+  "jp": "「そんな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510090:000e",
+  "slots": [
+   14,
+   24
+  ],
+  "offset": 378,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 387,
+  "jp": "「でも、ビンにはスパイスが入ってたのよ。\nやっぱり化学の実験用じゃないんじゃない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 475,
+  "jp": "「ん～、それもそうだよねー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510090:0012",
+  "slots": [
+   18
+  ],
+  "offset": 508,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510090:0013",
+  "slots": [
+   19
+  ],
+  "offset": 517,
+  "jp": "「スパイスなら調理実習用だ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510090:0014",
+  "slots": [
+   20
+  ],
+  "offset": 552,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510090:0015",
+  "slots": [
+   21
+  ],
+  "offset": 559,
+  "jp": "「単純な発想ね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510090:0016",
+  "slots": [
+   22
+  ],
+  "offset": 580,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510090:0017",
+  "slots": [
+   23
+  ],
+  "offset": 589,
+  "jp": "「なんにしても、学校行ってみたら\nいーんじゃねーか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510090:0019",
+  "slots": [
+   25
+  ],
+  "offset": 647,
+  "jp": "「そうね、２－Ｃの教室に行けば\n何かわかるかもしれないわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510090:001b",
+  "slots": [
+   27
+  ],
+  "offset": 711,
+  "jp": "「うん、そうだね！\nじゃあ、矢神高校に移動しよう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

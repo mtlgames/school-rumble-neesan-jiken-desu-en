@@ -1,0 +1,215 @@
+[
+ {
+  "id": "0d301040:0000",
+  "slots": [
+   0,
+   6,
+   10,
+   20,
+   22
+  ],
+  "offset": 0,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「まーいっか。\nあたしが気にしても、しょーがねーし。\nそれよりも、この夏の日差し、気持ちいいよなー。\nたまんねー………………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301040:0002",
+  "slots": [
+   2,
+   4,
+   24
+  ],
+  "offset": 139,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 148,
+  "jp": "「…………………………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 177,
+  "jp": "「……おっと！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 198,
+  "jp": "「つい物思いにふけってしまった……。\nなんせ、海に来たのも久しぶりって感じだんもなぁ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301040:0008",
+  "slots": [
+   8,
+   12,
+   16
+  ],
+  "offset": 288,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 297,
+  "jp": "「♪だ～る～ま～さ～んが～～ころんだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 342,
+  "jp": "「だ、だるまさん……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 371,
+  "jp": "「播磨君、動いたぁ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301040:000e",
+  "slots": [
+   14,
+   18
+  ],
+  "offset": 398,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 407,
+  "jp": "「いや、塚本……。\n海で、だるまさんがころんだは、ちょっと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 475,
+  "jp": "「じゃあ～～、なにする？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 506,
+  "jp": "「な、なにって……その……なんだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 549,
+  "jp": "「何やってんだ、あいつら？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 582,
+  "jp": "「まぁ、あいつらなりに楽しんでるってことか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301040:0019",
+  "slots": [
+   25
+  ],
+  "offset": 631,
+  "jp": "「よーし、あたしも遊ぶぞ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,282 @@
+[
+ {
+  "id": "0c504020:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   14,
+   16,
+   18,
+   24,
+   34,
+   36
+  ],
+  "offset": 0,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「いた……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 28,
+  "jp": "「ど……どーしよう？\nあっちは私に気付いてない\nみたいだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 97,
+  "jp": "「って、なんで私がビクビク\nしなきゃいけないの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 151,
+  "jp": "「にしても……ヒゲの奴……\nタンスの前で何やってるのよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 213,
+  "jp": "「……タンスの前！？\n天満のタンスとゆーコトは……\nえーっと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504020:000a",
+  "slots": [
+   10,
+   12,
+   22
+  ],
+  "offset": 282,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 291,
+  "jp": "「うひょひょひょ～！\nお宝、お宝、ザックザク～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 345,
+  "jp": "{T:ED818080}「すべて、すべて私物化じゃあああ～！！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 398,
+  "jp": "{T:EE818080}「はあああああ～っ！\nいやっ！！\nこれ以上、想像したくない！！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 473,
+  "jp": "「ヒゲ……あんた……\nそこまで落ちぶれてたワケ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 529,
+  "jp": "「なら……問答無用ね……！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504020:0014",
+  "slots": [
+   20,
+   26,
+   28,
+   30,
+   32
+  ],
+  "offset": 564,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 573,
+  "jp": "「ふっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504020:0017",
+  "slots": [
+   23
+  ],
+  "offset": 588,
+  "jp": "「がはーーーーーーっ！！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504020:0019",
+  "slots": [
+   25
+  ],
+  "offset": 621,
+  "jp": "{T:EF818080}「……とーぜんの報いよ！！\nあんたみたいな……女の子の敵には！！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504020:001b",
+  "slots": [
+   27
+  ],
+  "offset": 699,
+  "jp": "「……ふぅ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504020:001d",
+  "slots": [
+   29
+  ],
+  "offset": 720,
+  "jp": "「……あっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504020:001f",
+  "slots": [
+   31
+  ],
+  "offset": 741,
+  "jp": "「どうして……こんなに血が溢れるの！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504020:0021",
+  "slots": [
+   33
+  ],
+  "offset": 786,
+  "jp": "「……ちょっ……ヒゲ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504020:0023",
+  "slots": [
+   35
+  ],
+  "offset": 817,
+  "jp": "「……動かない……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504020:0025",
+  "slots": [
+   37
+  ],
+  "offset": 844,
+  "jp": "「……ウソでしょ……。\nこんなの……ウソよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

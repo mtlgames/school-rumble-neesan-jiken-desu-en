@@ -1,0 +1,305 @@
+[
+ {
+  "id": "0d301050:0000",
+  "slots": [
+   0,
+   4,
+   32,
+   37,
+   38
+  ],
+  "offset": 0,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ねぇねぇ、美コちーん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301050:0002",
+  "slots": [
+   2,
+   6,
+   8,
+   30
+  ],
+  "offset": 40,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 51,
+  "jp": "「げっ、今鳥！　いつの間に戻って来たんだ！？\nそれとも、ずっとここにいたのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 135,
+  "jp": "「オレと一緒にあそぼーよー……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 172,
+  "jp": "「こいつに関わると、ロクなことないからな。\n無視するに限る……無視、無視……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 254,
+  "jp": "「ふぅ……どうやら、あきらめたみたいだな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301050:000a",
+  "slots": [
+   10,
+   14,
+   20,
+   26
+  ],
+  "offset": 305,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 314,
+  "jp": "「あの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301050:000c",
+  "slots": [
+   12,
+   16,
+   34
+  ],
+  "offset": 331,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 340,
+  "jp": "「ん？　どうした、八雲ちゃん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 377,
+  "jp": "「姉さん、見ませんでした？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 410,
+  "jp": "「ああ、塚本なら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301050:0012",
+  "slots": [
+   18,
+   22,
+   24,
+   28
+  ],
+  "offset": 437,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 446,
+  "jp": "「何か、お困りかね、八雲君！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 483,
+  "jp": "「い、いえ……姉さんのことで……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 522,
+  "jp": "「そうか、そうか。\nお姉さんの塚本君を捜しているんだね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 582,
+  "jp": "「よろしい！\n不肖、花井春樹っ、\n八雲君に協力してあげようじゃないか！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 659,
+  "jp": "「え……いいですよ、先輩……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301050:001d",
+  "slots": [
+   29
+  ],
+  "offset": 694,
+  "jp": "「遠慮することはなーい！　僕についてきたまえ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301050:001f",
+  "slots": [
+   31
+  ],
+  "offset": 749,
+  "jp": "「……八雲ちゃんも災難だよなぁ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301050:0021",
+  "slots": [
+   33
+  ],
+  "offset": 790,
+  "jp": "「美コちーん……オレも美コちんに協力したいよー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301050:0023",
+  "slots": [
+   35
+  ],
+  "offset": 843,
+  "jp": "「まだいたのか！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301050:0024",
+  "slots": [
+   36
+  ],
+  "offset": 868,
+  "jp": "無視し続ける\n説教をする\nかかと落としを喰らわせる{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

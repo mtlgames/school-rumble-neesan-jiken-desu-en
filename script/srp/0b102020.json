@@ -1,0 +1,87 @@
+[
+ {
+  "id": "0b102020:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b102020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「塚本……諦めろ。\n見ればわかるだろ、そいつは、もう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b102020:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 71,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b102020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 80,
+  "jp": "「ひどい……！\nなんでそんなこと言うの！？\nまだ助かる！　助けてみせるもん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b102020:0004",
+  "slots": [
+   4
+  ],
+  "offset": 161,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b102020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 172,
+  "jp": "「し、しまったァ～～！\n天満ちゃんを怒らせちまったァァ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b102020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 236,
+  "jp": "「烏丸君！　ねぇ、烏丸君！\n起きて、起きてよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

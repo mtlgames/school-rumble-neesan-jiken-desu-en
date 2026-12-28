@@ -1,0 +1,189 @@
+[
+ {
+  "id": "0a204040:0000",
+  "slots": [
+   0,
+   4,
+   10,
+   16
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「沢近が見た烏丸は他人の空似ってヤツかもよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204040:0002",
+  "slots": [
+   2,
+   14
+  ],
+  "offset": 58,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 67,
+  "jp": "「何よ、美琴まで私の目を疑うの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 106,
+  "jp": "「いや、そうじゃなくて……。\nほら、たまたま烏丸のそっくりさんが通りかかったりっ\nて可能性もあるだろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204040:0006",
+  "slots": [
+   6,
+   12,
+   20
+  ],
+  "offset": 211,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 218,
+  "jp": "「つごうのいい可能性ね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204040:0008",
+  "slots": [
+   8,
+   18
+  ],
+  "offset": 247,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 256,
+  "jp": "「幾らなんでもそっくりさんはないよ、美コちゃん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 309,
+  "jp": "「お前ら、少しはフォローしろよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 346,
+  "jp": "「無理」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 359,
+  "jp": "「大体、烏丸君のそっくりさんなんて、そうそう会える\nはずないでしょ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 431,
+  "jp": "「まあ、確かにアイツはオリジナリティーがあるという\nか、独特の雰囲気を持ってるからな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 521,
+  "jp": "「それが魅力なんだよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 550,
+  "jp": "「その感覚も独特ね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

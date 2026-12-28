@@ -1,0 +1,382 @@
+[
+ {
+  "id": "0a510040:0000",
+  "slots": [
+   0,
+   2,
+   6,
+   8,
+   12,
+   20,
+   22,
+   28,
+   32,
+   34,
+   38,
+   40,
+   44,
+   46
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「とりあえず、みんなで犯行現場を観察しようよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 62,
+  "jp": "{T:C5808080}「花井君、変わり果てた姿になって……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510040:0004",
+  "slots": [
+   4,
+   14,
+   18,
+   36
+  ],
+  "offset": 113,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 122,
+  "jp": "「勝手に殺すなよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 145,
+  "jp": "「さて、何か手がかりになるものがないかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 196,
+  "jp": "「被害者は必ず{T:C6808080}ダイニングメッセージを\n残すって言うからね！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510040:000a",
+  "slots": [
+   10,
+   16,
+   30
+  ],
+  "offset": 268,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 275,
+  "jp": "「また殺してる」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 296,
+  "jp": "「花井君てさ、よく見るとちょっとかっこよくない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 351,
+  "jp": "「は！？　なに言ってんだ、塚本？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 390,
+  "jp": "「彼、黙っていればまぁまぁなのよね。\nどう？　幼なじみから見て」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 458,
+  "jp": "「はぁ？　……どうでもいい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 495,
+  "jp": "「このスパイス、今鳥君に付着していたスパイスと\n同じものなのかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 567,
+  "jp": "「今鳥君、どう思う？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510040:0018",
+  "slots": [
+   24,
+   48
+  ],
+  "offset": 594,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510040:0019",
+  "slots": [
+   25
+  ],
+  "offset": 603,
+  "jp": "「オレは気絶してたからわかんねー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510040:001a",
+  "slots": [
+   26,
+   42
+  ],
+  "offset": 642,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510040:001b",
+  "slots": [
+   27
+  ],
+  "offset": 651,
+  "jp": "「天満が味見してみればいいのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510040:001d",
+  "slots": [
+   29
+  ],
+  "offset": 688,
+  "jp": "「あそっか！　わたしはあの味を元にカレー巡りを\nしてたんだもんね！　{T:C7808080}あのスパイスに関しては、\nわたしの舌はプロ級だよね！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510040:001f",
+  "slots": [
+   31
+  ],
+  "offset": 821,
+  "jp": "「ビミョーなプライドね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510040:0021",
+  "slots": [
+   33
+  ],
+  "offset": 850,
+  "jp": "「ちょっとだけとってなめてみよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510040:0023",
+  "slots": [
+   35
+  ],
+  "offset": 891,
+  "jp": "「……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510040:0025",
+  "slots": [
+   37
+  ],
+  "offset": 904,
+  "jp": "「どうだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510040:0027",
+  "slots": [
+   39
+  ],
+  "offset": 921,
+  "jp": "「うん……同じ味……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510040:0029",
+  "slots": [
+   41
+  ],
+  "offset": 948,
+  "jp": "「うん、これで分かった！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510040:002b",
+  "slots": [
+   43
+  ],
+  "offset": 979,
+  "jp": "「なにが？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510040:002d",
+  "slots": [
+   45
+  ],
+  "offset": 996,
+  "jp": "「同じ味ということは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510040:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1027,
+  "jp": "「同一犯の犯行よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510040:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1052,
+  "jp": "「あれ……それはもー気づいてたんじゃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

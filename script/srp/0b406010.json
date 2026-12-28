@@ -1,0 +1,382 @@
+[
+ {
+  "id": "0b406010:0000",
+  "slots": [
+   0,
+   48,
+   49
+  ],
+  "offset": 0,
+  "jp": "本当の気持ち",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406010:0001",
+  "slots": [
+   1,
+   19,
+   23,
+   27,
+   33,
+   41,
+   45
+  ],
+  "offset": 13,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 22,
+  "jp": "「塚本っ……！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406010:0003",
+  "slots": [
+   3,
+   17,
+   21,
+   25,
+   29,
+   31,
+   37
+  ],
+  "offset": 45,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 54,
+  "jp": "「姉さんっ……！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406010:0005",
+  "slots": [
+   5,
+   7,
+   9,
+   11,
+   13,
+   15
+  ],
+  "offset": 79,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 90,
+  "jp": "「どうしたってんだ……？\n足がすくんじまって、動かねぇ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 154,
+  "jp": "「自分のことなら、\nどんなヤバい状況でもビビッたことないってのに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 228,
+  "jp": "「そうか……。\nやっと分かったぜ、天満ちゃん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 282,
+  "jp": "「やっぱり俺は、君を失いたくないんだ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 331,
+  "jp": "「たとえ君が、俺を必要としなくても……\n俺には天満ちゃんが必要なんだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 407,
+  "jp": "{T:99818080}「いつか必ず、君が必要とする男になるからよ！\nだから……死なないでくれ、天満ちゃん！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 505,
+  "jp": "「姉さん……！\nしっかりして、姉さん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 549,
+  "jp": "「妹さんっ！\n塚本の様子は、どうなんだっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 599,
+  "jp": "「それが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 618,
+  "jp": "「命に別状は……？　……っと、それより救急車だ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 673,
+  "jp": "「あの……食べ過ぎみたいなんです……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 716,
+  "jp": "「は…………？？？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 741,
+  "jp": "「理由は分かりませんけど、\nずいぶん食べたみたいで……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 801,
+  "jp": "{T:9A818080}「姉さんのお腹、こんなに膨れて……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 850,
+  "jp": "{T:9B818080}「うおっ！？\nどういう食い方すりゃ、こうなるんだ……？」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406010:0023",
+  "slots": [
+   35
+  ],
+  "offset": 918,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 927,
+  "jp": "{T:9C818080}「う～～～ん……\nもう食べられないよ～～～」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 983,
+  "jp": "「姉さんってば……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406010:0027",
+  "slots": [
+   39,
+   43
+  ],
+  "offset": 1008,
+  "jp": "【烏丸】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 1017,
+  "jp": "「塚本さん、大丈夫かな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406010:002a",
+  "slots": [
+   42
+  ],
+  "offset": 1048,
+  "jp": "「烏丸っ！？\nオメー、塚本が倒れるトコ、見てたのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406010:002c",
+  "slots": [
+   44
+  ],
+  "offset": 1106,
+  "jp": "{T:9D818080}「うん……見てた」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406010:002e",
+  "slots": [
+   46
+  ],
+  "offset": 1137,
+  "jp": "「おい、他人事みたいに言うなよ！\n塚本が倒れたのはな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406010:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1199,
+  "jp": "この店のスパイスのせいだ\n烏丸を見つけたショックだ\nカレーが美味すぎるからだ{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

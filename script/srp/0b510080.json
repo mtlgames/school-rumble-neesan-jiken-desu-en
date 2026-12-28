@@ -1,0 +1,87 @@
+[
+ {
+  "id": "0b510080:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「まあ、想像力が豊かすぎるってコトだな。\nそれも探偵には必要な要素だろ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510080:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 87,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 96,
+  "jp": "「そう……それだよ、それ！\n播磨君、ナイスフォロー！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510080:0004",
+  "slots": [
+   4
+  ],
+  "offset": 154,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 163,
+  "jp": "「はぁ……。\nあんまり天満を甘やかすんじゃないわよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 223,
+  "jp": "「いーのいーの！\nわたしは褒められて伸びるタイプなんだから♪」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

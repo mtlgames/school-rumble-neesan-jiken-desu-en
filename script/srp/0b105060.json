@@ -1,0 +1,87 @@
+[
+ {
+  "id": "0b105060:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「悪いのは、烏丸の野郎だろ？\nいつもボーっとしてっから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105060:0002",
+  "slots": [
+   2
+  ],
+  "offset": 73,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 82,
+  "jp": "「死んだ人のこと、そんなふうに言うなんて……\n播磨君、最低だよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105060:0004",
+  "slots": [
+   4,
+   6
+  ],
+  "offset": 152,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 163,
+  "jp": "「ガ～～～ン！！\nさ、最低だって～～～っ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 213,
+  "jp": "「うぅ……。\n俺はただ、天満ちゃんが悪くないって\n言おうとしただけなのに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

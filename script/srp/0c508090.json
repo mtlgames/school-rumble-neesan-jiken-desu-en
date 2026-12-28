@@ -1,0 +1,111 @@
+[
+ {
+  "id": "0c508090:0000",
+  "slots": [
+   0,
+   2
+  ],
+  "offset": 0,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「……花井君が見つかりますように……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 54,
+  "jp": "「……ここね？\nうーん、怪しげな雰囲気……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508090:0004",
+  "slots": [
+   4
+  ],
+  "offset": 102,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 111,
+  "jp": "「よし、がんばって花井君を発見しよー！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508090:0006",
+  "slots": [
+   6
+  ],
+  "offset": 156,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 165,
+  "jp": "「ああ。また手分けした方がいいだろうな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508090:0008",
+  "slots": [
+   8
+  ],
+  "offset": 210,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 219,
+  "jp": "「オレ、上り坂はパス。下り坂なら任せてちょ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,343 @@
+[
+ {
+  "id": "0c509010:0000",
+  "slots": [
+   0,
+   42,
+   43
+  ],
+  "offset": 0,
+  "jp": "花井君はいずこ",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c509010:0001",
+  "slots": [
+   1,
+   9,
+   23
+  ],
+  "offset": 15,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c509010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 24,
+  "jp": "「だめだわ。花井君、見つからない……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c509010:0003",
+  "slots": [
+   3,
+   13,
+   25,
+   29,
+   33
+  ],
+  "offset": 67,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c509010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 76,
+  "jp": "「結局、発見できずじまいか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c509010:0005",
+  "slots": [
+   5,
+   11,
+   17,
+   21,
+   27,
+   35
+  ],
+  "offset": 113,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c509010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 122,
+  "jp": "「よーし、みんな！\n今度こそ必ず花井君を見つけるわよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c509010:0007",
+  "slots": [
+   7,
+   19,
+   39
+  ],
+  "offset": 182,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c509010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 193,
+  "jp": "「あ、そうだわ！\n花井君にばかり気が向いてたけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c509010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 251,
+  "jp": "「ちょっと待って。\n花井君に何かあったとしたら、手掛かりになる\n証拠品が落ちてるんじゃないかしら」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c509010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 352,
+  "jp": "「手掛かり……そうね、ウッカリしてたわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c509010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 399,
+  "jp": "「うん、そーだな。\n見落とさねーように、足元に気を付けよう！\nおい、分かったか、今鳥！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c509010:000f",
+  "slots": [
+   15,
+   31,
+   37
+  ],
+  "offset": 490,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c509010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 499,
+  "jp": "「あ～い、美コちん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c509010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 526,
+  "jp": "「じゃーもう一度、捜査よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c509010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 559,
+  "jp": "「ん～……あんなこと言ったけど\nなかなかそれらしい物証は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c509010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 625,
+  "jp": "「みんな、何か見つかった？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c509010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 658,
+  "jp": "「私は万年筆を見つけたわ。\nもちろん誰の物か分からないけど……\n美琴、見覚えない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c509010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 745,
+  "jp": "「アイツの持ち物なんか知らねーよ！\nでも……万年筆一本ぐらい持ってたかもな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c509010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 825,
+  "jp": "「わたし、メガネ見つけたよ。\n花井君のに似てない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c509010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 881,
+  "jp": "「似てるっちゃ似てるけど……。\nっつーよりメガネなんてフツー落とさねぇから\nちょっと気になるよな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c509010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 986,
+  "jp": "「オレなーんにも見っけらんなかったー。\n美コちんはどーなの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c509010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 1052,
+  "jp": "「このメモ帳、見つけた……。\n使ってねーけどこれ、\nクラスの委員長しか持ってねーヤツだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c509010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 1143,
+  "jp": "「委員長！？　じゃあ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c509010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 1174,
+  "jp": "「アタリじゃねーの、それ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c509010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 1207,
+  "jp": "「本命はどれかしら……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c509010:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1238,
+  "jp": "自分が見つけた万年筆\n天満が見つけたメガネ\n美琴が見つけたメモ帳{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

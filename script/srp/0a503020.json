@@ -1,0 +1,445 @@
+[
+ {
+  "id": "0a503020:0000",
+  "slots": [
+   0,
+   24,
+   30
+  ],
+  "offset": 0,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「なんだとぉ！？\n播磨！！　お前いったいどういうつもりだ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   18,
+   26,
+   34,
+   38,
+   44,
+   54
+  ],
+  "offset": 75,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 84,
+  "jp": "「へ？　だからちょっと相談を……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:0004",
+  "slots": [
+   4,
+   8,
+   14,
+   32,
+   36,
+   40,
+   42,
+   50,
+   52
+  ],
+  "offset": 123,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 132,
+  "jp": "「そっかぁ、強そうな播磨君でも\n相談したいときがあるんだね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 196,
+  "jp": "「い、いや……まあ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 225,
+  "jp": "「うん、八雲に相談すれば大丈夫だよ。\nしっかりしてるから！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 289,
+  "jp": "「ああ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:000c",
+  "slots": [
+   12,
+   16,
+   20,
+   28
+  ],
+  "offset": 306,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 315,
+  "jp": "「天満、だまされちゃダメよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:000f",
+  "slots": [
+   15,
+   23
+  ],
+  "offset": 350,
+  "jp": "「え？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 363,
+  "jp": "「この男、ただのナンパよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 396,
+  "jp": "「なっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 413,
+  "jp": "「相談だなんて、わざとらしい口実つけちゃって！\n八雲を誘いたかっただけだわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:0016",
+  "slots": [
+   22,
+   56
+  ],
+  "offset": 495,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:0019",
+  "slots": [
+   25
+  ],
+  "offset": 504,
+  "jp": "「相談にかこつけて八雲君をナンパだと！？\n許せん！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:001b",
+  "slots": [
+   27
+  ],
+  "offset": 562,
+  "jp": "「おっ……俺はそんな卑劣な真似はしねーぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:001d",
+  "slots": [
+   29
+  ],
+  "offset": 611,
+  "jp": "「どーだか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:001f",
+  "slots": [
+   31
+  ],
+  "offset": 628,
+  "jp": "「勝負だ、播磨！　表に出たまえ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:0021",
+  "slots": [
+   33
+  ],
+  "offset": 669,
+  "jp": "「違うよ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:0023",
+  "slots": [
+   35
+  ],
+  "offset": 688,
+  "jp": "「ン？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:0025",
+  "slots": [
+   37
+  ],
+  "offset": 701,
+  "jp": "「播磨君はそんな卑怯な手で誘ったりしないよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:0027",
+  "slots": [
+   39
+  ],
+  "offset": 752,
+  "jp": "「つ、塚本！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:0029",
+  "slots": [
+   41
+  ],
+  "offset": 773,
+  "jp": "「播磨君には本当に八雲に相談したい事が\nあったんだよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:002b",
+  "slots": [
+   43
+  ],
+  "offset": 833,
+  "jp": "「わたしは播磨君を信じるよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:002d",
+  "slots": [
+   45
+  ],
+  "offset": 868,
+  "jp": "「塚本……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:002e",
+  "slots": [
+   46
+  ],
+  "offset": 885,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:002f",
+  "slots": [
+   47
+  ],
+  "offset": 894,
+  "jp": "「誘い方なんて、どーでもいーんじゃね～？\nデートできればさ～。ね、美コちん♪」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:0030",
+  "slots": [
+   48
+  ],
+  "offset": 976,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:0031",
+  "slots": [
+   49
+  ],
+  "offset": 985,
+  "jp": "「うるさい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1004,
+  "jp": "「とにかく、播磨君と八雲が来てくれてよかったよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1059,
+  "jp": "「２人とも、ありがと！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1088,
+  "jp": "「いや……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503020:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1105,
+  "jp": "「姉さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

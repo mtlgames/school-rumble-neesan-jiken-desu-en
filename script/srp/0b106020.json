@@ -1,0 +1,126 @@
+[
+ {
+  "id": "0b106020:0000",
+  "slots": [
+   0,
+   4,
+   6
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「そりゃ、勘違いってもんだぜ、塚本。\n俺はたんに、保健室の常連ってだけさ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106020:0002",
+  "slots": [
+   2,
+   8
+  ],
+  "offset": 87,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 96,
+  "jp": "「あっ！　そういえば播磨君、\n授業中、急にいなくなることあるもんね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 168,
+  "jp": "「ああ……そういうことだ。\nただし、このハナシは誰にも内緒だぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 236,
+  "jp": "「サボってるのが知られても構わねぇが、\nさっきみたいな誤解は招きたくないからよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 320,
+  "jp": "「うん、約束するよ。\n二人だけのヒミツだね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106020:000a",
+  "slots": [
+   10,
+   12
+  ],
+  "offset": 368,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 379,
+  "jp": "「うおっ！　二人だけのヒミツ……。\nなんて甘美な響きなんだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 445,
+  "jp": "「天満ちゃん……。\n俺と君とで、これからもっと\n秘密を共有していこうぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

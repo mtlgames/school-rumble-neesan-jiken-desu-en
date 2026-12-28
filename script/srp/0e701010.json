@@ -1,0 +1,604 @@
+[
+ {
+  "id": "0e701010:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "気だるい夏の午後に",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:0001",
+  "slots": [
+   1,
+   39,
+   41,
+   47,
+   55,
+   81,
+   83
+  ],
+  "offset": 19,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 30,
+  "jp": "「それから、数日後……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:0003",
+  "slots": [
+   3,
+   7,
+   11,
+   15,
+   19,
+   25,
+   33,
+   45,
+   51,
+   61,
+   69
+  ],
+  "offset": 59,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 68,
+  "jp": "「……ふぅ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:0005",
+  "slots": [
+   5,
+   9,
+   13,
+   17,
+   21,
+   23,
+   27,
+   31,
+   37,
+   63,
+   67,
+   75,
+   79
+  ],
+  "offset": 85,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 94,
+  "jp": "「なあに、八雲。ため息なんかついちゃって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 141,
+  "jp": "「えっ？　私、ため息なんかついてた？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 184,
+  "jp": "「ふふっ、自分でも気付かないうちに、\nため息ついてたの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 246,
+  "jp": "「うん、そうみたい……やっぱり、いろいろあったから\n疲れているのかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 322,
+  "jp": "「はい。そんな八雲には、これを召し上がれ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 369,
+  "jp": "「この香りは……ローズヒップ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 406,
+  "jp": "「ピンポーン、正解！\n八雲もハーブに詳しくなってきたよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 468,
+  "jp": "「ううん。まだまだ私なんか、勉強中だから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 515,
+  "jp": "「ローズヒップティーはね、疲労回復の他に\nビタミンＣの補給なんかにも効果があるんだよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 605,
+  "jp": "「今日はそれに同じく{T:DB828080}疲労回復効果のある\nハイビスカスティーをちょっと加えてみたの。\nどうかな？」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 712,
+  "jp": "「うん……とっても飲みやすくて、おいしいよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 761,
+  "jp": "「気に入ってもらえて、うれしいな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:001d",
+  "slots": [
+   29,
+   35,
+   43,
+   49,
+   53,
+   57,
+   59,
+   65,
+   71,
+   73,
+   77
+  ],
+  "offset": 800,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 807,
+  "jp": "「……おはよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 828,
+  "jp": "「あ、高野先輩。おはようございます」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 869,
+  "jp": "「お、おはようございます」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 900,
+  "jp": "「うん……サラ、八雲が飲んでいるものと\n同じものをもらえるかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 970,
+  "jp": "「はい、ただいま」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 993,
+  "jp": "「高野先輩と顔を合わせるのは、あの日以来だ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:002a",
+  "slots": [
+   42
+  ],
+  "offset": 1046,
+  "jp": "「事件は解決したけれど、やっぱり\n知っておきたいことがある……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:002c",
+  "slots": [
+   44
+  ],
+  "offset": 1114,
+  "jp": "「ふふっ……その顔は私を問い詰めたいって感じだね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:002e",
+  "slots": [
+   46
+  ],
+  "offset": 1169,
+  "jp": "「い、いえ、そんなことは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:0030",
+  "slots": [
+   48
+  ],
+  "offset": 1204,
+  "jp": "「もし、私の推理が間違っていなければ、\n今回の一連の事件の\n本当の黒幕は、きっと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:0032",
+  "slots": [
+   50
+  ],
+  "offset": 1293,
+  "jp": "「まぁ、これはひとり言だから、聞き流してもらって\nかまわないんだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:0034",
+  "slots": [
+   52
+  ],
+  "offset": 1371,
+  "jp": "「……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:0036",
+  "slots": [
+   54
+  ],
+  "offset": 1386,
+  "jp": "「たまたま手に入ったスパイスを\n{T:DC828080}烏丸君にプレゼントしたら、\nそれが巡り巡ってああいうことになったのね」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:0038",
+  "slots": [
+   56
+  ],
+  "offset": 1499,
+  "jp": "「やっぱり、先輩が事件のきっかけを……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:003a",
+  "slots": [
+   58
+  ],
+  "offset": 1544,
+  "jp": "「でも、さすがの私も、あそこまで\n話がややこしくなるとは思わなかったけどね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:003c",
+  "slots": [
+   60
+  ],
+  "offset": 1624,
+  "jp": "「でもまぁ、みんな楽しんでくれたみたいだから、\nよしとすべきなのかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:003e",
+  "slots": [
+   62
+  ],
+  "offset": 1702,
+  "jp": "「は、はあ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:0040",
+  "slots": [
+   64
+  ],
+  "offset": 1723,
+  "jp": "「あー、二人で何ナイショ話してるんですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:0042",
+  "slots": [
+   66
+  ],
+  "offset": 1772,
+  "jp": "「秘密」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:0044",
+  "slots": [
+   68
+  ],
+  "offset": 1785,
+  "jp": "「あ、ズルイですよ先輩。八雲、何を話していたの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:0046",
+  "slots": [
+   70
+  ],
+  "offset": 1840,
+  "jp": "「えっと、それは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:0048",
+  "slots": [
+   72
+  ],
+  "offset": 1867,
+  "jp": "「それはね、すべては夏のせい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:004a",
+  "slots": [
+   74
+  ],
+  "offset": 1906,
+  "jp": "{T:DD828080}「……そういう話よ、きっと」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:004c",
+  "slots": [
+   76
+  ],
+  "offset": 1947,
+  "jp": "「うーん、なんかよくわからないです」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:004e",
+  "slots": [
+   78
+  ],
+  "offset": 1988,
+  "jp": "「ふふ……あなたにもいつかきっとわかるわ。\nいつかこの夏を懐かしく振り返ったときにね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:0050",
+  "slots": [
+   80
+  ],
+  "offset": 2078,
+  "jp": "「はあ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:0052",
+  "slots": [
+   82
+  ],
+  "offset": 2095,
+  "jp": "「高野先輩って、謎だらけの人だな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e701010:0054",
+  "slots": [
+   84
+  ],
+  "offset": 2138,
+  "jp": "「きっと先輩の思っていることが\n見えるようになっても、\n{T:DE828080}本当のことは私には理解できないんだろうな……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

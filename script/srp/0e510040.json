@@ -1,0 +1,365 @@
+[
+ {
+  "id": "0e510040:0000",
+  "slots": [
+   0,
+   16,
+   22,
+   42
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「さあ、みんな！　２年Ｃ組の教室に行きましょう！\n犯人はきっとそこにいるわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510040:0002",
+  "slots": [
+   2
+  ],
+  "offset": 91,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 100,
+  "jp": "「ああ、急ごう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510040:0004",
+  "slots": [
+   4,
+   8,
+   12
+  ],
+  "offset": 123,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 132,
+  "jp": "「ま、待ってください、みなさん、これは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510040:0006",
+  "slots": [
+   6,
+   10
+  ],
+  "offset": 181,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 188,
+  "jp": "「行きましょ、八雲」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 213,
+  "jp": "「高野先輩……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 236,
+  "jp": "「フィナーレは近いわ。みんなでいっしょに\n楽しみましょう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 298,
+  "jp": "「………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510040:000e",
+  "slots": [
+   14,
+   26,
+   30,
+   34,
+   36,
+   40
+  ],
+  "offset": 313,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 322,
+  "jp": "「ところでよ、ここで死んでる花井は\nどうするんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 378,
+  "jp": "「うーん、ここに置きっぱなしってわけには\nいかないよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510040:0012",
+  "slots": [
+   18
+  ],
+  "offset": 438,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 447,
+  "jp": "「ヒゲ、あんたが担いで行けば？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510040:0014",
+  "slots": [
+   20,
+   24,
+   28,
+   32,
+   38
+  ],
+  "offset": 484,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 493,
+  "jp": "「な、なんで俺が……お断りだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 528,
+  "jp": "「お願いできるかな、播磨君？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510040:0019",
+  "slots": [
+   25
+  ],
+  "offset": 563,
+  "jp": "「はーい、わっかりましたぁ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510040:001b",
+  "slots": [
+   27
+  ],
+  "offset": 598,
+  "jp": "「早っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510040:001d",
+  "slots": [
+   29
+  ],
+  "offset": 613,
+  "jp": "「おい、今鳥。そっち持て」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510040:001f",
+  "slots": [
+   31
+  ],
+  "offset": 644,
+  "jp": "「な、なんでオレまで！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510040:0021",
+  "slots": [
+   33
+  ],
+  "offset": 675,
+  "jp": "「持・て・よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510040:0023",
+  "slots": [
+   35
+  ],
+  "offset": 694,
+  "jp": "「わ、わーったよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510040:0025",
+  "slots": [
+   37
+  ],
+  "offset": 717,
+  "jp": "「ったくよぉ……人使いが荒いんだよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510040:0027",
+  "slots": [
+   39
+  ],
+  "offset": 762,
+  "jp": "「なんか言ったか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510040:0029",
+  "slots": [
+   41
+  ],
+  "offset": 787,
+  "jp": "「いいえ。ひとり言でーす」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510040:002b",
+  "slots": [
+   43
+  ],
+  "offset": 818,
+  "jp": "「それじゃあ、学校に向けて出発！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

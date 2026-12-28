@@ -1,0 +1,204 @@
+[
+ {
+  "id": "0e110060:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   16,
+   20
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「えっと、その……怒ってはいませんよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110060:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   18,
+   22
+  ],
+  "offset": 52,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 61,
+  "jp": "「……ほっ。そりゃあ助かった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 96,
+  "jp": "「でも、もう少し気をつけた方がいいと思います……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 151,
+  "jp": "「へ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 164,
+  "jp": "「出会い頭に人にぶつかるというのは、やっぱり不注\n意が原因だと思います……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 244,
+  "jp": "「そ、そうだな……すまんかった、妹さん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 289,
+  "jp": "「い、いえ、私のほうも不注意でしたから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 338,
+  "jp": "「いや、やっぱり今のは俺が１００パーセント悪い！\n本当に済まなかった─！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 418,
+  "jp": "「あ、あの、ですから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 449,
+  "jp": "「この播磨拳児、いかなるバツも甘んじて受ける！\nさあ、妹さん、何でも言いつけてくれ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 541,
+  "jp": "「そんな…そこまで気にしないでください……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 590,
+  "jp": "「そ、そうか……わかったぜ、妹さん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110060:0018",
+  "slots": [
+   24
+  ],
+  "offset": 631,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110060:0019",
+  "slots": [
+   25
+  ],
+  "offset": 642,
+  "jp": "「よかった…わかってくれたみたい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

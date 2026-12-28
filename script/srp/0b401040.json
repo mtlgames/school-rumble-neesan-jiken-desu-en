@@ -1,0 +1,100 @@
+[
+ {
+  "id": "0b401040:0000",
+  "slots": [
+   0,
+   4
+  ],
+  "offset": 0,
+  "jp": "【主人公】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「だったら、しょーがねぇな……。\nオメーの気持ちが一番大切だ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401040:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 77,
+  "jp": "【ヒロイン】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 90,
+  "jp": "「ゴメンなさい……\nわたしが思わせぶりだったせいで……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 150,
+  "jp": "「気にすんなよ、ベイベ。\nアイツとハッピーになるんだぜ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 214,
+  "jp": "「ありがとう……。\nあなたのことも、ずっと好きでいるから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401040:0008",
+  "slots": [
+   8
+  ],
+  "offset": 276,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b401040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 287,
+  "jp": "「これだ……これだよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

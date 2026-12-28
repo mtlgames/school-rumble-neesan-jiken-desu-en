@@ -1,0 +1,254 @@
+[
+ {
+  "id": "0c502060:0000",
+  "slots": [
+   0,
+   10,
+   18,
+   26
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「じゃあ、天満から訊こうかしら」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502060:0002",
+  "slots": [
+   2,
+   8,
+   14,
+   20,
+   24,
+   30
+  ],
+  "offset": 46,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 55,
+  "jp": "「はーい。えっとねぇ……\n何軒目だったかな、花井君が来たの。\n八雲を捜してるみたいで、すぐ\n学校に行っちゃったけど」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502060:0004",
+  "slots": [
+   4,
+   16,
+   28
+  ],
+  "offset": 173,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 182,
+  "jp": "「ああ、いたいた。\n私もちょっと学校に行く用事があってさ。\nまた、よけーなコトしでかしてくれて。\nトラブルメーカーだな、アイツは」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502060:0006",
+  "slots": [
+   6,
+   12,
+   22
+  ],
+  "offset": 314,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 325,
+  "jp": "「そっか……。\nじゃあ、私と会ったのはその後のことね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 383,
+  "jp": "「で、しばらくしたら雨が降って来てー。\n慌ててメルカドに入ったら\n愛理ちゃんがいたんだよねー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 480,
+  "jp": "「そうだったわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 503,
+  "jp": "「……そこで揉めちゃったんだわ。\nでも……もうそのことはいいわよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 575,
+  "jp": "「で、最後に行ったお店で、\nあのスパイスを使ったカレーに辿り着いたの！\nこれは大きな前進よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 672,
+  "jp": "「なにっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 691,
+  "jp": "「た、確かなのね！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 718,
+  "jp": "「うん！　ついに核心に迫ったわ！\nもはや事件は解決したも同然！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 786,
+  "jp": "「……だといいわ、ホント」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502060:0019",
+  "slots": [
+   25
+  ],
+  "offset": 817,
+  "jp": "「で、二人の収穫は？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502060:001b",
+  "slots": [
+   27
+  ],
+  "offset": 844,
+  "jp": "「えっと……私は、ごめんなさい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502060:001d",
+  "slots": [
+   29
+  ],
+  "offset": 881,
+  "jp": "「わりィな。あたしもなんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502060:001f",
+  "slots": [
+   31
+  ],
+  "offset": 914,
+  "jp": "「そっかー。\nでも二人ともありがとう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

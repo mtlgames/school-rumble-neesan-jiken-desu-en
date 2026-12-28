@@ -1,0 +1,102 @@
+[
+ {
+  "id": "0b503040:0000",
+  "slots": [
+   0,
+   4,
+   6
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「理由なんかねーよ。\nお嬢様は俺みたいな不良が、元々嫌いなんだろ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503040:0002",
+  "slots": [
+   2,
+   8,
+   10
+  ],
+  "offset": 81,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 90,
+  "jp": "「ちょっと……\nその言い方、何か引っ掛かるんだけど？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 148,
+  "jp": "「ほれ見ろ。\nこの程度で、すぐに怒るじゃねーか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 200,
+  "jp": "「やっぱ俺とオメーは、生理的に合わないんだよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 251,
+  "jp": "「そんなこと、\n言われなくても分かってるわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 301,
+  "jp": "「私たちは近くにいない方がいいみたいね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

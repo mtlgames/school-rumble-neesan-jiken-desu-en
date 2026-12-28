@@ -1,0 +1,228 @@
+[
+ {
+  "id": "0a204030:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   18,
+   22,
+   26
+  ],
+  "offset": 0,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 7,
+  "jp": "「愛理が見たのは、もしかしたら烏丸君の双子の弟かも\n知れない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204030:0002",
+  "slots": [
+   2,
+   12,
+   20
+  ],
+  "offset": 73,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 82,
+  "jp": "「えーっ！　烏丸君って双子だったの！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 127,
+  "jp": "「知らない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204030:0006",
+  "slots": [
+   6,
+   14
+  ],
+  "offset": 144,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 153,
+  "jp": "「テキトーなこと言って、混乱させないでよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 202,
+  "jp": "「古典ミステリーでは良くあるでしょ双子のトリック。\nあれだったら面白いなと思ったんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204030:000a",
+  "slots": [
+   10,
+   16,
+   24
+  ],
+  "offset": 292,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 301,
+  "jp": "「コラ、事件を面白おかしく脚色するな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 344,
+  "jp": "「でも、有り得ないことじゃないよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 385,
+  "jp": "「有り得ないわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 408,
+  "jp": "「ほら見ろ、高野がヘンなこと言うから、塚本が信じか\nけてるじゃないか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 482,
+  "jp": "「天満、ごめんなさい。双子というのは冗談」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 529,
+  "jp": "「なんだ。そうなの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 554,
+  "jp": "「実は烏丸君は三つ子なの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204030:0019",
+  "slots": [
+   25
+  ],
+  "offset": 589,
+  "jp": "「コラコラコラ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204030:001b",
+  "slots": [
+   27
+  ],
+  "offset": 612,
+  "jp": "「冗談冗談」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

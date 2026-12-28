@@ -1,0 +1,304 @@
+[
+ {
+  "id": "0a510100:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   12,
+   16,
+   18,
+   24,
+   26,
+   28,
+   30
+  ],
+  "offset": 0,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「どういうことだろう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 42,
+  "jp": "「２－Ｃって、わざわざ書いてるビンを使って\n犯行を起こしたんだから、\nなにか意味があるはずよね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 145,
+  "jp": "「ん～～～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 162,
+  "jp": "「犯人は２－Ｃの誰かってことなのかな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 205,
+  "jp": "「それとも、２－Ｃの誰かの犯行だと\n思わせようとしているのかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510100:000a",
+  "slots": [
+   10,
+   14,
+   20
+  ],
+  "offset": 277,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510100:000b",
+  "slots": [
+   11
+  ],
+  "offset": 286,
+  "jp": "「あの……姉さん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510100:000d",
+  "slots": [
+   13
+  ],
+  "offset": 311,
+  "jp": "「でも、なんのため？\n２－Ｃに何の恨みがあるって言うのよ！\nいいクラスなのに！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510100:000f",
+  "slots": [
+   15
+  ],
+  "offset": 394,
+  "jp": "「姉さん、あの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510100:0011",
+  "slots": [
+   17
+  ],
+  "offset": 419,
+  "jp": "「でもやっぱり２－Ｃの中の誰かだとしたら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510100:0013",
+  "slots": [
+   19
+  ],
+  "offset": 470,
+  "jp": "「仲間を疑わなくてはいけないのね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510100:0015",
+  "slots": [
+   21
+  ],
+  "offset": 513,
+  "jp": "「あの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510100:0016",
+  "slots": [
+   22,
+   36
+  ],
+  "offset": 530,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510100:0017",
+  "slots": [
+   23
+  ],
+  "offset": 539,
+  "jp": "「八雲、しばらくムリみたいよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510100:0019",
+  "slots": [
+   25
+  ],
+  "offset": 574,
+  "jp": "「仕方ないよね、だって犯人はクラスメートだろうが\nなんだろうが犯人に変わりはないんだもん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510100:001b",
+  "slots": [
+   27
+  ],
+  "offset": 670,
+  "jp": "「そう、わたしは烏丸君のために\n真相を明らかにしなくちゃいけないの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510100:001d",
+  "slots": [
+   29
+  ],
+  "offset": 744,
+  "jp": "「真相……どうしたら分かる？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510100:001f",
+  "slots": [
+   31
+  ],
+  "offset": 779,
+  "jp": "「この２－Ｃのビンがうちのクラスを意味してるなら、\nやっぱり……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510100:0020",
+  "slots": [
+   32
+  ],
+  "offset": 849,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510100:0021",
+  "slots": [
+   33
+  ],
+  "offset": 858,
+  "jp": "「ねぇ、２－Ｃの教室に行ってみない？\nなにか手がかりがあるかもしれない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510100:0022",
+  "slots": [
+   34
+  ],
+  "offset": 934,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510100:0023",
+  "slots": [
+   35
+  ],
+  "offset": 943,
+  "jp": "「……そうするか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510100:0025",
+  "slots": [
+   37
+  ],
+  "offset": 966,
+  "jp": "「こうなったらもう、どこでも付き合うわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

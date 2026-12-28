@@ -1,0 +1,224 @@
+[
+ {
+  "id": "0d401060:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「しゃーないなぁ、ここまで関わっちまったんだ、最後\nまで付き合ってやるか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401060:0002",
+  "slots": [
+   2,
+   6,
+   20
+  ],
+  "offset": 89,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 98,
+  "jp": "「まさか、協力しようなんて思ってるんじゃないでしょ\nうね、美琴！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401060:0004",
+  "slots": [
+   4,
+   8,
+   18
+  ],
+  "offset": 170,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 179,
+  "jp": "「え？　思ってるよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 208,
+  "jp": "「あきれた！　天満の言ってることは、カレー限定の食\nいだおれよ。冗談じゃないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 292,
+  "jp": "「塚本１人にやらせたらホントに食いだおれちまうかも\nしれねーけど、みんなで手分けしてやれば……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401060:000a",
+  "slots": [
+   10,
+   16,
+   22
+  ],
+  "offset": 392,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 401,
+  "jp": "「ありがとう、美コちゃん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401060:000c",
+  "slots": [
+   12
+  ],
+  "offset": 434,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 443,
+  "jp": "「私もできる限り協力するね、姉さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401060:000e",
+  "slots": [
+   14
+  ],
+  "offset": 488,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 495,
+  "jp": "「私も……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 512,
+  "jp": "「ありがとう、八雲、晶ちゃん！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 551,
+  "jp": "「……だとさ。どうする、沢近？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 588,
+  "jp": "「し、仕方がないわね。やればいいんでしょ、やれば」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d401060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 643,
+  "jp": "「ありがとう！　愛理ちゃんっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

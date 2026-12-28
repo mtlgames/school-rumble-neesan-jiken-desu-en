@@ -1,0 +1,137 @@
+[
+ {
+  "id": "0a304180:0000",
+  "slots": [
+   0,
+   10
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304180:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ガンバレ！　塚本！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304180:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 36,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304180:0003",
+  "slots": [
+   3
+  ],
+  "offset": 45,
+  "jp": "「ここはポリシーどおりに\n美コちゃんと今鳥君の間に\nサーブするのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304180:0004",
+  "slots": [
+   4,
+   8
+  ],
+  "offset": 116,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304180:0005",
+  "slots": [
+   5
+  ],
+  "offset": 125,
+  "jp": "「セオリーだよ、姉さん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304180:0007",
+  "slots": [
+   7
+  ],
+  "offset": 154,
+  "jp": "「頼んだわよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304180:0009",
+  "slots": [
+   9
+  ],
+  "offset": 175,
+  "jp": "「はっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304180:000b",
+  "slots": [
+   11
+  ],
+  "offset": 190,
+  "jp": "「よし、いいトコいった！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304180:000c",
+  "slots": [
+   12
+  ],
+  "offset": 221,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304180:000d",
+  "slots": [
+   13
+  ],
+  "offset": 230,
+  "jp": "「あたしたちの間を狙ってきたな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

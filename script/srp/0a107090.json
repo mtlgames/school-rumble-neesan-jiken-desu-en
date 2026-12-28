@@ -1,0 +1,321 @@
+[
+ {
+  "id": "0a107090:0000",
+  "slots": [
+   0,
+   4,
+   12,
+   16,
+   26,
+   36
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「播磨君、実は病気なんです。\nだから、補習はまた別の日に……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107090:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   18,
+   22,
+   28,
+   30,
+   34,
+   40
+  ],
+  "offset": 75,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 84,
+  "jp": "「ええっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 103,
+  "jp": "「ゴメン、播磨君。捜査のために病人になって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 152,
+  "jp": "「わ、わかったぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107090:0008",
+  "slots": [
+   8,
+   14,
+   20,
+   24,
+   32,
+   38,
+   42
+  ],
+  "offset": 175,
+  "jp": "【絃子】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 184,
+  "jp": "「キミ、病気なのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 211,
+  "jp": "「あ、ああ……。\n黙ってたけど、ずっと身体の調子が悪かったんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 279,
+  "jp": "「保健室で少し休んだ方がいいよ。\nわたしが連れていってあげる」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 345,
+  "jp": "「待て待て。仮病は良くないぞ仮病は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 390,
+  "jp": "「そんな、先生ひどいよ……生徒を疑うなんて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107090:0013",
+  "slots": [
+   19
+  ],
+  "offset": 439,
+  "jp": "「そうだそうだ！　性格悪いぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107090:0015",
+  "slots": [
+   21
+  ],
+  "offset": 474,
+  "jp": "「わかったわかった。\nじゃあ、病名を聞かせてくれ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107090:0017",
+  "slots": [
+   23
+  ],
+  "offset": 528,
+  "jp": "「びょ、病名だと」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107090:0019",
+  "slots": [
+   25
+  ],
+  "offset": 551,
+  "jp": "「まさか、自分の病名を忘れたりはしないよな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107090:001b",
+  "slots": [
+   27
+  ],
+  "offset": 600,
+  "jp": "「もちろんですよ……ね、播磨君」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107090:001d",
+  "slots": [
+   29
+  ],
+  "offset": 637,
+  "jp": "「と、当然だぜ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107090:001f",
+  "slots": [
+   31
+  ],
+  "offset": 662,
+  "jp": "「お、俺の病気は……突発性回し蹴り症候群だ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107090:0021",
+  "slots": [
+   33
+  ],
+  "offset": 711,
+  "jp": "「なんだその病気は？　聞いたことないぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107090:0023",
+  "slots": [
+   35
+  ],
+  "offset": 756,
+  "jp": "「む、無理もねえよ、珍しい病気だからな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107090:0025",
+  "slots": [
+   37
+  ],
+  "offset": 801,
+  "jp": "「そう、患者は日本に彼一人なんです」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107090:0027",
+  "slots": [
+   39
+  ],
+  "offset": 842,
+  "jp": "「ほう、そうか。\nよかったらどんな病気なのか説明してもらえるかい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107090:0029",
+  "slots": [
+   41
+  ],
+  "offset": 912,
+  "jp": "「突然、近くの物に回し蹴りをしてしまう危険な病気な\nんだよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107090:002b",
+  "slots": [
+   43
+  ],
+  "offset": 976,
+  "jp": "「それは単に乱暴なだけだろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

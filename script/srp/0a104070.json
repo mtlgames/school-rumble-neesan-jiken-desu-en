@@ -1,0 +1,178 @@
+[
+ {
+  "id": "0a104070:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   16,
+   20
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「よし！　わたしが男心をゲットする方法をアドバイス\nしてあげる」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104070:0002",
+  "slots": [
+   2,
+   10,
+   14,
+   18
+  ],
+  "offset": 77,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 86,
+  "jp": "「男心？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 101,
+  "jp": "「大事なのは相手の好きなものを知ることよ。\n共通の話題があれば会話に困らないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104070:0006",
+  "slots": [
+   6
+  ],
+  "offset": 185,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 194,
+  "jp": "「なるほどいい手だ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 219,
+  "jp": "「次のステップは運命的な出会いよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 258,
+  "jp": "「運命的な出会い？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 283,
+  "jp": "「例えば、曲がり角でワザとぶつかるとか、紙袋の中の\nオレンジを道に巻き散らしてそれを拾ってもらうとか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 389,
+  "jp": "「相手の善意につけ込むみたいで、気が引けます」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 440,
+  "jp": "「ダメよ、そんなことを気にしてちゃ！\n恋は戦いなのよ！　ラブ・イズ・ウォーよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 524,
+  "jp": "「でも、私に出来るかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 557,
+  "jp": "「大丈夫、自信を持って！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

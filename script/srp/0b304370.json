@@ -1,0 +1,148 @@
+[
+ {
+  "id": "0b304370:0000",
+  "slots": [
+   0,
+   4
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304370:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「全力で打つべし！\nこの想いを込めて！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304370:0002",
+  "slots": [
+   2
+  ],
+  "offset": 55,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304370:0003",
+  "slots": [
+   3
+  ],
+  "offset": 64,
+  "jp": "「えーいっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304370:0005",
+  "slots": [
+   5
+  ],
+  "offset": 83,
+  "jp": "「て、天満ちゃん……！！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304370:0006",
+  "slots": [
+   6
+  ],
+  "offset": 116,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304370:0007",
+  "slots": [
+   7
+  ],
+  "offset": 125,
+  "jp": "「ああっ！？　すっぽ抜けたっ！\nホームランだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304370:0008",
+  "slots": [
+   8,
+   12
+  ],
+  "offset": 177,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304370:0009",
+  "slots": [
+   9
+  ],
+  "offset": 186,
+  "jp": "「クッ……！\nしまった……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304370:000a",
+  "slots": [
+   10
+  ],
+  "offset": 220,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304370:000b",
+  "slots": [
+   11
+  ],
+  "offset": 229,
+  "jp": "「なにやってんのよ！\n真面目にやんなさい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304370:000d",
+  "slots": [
+   13
+  ],
+  "offset": 277,
+  "jp": "「いやあ、悪い悪い」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

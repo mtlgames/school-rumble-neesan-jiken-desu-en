@@ -1,0 +1,445 @@
+[
+ {
+  "id": "0b105090:0000",
+  "slots": [
+   0,
+   2,
+   6,
+   18,
+   52
+  ],
+  "offset": 0,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 7,
+  "jp": "「播磨君の言うとおりよ。\nあなたは悪くないわ……天満」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 65,
+  "jp": "「だって……\n教室の鍵、最初から開いてたし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:0004",
+  "slots": [
+   4,
+   8,
+   10,
+   12,
+   14,
+   20,
+   26,
+   32,
+   36,
+   40
+  ],
+  "offset": 113,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 122,
+  "jp": "「へ……？？？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 143,
+  "jp": "「っていうか、扉を開けたのはあなた」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 184,
+  "jp": "「あ～～～っ！？\nそういえば、そんな気が……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 234,
+  "jp": "「うぅ……。\nまた先走っちゃったよ……わたし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 284,
+  "jp": "「もしかして、探偵の才能ないのかな？\nううん……もしかしなくても、きっとない……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 370,
+  "jp": "「さようなら、女子高生探偵・塚本天満……。\nわたしは普通の女子高生に戻ります……うぅ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:0010",
+  "slots": [
+   16,
+   38,
+   42,
+   46,
+   50
+  ],
+  "offset": 460,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 469,
+  "jp": "「ま、まあ、落ち込むなよ。\n捜査はまだ始まったばかりだろ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:0013",
+  "slots": [
+   19
+  ],
+  "offset": 533,
+  "jp": "「そうよ、天満。\nあなたならできる……たぶん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:0015",
+  "slots": [
+   21
+  ],
+  "offset": 583,
+  "jp": "「播磨君……。晶ちゃん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:0016",
+  "slots": [
+   22,
+   30
+  ],
+  "offset": 616,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:0017",
+  "slots": [
+   23
+  ],
+  "offset": 625,
+  "jp": "「行き詰まったときは、甘い物がいいですよ。\nきっといい考えが浮かびますから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:0018",
+  "slots": [
+   24,
+   34,
+   44
+  ],
+  "offset": 705,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:0019",
+  "slots": [
+   25
+  ],
+  "offset": 714,
+  "jp": "「でも……。\nやっぱり警察に行った方が……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:001b",
+  "slots": [
+   27
+  ],
+  "offset": 762,
+  "jp": "「女子高生探偵・塚本天満、ふっか～～～つ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:001c",
+  "slots": [
+   28,
+   48,
+   54,
+   56
+  ],
+  "offset": 811,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:001d",
+  "slots": [
+   29
+  ],
+  "offset": 822,
+  "jp": "「……って、復活早っ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:001f",
+  "slots": [
+   31
+  ],
+  "offset": 853,
+  "jp": "「わ～～～っ♪」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:0021",
+  "slots": [
+   33
+  ],
+  "offset": 874,
+  "jp": "「ありがとう、みんな！\nこの事件、必ずわたしが解決してみせるわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:0023",
+  "slots": [
+   35
+  ],
+  "offset": 944,
+  "jp": "「姉さん……。\nあまり深入りしないでね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:0025",
+  "slots": [
+   37
+  ],
+  "offset": 988,
+  "jp": "「心配いらないって。\nわたしには、播磨君っていう強い味方が\nいるんだから！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1067,
+  "jp": "「えっ……俺！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1090,
+  "jp": "「うん！\n頼りにしてるよ、わたしの右腕クン♪」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1140,
+  "jp": "「塚本……。\n俺のことを、そんなに信用して……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1192,
+  "jp": "「播磨さん……。\n姉のこと、よろしくお願いします」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1246,
+  "jp": "「お、おう！\nドーンと任せておけ、妹さん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1292,
+  "jp": "「おいおい……今日はどれだけラッキーデーよ？\n天満ちゃんとの距離が、\nどんどん近づいている気がするぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1397,
+  "jp": "「ん……？\nおい、高野……どこ行くんだよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1445,
+  "jp": "「今は秘密……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1466,
+  "jp": "「相変わらず、\nなに考えてんのか分からない女だな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105090:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1524,
+  "jp": "「ま、そんなことはどーでもいいぜ。\n待っててくれよ、天満ちゃん！\n事件解決、ア～ンド、告白だ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

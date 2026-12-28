@@ -1,0 +1,425 @@
+[
+ {
+  "id": "0b303010:0000",
+  "slots": [
+   0,
+   58,
+   59
+  ],
+  "offset": 0,
+  "jp": "天満ちゃんの危機",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303010:0001",
+  "slots": [
+   1,
+   3,
+   5,
+   7,
+   11,
+   21,
+   23,
+   35,
+   39,
+   41,
+   43,
+   45
+  ],
+  "offset": 17,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 26,
+  "jp": "「ふぅ……。\n近くに砂浜があってよかったぜ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 78,
+  "jp": "「おい、塚本……。塚本……っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 115,
+  "jp": "「はぁ……やっぱ気を失ってるみてーだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 158,
+  "jp": "「ったく、無茶なことしやがって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303010:0009",
+  "slots": [
+   9,
+   13,
+   15,
+   17,
+   19,
+   27,
+   29,
+   31,
+   33,
+   47,
+   49,
+   51,
+   53,
+   55
+  ],
+  "offset": 199,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303010:000a",
+  "slots": [
+   10,
+   38
+  ],
+  "offset": 210,
+  "jp": "「………………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 231,
+  "jp": "「ゴクリ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 250,
+  "jp": "「って、おい！　播磨拳児！！\nなに妙な想像働かせてるんだよ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 318,
+  "jp": "{T:80818080}「そりゃ、天満ちゃんは可愛い！\nこの世に可愛い罪（？）があれば、\n間違いなく懲役一億年はくらうほどになっ！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 437,
+  "jp": "「そしていま、これ以上ないほど無防備な状態だ。\nだから……だからこそっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 515,
+  "jp": "「男の価値が試されるってもんだぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 556,
+  "jp": "「甘くみるなよ、カモメのジョニー。\n俺はたしかに不良だが、性根まで歪んじゃいねぇ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 642,
+  "jp": "{T:81818080}「ストイックさにかけちゃ、ちょっとは自信が……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303010:0019",
+  "slots": [
+   25
+  ],
+  "offset": 703,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 712,
+  "jp": "「う……ん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 733,
+  "jp": "「うおぉーーーっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 760,
+  "jp": "{T:82818080}「あ、危ねぇ危ねぇ……。\nいま確実に、何かのメーターが振り切ったぜ……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 844,
+  "jp": "「まったく天満ちゃん……。\n君って奴ァ、どこまで俺を試せば気が済むんだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 924,
+  "jp": "「ここはとりあえず……。\n自制心が壊れちまう前に、天満ちゃんを起こそう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 1004,
+  "jp": "「おい、塚本……目ぇ覚ませよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303010:0025",
+  "slots": [
+   37
+  ],
+  "offset": 1039,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 1050,
+  "jp": "「……これって、思ったよりヤバくねぇか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303010:002a",
+  "slots": [
+   42
+  ],
+  "offset": 1097,
+  "jp": "「たぶん、大量に水を飲んじまったんだな……。\n早いトコ、なんとかしねーと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303010:002c",
+  "slots": [
+   44
+  ],
+  "offset": 1179,
+  "jp": "「っても、誰かを助けに呼ぶ時間はねぇし……。\nここは、人工呼吸で……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303010:002e",
+  "slots": [
+   46
+  ],
+  "offset": 1253,
+  "jp": "「じ、人工呼吸……！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303010:0030",
+  "slots": [
+   48
+  ],
+  "offset": 1282,
+  "jp": "「それって、マウス・トゥ・マウス……\nよーするに、キ、キ、キ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303010:0032",
+  "slots": [
+   50
+  ],
+  "offset": 1352,
+  "jp": "「キスってことだよなぁっ、おい！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303010:0034",
+  "slots": [
+   52
+  ],
+  "offset": 1393,
+  "jp": "「お、落ち着け、播磨拳児……。\n冷静になって考えろ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303010:0036",
+  "slots": [
+   54
+  ],
+  "offset": 1453,
+  "jp": "「たしかに、無防備な女にキスするってのは、\n男としてサイテーな行為だ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303010:0038",
+  "slots": [
+   56
+  ],
+  "offset": 1527,
+  "jp": "「だが、これは純粋な人命救助だろ？\n俺に不純な気持ちなど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b303010:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1593,
+  "jp": "ちょっとだけなら……\n不純じゃなく、本気だ\nあるわけない！{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

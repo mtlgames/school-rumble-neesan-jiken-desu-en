@@ -1,0 +1,185 @@
+[
+ {
+  "id": "0b304260:0000",
+  "slots": [
+   0,
+   16
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304260:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「とはいえ、慎重にいかねぇとな。\nここはやっぱり様子見しとくか。\nせーのっ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304260:0002",
+  "slots": [
+   2,
+   8
+  ],
+  "offset": 96,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304260:0003",
+  "slots": [
+   3
+  ],
+  "offset": 105,
+  "jp": "「はっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304260:0004",
+  "slots": [
+   4
+  ],
+  "offset": 120,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304260:0005",
+  "slots": [
+   5
+  ],
+  "offset": 129,
+  "jp": "「ああーっ！　ここで失点！\n播磨君ペア、痛い失点です！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304260:0006",
+  "slots": [
+   6
+  ],
+  "offset": 189,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304260:0007",
+  "slots": [
+   7
+  ],
+  "offset": 198,
+  "jp": "「なんだ、今の球は！？\nそよ風に運ばれたタンポポの綿毛かと思ったぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304260:0009",
+  "slots": [
+   9
+  ],
+  "offset": 272,
+  "jp": "「ひょっとして、手、抜いてくれた？\nあたしたちにチケット譲る気になったってわけね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304260:000a",
+  "slots": [
+   10,
+   12
+  ],
+  "offset": 360,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304260:000b",
+  "slots": [
+   11
+  ],
+  "offset": 369,
+  "jp": "「そんなわけないでしょ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304260:000d",
+  "slots": [
+   13
+  ],
+  "offset": 400,
+  "jp": "「……ヒゲ！！\nＧｅｔ　ｏｕｔ　ｏｆ　ｈｅｒｅ！\nあんたにコートに立つ資格はないわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304260:000e",
+  "slots": [
+   14
+  ],
+  "offset": 489,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304260:000f",
+  "slots": [
+   15
+  ],
+  "offset": 498,
+  "jp": "「グッ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304260:0011",
+  "slots": [
+   17
+  ],
+  "offset": 517,
+  "jp": "「慎重すぎたか……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

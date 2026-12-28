@@ -1,0 +1,253 @@
+[
+ {
+  "id": "0a105090:0000",
+  "slots": [
+   0,
+   4,
+   10,
+   16,
+   29,
+   30
+  ],
+  "offset": 0,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 7,
+  "jp": "「さて、食べながらでいいから聞いてくれるかな。\n今後の捜査の方針なんだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105090:0002",
+  "slots": [
+   2,
+   6,
+   14,
+   20,
+   26
+  ],
+  "offset": 91,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 100,
+  "jp": "「何、晶ちゃん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 121,
+  "jp": "「捜査対象を生徒だけじゃなく教師まで広げた方がいい\nと思う」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 185,
+  "jp": "「それって……先生の中に犯人がいるってこと？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105090:0008",
+  "slots": [
+   8,
+   18
+  ],
+  "offset": 236,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 245,
+  "jp": "「まさか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 260,
+  "jp": "「犯人とは得てして意外な人物なのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105090:000c",
+  "slots": [
+   12,
+   22
+  ],
+  "offset": 301,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 310,
+  "jp": "「ドラマじゃないんですから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 347,
+  "jp": "「いくらなんでもそれは有り得ないよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 388,
+  "jp": "「そうかな……。\nあらゆる可能性を排除して、最後に残った選択肢がどん\nなに有り得ないと思われることでも、それこそが真実で\nあるという言葉もあるよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105090:0013",
+  "slots": [
+   19
+  ],
+  "offset": 536,
+  "jp": "「ホームズの台詞ですね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105090:0015",
+  "slots": [
+   21
+  ],
+  "offset": 565,
+  "jp": "「なるほど」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105090:0017",
+  "slots": [
+   23
+  ],
+  "offset": 582,
+  "jp": "「ちょっと強引なんじゃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105090:0018",
+  "slots": [
+   24
+  ],
+  "offset": 615,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105090:0019",
+  "slots": [
+   25
+  ],
+  "offset": 624,
+  "jp": "「なら、教師連中にも話を聞きに行ってみるか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105090:001b",
+  "slots": [
+   27
+  ],
+  "offset": 673,
+  "jp": "「そうだね。\nじゃあ、まずは誰から話を聞こうかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105090:001c",
+  "slots": [
+   28
+  ],
+  "offset": 731,
+  "jp": "刑部先生\n姉ヶ崎先生\n谷先生{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

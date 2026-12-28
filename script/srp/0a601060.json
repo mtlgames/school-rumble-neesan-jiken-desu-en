@@ -1,0 +1,220 @@
+[
+ {
+  "id": "0a601060:0000",
+  "slots": [
+   0,
+   16
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「コホン……犯人は……この中にいます！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601060:0002",
+  "slots": [
+   2
+  ],
+  "offset": 54,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 63,
+  "jp": "「えっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601060:0004",
+  "slots": [
+   4
+  ],
+  "offset": 80,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 89,
+  "jp": "「むっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601060:0006",
+  "slots": [
+   6,
+   18
+  ],
+  "offset": 106,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 115,
+  "jp": "「なにっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601060:0008",
+  "slots": [
+   8
+  ],
+  "offset": 134,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 141,
+  "jp": "「……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601060:000a",
+  "slots": [
+   10
+  ],
+  "offset": 154,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 163,
+  "jp": "「姉さん…」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601060:000c",
+  "slots": [
+   12
+  ],
+  "offset": 180,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 189,
+  "jp": "「やはりな…」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601060:000e",
+  "slots": [
+   14
+  ],
+  "offset": 208,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 217,
+  "jp": "「ふ～ん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 232,
+  "jp": "「４つの事件、すべての犯人を、発表します！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 281,
+  "jp": "「発表って……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

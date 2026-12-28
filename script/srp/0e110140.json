@@ -1,0 +1,659 @@
+[
+ {
+  "id": "0e110140:0000",
+  "slots": [
+   0,
+   48,
+   66,
+   94
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「とにかく、二人を止めなくちゃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:0002",
+  "slots": [
+   2,
+   8,
+   10,
+   14,
+   18,
+   22,
+   28,
+   34,
+   40,
+   42,
+   50,
+   56,
+   72,
+   76,
+   80,
+   84,
+   88
+  ],
+  "offset": 52,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:0003",
+  "slots": [
+   3
+  ],
+  "offset": 61,
+  "jp": "「あ、あの、播磨さん、花井先輩……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:0004",
+  "slots": [
+   4,
+   24,
+   32,
+   36,
+   44,
+   52,
+   58,
+   62,
+   68,
+   74,
+   82,
+   92
+  ],
+  "offset": 102,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:0005",
+  "slots": [
+   5
+  ],
+  "offset": 111,
+  "jp": "「おう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:0006",
+  "slots": [
+   6,
+   12,
+   16,
+   20,
+   26,
+   30,
+   38,
+   46,
+   54,
+   60,
+   64,
+   70,
+   78,
+   86,
+   90
+  ],
+  "offset": 124,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:0007",
+  "slots": [
+   7
+  ],
+  "offset": 133,
+  "jp": "「うむ。何だね、八雲君」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:0009",
+  "slots": [
+   9
+  ],
+  "offset": 162,
+  "jp": "「ケンカは……止めてください」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:000b",
+  "slots": [
+   11
+  ],
+  "offset": 197,
+  "jp": "「播磨さんと花井先輩が争う理由なんてないじゃない\nですか。だから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:000d",
+  "slots": [
+   13
+  ],
+  "offset": 271,
+  "jp": "「だから、このロクデナシがキミにハレンチな行為を\nしようと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:000f",
+  "slots": [
+   15
+  ],
+  "offset": 339,
+  "jp": "「ですから……違うんです」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:0011",
+  "slots": [
+   17,
+   45
+  ],
+  "offset": 370,
+  "jp": "「へ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:0013",
+  "slots": [
+   19
+  ],
+  "offset": 383,
+  "jp": "「あれは、たまたま出会い頭にぶつかってしまって、\nそれで、あんな体勢になってしまって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:0015",
+  "slots": [
+   21
+  ],
+  "offset": 477,
+  "jp": "「な、なんと！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:0017",
+  "slots": [
+   23
+  ],
+  "offset": 498,
+  "jp": "「ですから、むしろ悪いのは私のほうで……播磨さん\nは悪くないんです」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:0019",
+  "slots": [
+   25
+  ],
+  "offset": 570,
+  "jp": "「どうだ、わかったかメガネ！　てめぇの勘違いのせ\nいで、妹さんが困っているだろーが！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:001b",
+  "slots": [
+   27
+  ],
+  "offset": 660,
+  "jp": "「ぬぬぬ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:001d",
+  "slots": [
+   29
+  ],
+  "offset": 679,
+  "jp": "「というわけです。もうケンカはやめてください……\nどうか、お願いします」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:001f",
+  "slots": [
+   31
+  ],
+  "offset": 755,
+  "jp": "「そ、そんな八雲君！　キミが謝ることはないんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:0021",
+  "slots": [
+   33
+  ],
+  "offset": 808,
+  "jp": "「そ、そうだぞ妹さん。悪いのはあんたにぶつかっち\nまった俺の方なんだからな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:0023",
+  "slots": [
+   35
+  ],
+  "offset": 888,
+  "jp": "「では、二人とも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:0025",
+  "slots": [
+   37
+  ],
+  "offset": 915,
+  "jp": "「妹さんがそういうなら仕方ねぇ。これで手打ちだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:0027",
+  "slots": [
+   39
+  ],
+  "offset": 968,
+  "jp": "「ああ、僕も同意見だ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:0029",
+  "slots": [
+   41
+  ],
+  "offset": 995,
+  "jp": "「よかった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1016,
+  "jp": "「でしたら、お二人で握手してもらえませんか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1067,
+  "jp": "「は？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1080,
+  "jp": "「姉さんが子どもの頃よく言ってたっけ……ケンカの\n仲裁の最後は、お互い握手をさせればカンペキだって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1184,
+  "jp": "「あの、和解のしるしに、ぜひ握手を……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1229,
+  "jp": "「お、おう……お安い御用だ……なあ、メガネ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1278,
+  "jp": "「あ、ああ……他ならぬ八雲君の頼みだからな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1327,
+  "jp": "「はい。では二人で握手を」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:003b",
+  "slots": [
+   59
+  ],
+  "offset": 1358,
+  "jp": "「む……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:003d",
+  "slots": [
+   61
+  ],
+  "offset": 1373,
+  "jp": "「ぬ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:003f",
+  "slots": [
+   63
+  ],
+  "offset": 1388,
+  "jp": "「悪かったな、メガネ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:0041",
+  "slots": [
+   65
+  ],
+  "offset": 1415,
+  "jp": "「ああ、こっちこそ済まなかったな、播磨」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:0043",
+  "slots": [
+   67
+  ],
+  "offset": 1460,
+  "jp": "「二人とも、表情が硬い……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:0045",
+  "slots": [
+   69
+  ],
+  "offset": 1493,
+  "jp": "「しかし命拾いしたな。妹さんに感謝しろよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:0047",
+  "slots": [
+   71
+  ],
+  "offset": 1540,
+  "jp": "「貴様こそ。ケガをする前に終わってよかったな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:0049",
+  "slots": [
+   73
+  ],
+  "offset": 1591,
+  "jp": "「あ、あの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:004b",
+  "slots": [
+   75
+  ],
+  "offset": 1612,
+  "jp": "「この、メガネ野郎……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:004d",
+  "slots": [
+   77
+  ],
+  "offset": 1641,
+  "jp": "「播磨さん……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:004f",
+  "slots": [
+   79
+  ],
+  "offset": 1664,
+  "jp": "「この、暴力バカ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:0051",
+  "slots": [
+   81
+  ],
+  "offset": 1691,
+  "jp": "「花井先輩……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:0053",
+  "slots": [
+   83
+  ],
+  "offset": 1714,
+  "jp": "「悪ぃな、妹さん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:0055",
+  "slots": [
+   85
+  ],
+  "offset": 1737,
+  "jp": "「えっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:0057",
+  "slots": [
+   87
+  ],
+  "offset": 1750,
+  "jp": "「和解は……決裂だ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:0059",
+  "slots": [
+   89
+  ],
+  "offset": 1777,
+  "jp": "「あっ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:005b",
+  "slots": [
+   91
+  ],
+  "offset": 1794,
+  "jp": "「八雲君を悲しませるのは本意ではないが……こうい\nう男は一度、ガツンと懲らしめる必要があるんだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:005d",
+  "slots": [
+   93
+  ],
+  "offset": 1896,
+  "jp": "「黙れ、メガネ！　貴様こそ本当に強いのが誰なのか\nその身体にたっぷり教え込んでやるぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110140:005f",
+  "slots": [
+   95
+  ],
+  "offset": 1988,
+  "jp": "「やっぱりダメ……止められない……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

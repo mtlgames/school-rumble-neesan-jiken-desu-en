@@ -1,0 +1,87 @@
+[
+ {
+  "id": "0b510100:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「それに……\n下手な鉄砲も、数撃ちゃ当たるって言うだろ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510100:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 71,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 80,
+  "jp": "「そうそう……推理だって、\n数を撃つことに意味があるんだよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510100:0004",
+  "slots": [
+   4
+  ],
+  "offset": 146,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 155,
+  "jp": "「下手でもね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 178,
+  "jp": "「あうう……。\n播磨君、もっといいフォローしてよ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

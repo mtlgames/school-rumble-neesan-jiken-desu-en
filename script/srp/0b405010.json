@@ -1,0 +1,566 @@
+[
+ {
+  "id": "0b405010:0000",
+  "slots": [
+   0,
+   78,
+   79
+  ],
+  "offset": 0,
+  "jp": "烏丸の贈り物",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:0001",
+  "slots": [
+   1,
+   3,
+   7,
+   11,
+   13,
+   19,
+   27,
+   31,
+   39,
+   43,
+   51,
+   55,
+   63,
+   75
+  ],
+  "offset": 13,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 22,
+  "jp": "「いや～、\nいつもこんなコトに付き合わせちまって、悪りィな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 86,
+  "jp": "「でも、迷惑じゃなかったか？\n妹さんにだって、付き合いはあるだろーし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:0005",
+  "slots": [
+   5,
+   9,
+   15,
+   17,
+   41,
+   49,
+   53,
+   57,
+   59,
+   61,
+   69,
+   71
+  ],
+  "offset": 160,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 169,
+  "jp": "「あ……お気になさらないで下さい。\n今日はこのあと、\n夕食の支度をするくらいですから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 262,
+  "jp": "「そっか……。\nしっかりしてんだな、妹さんは」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 312,
+  "jp": "{T:93818080}「いえ……そんなことは……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 353,
+  "jp": "「ま、原稿を見てもらう礼に、カレーでもおごるぜ。\nっても、ここにはカレーしかねーけどな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 445,
+  "jp": "「この店はけっこうお薦めなんだよ。\nスパイスにこだわってるっつーか、\n料理人の気合いが感じられっからな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 552,
+  "jp": "「気合い……ですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 579,
+  "jp": "{T:94818080}「……料理に気合い？」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 614,
+  "jp": "「おーい、注文頼むぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:0015",
+  "slots": [
+   21,
+   25,
+   29,
+   33,
+   47
+  ],
+  "offset": 641,
+  "jp": "【烏丸】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 650,
+  "jp": "{T:95818080}「いらっしゃいませ」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:0017",
+  "slots": [
+   23,
+   35,
+   37,
+   45,
+   65,
+   67,
+   73
+  ],
+  "offset": 683,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 694,
+  "jp": "「烏丸っ……！\nコイツ、どうしてここに！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 742,
+  "jp": "「これを……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 761,
+  "jp": "「……それは、カレーのスパイスか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 802,
+  "jp": "「コクリ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 821,
+  "jp": "「まさか、それを俺に……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 854,
+  "jp": "「コックリ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 875,
+  "jp": "「……コイツ、少しは悪気を感じてるのか？\n相変わらず、何考えてるかは分からねーが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 965,
+  "jp": "{T:97818080}「ま、コイツに言いたいコトはいろいろあるが……\n今は漫画の感想を聞く方が大切だ」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 1057,
+  "jp": "「この店のスパイスには興味があったんだ。\nくれるっつーなら、遠慮なくもらっておくぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:002a",
+  "slots": [
+   42
+  ],
+  "offset": 1145,
+  "jp": "{T:96818080}「播磨さん……すごいですね。\nお店のスパイスをもらえるくらい常連なんですか？」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:002c",
+  "slots": [
+   44
+  ],
+  "offset": 1235,
+  "jp": "「まあ、な……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:002e",
+  "slots": [
+   46
+  ],
+  "offset": 1256,
+  "jp": "「どうやら妹さんも、\n烏丸のコトには気づいてないようだしな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:0030",
+  "slots": [
+   48
+  ],
+  "offset": 1320,
+  "jp": "「では、ご注文を承ります」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:0032",
+  "slots": [
+   50
+  ],
+  "offset": 1351,
+  "jp": "「………………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:0034",
+  "slots": [
+   52
+  ],
+  "offset": 1372,
+  "jp": "「で、どうだった……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:0036",
+  "slots": [
+   54
+  ],
+  "offset": 1401,
+  "jp": "「そうですね……\nこういうお話、私は好きです」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:0038",
+  "slots": [
+   56
+  ],
+  "offset": 1451,
+  "jp": "「読んでて、もっと明るくした方がいいとか\n思わなかったかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:003a",
+  "slots": [
+   58
+  ],
+  "offset": 1517,
+  "jp": "「それは……\n主人公の男のコの気持ちを考えると、\n難しいんじゃないかと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:003c",
+  "slots": [
+   60
+  ],
+  "offset": 1596,
+  "jp": "「この男のコは……\n自分の想いが相手に伝わっていないことに\n悩んでますよね……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:003e",
+  "slots": [
+   62
+  ],
+  "offset": 1681,
+  "jp": "「そこは、すごく良く描けていると思います。\n胸に響いてくるというか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:0040",
+  "slots": [
+   64
+  ],
+  "offset": 1757,
+  "jp": "「まあ、そうだな……。\nその部分には、ちょっと自信があるんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:0042",
+  "slots": [
+   66
+  ],
+  "offset": 1823,
+  "jp": "「なんたって、\n自分の気持ちをそのまま描いただけだからな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:0044",
+  "slots": [
+   68
+  ],
+  "offset": 1889,
+  "jp": "「にしても、妹さんは相変わらず、\nいいトコを突いてくるぜ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:0046",
+  "slots": [
+   70
+  ],
+  "offset": 1955,
+  "jp": "「この主人公は、\n好きな女の子が別の男のコのために\n頑張る姿を見て、ショックを受けてますけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:0048",
+  "slots": [
+   72
+  ],
+  "offset": 2056,
+  "jp": "{T:98818080}「それはきっと、\n一瞬でも女の子に対する気持ちが揺らいでしまった、\n自分自身へのショックだったのではないでしょうか？」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:004a",
+  "slots": [
+   74
+  ],
+  "offset": 2185,
+  "jp": "「…………！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:004c",
+  "slots": [
+   76
+  ],
+  "offset": 2206,
+  "jp": "「妹さんっ……！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405010:004d",
+  "slots": [
+   77
+  ],
+  "offset": 2231,
+  "jp": "よくぞ言ってくれた！\n実はプロの編集者だろ？\n原作者になってくれ！{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

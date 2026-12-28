@@ -1,0 +1,263 @@
+[
+ {
+  "id": "0d306020:0000",
+  "slots": [
+   0,
+   4
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「あたしは何もしていないぞ。\n今鳥があたしのそばに来て、勝手にカレー食って、\n勝手に倒れたんだ。\n第一、あたしは凶器なんか持っていない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306020:0002",
+  "slots": [
+   2,
+   6,
+   8,
+   12,
+   16,
+   20
+  ],
+  "offset": 149,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 158,
+  "jp": "「いや、おめーは、まだ凶器を持っているぜ。\nしかも、堂々と、な」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 226,
+  "jp": "「何！？　どこだよ、\nどこにあるって言うんだよ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 282,
+  "jp": "「それは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 301,
+  "jp": "「そこだあぁぁぁぁぁぁ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306020:000a",
+  "slots": [
+   10,
+   14,
+   18,
+   22
+  ],
+  "offset": 334,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 343,
+  "jp": "「なるほど……美琴のかかとなら、\n立派な凶器になり得るわ。\nよく気がついたわね、ヒゲ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 432,
+  "jp": "「ふっ……今鳥の脳天にタンコブができていた。\nそれこそ、凶器のかかとで殴られた痕に違いない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 528,
+  "jp": "「かかとで殴るっていう表現には違和感があるけれど」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 583,
+  "jp": "「えっ？　言わない？\nかかとで殴るって、普通は言わないの？？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 649,
+  "jp": "「まぁ、文法はともかく、\nあまり一般的な言い方じゃないわよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 715,
+  "jp": "「へ～っ、そうなんだ……知らなかったな～っ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306020:0017",
+  "slots": [
+   23
+  ],
+  "offset": 764,
+  "jp": "「そんなことより……美琴！\nもう言い逃れはできないわよ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306020:0018",
+  "slots": [
+   24
+  ],
+  "offset": 828,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306020:0019",
+  "slots": [
+   25
+  ],
+  "offset": 837,
+  "jp": "「正直に白状した方がいいよ、美コちゃん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306020:001a",
+  "slots": [
+   26
+  ],
+  "offset": 882,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306020:001b",
+  "slots": [
+   27
+  ],
+  "offset": 891,
+  "jp": "「待ってよ、姉さん。\nまだ、周防先輩が犯人と決まったわけじゃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306020:001c",
+  "slots": [
+   28
+  ],
+  "offset": 961,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306020:001d",
+  "slots": [
+   29
+  ],
+  "offset": 970,
+  "jp": "「八雲君の言うとおりだ！！\nそもそも、そこに倒れている今鳥が\n死体であるということすら、\n確認されてはいないのだぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

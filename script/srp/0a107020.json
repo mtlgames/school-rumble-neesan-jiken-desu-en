@@ -1,0 +1,139 @@
+[
+ {
+  "id": "0a107020:0000",
+  "slots": [
+   0,
+   10
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「先生、違うんです。\n補習を受けようと思って教室に行ったら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107020:0002",
+  "slots": [
+   2,
+   6,
+   8,
+   14
+  ],
+  "offset": 77,
+  "jp": "【絃子】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 86,
+  "jp": "「死体でも転がっていたのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107020:0004",
+  "slots": [
+   4,
+   12
+  ],
+  "offset": 121,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 130,
+  "jp": "「何で知ってるんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 157,
+  "jp": "「キミ達の考えそうなことぐらいお見通しだよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 206,
+  "jp": "「まったく、そんな作り話をしてまで、補習をサボりた\nいのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 272,
+  "jp": "「作り話じゃないんです」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 301,
+  "jp": "「本当に死体が転がってるんだって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 340,
+  "jp": "「はいはい。\n夏休みで遊びたいって気持ちは分かるがね、苦手なとこ\nろをほったらかしにしたままだと、後で苦労するのは自\n分なんだぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

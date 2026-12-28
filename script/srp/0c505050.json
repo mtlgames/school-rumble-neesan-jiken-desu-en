@@ -1,0 +1,214 @@
+[
+ {
+  "id": "0c505050:0000",
+  "slots": [
+   0,
+   16,
+   23,
+   24
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「それよりコイツ、どっかに移そうぜ？\nこのまんま置いといても仕方ねーよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505050:0002",
+  "slots": [
+   2,
+   14
+  ],
+  "offset": 85,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 96,
+  "jp": "「あっ……そうよね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505050:0004",
+  "slots": [
+   4,
+   10
+  ],
+  "offset": 125,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505050:0005",
+  "slots": [
+   5,
+   11
+  ],
+  "offset": 134,
+  "jp": "「八雲、どーしよー？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505050:0006",
+  "slots": [
+   6,
+   12
+  ],
+  "offset": 161,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 170,
+  "jp": "「とりあえず居間に……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505050:0008",
+  "slots": [
+   8,
+   18
+  ],
+  "offset": 199,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 208,
+  "jp": "「床も早く拭かないとエラいことになるぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 253,
+  "jp": "「すぐ、お掃除道具を持って来ます……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 296,
+  "jp": "「……私も何か手伝わないと！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 331,
+  "jp": "「今鳥のやつ、いねーなー。\n播磨を運ぶぐれー手伝えっつーの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 397,
+  "jp": "「さて、播磨を運び出すとするかな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505050:0014",
+  "slots": [
+   20
+  ],
+  "offset": 438,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 447,
+  "jp": "「えっと……私は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505050:0016",
+  "slots": [
+   22
+  ],
+  "offset": 474,
+  "jp": "ヒゲを運ぶ\n床を掃除する\n休ませてもらう{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

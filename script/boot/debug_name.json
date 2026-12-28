@@ -1,0 +1,162 @@
+[
+ {
+  "id": "boot:04650c",
+  "offset": 288012,
+  "base": 288012,
+  "refs": [
+   182980,
+   182984
+  ],
+  "encoding": "cp932",
+  "max": 4,
+  "jp": "天満",
+  "box": "debug_name",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:046511",
+  "offset": 288017,
+  "base": 288012,
+  "refs": [
+   182980,
+   182984
+  ],
+  "encoding": "cp932",
+  "max": 4,
+  "jp": "播磨",
+  "box": "debug_name",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:046516",
+  "offset": 288022,
+  "base": 288012,
+  "refs": [
+   182980,
+   182984
+  ],
+  "encoding": "cp932",
+  "max": 4,
+  "jp": "愛理",
+  "box": "debug_name",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:04651b",
+  "offset": 288027,
+  "base": 288012,
+  "refs": [
+   182980,
+   182984
+  ],
+  "encoding": "cp932",
+  "max": 4,
+  "jp": "美琴",
+  "box": "debug_name",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:046520",
+  "offset": 288032,
+  "base": 288012,
+  "refs": [
+   182980,
+   182984
+  ],
+  "encoding": "cp932",
+  "max": 4,
+  "jp": "八雲",
+  "box": "debug_name",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:046525",
+  "offset": 288037,
+  "base": 288012,
+  "refs": [
+   182980,
+   182984
+  ],
+  "encoding": "cp932",
+  "max": 4,
+  "jp": "花井",
+  "box": "debug_name",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:04652a",
+  "offset": 288042,
+  "base": 288012,
+  "refs": [
+   182980,
+   182984
+  ],
+  "encoding": "cp932",
+  "max": 4,
+  "jp": " 晶 ",
+  "box": "debug_name",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:04652f",
+  "offset": 288047,
+  "base": 288012,
+  "refs": [
+   182980,
+   182984
+  ],
+  "encoding": "cp932",
+  "max": 4,
+  "jp": "烏丸",
+  "box": "debug_name",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:046534",
+  "offset": 288052,
+  "base": 288012,
+  "refs": [
+   182980,
+   182984
+  ],
+  "encoding": "cp932",
+  "max": 4,
+  "jp": "今鳥",
+  "box": "debug_name",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:046539",
+  "offset": 288057,
+  "base": 288012,
+  "refs": [
+   182980,
+   182984
+  ],
+  "encoding": "cp932",
+  "max": 4,
+  "jp": "一条",
+  "box": "debug_name",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,1094 @@
+[
+ {
+  "id": "0a304090:0000",
+  "slots": [
+   0,
+   12,
+   26,
+   34,
+   42,
+   146,
+   150,
+   155,
+   156
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0001",
+  "slots": [
+   1,
+   21
+  ],
+  "offset": 9,
+  "jp": "「それっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0002",
+  "slots": [
+   2,
+   28,
+   134
+  ],
+  "offset": 26,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 37,
+  "jp": "「それから、わたしたちは\nがんばりました……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0004",
+  "slots": [
+   4,
+   20,
+   54
+  ],
+  "offset": 87,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0005",
+  "slots": [
+   5,
+   13,
+   119
+  ],
+  "offset": 96,
+  "jp": "「はっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0006",
+  "slots": [
+   6,
+   30,
+   40,
+   50,
+   62,
+   68,
+   72,
+   76,
+   80,
+   84,
+   92,
+   108,
+   110,
+   116,
+   118,
+   126,
+   130
+  ],
+  "offset": 111,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 120,
+  "jp": "「ほら、花井しっかりしな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0008",
+  "slots": [
+   8,
+   16,
+   56
+  ],
+  "offset": 153,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 162,
+  "jp": "「オラッ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:000a",
+  "slots": [
+   10,
+   36,
+   44,
+   48,
+   64,
+   98,
+   102,
+   106,
+   120,
+   136,
+   140
+  ],
+  "offset": 179,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 188,
+  "jp": "「ヒゲっ！　力みすぎよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:000e",
+  "slots": [
+   14,
+   22,
+   24,
+   32,
+   38,
+   46,
+   60,
+   88,
+   96,
+   124,
+   144,
+   148,
+   152
+  ],
+  "offset": 219,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 228,
+  "jp": "「ナイス、八雲っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 253,
+  "jp": "「だぁっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0012",
+  "slots": [
+   18,
+   52,
+   58,
+   66,
+   100,
+   104,
+   138,
+   142
+  ],
+  "offset": 270,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0013",
+  "slots": [
+   19
+  ],
+  "offset": 277,
+  "jp": "「まだ力が入りすぎているわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0017",
+  "slots": [
+   23
+  ],
+  "offset": 312,
+  "jp": "「よし、アウトよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0019",
+  "slots": [
+   25
+  ],
+  "offset": 337,
+  "jp": "「いけー八雲っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:001b",
+  "slots": [
+   27
+  ],
+  "offset": 360,
+  "jp": "「えいっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:001d",
+  "slots": [
+   29
+  ],
+  "offset": 377,
+  "jp": "「その結果……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:001f",
+  "slots": [
+   31
+  ],
+  "offset": 398,
+  "jp": "「塚本・八雲ペアの勝利～～っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0021",
+  "slots": [
+   33
+  ],
+  "offset": 435,
+  "jp": "「やった～～～～～～っ！　勝ったよ八雲！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0023",
+  "slots": [
+   35
+  ],
+  "offset": 482,
+  "jp": "「はぁ、はぁ、はぁ……勝った……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0025",
+  "slots": [
+   37
+  ],
+  "offset": 521,
+  "jp": "「やったじゃない！　天満！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0027",
+  "slots": [
+   39
+  ],
+  "offset": 554,
+  "jp": "「なーに\nわたしの手にかかれば\nこんなモンよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0029",
+  "slots": [
+   41
+  ],
+  "offset": 605,
+  "jp": "「ほとんど\n八雲ちゃんが活躍してくれた\nお陰だけどな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:002b",
+  "slots": [
+   43
+  ],
+  "offset": 662,
+  "jp": "「……いえ、そんな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:002d",
+  "slots": [
+   45
+  ],
+  "offset": 691,
+  "jp": "「謙遜しないの、天満なんて\n騒いでただけだったんだから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:002f",
+  "slots": [
+   47
+  ],
+  "offset": 751,
+  "jp": "「愛理ちゃん、ひどーい！\nわたしだってがんばったじゃないのよ～～っ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0031",
+  "slots": [
+   49
+  ],
+  "offset": 823,
+  "jp": "「はいはい……それにしても不甲斐ないのは\nオトコどもよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0033",
+  "slots": [
+   51
+  ],
+  "offset": 883,
+  "jp": "「結局最後まで堅さがとれなかったな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0035",
+  "slots": [
+   53
+  ],
+  "offset": 924,
+  "jp": "「敗因は明らかね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0037",
+  "slots": [
+   55
+  ],
+  "offset": 947,
+  "jp": "「言うな！　決意できなかった……\n八雲君を見てしまうと、どうしても\n思いっきりスパイクすることができなくて……\n未熟だ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1073,
+  "jp": "「俺、よく考えたら\n好きなコとビーチバレーしたの\n初めてかも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:003b",
+  "slots": [
+   59
+  ],
+  "offset": 1142,
+  "jp": "「さあ、第二試合よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:003d",
+  "slots": [
+   61
+  ],
+  "offset": 1167,
+  "jp": "「はいはーい！\nここはわたし、塚本天満が仕切ります！\n一回戦第二試合は、\n晶・愛理ペア対美琴・今鳥ペアで～～す！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:003f",
+  "slots": [
+   63
+  ],
+  "offset": 1283,
+  "jp": "「塚本たちのプレイを見てたら燃えてきたぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0041",
+  "slots": [
+   65
+  ],
+  "offset": 1330,
+  "jp": "「格闘技ならともかく、スポーツなら負けないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0043",
+  "slots": [
+   67
+  ],
+  "offset": 1381,
+  "jp": "「今鳥君は？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0045",
+  "slots": [
+   69
+  ],
+  "offset": 1400,
+  "jp": "「あれ？　おーい、今鳥～～っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0046",
+  "slots": [
+   70,
+   74,
+   78,
+   82,
+   86,
+   94,
+   112,
+   114,
+   128,
+   132
+  ],
+  "offset": 1437,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0047",
+  "slots": [
+   71
+  ],
+  "offset": 1446,
+  "jp": "「おい～～ス！　呼んだ、美コち～～ん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0049",
+  "slots": [
+   73
+  ],
+  "offset": 1491,
+  "jp": "「呼んだ？　じゃねーよ！　試合だよ試合！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:004b",
+  "slots": [
+   75
+  ],
+  "offset": 1538,
+  "jp": "「え、もう？　だり～な～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:004d",
+  "slots": [
+   77
+  ],
+  "offset": 1569,
+  "jp": "「オマエ、マジメにやらなかったら\nカカト落としだからな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:004f",
+  "slots": [
+   79
+  ],
+  "offset": 1633,
+  "jp": "「じゃあ、勝ったらご褒美くれる？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0051",
+  "slots": [
+   81
+  ],
+  "offset": 1672,
+  "jp": "「ご褒美？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0053",
+  "slots": [
+   83
+  ],
+  "offset": 1689,
+  "jp": "「いいじゃ～～ん、マジメにやるからさ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0055",
+  "slots": [
+   85
+  ],
+  "offset": 1732,
+  "jp": "「わかったよ、考えてやる……ただし、\nいい結果を出さないとダメだからな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0057",
+  "slots": [
+   87
+  ],
+  "offset": 1810,
+  "jp": "「りょ～～かい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0059",
+  "slots": [
+   89
+  ],
+  "offset": 1833,
+  "jp": "「じゃあ、始めよっか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:005a",
+  "slots": [
+   90,
+   122
+  ],
+  "offset": 1862,
+  "jp": "【審判】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:005b",
+  "slots": [
+   91
+  ],
+  "offset": 1871,
+  "jp": "「プレイヤーは配置について」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:005d",
+  "slots": [
+   93
+  ],
+  "offset": 1904,
+  "jp": "「いくぞ今鳥」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:005f",
+  "slots": [
+   95
+  ],
+  "offset": 1923,
+  "jp": "「はいよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0061",
+  "slots": [
+   97
+  ],
+  "offset": 1938,
+  "jp": "「いっくよ～～いいわね～～っ！\n一回戦第二試合、始めっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0063",
+  "slots": [
+   99
+  ],
+  "offset": 2000,
+  "jp": "「私がサーブしていいの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0065",
+  "slots": [
+   101
+  ],
+  "offset": 2031,
+  "jp": "「どうぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0067",
+  "slots": [
+   103
+  ],
+  "offset": 2046,
+  "jp": "「じゃあ前衛お願いね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0069",
+  "slots": [
+   105
+  ],
+  "offset": 2073,
+  "jp": "「了解」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:006b",
+  "slots": [
+   107
+  ],
+  "offset": 2086,
+  "jp": "「行くわよ～～っ！　はっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:006d",
+  "slots": [
+   109
+  ],
+  "offset": 2119,
+  "jp": "「来たっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:006f",
+  "slots": [
+   111
+  ],
+  "offset": 2136,
+  "jp": "「今鳥、トスだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0071",
+  "slots": [
+   113
+  ],
+  "offset": 2159,
+  "jp": "「楽勝～っ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0073",
+  "slots": [
+   115
+  ],
+  "offset": 2176,
+  "jp": "「ほいっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0075",
+  "slots": [
+   117
+  ],
+  "offset": 2191,
+  "jp": "「ナイストス！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0079",
+  "slots": [
+   121
+  ],
+  "offset": 2212,
+  "jp": "「あっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:007b",
+  "slots": [
+   123
+  ],
+  "offset": 2227,
+  "jp": "「美琴・今鳥ペア、ポイント！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:007d",
+  "slots": [
+   125
+  ],
+  "offset": 2262,
+  "jp": "「美コちゃんすご～～い！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:007f",
+  "slots": [
+   127
+  ],
+  "offset": 2293,
+  "jp": "「驚いた！　いいトスだったぞ今鳥！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0081",
+  "slots": [
+   129
+  ],
+  "offset": 2334,
+  "jp": "「ご褒美、ご褒美～～っ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0083",
+  "slots": [
+   131
+  ],
+  "offset": 2363,
+  "jp": "「あははは……ま、まだ始まったばかりだから……\n気を引き締めてな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0085",
+  "slots": [
+   133
+  ],
+  "offset": 2435,
+  "jp": "「は～～い」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0087",
+  "slots": [
+   135
+  ],
+  "offset": 2452,
+  "jp": "「この調子で今鳥君はスーパープレイを連発！\n試合は美琴・今鳥ペアが優勢のまま展開した」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0089",
+  "slots": [
+   137
+  ],
+  "offset": 2542,
+  "jp": "「なかなかやるわね…」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:008b",
+  "slots": [
+   139
+  ],
+  "offset": 2569,
+  "jp": "「思ったよりはね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:008d",
+  "slots": [
+   141
+  ],
+  "offset": 2592,
+  "jp": "「このままズルズル行かないようにしないと」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:008f",
+  "slots": [
+   143
+  ],
+  "offset": 2639,
+  "jp": "「そうね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0091",
+  "slots": [
+   145
+  ],
+  "offset": 2654,
+  "jp": "「う～む、いい試合だけど、\nこのまま美コちゃんと今鳥君が勝っちゃったら\nあまり面白くないなぁ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0093",
+  "slots": [
+   147
+  ],
+  "offset": 2755,
+  "jp": "「姉さん…」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0095",
+  "slots": [
+   149
+  ],
+  "offset": 2772,
+  "jp": "「愛理ちゃんと晶ちゃんに\nもっとガンバッテもらわないと！\nよーし、ここはわたしの出番ね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0097",
+  "slots": [
+   151
+  ],
+  "offset": 2863,
+  "jp": "「なにをするつもりなの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:0099",
+  "slots": [
+   153
+  ],
+  "offset": 2894,
+  "jp": "「アドバイスするのよ！\nプロの監督みたいでカッコイイじゃない！\n試合展開がひっくり返るくらいの\nナイスアドバイスをお見舞いしてあげるわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304090:009a",
+  "slots": [
+   154
+  ],
+  "offset": 3034,
+  "jp": "美コちゃんを集中攻撃\n今鳥君を疲れさせる\n色仕掛けでオトす{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

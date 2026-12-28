@@ -1,0 +1,176 @@
+[
+ {
+  "id": "0a208050:0000",
+  "slots": [
+   0,
+   10,
+   14
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「烏丸君を捜してるの。どこかで見かけなかった？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208050:0002",
+  "slots": [
+   2,
+   8,
+   12
+  ],
+  "offset": 62,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 71,
+  "jp": "「見かけんな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208050:0004",
+  "slots": [
+   4,
+   18
+  ],
+  "offset": 90,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 97,
+  "jp": "「力強い返事」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208050:0006",
+  "slots": [
+   6,
+   16
+  ],
+  "offset": 116,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 125,
+  "jp": "「見てないなら、自信満々に答えるな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 166,
+  "jp": "「烏丸がどうかしたのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 197,
+  "jp": "「みんなで捜してるんだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 234,
+  "jp": "「携帯にでも電話したらどうだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 271,
+  "jp": "「それが……誰も番号知らないの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 308,
+  "jp": "「そもそも携帯、持ってないんじゃないの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 355,
+  "jp": "「かもね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

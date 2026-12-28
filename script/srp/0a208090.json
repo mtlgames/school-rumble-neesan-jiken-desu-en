@@ -1,0 +1,265 @@
+[
+ {
+  "id": "0a208090:0000",
+  "slots": [
+   0,
+   16,
+   20,
+   24
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「八雲、ケンカを止めるの手伝って……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208090:0002",
+  "slots": [
+   2,
+   4,
+   8
+  ],
+  "offset": 52,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 61,
+  "jp": "「分かった、姉さん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 86,
+  "jp": "「花井先輩、ケンカは止めてください……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208090:0006",
+  "slots": [
+   6,
+   10,
+   14,
+   28
+  ],
+  "offset": 131,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 140,
+  "jp": "「すまない、八雲君……。\n悪は滅ぼさなければならないんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 202,
+  "jp": "「乱暴はよくないと思います……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 239,
+  "jp": "「ぐっ……だがしかし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208090:000c",
+  "slots": [
+   12,
+   18,
+   22,
+   26
+  ],
+  "offset": 270,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 279,
+  "jp": "「どうしたメガネ、怖気づいたか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 318,
+  "jp": "「なんだと！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 337,
+  "jp": "「播磨君、ケンカはダメ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208090:0013",
+  "slots": [
+   19
+  ],
+  "offset": 368,
+  "jp": "「天…塚本、こればっかりはお前の頼みでも聞くわけに\nはいかねえ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208090:0015",
+  "slots": [
+   21
+  ],
+  "offset": 436,
+  "jp": "「今はそんなことしてる場合じゃないでしょ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208090:0017",
+  "slots": [
+   23
+  ],
+  "offset": 485,
+  "jp": "「けどよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208090:0019",
+  "slots": [
+   25
+  ],
+  "offset": 504,
+  "jp": "「お願い……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208090:001b",
+  "slots": [
+   27
+  ],
+  "offset": 523,
+  "jp": "「分かったぜ……おいメガネ、この勝負一時お預けだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208090:001d",
+  "slots": [
+   29
+  ],
+  "offset": 578,
+  "jp": "「よかろう……一時休戦だな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208090:001e",
+  "slots": [
+   30
+  ],
+  "offset": 611,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208090:001f",
+  "slots": [
+   31
+  ],
+  "offset": 620,
+  "jp": "「ところで天満、\n事件の手掛かりは何か見つかったの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

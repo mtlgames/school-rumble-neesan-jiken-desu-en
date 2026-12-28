@@ -1,0 +1,380 @@
+[
+ {
+  "id": "0a401030:0000",
+  "slots": [
+   0,
+   8,
+   12,
+   18,
+   22,
+   24,
+   28,
+   32,
+   34
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「カレー職人よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401030:0002",
+  "slots": [
+   2
+  ],
+  "offset": 32,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 41,
+  "jp": "「カレー職人が犯人……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401030:0004",
+  "slots": [
+   4,
+   16,
+   30,
+   36
+  ],
+  "offset": 72,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 81,
+  "jp": "「驚くほど安易な結論ね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401030:0006",
+  "slots": [
+   6,
+   38,
+   42
+  ],
+  "offset": 114,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 125,
+  "jp": "「カレー職人の狙いは……そうよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 166,
+  "jp": "「うん、間違いない！　事件の全容が掴めたわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401030:000a",
+  "slots": [
+   10,
+   20,
+   40,
+   46
+  ],
+  "offset": 217,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 224,
+  "jp": "「どういう全容なの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 251,
+  "jp": "「烏丸君はカレー好きが高じてすばらしいオリジナル\nスパイスを発明してしまったの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401030:000e",
+  "slots": [
+   14,
+   26,
+   44
+  ],
+  "offset": 337,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 346,
+  "jp": "「いきなり強引な仮説だな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 377,
+  "jp": "「あ～あ、天満の変な妄想に付き合ってないでデートに\nでも行こうかしら」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 451,
+  "jp": "「あ～ん、ちょっと待ってよ愛理ちゃーん！\nこの推理カンペキなんだから～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 529,
+  "jp": "「天満、続けて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 550,
+  "jp": "「うん！　あのね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401030:0019",
+  "slots": [
+   25
+  ],
+  "offset": 577,
+  "jp": "「烏丸君の作ったオリジナルスパイスの噂は、あっとい\nう間に街中のカレーショップに広まったの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401030:001b",
+  "slots": [
+   27
+  ],
+  "offset": 675,
+  "jp": "「だれが噂を流したんだか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401030:001d",
+  "slots": [
+   29
+  ],
+  "offset": 710,
+  "jp": "「カレー職人にとって烏丸君は脅威よ！\nそれで当然、烏丸君の作った試食品を盗み食いしに\nくる！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401030:001f",
+  "slots": [
+   31
+  ],
+  "offset": 807,
+  "jp": "「……で？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401030:0021",
+  "slots": [
+   33
+  ],
+  "offset": 824,
+  "jp": "「そしたらこれがもう、この世のものとは思えないほど\nの美味しさ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401030:0023",
+  "slots": [
+   35
+  ],
+  "offset": 894,
+  "jp": "「犯人はあまりの美味しさに我を忘れて、つい烏丸君を\n持ち帰っちゃったんだよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401030:0025",
+  "slots": [
+   37
+  ],
+  "offset": 976,
+  "jp": "「……やっぱりどーしよーもない推理だったわ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401030:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1029,
+  "jp": "「烏丸君のスパイスで作った究極のカレーかぁ……\n美味しんだろうなぁ……食べてみたいなぁ～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401030:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1125,
+  "jp": "「なんだか本人はとても幸せそうよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401030:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1164,
+  "jp": "「もし食べたら、わたしも我を忘れて烏丸君のこと持ち\n帰っちゃうかもー。\nきゃ～！恥ずかしー！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401030:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1261,
+  "jp": "「なんか、また変なこと考えてんじゃねぇか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401030:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1310,
+  "jp": "「そうね、だいたい想像はつくけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

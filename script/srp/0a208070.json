@@ -1,0 +1,340 @@
+[
+ {
+  "id": "0a208070:0000",
+  "slots": [
+   0,
+   4,
+   28,
+   32,
+   39,
+   40
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「みんな、お待たせ～。……あら、また人数が\n増えてるわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208070:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 71,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 80,
+  "jp": "「愛理ちゃん、遅いよ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 109,
+  "jp": "「ごめんごめん。\nヘンなのが一緒のせいで遅れちゃった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 167,
+  "jp": "「ヘンなの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208070:0008",
+  "slots": [
+   8,
+   18,
+   30
+  ],
+  "offset": 186,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 195,
+  "jp": "{T:9A808080}「うっーす」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208070:000a",
+  "slots": [
+   10,
+   22,
+   26
+  ],
+  "offset": 220,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 229,
+  "jp": "「あ、播磨さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208070:000c",
+  "slots": [
+   12
+  ],
+  "offset": 254,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 261,
+  "jp": "「愛理と一緒にいた男って、播磨君だったのね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208070:000e",
+  "slots": [
+   14,
+   36
+  ],
+  "offset": 310,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 321,
+  "jp": "「烏丸君じゃなかったんだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208070:0010",
+  "slots": [
+   16,
+   20,
+   24,
+   34
+  ],
+  "offset": 356,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 365,
+  "jp": "「何！　播磨だと」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 388,
+  "jp": "{T:9B808080}「メガネ……テメエここで何してやがる」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 439,
+  "jp": "{T:9C808080}「貴様こそ、八雲君に付きまとうのは止めたまえ！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 500,
+  "jp": "「えっ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 515,
+  "jp": "「八雲君、安心したまえ。君は僕が守る！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208070:001b",
+  "slots": [
+   27
+  ],
+  "offset": 560,
+  "jp": "「いえ、あの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208070:001d",
+  "slots": [
+   29
+  ],
+  "offset": 583,
+  "jp": "「ちょ、ちょっと、やめなさいよ、二人とも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208070:001f",
+  "slots": [
+   31
+  ],
+  "offset": 634,
+  "jp": "「止めるな……メガネとは一度決着をつけなきゃなら\nねえ運命なんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208070:0021",
+  "slots": [
+   33
+  ],
+  "offset": 704,
+  "jp": "「何言ってるのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208070:0023",
+  "slots": [
+   35
+  ],
+  "offset": 727,
+  "jp": "「分かってるじゃないか……。\n播磨、勝負だ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208070:0025",
+  "slots": [
+   37
+  ],
+  "offset": 777,
+  "jp": "「ど、どうしよう……。\nなんだか分からないけどケンカが始まっちゃう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208070:0026",
+  "slots": [
+   38
+  ],
+  "offset": 851,
+  "jp": "自ら止める\n八雲に頼む\n愛理ちゃんに頼む{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

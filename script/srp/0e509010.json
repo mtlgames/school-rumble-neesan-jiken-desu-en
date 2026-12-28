@@ -1,0 +1,154 @@
+[
+ {
+  "id": "0e509010:0000",
+  "slots": [
+   0,
+   18,
+   19
+  ],
+  "offset": 0,
+  "jp": "捜索開始",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509010:0001",
+  "slots": [
+   1,
+   5,
+   9,
+   11
+  ],
+  "offset": 9,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 18,
+  "jp": "「塚本たち、どこへ行くかは言ってなかったのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509010:0003",
+  "slots": [
+   3,
+   7,
+   13,
+   15
+  ],
+  "offset": 71,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 80,
+  "jp": "「はい。行き先は告げずに出て行きました」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 125,
+  "jp": "「となると、行きそうな場所を片っ端から当たるしか\n捜し出す方法はねぇな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 201,
+  "jp": "「はい、そうなりますね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 230,
+  "jp": "「とは言っても、俺には皆目\n見当が付かねぇんだよな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 286,
+  "jp": "「妹さん、アンタが行き先を決めてくれ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 329,
+  "jp": "「わ、私がですか……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 358,
+  "jp": "「そうですね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509010:0011",
+  "slots": [
+   17
+  ],
+  "offset": 381,
+  "jp": "矢神坂へ\nＹＡＧＡＭＩ銀座へ\n裏路地へ{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,356 @@
+[
+ {
+  "id": "0a510080:0000",
+  "slots": [
+   0,
+   32,
+   45
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「なあ、塚本。\n２－Ｃっていえば、うちのクラス思い出さねーか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510080:0002",
+  "slots": [
+   2,
+   6,
+   10
+  ],
+  "offset": 77,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 86,
+  "jp": "「念のため言っとくけど、２年Ｃ組って意味よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510080:0004",
+  "slots": [
+   4,
+   8,
+   14,
+   16,
+   18,
+   22,
+   26,
+   30,
+   34,
+   38
+  ],
+  "offset": 135,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 144,
+  "jp": "{T:C8808080}「ああっ！　ほんとだー！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 183,
+  "jp": "「いま気づいたわよ、このコ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 216,
+  "jp": "「みんなすぐ分かったの！？　すご～い！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 261,
+  "jp": "「分からなかった天満がすごいのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510080:000c",
+  "slots": [
+   12,
+   20,
+   24,
+   28,
+   36,
+   40
+  ],
+  "offset": 300,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 309,
+  "jp": "{T:C9808080}「塚本！！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 334,
+  "jp": "「ン？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510080:0011",
+  "slots": [
+   17
+  ],
+  "offset": 347,
+  "jp": "「あ、播磨君！　よかった～、合流できて！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510080:0013",
+  "slots": [
+   19
+  ],
+  "offset": 394,
+  "jp": "「播磨君、もう大丈夫なの？　クラクラしたりしない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510080:0015",
+  "slots": [
+   21
+  ],
+  "offset": 451,
+  "jp": "「大丈夫だ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510080:0017",
+  "slots": [
+   23
+  ],
+  "offset": 468,
+  "jp": "「良かった～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510080:0019",
+  "slots": [
+   25
+  ],
+  "offset": 489,
+  "jp": "{T:CA808080}「……♪」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510080:001b",
+  "slots": [
+   27
+  ],
+  "offset": 512,
+  "jp": "{T:CC808080}「そうだ、播磨君！\nついに第４の犯行が起きたのよ！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510080:001d",
+  "slots": [
+   29
+  ],
+  "offset": 576,
+  "jp": "「……な、なに！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510080:001f",
+  "slots": [
+   31
+  ],
+  "offset": 601,
+  "jp": "{T:CB808080}「今回は貴重なダイニングメッセージ付きよ！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510080:0021",
+  "slots": [
+   33
+  ],
+  "offset": 658,
+  "jp": "「だから勝手に殺すなって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510080:0023",
+  "slots": [
+   35
+  ],
+  "offset": 689,
+  "jp": "「これを見て！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510080:0025",
+  "slots": [
+   37
+  ],
+  "offset": 710,
+  "jp": "「２－Ｃのビン……うちのクラスか……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510080:0027",
+  "slots": [
+   39
+  ],
+  "offset": 755,
+  "jp": "「あっ！　播磨君すご～い！\n一発でうちのクラスだってわかったね～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510080:0029",
+  "slots": [
+   41
+  ],
+  "offset": 827,
+  "jp": "「……お、おう……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510080:002a",
+  "slots": [
+   42
+  ],
+  "offset": 854,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510080:002b",
+  "slots": [
+   43
+  ],
+  "offset": 865,
+  "jp": "「２－Ｃのビン……\nなんの意味があるんだろ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510080:002c",
+  "slots": [
+   44
+  ],
+  "offset": 917,
+  "jp": "意見を聞く\n意見を聞かない{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

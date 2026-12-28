@@ -1,0 +1,295 @@
+[
+ {
+  "id": "0d301060:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12
+  ],
+  "offset": 0,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「無視、無視……とことん無視」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301060:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   18,
+   22,
+   26,
+   30,
+   34,
+   38
+  ],
+  "offset": 46,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 55,
+  "jp": "「ねぇねぇ、美コちーんっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 86,
+  "jp": "「む……無視……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 109,
+  "jp": "「美コちん……そんなにオレと喋りたくないの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 160,
+  "jp": "「無視だぞ、無視」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 183,
+  "jp": "「そっか……そうなのか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 216,
+  "jp": "「イジケちゃった……少し可哀想な気もするな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 269,
+  "jp": "「いいんだ、どーせオレなんか嫌われ者なんだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301060:0010",
+  "slots": [
+   16,
+   20,
+   24,
+   28,
+   32,
+   36
+  ],
+  "offset": 322,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 331,
+  "jp": "「こんなことくらいで落ち込むなよ、情けない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 380,
+  "jp": "「だって、美コちんが相手してくれないんだもん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 435,
+  "jp": "「わ……悪かったよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 464,
+  "jp": "「本当に、そう思う？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301060:0019",
+  "slots": [
+   25
+  ],
+  "offset": 491,
+  "jp": "「ああ、悪かった！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301060:001b",
+  "slots": [
+   27
+  ],
+  "offset": 516,
+  "jp": "「じゃあ、お詫びにチューして！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301060:001d",
+  "slots": [
+   29
+  ],
+  "offset": 555,
+  "jp": "「アホかーーーーーーーッ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301060:001f",
+  "slots": [
+   31
+  ],
+  "offset": 590,
+  "jp": "「あぶしっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301060:0021",
+  "slots": [
+   33
+  ],
+  "offset": 611,
+  "jp": "「何かにつけてチューチューチューチュー……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301060:0023",
+  "slots": [
+   35
+  ],
+  "offset": 662,
+  "jp": "「だっで、ぢゅーぢだいじ……\n（訳：だってチューしたいし……）」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301060:0025",
+  "slots": [
+   37
+  ],
+  "offset": 730,
+  "jp": "「そんなにチューしたきゃ、タコとでもしてろっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301060:0027",
+  "slots": [
+   39
+  ],
+  "offset": 783,
+  "jp": "「ぢゅーぢゅーたこかいな～～～～っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

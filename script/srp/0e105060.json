@@ -1,0 +1,410 @@
+[
+ {
+  "id": "0e105060:0000",
+  "slots": [
+   0,
+   30,
+   54
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「やっぱり今日は暑いから、アイスティーを出そう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105060:0002",
+  "slots": [
+   2,
+   8,
+   38
+  ],
+  "offset": 64,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 73,
+  "jp": "「アイスティーでよろしいですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105060:0004",
+  "slots": [
+   4,
+   12,
+   16,
+   20,
+   24,
+   28,
+   50
+  ],
+  "offset": 112,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 121,
+  "jp": "「うんうん、ＯＫだよっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105060:0006",
+  "slots": [
+   6,
+   34,
+   36,
+   40,
+   46,
+   48,
+   52
+  ],
+  "offset": 150,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 159,
+  "jp": "「お、俺も同じモンでいいや」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 192,
+  "jp": "「はい。ではお待ち下さい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105060:000a",
+  "slots": [
+   10,
+   14,
+   18,
+   22,
+   26,
+   32,
+   42,
+   44
+  ],
+  "offset": 227,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 236,
+  "jp": "「お待たせしました、どうぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 269,
+  "jp": "「いただきま～す」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 292,
+  "jp": "「お味はいかがですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 321,
+  "jp": "「……うん、おいしいよ、サラちゃん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 362,
+  "jp": "「よかった……気に入ってもらえて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 401,
+  "jp": "「それにこの香り……甘くてステキだね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 444,
+  "jp": "「はい。ブルーベリーのフレイバーティーなんです」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105060:0019",
+  "slots": [
+   25
+  ],
+  "offset": 497,
+  "jp": "「ブルーベリー？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105060:001b",
+  "slots": [
+   27
+  ],
+  "offset": 520,
+  "jp": "「はい。お姉さんたち、補習のあとで眼が疲れている\nと思ったんで、眼にいいブルーベリーの紅茶を入れて\nみました」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105060:001d",
+  "slots": [
+   29
+  ],
+  "offset": 633,
+  "jp": "「そうなんだ！　ありがとね、サラちゃん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105060:001f",
+  "slots": [
+   31
+  ],
+  "offset": 678,
+  "jp": "「眼が疲れるほど、まじめに補習を受けてくれて\nいればいいんだけれど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105060:0021",
+  "slots": [
+   33
+  ],
+  "offset": 754,
+  "jp": "「えっと、ハリマさんは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105060:0023",
+  "slots": [
+   35
+  ],
+  "offset": 787,
+  "jp": "「………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105060:0025",
+  "slots": [
+   37,
+   49
+  ],
+  "offset": 802,
+  "jp": "「ぷは──っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105060:0027",
+  "slots": [
+   39
+  ],
+  "offset": 823,
+  "jp": "「……播磨、さん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105060:0029",
+  "slots": [
+   41
+  ],
+  "offset": 848,
+  "jp": "「……おかわりっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105060:002b",
+  "slots": [
+   43
+  ],
+  "offset": 875,
+  "jp": "「は、はい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105060:002d",
+  "slots": [
+   45
+  ],
+  "offset": 892,
+  "jp": "「ど、どうぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105060:002f",
+  "slots": [
+   47
+  ],
+  "offset": 911,
+  "jp": "「うむ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105060:0033",
+  "slots": [
+   51
+  ],
+  "offset": 928,
+  "jp": "「わあ、播磨君、いい飲みっぷり！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105060:0035",
+  "slots": [
+   53
+  ],
+  "offset": 967,
+  "jp": "「……うむ。おかわりっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105060:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1000,
+  "jp": "「何度もおかわりしてくれるってことは、播磨さんも\n気に入ってくれたってことなのかな……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

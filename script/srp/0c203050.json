@@ -1,0 +1,291 @@
+[
+ {
+  "id": "0c203050:0000",
+  "slots": [
+   0,
+   10,
+   18,
+   24,
+   34
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「でもおかしいよ、それ～！\n烏丸君は今朝死んじゃったんだもん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203050:0002",
+  "slots": [
+   2,
+   6,
+   12,
+   16,
+   20,
+   30
+  ],
+  "offset": 75,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 84,
+  "jp": "「……そう言われてもね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203050:0004",
+  "slots": [
+   4,
+   14,
+   26
+  ],
+  "offset": 113,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 122,
+  "jp": "「疑うワケじゃねーんだけどさ、\nそれ本当に烏丸だったのか？\nソックリさんとかじゃねーか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 215,
+  "jp": "「んー……確かに、はっきり見たり\n話をしたワケじゃないけど……\nでも、テクテク歩いてたのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203050:0008",
+  "slots": [
+   8,
+   22,
+   32
+  ],
+  "offset": 310,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 317,
+  "jp": "「ここで議論しても意味がないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 354,
+  "jp": "「そーよね……\n行ってみよう、ＹＡＧＡＭＩ銀座に！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 410,
+  "jp": "「行ってもいいけど\n烏丸君がまだいるとは限らないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 466,
+  "jp": "「っつーか死んでるヤツが\nどーしてテクテク歩けるか、だよな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 530,
+  "jp": "「あの……本当に死んじゃったの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 569,
+  "jp": "「この目で見たもん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 596,
+  "jp": "「ああ、そう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 619,
+  "jp": "「行かないの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 640,
+  "jp": "「行く行く～っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 663,
+  "jp": "「そーだな、あたしも行く！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203050:001c",
+  "slots": [
+   28
+  ],
+  "offset": 696,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203050:001d",
+  "slots": [
+   29
+  ],
+  "offset": 707,
+  "jp": "「……何だか分からないけど\nちょっと、おもしろそうね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203050:001f",
+  "slots": [
+   31
+  ],
+  "offset": 769,
+  "jp": "「私も行くわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203050:0021",
+  "slots": [
+   33
+  ],
+  "offset": 788,
+  "jp": "「決定。じゃ、さっそく」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203050:0023",
+  "slots": [
+   35
+  ],
+  "offset": 817,
+  "jp": "「しゅっぱーーつ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

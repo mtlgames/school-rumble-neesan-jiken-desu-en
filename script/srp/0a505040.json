@@ -1,0 +1,365 @@
+[
+ {
+  "id": "0a505040:0000",
+  "slots": [
+   0,
+   2,
+   6,
+   14,
+   22,
+   26,
+   28,
+   30,
+   32,
+   34,
+   36,
+   38,
+   40,
+   43
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「播磨君が犯人じゃないとすると……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 50,
+  "jp": "「なんだかこの事件、また容疑者捜しに\n戻っちゃったね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505040:0004",
+  "slots": [
+   4
+  ],
+  "offset": 112,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 121,
+  "jp": "「天満ちゃんの推理だと、犯人はやっぱり\nこの中の誰かなわけ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 187,
+  "jp": "「う～ん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505040:0008",
+  "slots": [
+   8
+  ],
+  "offset": 206,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 215,
+  "jp": "「それは考えにくい気もするが……\n一緒に家の中に居るんだし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505040:000a",
+  "slots": [
+   10,
+   12
+  ],
+  "offset": 283,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 290,
+  "jp": "「そんなこともないと思うよ。私たちがバラバラに\n行動している間の出来事なんだから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 376,
+  "jp": "「むしろ、この中の誰かって線が\n濃くなってきたかもしれない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 440,
+  "jp": "「う～～～ん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505040:0010",
+  "slots": [
+   16
+  ],
+  "offset": 463,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 472,
+  "jp": "「でも、動機がわかんねーよな？\nだって烏丸と今鳥と播磨に恨みがあるってことだろ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505040:0012",
+  "slots": [
+   18
+  ],
+  "offset": 558,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 567,
+  "jp": "「無差別なのかも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505040:0014",
+  "slots": [
+   20,
+   24
+  ],
+  "offset": 594,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 603,
+  "jp": "「そもそも、その３人が同じ理由で\n倒れていたのかどうか怪しくない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 675,
+  "jp": "「えっ？　どういうこと？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505040:0019",
+  "slots": [
+   25
+  ],
+  "offset": 706,
+  "jp": "「同一犯の犯行かどうか、まだ分からないってことよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505040:001b",
+  "slots": [
+   27
+  ],
+  "offset": 761,
+  "jp": "「ハッ！　そうか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505040:001d",
+  "slots": [
+   29
+  ],
+  "offset": 786,
+  "jp": "「そうだよね！\n犯人が同じかどうかはまだ断定できないんだね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505040:001f",
+  "slots": [
+   31
+  ],
+  "offset": 850,
+  "jp": "「もう一度じっくり考えなくっちゃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505040:0021",
+  "slots": [
+   33
+  ],
+  "offset": 893,
+  "jp": "「烏丸君の事件、今鳥君の事件、播磨君の事件……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505040:0023",
+  "slots": [
+   35
+  ],
+  "offset": 946,
+  "jp": "「共通しているのは、３人ともスパイスまみれで\n倒れていたという状況……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505040:0025",
+  "slots": [
+   37
+  ],
+  "offset": 1022,
+  "jp": "「場所は、教室、海、わたしの部屋……\nバラバラね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505040:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1080,
+  "jp": "「そして消えたのは烏丸君一人……！\nしかもカレー職人になっていた！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505040:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1154,
+  "jp": "「う～ん、この状況からして犯人は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505040:002a",
+  "slots": [
+   42
+  ],
+  "offset": 1197,
+  "jp": "やっぱり同一犯だ！\nやっぱり犯人は播磨君だ！{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

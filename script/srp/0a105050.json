@@ -1,0 +1,242 @@
+[
+ {
+  "id": "0a105050:0000",
+  "slots": [
+   0,
+   8,
+   14,
+   18,
+   22,
+   26,
+   29,
+   30
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ふう～、いろいろ考えたらお腹空いてきちゃったよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105050:0002",
+  "slots": [
+   2,
+   6,
+   16,
+   20,
+   24
+  ],
+  "offset": 64,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 71,
+  "jp": "「確か、冷蔵庫にケーキがあったはず」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105050:0004",
+  "slots": [
+   4,
+   12
+  ],
+  "offset": 112,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 121,
+  "jp": "「私、用意します」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 144,
+  "jp": "「よろしくね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 163,
+  "jp": "「わ～い、ケーキ、ケーキ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105050:000a",
+  "slots": [
+   10
+  ],
+  "offset": 194,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 203,
+  "jp": "「もう、姉さんったら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 234,
+  "jp": "「お待ちどうさま～。\nケーキ、三種類ありますけど、どれがいいですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 308,
+  "jp": "「どれどれ……チョコレートケーキにイチゴショート。\nそれとモンブランか……迷っちゃうな～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 402,
+  "jp": "「どれでも好きなのをど～ぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 435,
+  "jp": "「うーーーーーん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 458,
+  "jp": "「決まった？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 477,
+  "jp": "「どれもおいしそうで決められないよ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 520,
+  "jp": "「じゃあ、誰かに選んでもらったら？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 561,
+  "jp": "「そっか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105050:001c",
+  "slots": [
+   28
+  ],
+  "offset": 576,
+  "jp": "晶ちゃんに選んでもらう\n八雲に選んでもらう\n播磨君に選んでもらう{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

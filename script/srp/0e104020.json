@@ -1,0 +1,150 @@
+[
+ {
+  "id": "0e104020:0000",
+  "slots": [
+   0,
+   2,
+   14
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「うん……意外とおいしい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 42,
+  "jp": "「香りがちょっとエスニックでクセがあるけれど、舌の\n上にほのかに残る苦味がおいしい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104020:0004",
+  "slots": [
+   4,
+   12
+  ],
+  "offset": 134,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 143,
+  "jp": "「……先輩、私はちょっとこの味、苦手です……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104020:0006",
+  "slots": [
+   6,
+   10
+  ],
+  "offset": 194,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 201,
+  "jp": "「そうか……八雲、キミはどうかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104020:0008",
+  "slots": [
+   8
+  ],
+  "offset": 242,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 251,
+  "jp": "「はい、キライじゃない、です……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 290,
+  "jp": "「ふむ。人それぞれ、好みは色々ということだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 341,
+  "jp": "「すごいね～八雲。オトナだね～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 378,
+  "jp": "「そ、そうなのかな……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

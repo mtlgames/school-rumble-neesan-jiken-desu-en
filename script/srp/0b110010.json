@@ -1,0 +1,178 @@
+[
+ {
+  "id": "0b110010:0000",
+  "slots": [
+   0,
+   20,
+   21
+  ],
+  "offset": 0,
+  "jp": "天満ちゃんを追って",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110010:0001",
+  "slots": [
+   1,
+   3,
+   5,
+   9,
+   13,
+   17
+  ],
+  "offset": 19,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 28,
+  "jp": "「天満ちゃんはどこだ？\nチッ、見失ったか……。\nったく、こういう時だけは\n妙に足速ええんだからな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 132,
+  "jp": "「ま、この血の痕を辿っていけば、\nすぐに追いつけ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 190,
+  "jp": "「うおっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110010:0007",
+  "slots": [
+   7,
+   15
+  ],
+  "offset": 209,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 218,
+  "jp": "「っ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 233,
+  "jp": "「…………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110010:000b",
+  "slots": [
+   11
+  ],
+  "offset": 250,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 261,
+  "jp": "「……えーと、この子は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 294,
+  "jp": "「あ、塚本の妹さんか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 321,
+  "jp": "「…………は、はい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 346,
+  "jp": "「とりあえず……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110010:0013",
+  "slots": [
+   19
+  ],
+  "offset": 369,
+  "jp": "前方不注意だぜ\n怪我はないか？\n塚本、見なかったか？{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

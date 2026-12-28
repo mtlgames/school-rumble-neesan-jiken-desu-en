@@ -1,0 +1,380 @@
+[
+ {
+  "id": "0f101070:0000",
+  "slots": [
+   0,
+   6,
+   10,
+   16,
+   20,
+   26,
+   30,
+   32,
+   36,
+   40,
+   44
+  ],
+  "offset": 0,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ダージリン、アッサム、ニルギリの名前の由来……\n紅茶を初めて作ったヒトの名前からとった……かな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101070:0002",
+  "slots": [
+   2,
+   4,
+   8,
+   12,
+   18
+  ],
+  "offset": 113,
+  "jp": "【姉ヶ崎】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 124,
+  "jp": "「はずれー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 141,
+  "jp": "「紅茶のとれた産地の名前です」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 176,
+  "jp": "「姉ヶ崎先生」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 195,
+  "jp": "「ゴメンね、聞こえちゃった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 228,
+  "jp": "「いいえ、紅茶に詳しいんですね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 265,
+  "jp": "「昔ちょっとね……。刑部先生、そろそろ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101070:000e",
+  "slots": [
+   14
+  ],
+  "offset": 314,
+  "jp": "【絃子】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 323,
+  "jp": "「はい。じゃ、仕事があるから失礼するよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 368,
+  "jp": "「はい…」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 383,
+  "jp": "「今度また来るから、紅茶ごちそうしてね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 428,
+  "jp": "「あ…はい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101070:0016",
+  "slots": [
+   22,
+   46
+  ],
+  "offset": 445,
+  "jp": "【サラ★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 456,
+  "jp": "「姉ヶ崎先生、いつからドアの前で\n聞いていたのかしら……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101070:0018",
+  "slots": [
+   24,
+   28
+  ],
+  "offset": 520,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 527,
+  "jp": "「それじゃ、今日はここまでにしましょう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101070:001b",
+  "slots": [
+   27
+  ],
+  "offset": 572,
+  "jp": "「高野先輩、バイトでしたらどうぞ。\n片づけは私がしますから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101070:001d",
+  "slots": [
+   29
+  ],
+  "offset": 636,
+  "jp": "「そう。じゃ、あとよろしく」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101070:001f",
+  "slots": [
+   31
+  ],
+  "offset": 669,
+  "jp": "「お疲れ様でした」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101070:0021",
+  "slots": [
+   33
+  ],
+  "offset": 692,
+  "jp": "「え？　どうしたの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101070:0022",
+  "slots": [
+   34,
+   38,
+   42
+  ],
+  "offset": 719,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101070:0023",
+  "slots": [
+   35
+  ],
+  "offset": 728,
+  "jp": "「姉さんからメールだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101070:0025",
+  "slots": [
+   37
+  ],
+  "offset": 759,
+  "jp": "「なんて？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101070:0027",
+  "slots": [
+   39
+  ],
+  "offset": 776,
+  "jp": "「カレーショップにいるんだけど、\nお金が足りないって……もう、姉さんったら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101070:0029",
+  "slots": [
+   41
+  ],
+  "offset": 860,
+  "jp": "「早く行ってあげて。戸締まりは私がやっとくから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101070:002b",
+  "slots": [
+   43
+  ],
+  "offset": 913,
+  "jp": "「ありがとう……またね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101070:002d",
+  "slots": [
+   45
+  ],
+  "offset": 942,
+  "jp": "「うん、またね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101070:002f",
+  "slots": [
+   47
+  ],
+  "offset": 963,
+  "jp": "「ふう……なんかせわしかったな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,452 @@
+[
+ {
+  "id": "0a108040:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   16,
+   20,
+   26,
+   30,
+   34,
+   38,
+   42,
+   46,
+   50,
+   54,
+   58,
+   63,
+   64
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ん？　これは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   18,
+   22,
+   24,
+   28,
+   32,
+   36,
+   40,
+   44,
+   48,
+   52,
+   56
+  ],
+  "offset": 34,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 43,
+  "jp": "「どうしたの、播磨君？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 72,
+  "jp": "「一つだけ異様にうまい絵が混じってるんだが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 125,
+  "jp": "「本当だ。きっと笹倉先生の作品だね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 166,
+  "jp": "「俺とは絵の質がだいぶ違うが……力強さはガンガンに\n伝わってくるぜぇ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 240,
+  "jp": "「え？　なになに？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 265,
+  "jp": "「い、いや、何でもねえぜ。\nそれにしても、さすが美術教師だな。他の絵とは段違い\nの完成度だ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 360,
+  "jp": "「笹倉先生は芸術家だもんね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 393,
+  "jp": "「芸術家なら、鋭い勘と観察力でこんな事件なんかすぐ\n解決しちまうだろうな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 471,
+  "jp": "「くじけちゃダメよ播磨君！\n諦めたら、事件はそこで迷宮入りしてしまうわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 547,
+  "jp": "「おお、そうだな。\nよし、もう一度初めから事件を整理してみようぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 617,
+  "jp": "「うん。まず最初はわたしと播磨君、\nそして晶ちゃんが補習を受けるため、\n２－Ｃの教室へやってきた」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:0019",
+  "slots": [
+   25
+  ],
+  "offset": 718,
+  "jp": "「そこで血まみれで倒れている烏丸君を発見する……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:001b",
+  "slots": [
+   27
+  ],
+  "offset": 773,
+  "jp": "「ああ、そうだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:001d",
+  "slots": [
+   29
+  ],
+  "offset": 794,
+  "jp": "「ここで第一の謎」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:001f",
+  "slots": [
+   31
+  ],
+  "offset": 817,
+  "jp": "「死因だな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:0021",
+  "slots": [
+   33
+  ],
+  "offset": 834,
+  "jp": "「そう。烏丸君の死因は一体何なのか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:0023",
+  "slots": [
+   35
+  ],
+  "offset": 879,
+  "jp": "「目立った外傷もなく、口から血を吐いてるところをみる\nと、やっぱ毒殺ってセンが固いよな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:0025",
+  "slots": [
+   37
+  ],
+  "offset": 971,
+  "jp": "「仮に毒殺だったと仮定すると、当然問題になってくる\nのは第二の謎……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1045,
+  "jp": "「なんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1062,
+  "jp": "「誰が毒を盛ったのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1091,
+  "jp": "「つまり、烏丸をヤッた犯人だな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1128,
+  "jp": "「相手に怪しまれずに毒を飲ませるとなると、顔見知り\nの犯行の可能性が高くなってくるわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1218,
+  "jp": "「確かに見ず知らずの相手から貰った物を口に入れるの\nは勇気がいるからな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1294,
+  "jp": "「ただ、烏丸君の場合は知らない人から貰った物でも\n喜んで食べちゃうかも……。\nでも、その可能性は一旦置いておきましょう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1417,
+  "jp": "「犯人は烏丸の顔見知りか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1452,
+  "jp": "「そして、現場が２－Ｃの教室であることから、犯人は\n２－Ｃの関係者である可能性が高い」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1542,
+  "jp": "「つまり……クラスメートか、うちを受け持ってる教師\n連中が怪しくなってくるわけだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1630,
+  "jp": "「その通り」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:003b",
+  "slots": [
+   59
+  ],
+  "offset": 1647,
+  "jp": "「やっぱり……計画的犯行なのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:003c",
+  "slots": [
+   60
+  ],
+  "offset": 1686,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:003d",
+  "slots": [
+   61
+  ],
+  "offset": 1697,
+  "jp": "「これは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108040:003e",
+  "slots": [
+   62
+  ],
+  "offset": 1716,
+  "jp": "計画的犯行\n衝動的犯行\n偶然の犯行{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

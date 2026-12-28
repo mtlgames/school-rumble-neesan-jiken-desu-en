@@ -1,0 +1,232 @@
+[
+ {
+  "id": "0a301060:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   16,
+   20,
+   26
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ここで会ったが百年目、観念して一緒に遊ばない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301060:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   18,
+   22,
+   24,
+   28
+  ],
+  "offset": 64,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 73,
+  "jp": "「……ごめんなさいっ\nトレーニングの途中なんで……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 129,
+  "jp": "「そこをなんとか……\nみんなもいるし、絶対楽しいよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 187,
+  "jp": "「……ごめんなさい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 216,
+  "jp": "「うーむ、意志は固いようね……\nわかった、残念だけど\n今回はあきらめるわ。\nでもね、一つ約束して欲しいの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 328,
+  "jp": "「は、はい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 349,
+  "jp": "「夏休みの間に絶対遊ぼうね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 384,
+  "jp": "「はいっ！　絶対に！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 411,
+  "jp": "「うむ、良い返事だ！\nおしっ、トレーニングがんばりたまえ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301060:0013",
+  "slots": [
+   19,
+   29
+  ],
+  "offset": 475,
+  "jp": "「はいっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 492,
+  "jp": "「あはははは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 515,
+  "jp": "「うふふ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301060:0019",
+  "slots": [
+   25
+  ],
+  "offset": 534,
+  "jp": "「じゃあ、私はこれで……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301060:001b",
+  "slots": [
+   27
+  ],
+  "offset": 565,
+  "jp": "「うん、またね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301060:001e",
+  "slots": [
+   30
+  ],
+  "offset": 586,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a301060:001f",
+  "slots": [
+   31
+  ],
+  "offset": 597,
+  "jp": "「部活に熱中する夏休み……これも青春よね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

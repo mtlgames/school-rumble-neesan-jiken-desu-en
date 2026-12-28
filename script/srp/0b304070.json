@@ -1,0 +1,100 @@
+[
+ {
+  "id": "0b304070:0000",
+  "slots": [
+   0,
+   6
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「防御は俺に任せろ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304070:0002",
+  "slots": [
+   2,
+   8
+  ],
+  "offset": 36,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 47,
+  "jp": "「花井の攻撃は強烈だ。\nそれを余裕で拾い、お嬢に繋ぎ、\n見事得点って筋書きだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304070:0004",
+  "slots": [
+   4
+  ],
+  "offset": 130,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 139,
+  "jp": "「ッ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 152,
+  "jp": "「グゥッ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 169,
+  "jp": "「よしっ、繋いだぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

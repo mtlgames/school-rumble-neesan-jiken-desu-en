@@ -1,0 +1,344 @@
+[
+ {
+  "id": "0a508040:0000",
+  "slots": [
+   0,
+   10,
+   16,
+   43,
+   44
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「花井のやつ、一人でなに考えて歩いてんだろーな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508040:0002",
+  "slots": [
+   2,
+   12,
+   18,
+   24,
+   36
+  ],
+  "offset": 62,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 71,
+  "jp": "「何も起こらなくて退屈してるんじゃないかしら」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508040:0004",
+  "slots": [
+   4,
+   8,
+   14,
+   20,
+   26,
+   28,
+   30,
+   32,
+   34
+  ],
+  "offset": 122,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 131,
+  "jp": "「たまには話しかけてあげよっか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508040:0006",
+  "slots": [
+   6,
+   22,
+   38
+  ],
+  "offset": 168,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 177,
+  "jp": "「あれ？　それじゃー、尾行の意味なくない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 226,
+  "jp": "「あ、そっか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 245,
+  "jp": "「わっ！　おい、見ろよ！\nなんだ、あの人だかり……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 303,
+  "jp": "「え？　なになに？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 328,
+  "jp": "「あっ！　あれね、大変なカレー屋さんなんだよ！\n失敗するとタンカで運ばれちゃうの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 416,
+  "jp": "「え！？　なんだそれ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 445,
+  "jp": "「失敗って？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 464,
+  "jp": "「あの店特製の激辛スパイスがあってね、それを\nうっかりたくさんかけて食べると倒れちゃうんだよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 564,
+  "jp": "「へ～、おもしろそ～じゃん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508040:0019",
+  "slots": [
+   25
+  ],
+  "offset": 597,
+  "jp": "「私いやだわ、そんなカレー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508040:001b",
+  "slots": [
+   27
+  ],
+  "offset": 630,
+  "jp": "「そうだよねー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508040:001d",
+  "slots": [
+   29
+  ],
+  "offset": 651,
+  "jp": "「あ、そういえばね、さっきこの辺で\nおいしいカレー屋さん見つけたんだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508040:001f",
+  "slots": [
+   31
+  ],
+  "offset": 727,
+  "jp": "「どこだったかな……\nみんなに教えてあげようと思ってたんだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508040:0021",
+  "slots": [
+   33
+  ],
+  "offset": 799,
+  "jp": "「ん～とね……あっ！　あれあれ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508040:0023",
+  "slots": [
+   35
+  ],
+  "offset": 838,
+  "jp": "「ここのカレー、ほんっとにおいしーんだよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508040:0025",
+  "slots": [
+   37
+  ],
+  "offset": 887,
+  "jp": "「そういえばお腹すいてきたわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508040:0027",
+  "slots": [
+   39
+  ],
+  "offset": 924,
+  "jp": "「オレも、腹減った～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508040:0028",
+  "slots": [
+   40
+  ],
+  "offset": 951,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508040:0029",
+  "slots": [
+   41
+  ],
+  "offset": 958,
+  "jp": "「カレー休憩でもする？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508040:002a",
+  "slots": [
+   42
+  ],
+  "offset": 987,
+  "jp": "賛成！\nカレー以外なら……\n反対！{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

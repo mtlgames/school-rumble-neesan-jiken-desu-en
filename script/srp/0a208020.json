@@ -1,0 +1,176 @@
+[
+ {
+  "id": "0a208020:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   6
+  ],
+  "offset": 0,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「仕方ない……捜査を中断しよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 48,
+  "jp": "「捜査はテレビを見終わった後でも出来るけど、万石の\n活躍は今しか見られないもの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 136,
+  "jp": "「それに時代劇でリフレッシュした頭なら、きっと事件\nもスムーズに解決できるはず……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 224,
+  "jp": "「よし、決めた。そうしよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208020:0008",
+  "slots": [
+   8,
+   12,
+   18
+  ],
+  "offset": 257,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 266,
+  "jp": "「みんな、ちょっと提案があるんだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208020:000a",
+  "slots": [
+   10,
+   16
+  ],
+  "offset": 313,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 322,
+  "jp": "「なんだい？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 341,
+  "jp": "「ずーっと捜査のしっぱなしで疲れが溜まってきたで\nしょう？　だから、ここで捜査を一旦中止して、\n二時間後ぐらいにもう一度再開したらどうかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208020:000e",
+  "slots": [
+   14
+  ],
+  "offset": 486,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 493,
+  "jp": "「時代劇を見るのね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 518,
+  "jp": "「塚本、捜査よりもテレビを取るのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 561,
+  "jp": "「ち、違うよ。あくまで休憩だよ。休憩」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

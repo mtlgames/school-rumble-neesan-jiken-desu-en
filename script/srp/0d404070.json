@@ -1,0 +1,87 @@
+[
+ {
+  "id": "0d404070:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404070:0002",
+  "slots": [
+   2
+  ],
+  "offset": 24,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 33,
+  "jp": "「さっきより楽にかわすとは……！\n侮れません！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404070:0004",
+  "slots": [
+   4,
+   6
+  ],
+  "offset": 87,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 96,
+  "jp": "「そいつは、どーも！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 125,
+  "jp": "「たあ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

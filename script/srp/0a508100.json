@@ -1,0 +1,304 @@
+[
+ {
+  "id": "0a508100:0000",
+  "slots": [
+   0,
+   24,
+   26,
+   32,
+   34
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ほ、ほんとですか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508100:0002",
+  "slots": [
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "offset": 38,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 49,
+  "jp": "「お……落ち着いて考えるのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 86,
+  "jp": "「犯人が刑部先生……\nどういうこと……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 132,
+  "jp": "「刑部先生は、烏丸君や今鳥君や播磨君に対して、\n何か恨みでもあるっていうの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 214,
+  "jp": "「先生が生徒に対して恨みを持つなんて、\n並みのことじゃないわね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508100:000b",
+  "slots": [
+   11
+  ],
+  "offset": 286,
+  "jp": "「でも、ないとは言えないかも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508100:000d",
+  "slots": [
+   13
+  ],
+  "offset": 325,
+  "jp": "「なんて恐ろしいことなの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508100:000f",
+  "slots": [
+   15
+  ],
+  "offset": 358,
+  "jp": "「……それにしても\nなんであんなにあっさり白状したのかな……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508100:0011",
+  "slots": [
+   17
+  ],
+  "offset": 426,
+  "jp": "「逃げ続ける犯人が、心のどこかで捕まりたいと\n願ってしまうってやつ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508100:0013",
+  "slots": [
+   19
+  ],
+  "offset": 500,
+  "jp": "「生徒を被害に遭わせておきながら、どこかで\n罪の意識が働いていた……。\n教師の心がまだ残っていたのね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508100:0015",
+  "slots": [
+   21
+  ],
+  "offset": 607,
+  "jp": "「でもだからといって許していいはずない……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508100:0017",
+  "slots": [
+   23
+  ],
+  "offset": 656,
+  "jp": "「そうよ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508100:0019",
+  "slots": [
+   25
+  ],
+  "offset": 677,
+  "jp": "「許せるわけじゃない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508100:001b",
+  "slots": [
+   27
+  ],
+  "offset": 706,
+  "jp": "「先生、ひどいよ！　どうしてそんなことしたの！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508100:001c",
+  "slots": [
+   28
+  ],
+  "offset": 761,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508100:001d",
+  "slots": [
+   29
+  ],
+  "offset": 770,
+  "jp": "「やっぱり聞こえてなかったわね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508100:001e",
+  "slots": [
+   30
+  ],
+  "offset": 811,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508100:001f",
+  "slots": [
+   31
+  ],
+  "offset": 820,
+  "jp": "「先生、冗談だって言ってんのに、\nお前聞かないんだから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508100:0021",
+  "slots": [
+   33
+  ],
+  "offset": 884,
+  "jp": "「ええ～っ！？　じ、冗談！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508100:0023",
+  "slots": [
+   35
+  ],
+  "offset": 919,
+  "jp": "「ひどいよ、そんな冗談～！\nわたし、悩んだんだから～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508100:0024",
+  "slots": [
+   36
+  ],
+  "offset": 979,
+  "jp": "【絃子】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508100:0025",
+  "slots": [
+   37
+  ],
+  "offset": 988,
+  "jp": "「悪かったな……\nそんなに真に受けるとは思わなくてね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

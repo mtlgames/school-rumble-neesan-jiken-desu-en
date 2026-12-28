@@ -1,0 +1,538 @@
+[
+ {
+  "id": "0a105010:0000",
+  "slots": [
+   0,
+   72,
+   73
+  ],
+  "offset": 0,
+  "jp": "茶道部にて",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:0001",
+  "slots": [
+   1,
+   5,
+   15,
+   19,
+   23,
+   37,
+   43,
+   47,
+   53,
+   57,
+   67,
+   69
+  ],
+  "offset": 11,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 20,
+  "jp": "「こんにちわ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:0003",
+  "slots": [
+   3,
+   7,
+   11,
+   17,
+   21,
+   27,
+   31,
+   35,
+   61,
+   65
+  ],
+  "offset": 41,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 48,
+  "jp": "「あら、天満。いらっしゃい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 81,
+  "jp": "「晶ちゃん、心配したよ。\n途中でいなくなっちゃうんだもん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 143,
+  "jp": "「ごめん。\n部活に行くって播磨君に言っといたんだけど」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:0009",
+  "slots": [
+   9,
+   13,
+   25,
+   29,
+   33,
+   59,
+   63
+  ],
+  "offset": 201,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 210,
+  "jp": "「てめぇ、人のせいにすんな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 243,
+  "jp": "「聞き込み疲れたでしょ。今、お茶入れるね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 290,
+  "jp": "「チッ、無視かよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 313,
+  "jp": "「ねえ、晶ちゃん……八雲とサラちゃんは？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 360,
+  "jp": "「二人には買出しに行ってもらってる。\nそろそろ帰ってくるわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 424,
+  "jp": "「そっか。\nあ～、なんかいい匂い」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 462,
+  "jp": "「紅茶よ。はい、どーぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 491,
+  "jp": "「ありがとう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 510,
+  "jp": "「俺にはねえのかよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 535,
+  "jp": "「あら、播磨君も飲むの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 566,
+  "jp": "「なんだと」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 583,
+  "jp": "「というのは冗談。はい、どうぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 620,
+  "jp": "「バカにしやがって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 649,
+  "jp": "「で、捜査の方はどうだった？\n犯人の目星はついたの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 707,
+  "jp": "「それがね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:0027",
+  "slots": [
+   39,
+   45,
+   51
+  ],
+  "offset": 728,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 737,
+  "jp": "「あら、お客さまですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:0029",
+  "slots": [
+   41,
+   49,
+   55
+  ],
+  "offset": 768,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:002a",
+  "slots": [
+   42
+  ],
+  "offset": 777,
+  "jp": "「あ、姉さん。それに播磨さんも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:002c",
+  "slots": [
+   44
+  ],
+  "offset": 818,
+  "jp": "「お邪魔してるよ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:002e",
+  "slots": [
+   46
+  ],
+  "offset": 843,
+  "jp": "「聞きましたよ。\nお姉さんのクラスで事件があったんですって？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:0030",
+  "slots": [
+   48
+  ],
+  "offset": 909,
+  "jp": "「そうなのよ、今、播磨君と二人で捜査しているところ\nなの。二人とも何か手掛かりになるようなこと知らない\nかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:0032",
+  "slots": [
+   50
+  ],
+  "offset": 1024,
+  "jp": "「高野先輩にも聞かれたんだけど、私もサラも事件が起\nこったことすら知らなかったから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:0034",
+  "slots": [
+   52
+  ],
+  "offset": 1116,
+  "jp": "「そうなんです」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:0036",
+  "slots": [
+   54
+  ],
+  "offset": 1137,
+  "jp": "「そっか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:0038",
+  "slots": [
+   56
+  ],
+  "offset": 1156,
+  "jp": "「姉さん、あんまり危険なことはしないでね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:003a",
+  "slots": [
+   58
+  ],
+  "offset": 1203,
+  "jp": "「大丈夫だって、八雲は本当に心配性なんだから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:003c",
+  "slots": [
+   60
+  ],
+  "offset": 1254,
+  "jp": "「俺がついてるから、心配いらねえぜ、妹さん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:003e",
+  "slots": [
+   62
+  ],
+  "offset": 1303,
+  "jp": "「それが心配」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:0040",
+  "slots": [
+   64
+  ],
+  "offset": 1322,
+  "jp": "「何か言ったか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:0042",
+  "slots": [
+   66
+  ],
+  "offset": 1345,
+  "jp": "「いえ、何も。\nで、話は戻るけど、捜査の方はどうなってるの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:0044",
+  "slots": [
+   68
+  ],
+  "offset": 1411,
+  "jp": "「それが事件解決につながりそうなことは何も……。\n唯一分かったことと言えば、朝早くから登校している烏\n丸君の姿が目撃されていることくらいかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:0046",
+  "slots": [
+   70
+  ],
+  "offset": 1560,
+  "jp": "「これって、どういうことだと思う？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105010:0047",
+  "slots": [
+   71
+  ],
+  "offset": 1601,
+  "jp": "晶ちゃんに意見を聞く\n八雲に意見を聞く\n播磨君に意見を聞く{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

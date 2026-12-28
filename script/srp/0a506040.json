@@ -1,0 +1,343 @@
+[
+ {
+  "id": "0a506040:0000",
+  "slots": [
+   0,
+   2,
+   6,
+   10,
+   18,
+   24,
+   26,
+   28,
+   30,
+   32,
+   34,
+   36,
+   38
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「やっぱり、どう考えてもトイレと間違って\nわたしの部屋に入ったってのが納得いかない……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 101,
+  "jp": "「よりによってトイレだよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506040:0004",
+  "slots": [
+   4,
+   20
+  ],
+  "offset": 134,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 143,
+  "jp": "「確かにそれはショックね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 174,
+  "jp": "「だからきっと、これは間違いじゃないのよ！\n播磨君はもとからわたしの部屋に行く理由が\nあったの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506040:0008",
+  "slots": [
+   8,
+   22,
+   42
+  ],
+  "offset": 275,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 282,
+  "jp": "「どんな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 299,
+  "jp": "「そうねぇ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506040:000c",
+  "slots": [
+   12,
+   14,
+   16
+  ],
+  "offset": 320,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 331,
+  "jp": "「播磨君といえば……う～ん……\nけんかに強そうな……男の子っぽい感じで……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 411,
+  "jp": "「正義感は強そうよね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 442,
+  "jp": "「ということは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 467,
+  "jp": "「そうだ！　悪者を退治してくれたのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 512,
+  "jp": "「えっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 529,
+  "jp": "「何が起こったの？　天満の頭の中で……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506040:0019",
+  "slots": [
+   25
+  ],
+  "offset": 574,
+  "jp": "「では、説明しよう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506040:001b",
+  "slots": [
+   27
+  ],
+  "offset": 601,
+  "jp": "「トイレに行こうとした播磨君は、２階で\n変な物音がするのを聞いてしまったの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506040:001d",
+  "slots": [
+   29
+  ],
+  "offset": 685,
+  "jp": "「正義感の強い播磨君は、すぐに２階へ上がった！\nそして再び物音を聞いたのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506040:001f",
+  "slots": [
+   31
+  ],
+  "offset": 767,
+  "jp": "「播磨君は迷わず音のする部屋に突入した！\nそれがわたしの部屋だったわけ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506040:0021",
+  "slots": [
+   33
+  ],
+  "offset": 843,
+  "jp": "「ところが……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506040:0023",
+  "slots": [
+   35
+  ],
+  "offset": 866,
+  "jp": "「運の悪いことに、その物音の正体は\nわたしたちが追っている犯人だったのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506040:0025",
+  "slots": [
+   37
+  ],
+  "offset": 946,
+  "jp": "「それで播磨君も同じようにやられてしまった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506040:0027",
+  "slots": [
+   39
+  ],
+  "offset": 999,
+  "jp": "「播磨君、気の毒に……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506040:0028",
+  "slots": [
+   40
+  ],
+  "offset": 1028,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506040:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1037,
+  "jp": "「……ドラマチックな展開だが、想像に過ぎないな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506040:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1090,
+  "jp": "「そうね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

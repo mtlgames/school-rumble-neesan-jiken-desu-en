@@ -1,0 +1,314 @@
+[
+ {
+  "id": "0c507010:0000",
+  "slots": [
+   0,
+   36
+  ],
+  "offset": 0,
+  "jp": "花井君作戦でゴー",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507010:0001",
+  "slots": [
+   1,
+   13
+  ],
+  "offset": 17,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 26,
+  "jp": "「いやいや、僕は辛党でね。\nえ、大好物かい？\nそれはね、ピリッと辛いカレーだよ。\nカレーだよ。カレーだよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507010:0003",
+  "slots": [
+   3,
+   21
+  ],
+  "offset": 134,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 143,
+  "jp": "「犯人の気を引いてるトコよ。\n携帯でおしゃべりしてるって設定。\n花井君、名演だわ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507010:0005",
+  "slots": [
+   5,
+   15,
+   25
+  ],
+  "offset": 230,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 239,
+  "jp": "「名演ねぇ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507010:0007",
+  "slots": [
+   7,
+   11,
+   19,
+   27,
+   31
+  ],
+  "offset": 260,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 269,
+  "jp": "「しかし『カレーだよ』って３回も\nゆー必要がどこにあんだよ？\n不自然だろー、いくら何でも」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507010:0009",
+  "slots": [
+   9,
+   17,
+   29
+  ],
+  "offset": 362,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 369,
+  "jp": "「脚本は私……文句ある？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 400,
+  "jp": "「あ、ありません……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 427,
+  "jp": "「お母さん！\n晩ご飯はカレーじゃなきゃヤダよぅ！\n激辛スパイスで真っ赤に染まった\nカレーが食べたいんだよぅ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 539,
+  "jp": "「あれも……晶の脚本で……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 572,
+  "jp": "「完璧と言うしか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 595,
+  "jp": "「そ、そーだな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 620,
+  "jp": "「これで真犯人は、確実に姿を見せるはずよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507010:0017",
+  "slots": [
+   23,
+   33
+  ],
+  "offset": 669,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 680,
+  "jp": "「……ヒゲに関する限り……\n真犯人は私なのよね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 736,
+  "jp": "「あ、そう言えば……今鳥君は？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 773,
+  "jp": "「今鳥は貴重な男手なんだから、\n一緒に来いッつったんだけどな～。\nまたその辺フラフラしてんだろー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 874,
+  "jp": "「八雲は播磨君を看てるけど……\n彼の意識、まだ戻ってないみたいね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 944,
+  "jp": "「そーか……ちょっと心配だな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 979,
+  "jp": "「ヒゲ……。\nどうしよう……このまま黙ってるの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507010:0023",
+  "slots": [
+   35
+  ],
+  "offset": 1033,
+  "jp": "話すしかない……\n明るく白状する{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

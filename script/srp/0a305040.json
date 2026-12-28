@@ -1,0 +1,139 @@
+[
+ {
+  "id": "0a305040:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   14
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「せんせーい！\nバナナはワリカンに含まれるのですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305040:0002",
+  "slots": [
+   2,
+   6,
+   10
+  ],
+  "offset": 67,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 74,
+  "jp": "「含まれません」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 95,
+  "jp": "「えーそんなのやだよー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 124,
+  "jp": "「嫌でも仕方ないでしょ、それが決まりなんです！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 177,
+  "jp": "「はーい、わかりましたー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 208,
+  "jp": "「じゃ、そういうことで」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305040:000c",
+  "slots": [
+   12
+  ],
+  "offset": 237,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 246,
+  "jp": "「結局、ワリカンでＯＫってコトなのね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 289,
+  "jp": "「うん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

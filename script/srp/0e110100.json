@@ -1,0 +1,286 @@
+[
+ {
+  "id": "0e110100:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「…………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110100:0002",
+  "slots": [
+   2,
+   10,
+   20,
+   26,
+   30,
+   32,
+   40
+  ],
+  "offset": 26,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110100:0003",
+  "slots": [
+   3,
+   5,
+   11,
+   13
+  ],
+  "offset": 35,
+  "jp": "「………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110100:0004",
+  "slots": [
+   4,
+   12,
+   18,
+   22,
+   28,
+   34,
+   38
+  ],
+  "offset": 50,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110100:0006",
+  "slots": [
+   6,
+   8,
+   14,
+   16,
+   24,
+   36
+  ],
+  "offset": 59,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 70,
+  "jp": "「お互いにらみあったまま動かない……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 113,
+  "jp": "「ううん……『動かない』んじゃなくて『動けない』んだ\n……互いに隙が見つからなくて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110100:000f",
+  "slots": [
+   15
+  ],
+  "offset": 205,
+  "jp": "「二人の実力は拮抗している。ということは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110100:0011",
+  "slots": [
+   17
+  ],
+  "offset": 256,
+  "jp": "「勝負は、一瞬で決まる……！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110100:0013",
+  "slots": [
+   19
+  ],
+  "offset": 293,
+  "jp": "「……行くぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110100:0015",
+  "slots": [
+   21
+  ],
+  "offset": 314,
+  "jp": "「おう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110100:0017",
+  "slots": [
+   23
+  ],
+  "offset": 329,
+  "jp": "「でぃやぁぁぁ──！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110100:0019",
+  "slots": [
+   25
+  ],
+  "offset": 358,
+  "jp": "「花井先輩が先に動いた！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110100:001b",
+  "slots": [
+   27
+  ],
+  "offset": 391,
+  "jp": "「ぬぅおおおお──！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110100:001d",
+  "slots": [
+   29
+  ],
+  "offset": 420,
+  "jp": "「吠えろ！　奥義・百花虎撃──っ！！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110100:001f",
+  "slots": [
+   31
+  ],
+  "offset": 465,
+  "jp": "「いくぞ！　播拳龍襲──っ！！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110100:0021",
+  "slots": [
+   33
+  ],
+  "offset": 504,
+  "jp": "「ぐ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110100:0023",
+  "slots": [
+   35
+  ],
+  "offset": 519,
+  "jp": "「ぬ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110100:0025",
+  "slots": [
+   37
+  ],
+  "offset": 534,
+  "jp": "「あ、相撃ち……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110100:0027",
+  "slots": [
+   39
+  ],
+  "offset": 557,
+  "jp": "「や、やるじゃないか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110100:0029",
+  "slots": [
+   41
+  ],
+  "offset": 588,
+  "jp": "「お、お前こそ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

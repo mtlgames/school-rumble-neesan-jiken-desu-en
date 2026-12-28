@@ -1,0 +1,202 @@
+[
+ {
+  "id": "0e503070:0000",
+  "slots": [
+   0,
+   23
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ふぅ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503070:0002",
+  "slots": [
+   2,
+   6,
+   10
+  ],
+  "offset": 26,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 37,
+  "jp": "「姉さん……目が覚めてくれてよかった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503070:0004",
+  "slots": [
+   4,
+   8,
+   12,
+   16,
+   18
+  ],
+  "offset": 84,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 93,
+  "jp": "「うう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 110,
+  "jp": "「播磨さん、あんなに喜んでくれている」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 153,
+  "jp": "「うう……あううう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 182,
+  "jp": "「……ちょ、ちょっと大げさ……かな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 225,
+  "jp": "「く、くっそぉぉぉ──っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503070:000e",
+  "slots": [
+   14,
+   20
+  ],
+  "offset": 260,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 269,
+  "jp": "「ええっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 288,
+  "jp": "「ぢぎじょぉぉ～俺が、俺がキスして、\n目覚めさせたかったのにぃぃぃ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 362,
+  "jp": "「なあ、妹さんよぉ。\nどおして俺が起こしても\nアンタのお姉さんは\n起きてくれなかったんだよぉぉ～！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 466,
+  "jp": "「そ、それは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503070:0016",
+  "slots": [
+   22
+  ],
+  "offset": 489,
+  "jp": "慰めの言葉をかける\n放置しておく{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

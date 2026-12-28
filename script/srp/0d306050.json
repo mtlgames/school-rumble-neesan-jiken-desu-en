@@ -1,0 +1,351 @@
+[
+ {
+  "id": "0d306050:0000",
+  "slots": [
+   0,
+   8,
+   12,
+   18,
+   28,
+   32,
+   39,
+   40
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「でも……こんなに血まみれになって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306050:0002",
+  "slots": [
+   2,
+   24
+  ],
+  "offset": 54,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 63,
+  "jp": "「見れば見るほど、ひどい有様ね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306050:0004",
+  "slots": [
+   4,
+   22
+  ],
+  "offset": 104,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 113,
+  "jp": "「ううむ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306050:0006",
+  "slots": [
+   6,
+   10,
+   14,
+   34
+  ],
+  "offset": 132,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 141,
+  "jp": "「ケンカに明け暮れていた俺でも、\nこんなに大量の血を見たことはねぇ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 217,
+  "jp": "「いいえ、播磨君！\nあなたはウソをついているわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 271,
+  "jp": "「何ぃぃぃぃっ！？　この俺がウソを？\nそ、そんな……てん……塚本の前で\nウソをつくなんて、許せねぇ。\nサイテーだぜ、俺！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 397,
+  "jp": "「認めたわね、自分がウソつきさんだって！\nさあ、白状しなさい！\nこの状況で、なぜ、そんなウソをついたの？\nどうして、ウソをつかなければならなかったの！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 553,
+  "jp": "「そ……それは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306050:0010",
+  "slots": [
+   16,
+   20
+  ],
+  "offset": 578,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 587,
+  "jp": "「姉さん。播磨さんがウソって……\nいったい、どんな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 645,
+  "jp": "「よくぞ聞いてくれたわ、八雲！\n播磨君は今鳥君を見て、こんなに大量の血は\n見たことがないって言ったわよね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 758,
+  "jp": "「うん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 775,
+  "jp": "「それなら、僕も聞いたぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 806,
+  "jp": "「私も聞いたわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306050:001a",
+  "slots": [
+   26
+  ],
+  "offset": 827,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 834,
+  "jp": "「同じく」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306050:001d",
+  "slots": [
+   29
+  ],
+  "offset": 849,
+  "jp": "「美コちゃんも聞いたわよね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306050:001e",
+  "slots": [
+   30
+  ],
+  "offset": 884,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306050:001f",
+  "slots": [
+   31
+  ],
+  "offset": 893,
+  "jp": "「あ、ああ。確かに聞いた」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306050:0021",
+  "slots": [
+   33
+  ],
+  "offset": 924,
+  "jp": "「でも、それはウソ！　なぜなら、これとそっくりの\n状態を、わたしと一緒に目撃しているからよ！！\n美コちゃんに罪を着せようとしてもムダだからね、\n播磨君！　真犯人はあなたよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306050:0023",
+  "slots": [
+   35
+  ],
+  "offset": 1100,
+  "jp": "「そうだったのか……俺が、俺が今鳥を殺したのか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306050:0024",
+  "slots": [
+   36
+  ],
+  "offset": 1155,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306050:0025",
+  "slots": [
+   37
+  ],
+  "offset": 1166,
+  "jp": "「あらら、犯行を認めちゃったよ、こいつ。\n塚本の推理って、ある意味すごいよな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306050:0026",
+  "slots": [
+   38
+  ],
+  "offset": 1252,
+  "jp": "見事な推理だ\n見事なこじつけだ\n見事な勘違いだ{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

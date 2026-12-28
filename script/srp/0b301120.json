@@ -1,0 +1,919 @@
+[
+ {
+  "id": "0b301120:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   22,
+   42,
+   46,
+   48,
+   50,
+   84,
+   92,
+   96,
+   102,
+   106,
+   110,
+   112,
+   118,
+   122,
+   128
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「おっ、あれ見てみろよ。\nボディボードをレンタルできるみたいだぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   20,
+   26,
+   28,
+   36,
+   40,
+   56,
+   58,
+   70,
+   78,
+   86,
+   88,
+   94,
+   98,
+   100,
+   104,
+   108,
+   114,
+   116,
+   120,
+   124,
+   126
+  ],
+  "offset": 79,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0003",
+  "slots": [
+   3
+  ],
+  "offset": 88,
+  "jp": "「ボディボード？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0005",
+  "slots": [
+   5
+  ],
+  "offset": 111,
+  "jp": "「ああ、あそこでやってるだろ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0007",
+  "slots": [
+   7
+  ],
+  "offset": 148,
+  "jp": "「わぁ、面白そう♪\nなんか、サーフィンよりも簡単そうだね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0009",
+  "slots": [
+   9
+  ],
+  "offset": 210,
+  "jp": "「ああ、ボードに乗ってるだけでいいからな。\nどうする、塚本？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:000b",
+  "slots": [
+   11
+  ],
+  "offset": 276,
+  "jp": "「うん、やってみたい♪\nせっかく海に来たんだし、\nいろいろ挑戦してみたいよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:000d",
+  "slots": [
+   13
+  ],
+  "offset": 357,
+  "jp": "「よし、いま借りにいってやるよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:000f",
+  "slots": [
+   15
+  ],
+  "offset": 394,
+  "jp": "「ありがとう、播磨君♪」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0010",
+  "slots": [
+   16,
+   18,
+   24,
+   30,
+   32,
+   34,
+   38,
+   44,
+   52,
+   54,
+   60,
+   62,
+   64,
+   66,
+   68,
+   72,
+   74,
+   76,
+   80,
+   82,
+   90,
+   130,
+   132,
+   134
+  ],
+  "offset": 423,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0011",
+  "slots": [
+   17
+  ],
+  "offset": 434,
+  "jp": "「ふぅ……。\nとりあえず、ダイビングだけは回避できたな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0013",
+  "slots": [
+   19
+  ],
+  "offset": 494,
+  "jp": "「まあ、ボディボードなら大丈夫だろ。\n俺がそばについてやればいいんだからな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0015",
+  "slots": [
+   21
+  ],
+  "offset": 574,
+  "jp": "「早くいい波、来ないかな～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0017",
+  "slots": [
+   23
+  ],
+  "offset": 607,
+  "jp": "「ああ、そうだな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0019",
+  "slots": [
+   25
+  ],
+  "offset": 634,
+  "jp": "「いまは天満ちゃんと二人きり。\nいわば、プライベートレッスンよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:001b",
+  "slots": [
+   27
+  ],
+  "offset": 704,
+  "jp": "「あっ、波が来たっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:001d",
+  "slots": [
+   29
+  ],
+  "offset": 731,
+  "jp": "「よーし、いっくぞー！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:001f",
+  "slots": [
+   31
+  ],
+  "offset": 760,
+  "jp": "「ほぉ、泳ぐ姿も\nなかなか様になってきたじゃねーか。\nま、ボードはビート板みてーなモンだからな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0021",
+  "slots": [
+   33
+  ],
+  "offset": 859,
+  "jp": "「おっ、波が近づいてきた……。\nさーて、お手並み拝見といくか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0023",
+  "slots": [
+   35
+  ],
+  "offset": 925,
+  "jp": "「ま、失敗したとしても、\n俺がソッコーで助けてやるからな、天満ちゃん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0025",
+  "slots": [
+   37
+  ],
+  "offset": 999,
+  "jp": "「え～～～いっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1024,
+  "jp": "「おおっ！　いい感じじゃねぇか！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1065,
+  "jp": "「きゃ～～～っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1090,
+  "jp": "「ああっ！？　つ、塚本ーーーーーーっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1137,
+  "jp": "「ヤバイ！　落っこちた！\nあれじゃ、自力で復活するのはムリだ！！\n天満ちゃん、無事でいてくれ、すぐに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1246,
+  "jp": "「すぐに助けるぞ！　天満ちゃ～～～～ん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1293,
+  "jp": "「へ…………？？？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1318,
+  "jp": "「ぐはっ……！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1341,
+  "jp": "「な、なにが起きたってんだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1378,
+  "jp": "「グッ……！！\nあ、頭が割れるみてーに痛ェ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1430,
+  "jp": "「は、播磨君……大丈夫っ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:003b",
+  "slots": [
+   59
+  ],
+  "offset": 1465,
+  "jp": "「うあぁ……。\nわたしったら、とんでもないことしちゃったよ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:003d",
+  "slots": [
+   61
+  ],
+  "offset": 1531,
+  "jp": "「この声は……天満ちゃん？\nいったい、どうしたってんだ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:003f",
+  "slots": [
+   63
+  ],
+  "offset": 1597,
+  "jp": "「近くにいるはずなのに……声が……遠い……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0041",
+  "slots": [
+   65
+  ],
+  "offset": 1646,
+  "jp": "「まさか、俺の方が事故っちまうとはな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0043",
+  "slots": [
+   67
+  ],
+  "offset": 1693,
+  "jp": "「情けねェ……。\n天満ちゃんの前で、こんな無様な姿を\n晒すとはよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0045",
+  "slots": [
+   69
+  ],
+  "offset": 1766,
+  "jp": "「これじゃ、天満ちゃんに会わせる顔が……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0047",
+  "slots": [
+   71
+  ],
+  "offset": 1813,
+  "jp": "「播磨君……起きてよ、播磨君……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0049",
+  "slots": [
+   73
+  ],
+  "offset": 1854,
+  "jp": "「どうしたんだ、天満ちゃん……。\nそんな悲しそうな声で……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:004b",
+  "slots": [
+   75
+  ],
+  "offset": 1918,
+  "jp": "「それに……起きろって、俺に言ってるのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:004d",
+  "slots": [
+   77
+  ],
+  "offset": 1967,
+  "jp": "「……って、俺、寝てるのか……！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:004f",
+  "slots": [
+   79
+  ],
+  "offset": 2008,
+  "jp": "「どうしよう……。\n播磨君、目を覚ましてくれないよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0051",
+  "slots": [
+   81
+  ],
+  "offset": 2068,
+  "jp": "「そんな悲しそうな声、キミには似合わないぜ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0053",
+  "slots": [
+   83
+  ],
+  "offset": 2121,
+  "jp": "「いま目を覚ますからな……天満ちゃん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0055",
+  "slots": [
+   85
+  ],
+  "offset": 2168,
+  "jp": "「う、うぅ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0057",
+  "slots": [
+   87
+  ],
+  "offset": 2189,
+  "jp": "「あっ、播磨君っ！\n気がついたんだねっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0059",
+  "slots": [
+   89
+  ],
+  "offset": 2237,
+  "jp": "「怪我の方は大丈夫……？\nボードで頭を打ったみたいだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:005b",
+  "slots": [
+   91
+  ],
+  "offset": 2303,
+  "jp": "「そうだ…天満ちゃんのボディボードがスッ飛んで\n俺の頭に激突したんだった……チッ、情けねぇ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:005d",
+  "slots": [
+   93
+  ],
+  "offset": 2403,
+  "jp": "「ッ……ィテテ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:005f",
+  "slots": [
+   95
+  ],
+  "offset": 2428,
+  "jp": "「播磨君っ！？\nやっぱり痛むんだね……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0061",
+  "slots": [
+   97
+  ],
+  "offset": 2474,
+  "jp": "「どうってことねーよ\nそんな心配するなって、塚本」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0063",
+  "slots": [
+   99
+  ],
+  "offset": 2528,
+  "jp": "「でも……でもっ……！\n私のせいで、播磨君がヒドい目に……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0065",
+  "slots": [
+   101
+  ],
+  "offset": 2592,
+  "jp": "「本当にゴメンなさい……。\nわたしがドジなばっかりに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0067",
+  "slots": [
+   103
+  ],
+  "offset": 2654,
+  "jp": "「だから、大丈夫だって言ってるだろ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0069",
+  "slots": [
+   105
+  ],
+  "offset": 2697,
+  "jp": "「は、播磨君……！？\n急に起きあがって、大丈夫なの！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:006b",
+  "slots": [
+   107
+  ],
+  "offset": 2757,
+  "jp": "「ふんっ！　ふんっ！\nどうだ？　これでもまだ心配か？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:006d",
+  "slots": [
+   109
+  ],
+  "offset": 2815,
+  "jp": "「播磨君……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:006f",
+  "slots": [
+   111
+  ],
+  "offset": 2834,
+  "jp": "「あれしきのことでどーこーなるほど、\nヤワにできちゃいねーのよ、俺は！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0071",
+  "slots": [
+   113
+  ],
+  "offset": 2910,
+  "jp": "「だから、塚本は責任感じることなんかねーから。\n浜辺に戻って、遊びの続きといこうぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0073",
+  "slots": [
+   115
+  ],
+  "offset": 3000,
+  "jp": "「わたしのために、気を遣ってくれて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0075",
+  "slots": [
+   117
+  ],
+  "offset": 3045,
+  "jp": "「播磨君って、優しいんだね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0077",
+  "slots": [
+   119
+  ],
+  "offset": 3082,
+  "jp": "「おいおい……。\n不良の俺に、優しいはねーだろ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0079",
+  "slots": [
+   121
+  ],
+  "offset": 3136,
+  "jp": "「異議は認めませーん。\nわたしの中で、播磨君は優しい男子に\nけってーい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:007b",
+  "slots": [
+   123
+  ],
+  "offset": 3213,
+  "jp": "「はぁ……しょーがねーなぁ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:007d",
+  "slots": [
+   125
+  ],
+  "offset": 3250,
+  "jp": "「じゃ、みんなのトコに戻ろっか？\n美コちゃんたちも元気になってると思うし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:007f",
+  "slots": [
+   127
+  ],
+  "offset": 3328,
+  "jp": "「八雲も心配してるかもしれないしね。\nあ！　愛理ちゃんはどうしてるかな……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0081",
+  "slots": [
+   129
+  ],
+  "offset": 3410,
+  "jp": "「あ、ああ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0083",
+  "slots": [
+   131
+  ],
+  "offset": 3431,
+  "jp": "「これで、天満ちゃんと二人きりの時間は終わりか…」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0085",
+  "slots": [
+   133
+  ],
+  "offset": 3486,
+  "jp": "「ま、いろいろあったが……。\nダイビングを阻止できただけでも良しとしないとな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301120:0087",
+  "slots": [
+   135
+  ],
+  "offset": 3568,
+  "jp": "「天満ちゃんとの距離も、確実に縮められたし。\nまだチャンスはある……焦る必要はないぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

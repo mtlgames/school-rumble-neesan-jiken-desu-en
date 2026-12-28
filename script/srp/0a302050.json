@@ -1,0 +1,192 @@
+[
+ {
+  "id": "0a302050:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   16,
+   23,
+   24
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「…ったく、一人でいなくなるなよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302050:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   18
+  ],
+  "offset": 48,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 57,
+  "jp": "「ごめ～ん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 74,
+  "jp": "「まあ、無事ならいいけどよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 107,
+  "jp": "「播磨君、ありがとね。わたしのこと捜してくれて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 160,
+  "jp": "「い、いや……いいってことよ……\n大したことじゃねぇから……気にすんなって……\nグスッ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 255,
+  "jp": "「播磨君、どうしたの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 284,
+  "jp": "「なんでもねえ……気にすんな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302050:000e",
+  "slots": [
+   14,
+   20
+  ],
+  "offset": 323,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 334,
+  "jp": "「肩を震わせて、鼻をすすって……\nどうしちゃったんだろ？\n怒っているようには見えないけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 431,
+  "jp": "「あのよ、塚本……これからも一人になんねえように\nついててやるからよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 509,
+  "jp": "「播磨君……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 528,
+  "jp": "「播磨君……それってもしかして……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302050:0016",
+  "slots": [
+   22
+  ],
+  "offset": 569,
+  "jp": "女として守ってくれてる？\n子ども扱いしてる？\nわからない！{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,278 @@
+[
+ {
+  "id": "0c503100:0000",
+  "slots": [
+   0,
+   8,
+   12,
+   32
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「じゃあ……花井君が犯人よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503100:0002",
+  "slots": [
+   2,
+   10,
+   16,
+   20,
+   24,
+   28
+  ],
+  "offset": 44,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 53,
+  "jp": "「何ィ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503100:0004",
+  "slots": [
+   4
+  ],
+  "offset": 70,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 81,
+  "jp": "「どーして本気で反応できるのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503100:0006",
+  "slots": [
+   6,
+   14,
+   18,
+   22,
+   26
+  ],
+  "offset": 120,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 129,
+  "jp": "「愛理ちゃん、理由は？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 158,
+  "jp": "「は？　そ、そんなの考えてないわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503100:000b",
+  "slots": [
+   11
+  ],
+  "offset": 199,
+  "jp": "「理由もなく人を犯人扱いか！\nぐう～、見損なったぞ、沢近君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503100:000d",
+  "slots": [
+   13
+  ],
+  "offset": 265,
+  "jp": "「んも～っ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503100:000f",
+  "slots": [
+   15
+  ],
+  "offset": 282,
+  "jp": "「花井君は犯人ではないわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503100:0011",
+  "slots": [
+   17
+  ],
+  "offset": 315,
+  "jp": "「ほら見ろ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503100:0013",
+  "slots": [
+   19
+  ],
+  "offset": 334,
+  "jp": "「実は花井君も被疑者の一人だったの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503100:0015",
+  "slots": [
+   21
+  ],
+  "offset": 375,
+  "jp": "「なっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503100:0017",
+  "slots": [
+   23
+  ],
+  "offset": 392,
+  "jp": "「でも、もう一人の被疑者と比べて\n決定的に違う点があったの。それは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503100:0019",
+  "slots": [
+   25
+  ],
+  "offset": 468,
+  "jp": "「それは……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503100:001b",
+  "slots": [
+   27
+  ],
+  "offset": 489,
+  "jp": "「花井君は委員長！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503100:001d",
+  "slots": [
+   29
+  ],
+  "offset": 514,
+  "jp": "「良かった、委員長で！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503100:001e",
+  "slots": [
+   30
+  ],
+  "offset": 543,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503100:001f",
+  "slots": [
+   31
+  ],
+  "offset": 552,
+  "jp": "「うん良かった良かった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503100:0021",
+  "slots": [
+   33
+  ],
+  "offset": 581,
+  "jp": "「ああそう……。\nで、もう一人の被疑者が真犯人なのね？\nじゃー早く教えて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,111 @@
+[
+ {
+  "id": "0a105110:0000",
+  "slots": [
+   0,
+   6
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105110:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「最初は姉ヶ崎先生に話を聞いてみよっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105110:0002",
+  "slots": [
+   2
+  ],
+  "offset": 54,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105110:0003",
+  "slots": [
+   3
+  ],
+  "offset": 61,
+  "jp": "「保健医が犯人なら生かすも殺すもお手のものね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105110:0004",
+  "slots": [
+   4
+  ],
+  "offset": 112,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105110:0005",
+  "slots": [
+   5
+  ],
+  "offset": 121,
+  "jp": "「薬品関係に詳しいですもんね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105110:0007",
+  "slots": [
+   7
+  ],
+  "offset": 156,
+  "jp": "「そっか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105110:0008",
+  "slots": [
+   8
+  ],
+  "offset": 173,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105110:0009",
+  "slots": [
+   9
+  ],
+  "offset": 182,
+  "jp": "「姉さん、本気にしちゃダメ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

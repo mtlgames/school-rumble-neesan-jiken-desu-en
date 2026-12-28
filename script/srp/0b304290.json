@@ -1,0 +1,183 @@
+[
+ {
+  "id": "0b304290:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304290:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ということで……白熱の第一試合は、\n愛理ちゃん・播磨君ペアの勝利です！\nおめでとうございま～す」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304290:0002",
+  "slots": [
+   2
+  ],
+  "offset": 110,
+  "jp": "【★　　】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304290:0003",
+  "slots": [
+   3
+  ],
+  "offset": 121,
+  "jp": "「第一試合\n愛理・播磨ペア　勝利」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304290:0004",
+  "slots": [
+   4
+  ],
+  "offset": 159,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304290:0005",
+  "slots": [
+   5
+  ],
+  "offset": 170,
+  "jp": "「っしゃーー！　やったぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304290:0006",
+  "slots": [
+   6
+  ],
+  "offset": 203,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304290:0007",
+  "slots": [
+   7
+  ],
+  "offset": 212,
+  "jp": "「あーあ、負けちゃったね！\nま、いい試合だったよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304290:0008",
+  "slots": [
+   8
+  ],
+  "offset": 266,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304290:0009",
+  "slots": [
+   9
+  ],
+  "offset": 275,
+  "jp": "「勝負あったか……。仕方ない、潔く負けを認めよう。\nただし！　……今回だけだ。次は負けん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304290:000a",
+  "slots": [
+   10,
+   14
+  ],
+  "offset": 371,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304290:000b",
+  "slots": [
+   11
+  ],
+  "offset": 380,
+  "jp": "「あー、はいはい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304290:000c",
+  "slots": [
+   12
+  ],
+  "offset": 403,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304290:000d",
+  "slots": [
+   13
+  ],
+  "offset": 412,
+  "jp": "「この調子で次も勝つわよ、ヒゲ。\nサービスチケットは私たちがもらうんだから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304290:000f",
+  "slots": [
+   15
+  ],
+  "offset": 492,
+  "jp": "「おう、任せとけっての」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

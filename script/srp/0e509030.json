@@ -1,0 +1,369 @@
+[
+ {
+  "id": "0e509030:0000",
+  "slots": [
+   0,
+   4,
+   12,
+   18,
+   22,
+   26,
+   30,
+   36,
+   40
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「あの、ＹＡＧＡＭＩ銀座の方に行ってみませんか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509030:0002",
+  "slots": [
+   2,
+   6,
+   10
+  ],
+  "offset": 64,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 73,
+  "jp": "「おう、やっぱりここらじゃ一番の繁華街だもんな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 126,
+  "jp": "「はい、そうなりますね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 155,
+  "jp": "「よぉし、じゃあ出発だ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509030:0008",
+  "slots": [
+   8,
+   14,
+   42,
+   44,
+   46
+  ],
+  "offset": 184,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 195,
+  "jp": "「……姉さんたち、どこに行ったんだろう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 240,
+  "jp": "「待っててくれよ、塚本………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 275,
+  "jp": "「……ふぅ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 292,
+  "jp": "「播磨さん、やっぱり歩くのが早いな……\n気をつけないと、どんどん先に行ってしまう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509030:0010",
+  "slots": [
+   16
+  ],
+  "offset": 378,
+  "jp": "【？？？】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 389,
+  "jp": "「あれぇ……八雲ぉ～っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 420,
+  "jp": "「あっ……サラ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509030:0014",
+  "slots": [
+   20,
+   24,
+   28,
+   32,
+   34,
+   38
+  ],
+  "offset": 441,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 450,
+  "jp": "「よかった……花井先輩から無事に逃げられたんだね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 505,
+  "jp": "「うん、それが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509030:0019",
+  "slots": [
+   25
+  ],
+  "offset": 530,
+  "jp": "「ん？　なにかあったの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509030:001b",
+  "slots": [
+   27
+  ],
+  "offset": 561,
+  "jp": "「えっと、あれからいろいろあって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509030:001d",
+  "slots": [
+   29
+  ],
+  "offset": 604,
+  "jp": "「だいじょうぶ？　何か困っているなら、\n私でよければ力になるからね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509030:001f",
+  "slots": [
+   31
+  ],
+  "offset": 676,
+  "jp": "「うん……ありがとう、サラ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509030:0021",
+  "slots": [
+   33
+  ],
+  "offset": 709,
+  "jp": "「ふふっ、八雲が落ち込んでいると、私まで\nさびしくなっちゃうもんね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509030:0023",
+  "slots": [
+   35
+  ],
+  "offset": 781,
+  "jp": "「あ……ごめんね。これからバイトなんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509030:0025",
+  "slots": [
+   37
+  ],
+  "offset": 826,
+  "jp": "「うん。じゃあ、がんばってね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509030:0027",
+  "slots": [
+   39
+  ],
+  "offset": 861,
+  "jp": "「じゃあね、八雲。また部活でね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509030:0029",
+  "slots": [
+   41
+  ],
+  "offset": 898,
+  "jp": "「うん。じゃあね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509030:002b",
+  "slots": [
+   43
+  ],
+  "offset": 921,
+  "jp": "「えっと、播磨さんは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509030:002d",
+  "slots": [
+   45
+  ],
+  "offset": 952,
+  "jp": "「……いない。見失ってしまったみたい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509030:002f",
+  "slots": [
+   47
+  ],
+  "offset": 995,
+  "jp": "「姉さんたちも見つからない……播磨さんとも\nはぐれてしまうなんて……困ったな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,137 @@
+[
+ {
+  "id": "0a304310:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304310:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「八雲、ブロックでスパイクのコースを限定させて！\nわたしが拾うから！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304310:0002",
+  "slots": [
+   2,
+   8
+  ],
+  "offset": 83,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304310:0003",
+  "slots": [
+   3
+  ],
+  "offset": 92,
+  "jp": "「うんっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304310:0004",
+  "slots": [
+   4,
+   6,
+   10
+  ],
+  "offset": 109,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304310:0005",
+  "slots": [
+   5
+  ],
+  "offset": 118,
+  "jp": "「いっくよ～～っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304310:0007",
+  "slots": [
+   7
+  ],
+  "offset": 143,
+  "jp": "「決めてやる！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304310:0009",
+  "slots": [
+   9
+  ],
+  "offset": 164,
+  "jp": "「やっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304310:000b",
+  "slots": [
+   11
+  ],
+  "offset": 179,
+  "jp": "「ブロック！？　なら、こっち！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304310:000c",
+  "slots": [
+   12
+  ],
+  "offset": 216,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304310:000d",
+  "slots": [
+   13
+  ],
+  "offset": 227,
+  "jp": "「ライン際……外れて！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

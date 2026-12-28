@@ -1,0 +1,87 @@
+[
+ {
+  "id": "0b406040:0000",
+  "slots": [
+   0,
+   2
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「この店のカレーが美味すぎるからなんだよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 58,
+  "jp": "「カレー好きの俺でも一目置くほどだ。\nそりゃ、あんな状態でも食いたくなるぜ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406040:0004",
+  "slots": [
+   4
+  ],
+  "offset": 142,
+  "jp": "【烏丸】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 151,
+  "jp": "「ありがとう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406040:0006",
+  "slots": [
+   6
+  ],
+  "offset": 170,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 179,
+  "jp": "「でも……\n姉さん、そんなにカレーが好きだったかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

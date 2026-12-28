@@ -1,0 +1,217 @@
+[
+ {
+  "id": "0a104100:0000",
+  "slots": [
+   0,
+   4,
+   10,
+   14,
+   18,
+   22,
+   26
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「あれ？　どのポケットだったかな…ハナ眼鏡……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104100:0002",
+  "slots": [
+   2,
+   8,
+   20,
+   24
+  ],
+  "offset": 62,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 71,
+  "jp": "「ハ、ハナ眼鏡？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 94,
+  "jp": "「そう。気まずい雰囲気になって困ったとき、ハナ眼鏡\nをつければいっぺんに和むこと間違いなしよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104100:0006",
+  "slots": [
+   6,
+   12,
+   16
+  ],
+  "offset": 192,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 201,
+  "jp": "「確かにシリアスな雰囲気は壊れるな、間違いなく」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 254,
+  "jp": "「そんな物、いつも持ち歩いてるんですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104100:000b",
+  "slots": [
+   11
+  ],
+  "offset": 301,
+  "jp": "「そうよ。\nピンチはいつ襲ってくるか分からないからね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104100:000d",
+  "slots": [
+   13
+  ],
+  "offset": 359,
+  "jp": "「備えあれば憂いなしだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104100:000f",
+  "slots": [
+   15
+  ],
+  "offset": 390,
+  "jp": "「そうそう。播磨君いいこというね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104100:0011",
+  "slots": [
+   17
+  ],
+  "offset": 429,
+  "jp": "「なーに、大したことじゃねぇぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104100:0013",
+  "slots": [
+   19
+  ],
+  "offset": 466,
+  "jp": "「カレリン、ちょっと待ってね。今、出すから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104100:0015",
+  "slots": [
+   21
+  ],
+  "offset": 515,
+  "jp": "「いえ、あの……気持ちだけで……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104100:0017",
+  "slots": [
+   23
+  ],
+  "offset": 554,
+  "jp": "「えーっ、遠慮しなくてもいいのに」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104100:0019",
+  "slots": [
+   25
+  ],
+  "offset": 593,
+  "jp": "「本当に……結構です」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104100:001b",
+  "slots": [
+   27
+  ],
+  "offset": 620,
+  "jp": "「効果てきめんなのに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

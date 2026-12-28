@@ -1,0 +1,358 @@
+[
+ {
+  "id": "0b106070:0000",
+  "slots": [
+   0,
+   6,
+   12,
+   18,
+   24,
+   34,
+   38
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「塚本の推理……\n先生はどう思うッスか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106070:0002",
+  "slots": [
+   2,
+   4,
+   8,
+   10,
+   14,
+   16,
+   20,
+   22,
+   26,
+   30,
+   42,
+   46
+  ],
+  "offset": 55,
+  "jp": "【姉ヶ崎】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 66,
+  "jp": "「うーん、\n言っちゃっていいのかなー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 108,
+  "jp": "「でも、塚本さんノリノリだし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 147,
+  "jp": "「え？　何か知ってるんスか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 182,
+  "jp": "「ハリオ……ちょっとこっち……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 219,
+  "jp": "「ねえ、ハリオ……\nわたしの話、聞きたい？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 267,
+  "jp": "「そ、それは……\n助手として、当然知りたいッス……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 323,
+  "jp": "「助手として……ね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 348,
+  "jp": "「でも、これを話したら……\n塚本さん、探偵として自信をなくしちゃうかも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 428,
+  "jp": "「それじゃあ、塚本の推理は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 465,
+  "jp": "「残念ながら……ね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 490,
+  "jp": "「そ・れ・で……\nもし、塚本さんが探偵役をやめたら、\nちょっとわたしと付き合ってほしいんだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 589,
+  "jp": "「そ、それって、まさか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106070:001b",
+  "slots": [
+   27
+  ],
+  "offset": 622,
+  "jp": "「うん、デートのお誘い♪\nすることなくて、ヒマしてたのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106070:001c",
+  "slots": [
+   28
+  ],
+  "offset": 684,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106070:001d",
+  "slots": [
+   29
+  ],
+  "offset": 695,
+  "jp": "「う……！\n天満ちゃんの前で、なんて大胆な誘いを……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106070:001f",
+  "slots": [
+   31
+  ],
+  "offset": 753,
+  "jp": "「どうする……ねえ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106070:0020",
+  "slots": [
+   32,
+   36,
+   40,
+   44
+  ],
+  "offset": 780,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106070:0021",
+  "slots": [
+   33
+  ],
+  "offset": 789,
+  "jp": "「ストーーーップ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106070:0023",
+  "slots": [
+   35
+  ],
+  "offset": 814,
+  "jp": "「す、すまねえ、塚本！\n俺はそんなつもりじゃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106070:0025",
+  "slots": [
+   37
+  ],
+  "offset": 868,
+  "jp": "「もう……\nさっきから、二人で内緒話なんてズルい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106070:0027",
+  "slots": [
+   39
+  ],
+  "offset": 924,
+  "jp": "「へ……？？？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106070:0029",
+  "slots": [
+   41
+  ],
+  "offset": 945,
+  "jp": "「姉ヶ崎先生、わたしにも情報を教えてください！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106070:002b",
+  "slots": [
+   43
+  ],
+  "offset": 998,
+  "jp": "「うーん……しょーがないな。\n塚本さんをガッカリさせちゃうかもしれないケド……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106070:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1082,
+  "jp": "「ガッカリって……もしかして……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106070:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1123,
+  "jp": "「ハッキリ言っちゃうとね、\n塚本さんの推理、違うと思うの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

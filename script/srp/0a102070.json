@@ -1,0 +1,164 @@
+[
+ {
+  "id": "0a102070:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   17,
+   18
+  ],
+  "offset": 0,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 7,
+  "jp": "「捕まえるといっても、犯人が分からないことには、\nどうしようもないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102070:0002",
+  "slots": [
+   2
+  ],
+  "offset": 81,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 90,
+  "jp": "「目撃者でもいれば話が早いんだけどな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 133,
+  "jp": "「なら、聞き込みするしかないわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102070:0006",
+  "slots": [
+   6,
+   10
+  ],
+  "offset": 172,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 181,
+  "jp": "「聞き込み？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 200,
+  "jp": "「ええ、捜査の基本よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 227,
+  "jp": "「やるしかないわね、聞き込み……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102070:000c",
+  "slots": [
+   12,
+   14
+  ],
+  "offset": 266,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 277,
+  "jp": "「でも、わたし一人じゃ相手からうまく話を聞き出せな\nいかも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 345,
+  "jp": "「晶ちゃんか播磨君が手伝ってくれると\nいいんだけどな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102070:0010",
+  "slots": [
+   16
+  ],
+  "offset": 407,
+  "jp": "助手に晶ちゃんを任命\n助手に播磨君を任命\n一人で聞き込みをする{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

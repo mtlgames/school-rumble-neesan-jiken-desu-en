@@ -1,0 +1,128 @@
+[
+ {
+  "id": "0b404030:0000",
+  "slots": [
+   0,
+   6,
+   8,
+   12
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b404030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ああ……。\nさっき、ＵＦＯを目撃しちまってな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b404030:0002",
+  "slots": [
+   2,
+   4,
+   10,
+   14
+  ],
+  "offset": 61,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b404030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 70,
+  "jp": "「えっ……！？　どこですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b404030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 105,
+  "jp": "「そうだ、姉さんにも教えないと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b404030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 146,
+  "jp": "「………………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b404030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 167,
+  "jp": "「おいおい……\nマジで信じたのか、今のハナシ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b404030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 219,
+  "jp": "「え……冗談だったんですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b404030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 254,
+  "jp": "「いや……まさか妹さんが信じるとは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b404030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 299,
+  "jp": "「すいません……\n不思議なことは信じるタチで……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

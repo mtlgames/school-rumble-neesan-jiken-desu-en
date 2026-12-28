@@ -1,0 +1,65 @@
+[
+ {
+  "id": "0b302030:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   6
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「そうだ！\nたしかこの辺りに、アザラシのあいつが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 67,
+  "jp": "「久しぶりだなぁ、おめー。\nだが、再会を喜んでるヒマはねぇんだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 139,
+  "jp": "「悪いが、その女の子を浜辺に運んでくれ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 186,
+  "jp": "「ありがとよ……。\nやっぱ動物との友情は永遠だぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

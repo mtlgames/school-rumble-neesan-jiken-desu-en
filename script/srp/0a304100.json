@@ -1,0 +1,354 @@
+[
+ {
+  "id": "0a304100:0000",
+  "slots": [
+   0,
+   12,
+   16,
+   20,
+   36,
+   40
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「晶、アンタ作戦とかないの？\n一気に逆転できるような」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304100:0002",
+  "slots": [
+   2,
+   14,
+   18
+  ],
+  "offset": 67,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 74,
+  "jp": "「そうね…」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304100:0004",
+  "slots": [
+   4,
+   8,
+   22,
+   42
+  ],
+  "offset": 91,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 100,
+  "jp": "「晶ちゃん、愛理ちゃん！\n美コちゃんに集中攻撃よ！\n今鳥君は調子いいから、\n彼にボールを触らせちゃダメよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304100:0006",
+  "slots": [
+   6,
+   10,
+   24,
+   26,
+   28,
+   32,
+   34
+  ],
+  "offset": 210,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 219,
+  "jp": "「おいおい、塚本！　あっちの味方するのか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 270,
+  "jp": "「気にしない気にしない、\n単なる観客の声援なんだから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304100:000b",
+  "slots": [
+   11
+  ],
+  "offset": 328,
+  "jp": "「集中攻撃とか言われて気にしないヤツは\nいないってーの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304100:000d",
+  "slots": [
+   13
+  ],
+  "offset": 390,
+  "jp": "「天満ったらあんなこと言って……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304100:000f",
+  "slots": [
+   15
+  ],
+  "offset": 429,
+  "jp": "「やってみる価値はあるかもよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304100:0011",
+  "slots": [
+   17
+  ],
+  "offset": 464,
+  "jp": "「晶がそう言うのならやってもいいけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304100:0013",
+  "slots": [
+   19
+  ],
+  "offset": 511,
+  "jp": "「じゃ、そういうことで」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304100:0015",
+  "slots": [
+   21
+  ],
+  "offset": 540,
+  "jp": "「行くわよ～～それっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304100:0017",
+  "slots": [
+   23
+  ],
+  "offset": 569,
+  "jp": "「美コちゃんに行った！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304100:0019",
+  "slots": [
+   25
+  ],
+  "offset": 598,
+  "jp": "「来るとわかってれば……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304100:001b",
+  "slots": [
+   27
+  ],
+  "offset": 629,
+  "jp": "「いくら沢近のサーブでも！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304100:001d",
+  "slots": [
+   29
+  ],
+  "offset": 662,
+  "jp": "「今鳥っ、頼む」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304100:001e",
+  "slots": [
+   30
+  ],
+  "offset": 683,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304100:001f",
+  "slots": [
+   31
+  ],
+  "offset": 692,
+  "jp": "「おっけー！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304100:0021",
+  "slots": [
+   33
+  ],
+  "offset": 711,
+  "jp": "「よし！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304100:0023",
+  "slots": [
+   35
+  ],
+  "offset": 726,
+  "jp": "「はっ！　いけーっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304100:0025",
+  "slots": [
+   37
+  ],
+  "offset": 751,
+  "jp": "「くっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304100:0026",
+  "slots": [
+   38
+  ],
+  "offset": 766,
+  "jp": "【審判】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304100:0027",
+  "slots": [
+   39
+  ],
+  "offset": 775,
+  "jp": "「美琴・今鳥ペア、ポイント！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304100:0029",
+  "slots": [
+   41
+  ],
+  "offset": 810,
+  "jp": "「天満、よけいなこと言わないでよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304100:002b",
+  "slots": [
+   43
+  ],
+  "offset": 851,
+  "jp": "「ごめんなさ～～い」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,174 @@
+[
+ {
+  "id": "0a506110:0000",
+  "slots": [
+   0,
+   4,
+   6,
+   12
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506110:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「じゃあ結局、おとり作戦は\nどこで始めるのがいいのかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506110:0002",
+  "slots": [
+   2
+  ],
+  "offset": 73,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506110:0003",
+  "slots": [
+   3
+  ],
+  "offset": 80,
+  "jp": "「おとりってのは、普通に生活している風を装って、\n犯人の出方を見るものよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506110:0005",
+  "slots": [
+   5
+  ],
+  "offset": 158,
+  "jp": "「そっか。じゃあ、花井君には普段と同じように\nしてもらわなくちゃなんないんだね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506110:0007",
+  "slots": [
+   7
+  ],
+  "offset": 242,
+  "jp": "「そしたら……\n適当に矢神町を散歩してもらうことにしよっか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506110:0008",
+  "slots": [
+   8,
+   16
+  ],
+  "offset": 308,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506110:0009",
+  "slots": [
+   9
+  ],
+  "offset": 317,
+  "jp": "「よし、わかった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506110:000a",
+  "slots": [
+   10
+  ],
+  "offset": 340,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506110:000b",
+  "slots": [
+   11
+  ],
+  "offset": 349,
+  "jp": "「私たちはそれを尾行するってわけね！\nちょっとおもしろそう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506110:000d",
+  "slots": [
+   13
+  ],
+  "offset": 413,
+  "jp": "「うん、なんかドキドキするよね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506110:000e",
+  "slots": [
+   14
+  ],
+  "offset": 452,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506110:000f",
+  "slots": [
+   15
+  ],
+  "offset": 461,
+  "jp": "「遊んでるなあ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506110:0011",
+  "slots": [
+   17
+  ],
+  "offset": 486,
+  "jp": "「……ちゃんとやってくれるんだろうな……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

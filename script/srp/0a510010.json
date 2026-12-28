@@ -1,0 +1,356 @@
+[
+ {
+  "id": "0a510010:0000",
+  "slots": [
+   0,
+   44,
+   45
+  ],
+  "offset": 0,
+  "jp": "花井君発見",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510010:0001",
+  "slots": [
+   1,
+   3,
+   7,
+   9,
+   13,
+   17,
+   25,
+   29
+  ],
+  "offset": 11,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 20,
+  "jp": "「花井君！！　どこにいるの！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 57,
+  "jp": "「きゃあああっ～～～！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510010:0005",
+  "slots": [
+   5,
+   27,
+   31
+  ],
+  "offset": 88,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 97,
+  "jp": "「は、花井！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 116,
+  "jp": "「たいへんよ！\nとりあえずこの道を通行止めにするのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 176,
+  "jp": "「愛理ちゃんと今鳥君、そっちに立って！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510010:000b",
+  "slots": [
+   11,
+   15,
+   19,
+   23
+  ],
+  "offset": 221,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 230,
+  "jp": "「え！？　こ、ここ？\nどうしてよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 270,
+  "jp": "「そこで両手広げて、関係ない人が入らないように\nしててほしいの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 340,
+  "jp": "「ええ！？　そんなのイヤよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 375,
+  "jp": "「嫌がってる場合じゃないの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 410,
+  "jp": "「イヤよ、恥ずかしい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510010:0015",
+  "slots": [
+   21
+  ],
+  "offset": 439,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 448,
+  "jp": "「まーいいじゃん。\nＯＫ！　天満捜査課長！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 496,
+  "jp": "「んもう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 515,
+  "jp": "「美コちゃんと晶ちゃんは、こっち側をお願いね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 568,
+  "jp": "「あ、ああ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 589,
+  "jp": "「猫の子一匹入れちゃダメよ！\n捜査の基本は、現場維持なんだから！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 659,
+  "jp": "「わかったよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510010:0021",
+  "slots": [
+   33,
+   35,
+   37,
+   39,
+   41
+  ],
+  "offset": 678,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 689,
+  "jp": "「最悪の事態になってしまったわ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 730,
+  "jp": "「目を離したほんの少しの間に花井君は姿を消して、\n見つけられないうちにこんなことに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 822,
+  "jp": "「花井君は自分でこの場所に来て\n事件に遭ったのかな……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 884,
+  "jp": "「もしそうじゃなくて、誘拐されてきたのだとしたら、\n犯人は相当な力持ちってことになる！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510010:002a",
+  "slots": [
+   42
+  ],
+  "offset": 976,
+  "jp": "「何かヒントがほしいところよね……\nじゃあ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510010:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1028,
+  "jp": "晶ちゃんに聞く\n今鳥君に聞く\n花井君をよく見る{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

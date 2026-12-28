@@ -1,0 +1,347 @@
+[
+ {
+  "id": "0a101060:0000",
+  "slots": [
+   0,
+   6,
+   14,
+   20,
+   24,
+   28,
+   32,
+   38
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「もしかして、これから部活？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101060:0002",
+  "slots": [
+   2,
+   8,
+   12,
+   18,
+   22,
+   30,
+   36,
+   40,
+   44
+  ],
+  "offset": 44,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 51,
+  "jp": "「ええ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101060:0004",
+  "slots": [
+   4,
+   10,
+   16,
+   26,
+   34,
+   42,
+   46
+  ],
+  "offset": 64,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 73,
+  "jp": "「夏休みだっていうのにご苦労なこって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 116,
+  "jp": "「晶ちゃんは茶道部の部長さんなんだもんね。後でお邪\n魔してもいいかな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 190,
+  "jp": "「歓迎するわ。播磨君もお茶飲みに来る？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 235,
+  "jp": "「お茶だ？　もっと気のきいたもん出せねえのかよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 288,
+  "jp": "「校内でアルコールはちょっと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 327,
+  "jp": "「ダメだよ播磨君、高校生がお酒だなんて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 372,
+  "jp": "「ち、ちがう～！　俺は酒出せなんて言ってねえよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 425,
+  "jp": "「うふふ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 444,
+  "jp": "「じゃあ、わたしこれから補習だから教室に行くね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 497,
+  "jp": "「あ、それなら私も一緒だわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101060:0019",
+  "slots": [
+   25
+  ],
+  "offset": 530,
+  "jp": "「え、晶ちゃんも補習なの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101060:001b",
+  "slots": [
+   27
+  ],
+  "offset": 563,
+  "jp": "「なんでぇ、テメエも赤点組か」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101060:001d",
+  "slots": [
+   29
+  ],
+  "offset": 598,
+  "jp": "「でも、晶ちゃん、テストはいつも高得点だよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101060:001f",
+  "slots": [
+   31
+  ],
+  "offset": 649,
+  "jp": "「ええ、今日はあなたたちの補習を手伝うよう先生に言\nわれて来たの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101060:0021",
+  "slots": [
+   33
+  ],
+  "offset": 719,
+  "jp": "「へえ～、そうなんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101060:0023",
+  "slots": [
+   35
+  ],
+  "offset": 746,
+  "jp": "「早い話が監視役か」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101060:0025",
+  "slots": [
+   37
+  ],
+  "offset": 771,
+  "jp": "「そんなところね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101060:0027",
+  "slots": [
+   39
+  ],
+  "offset": 794,
+  "jp": "「それじゃ、分からないところいろいろ教えてね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101060:0029",
+  "slots": [
+   41
+  ],
+  "offset": 845,
+  "jp": "「もちろんよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101060:002b",
+  "slots": [
+   43
+  ],
+  "offset": 864,
+  "jp": "「ちっ、このお邪魔虫が……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101060:002d",
+  "slots": [
+   45
+  ],
+  "offset": 897,
+  "jp": "「何か言った？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101060:002f",
+  "slots": [
+   47
+  ],
+  "offset": 918,
+  "jp": "「何でもねえよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

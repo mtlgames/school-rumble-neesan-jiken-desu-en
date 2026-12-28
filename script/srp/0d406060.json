@@ -1,0 +1,320 @@
+[
+ {
+  "id": "0d406060:0000",
+  "slots": [
+   0,
+   16,
+   38,
+   41,
+   42
+  ],
+  "offset": 0,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「あれ……沢近？\nまだウロウロしていたのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406060:0002",
+  "slots": [
+   2,
+   8,
+   18,
+   22,
+   26,
+   30,
+   32,
+   36
+  ],
+  "offset": 61,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 70,
+  "jp": "「あ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406060:0004",
+  "slots": [
+   4,
+   10,
+   14
+  ],
+  "offset": 85,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 94,
+  "jp": "「やあ、沢近君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406060:0006",
+  "slots": [
+   6,
+   12,
+   20,
+   24,
+   28,
+   34
+  ],
+  "offset": 117,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 126,
+  "jp": "「……アンタ、帰ったんじゃなかったのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 173,
+  "jp": "「み、美琴こそ……約束とやらはどうしたのよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 224,
+  "jp": "「約束？　何のことだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 253,
+  "jp": "「その……ちょっと、いろいろあってね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 296,
+  "jp": "「そうか……。ま、周防が約束を無碍にするようなヤツ\nではないことは、僕が一番よく知っているからな。野暮\nな詮索はせんよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 419,
+  "jp": "「やっべーぇ……すっかり忘れてた……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 462,
+  "jp": "「で、どうなのよ？　例のスパイスは見つかったの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 517,
+  "jp": "「あ、ああ……それが、なかなか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 558,
+  "jp": "「そ、そう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406060:0019",
+  "slots": [
+   25
+  ],
+  "offset": 579,
+  "jp": "「どうして今更そんなこと訊くんだ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406060:001b",
+  "slots": [
+   27
+  ],
+  "offset": 624,
+  "jp": "「あのね、美琴……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406060:001d",
+  "slots": [
+   29
+  ],
+  "offset": 649,
+  "jp": "「何だよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406060:001f",
+  "slots": [
+   31
+  ],
+  "offset": 666,
+  "jp": "「その……さっきは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406060:0021",
+  "slots": [
+   33
+  ],
+  "offset": 695,
+  "jp": "「さっきは、ごめんなさいっ。\n私、あなたに八つ当たりしちゃったわ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406060:0023",
+  "slots": [
+   35
+  ],
+  "offset": 769,
+  "jp": "「え……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406060:0025",
+  "slots": [
+   37
+  ],
+  "offset": 786,
+  "jp": "「私、ちょっとイライラしていて……それで、あなたに\n愚痴っちゃったの。あの後、天満にも当たっちゃったん\nだけど、そんな自分がだんだんイヤになってきて……。\nホントっ、ごめんなさい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406060:0027",
+  "slots": [
+   39
+  ],
+  "offset": 970,
+  "jp": "「驚いたなぁ……。\n沢近のヤツが、こんなに素直に謝るなんて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406060:0028",
+  "slots": [
+   40
+  ],
+  "offset": 1038,
+  "jp": "あっさり許す\n少し意地悪を言う\nすっかり忘れていた{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

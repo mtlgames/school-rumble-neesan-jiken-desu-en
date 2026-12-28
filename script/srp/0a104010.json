@@ -1,0 +1,670 @@
+[
+ {
+  "id": "0a104010:0000",
+  "slots": [
+   0,
+   94,
+   95
+  ],
+  "offset": 0,
+  "jp": "カレリンに聞き込み",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:0001",
+  "slots": [
+   1,
+   5,
+   7,
+   9,
+   15,
+   19,
+   25,
+   29,
+   33,
+   39,
+   43,
+   49,
+   53,
+   57,
+   61,
+   67,
+   71,
+   75,
+   77,
+   79,
+   81,
+   85,
+   91
+  ],
+  "offset": 19,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 28,
+  "jp": "「お～っ、やってる、やってる」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:0003",
+  "slots": [
+   3,
+   11,
+   17,
+   21,
+   35,
+   45,
+   59,
+   73,
+   83,
+   87
+  ],
+  "offset": 63,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 72,
+  "jp": "「夏休みだってのに、ご苦労なこった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 113,
+  "jp": "「誰か話の聞けそうな人はいないかな～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 156,
+  "jp": "「えっと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 175,
+  "jp": "「あ、いたいた！\nお～い、カレリ～ン！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 219,
+  "jp": "「なにぃーーーっ！！！　カ、カレリンだと！\nオリンピック三連覇の記録を持つ、あの人類最強の男が\nここにいるっていうのか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:000d",
+  "slots": [
+   13,
+   23,
+   27,
+   31,
+   37,
+   41,
+   47,
+   51,
+   55,
+   69,
+   89
+  ],
+  "offset": 344,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 353,
+  "jp": "「塚本さん……。\n部員の前でその呼び方はちょっと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 411,
+  "jp": "「カレリン、練習中にゴメンね。\nちょっと聞きたいことがあるの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 481,
+  "jp": "「だぁーっ、カレリンって、コイツのことかよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 530,
+  "jp": "「どうしたの播磨君？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 557,
+  "jp": "「な、なんでもねぇぜ……。\n気にしないで聞き込みを続けてくれ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 627,
+  "jp": "「？？？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 642,
+  "jp": "「カレリン、今日怪しい人を見かけなかった？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 691,
+  "jp": "「怪しい人？　う～ん、どうかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 732,
+  "jp": "「どんな些細なことでもいいの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 767,
+  "jp": "「何かあったんですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 796,
+  "jp": "「実は、烏丸君が教室で……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 829,
+  "jp": "「何者かに襲われた……。\n俺と塚本は烏丸を襲った犯人を捜してるんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 901,
+  "jp": "「この学校でそんなことが？\nなんだか怖いです……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 955,
+  "jp": "「うん、わたしもまだ信じられないよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:002a",
+  "slots": [
+   42
+  ],
+  "offset": 1000,
+  "jp": "「あ、そういえば……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:002c",
+  "slots": [
+   44
+  ],
+  "offset": 1027,
+  "jp": "「何か思い出したの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:002e",
+  "slots": [
+   46
+  ],
+  "offset": 1054,
+  "jp": "「怪しいヤツを見たのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:0030",
+  "slots": [
+   48
+  ],
+  "offset": 1085,
+  "jp": "「いえ……烏丸さんのことなんですけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:0032",
+  "slots": [
+   50
+  ],
+  "offset": 1132,
+  "jp": "「烏丸君がどうしたの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:0034",
+  "slots": [
+   52
+  ],
+  "offset": 1161,
+  "jp": "「たしか、あれは朝練の時だと思うんだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:0036",
+  "slots": [
+   54
+  ],
+  "offset": 1212,
+  "jp": "「うんうん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:0038",
+  "slots": [
+   56
+  ],
+  "offset": 1229,
+  "jp": "「体育館の前を通り過ぎるのを見たような……。\nあ、でもこんな情報、役に立ちませんよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:003a",
+  "slots": [
+   58
+  ],
+  "offset": 1319,
+  "jp": "「そんなことないよ、これは重要な証言だわ。\n烏丸君、少なくとも朝はまだ無事だったんだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:003c",
+  "slots": [
+   60
+  ],
+  "offset": 1413,
+  "jp": "「でもよ、朝っぱらから学校に何の用があったんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:003e",
+  "slots": [
+   62
+  ],
+  "offset": 1466,
+  "jp": "「う～～～ん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:003f",
+  "slots": [
+   63,
+   65
+  ],
+  "offset": 1485,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:0040",
+  "slots": [
+   64
+  ],
+  "offset": 1496,
+  "jp": "「早朝から学校に来る理由……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:0042",
+  "slots": [
+   66
+  ],
+  "offset": 1531,
+  "jp": "「それも夏休みの早朝……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:0044",
+  "slots": [
+   68
+  ],
+  "offset": 1562,
+  "jp": "「…………そうか、そうだわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:0046",
+  "slots": [
+   70
+  ],
+  "offset": 1597,
+  "jp": "「何か分かったんですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:0048",
+  "slots": [
+   72
+  ],
+  "offset": 1628,
+  "jp": "「ええ、謎は全て解けたわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:004a",
+  "slots": [
+   74
+  ],
+  "offset": 1659,
+  "jp": "「ホントか塚本！　俺にはさっぱり分からねえ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:004c",
+  "slots": [
+   76
+  ],
+  "offset": 1708,
+  "jp": "「ふっふっふっ……。\nさすれば教えてしんぜよう、ワトソン君」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:004e",
+  "slots": [
+   78
+  ],
+  "offset": 1772,
+  "jp": "「事件の真相はこうよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:0050",
+  "slots": [
+   80
+  ],
+  "offset": 1801,
+  "jp": "「早朝の学校……。\nそして夏休み……。\nヒントは全て揃っていたの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:0052",
+  "slots": [
+   82
+  ],
+  "offset": 1874,
+  "jp": "「烏丸君は何故、朝早くから学校に来ていたのか……。\nそれはズバリ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:0054",
+  "slots": [
+   84
+  ],
+  "offset": 1948,
+  "jp": "「……ゴクリ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:0056",
+  "slots": [
+   86
+  ],
+  "offset": 1967,
+  "jp": "「ラジオ体操をしに来ていたからよ！！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:0058",
+  "slots": [
+   88
+  ],
+  "offset": 2012,
+  "jp": "「は……？？？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:005a",
+  "slots": [
+   90
+  ],
+  "offset": 2033,
+  "jp": "「ラジオ体操？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:005c",
+  "slots": [
+   92
+  ],
+  "offset": 2054,
+  "jp": "「そうよ！\n夏休みの朝に学校でやることといったら、ラジオ体操し\nかないわ。どう、この名推理！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104010:005d",
+  "slots": [
+   93
+  ],
+  "offset": 2151,
+  "jp": "播磨君に感想を聞く\nカレリンに感想を聞く\n自画自賛する{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

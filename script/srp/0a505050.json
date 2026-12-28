@@ -1,0 +1,239 @@
+[
+ {
+  "id": "0a505050:0000",
+  "slots": [
+   0,
+   6,
+   8,
+   14,
+   16,
+   18,
+   26
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「よくわかんないけど、やっぱり同一犯だ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505050:0002",
+  "slots": [
+   2,
+   12,
+   22
+  ],
+  "offset": 56,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 65,
+  "jp": "「よくわかんないって、おまえ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505050:0004",
+  "slots": [
+   4,
+   24
+  ],
+  "offset": 104,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 113,
+  "jp": "「全然じっくり考えてないわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 148,
+  "jp": "「だってさぁ～、やっぱりおかしいよ！\nみんなスパイスまみれにされちゃうんだよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 232,
+  "jp": "「これは絶対スパイスにこだわってる誰かの犯行よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505050:000a",
+  "slots": [
+   10
+  ],
+  "offset": 287,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 296,
+  "jp": "「スパイスにこだわってるといえば……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 339,
+  "jp": "「烏丸か？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 356,
+  "jp": "「ハッ！　烏丸君！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 383,
+  "jp": "「……なわけないじゃない！\n烏丸君は被害者なのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 439,
+  "jp": "「きっと他にもいるのよ！　隠れスパイスマニアが！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505050:0014",
+  "slots": [
+   20
+  ],
+  "offset": 494,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 503,
+  "jp": "「スパイスマニアねぇ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 534,
+  "jp": "「スパイスマニアかどうかは置いといて……\n同一犯の可能性は高いよな、確かに」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 614,
+  "jp": "「そうね、この状況ではどー考えても\n同一犯と思うわよね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 678,
+  "jp": "「うん、どー考えても同一犯だよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

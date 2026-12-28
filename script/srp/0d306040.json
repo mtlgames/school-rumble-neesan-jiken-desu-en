@@ -1,0 +1,161 @@
+[
+ {
+  "id": "0d306040:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「とにかく、よく調べてくれよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306040:0002",
+  "slots": [
+   2,
+   6,
+   10
+  ],
+  "offset": 44,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 53,
+  "jp": "「調べるって……何を？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306040:0004",
+  "slots": [
+   4
+  ],
+  "offset": 82,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 91,
+  "jp": "「そりゃ、死体でしょう。今鳥君の……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 134,
+  "jp": "「ひえ～っ、し、死体ぃ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306040:0008",
+  "slots": [
+   8,
+   12
+  ],
+  "offset": 167,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 176,
+  "jp": "「落ち着け、落ち着くんだ、塚本！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 215,
+  "jp": "「死体だって～っ、怖いよー、八雲ぉ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 258,
+  "jp": "「ダメなのか、俺じゃダメなのか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306040:000e",
+  "slots": [
+   14
+  ],
+  "offset": 299,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 308,
+  "jp": "「まぁ、まて、みんな。\nそもそも、そこに倒れている今鳥が\n死体であるということでさえ、\nまだ確認されていないじゃないか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

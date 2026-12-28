@@ -1,0 +1,193 @@
+[
+ {
+  "id": "0a108070:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   16,
+   20,
+   24
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「これは偶然の犯行ね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108070:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   18,
+   22
+  ],
+  "offset": 36,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 45,
+  "jp": "「偶然の犯行？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 66,
+  "jp": "「そう。偶然、うちの教室の前を通りかかった犯人が、\n偶然持っていた毒を使って烏丸君を襲ったのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 166,
+  "jp": "「めちゃくちゃだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 191,
+  "jp": "「本当、めちゃくちゃな世の中だわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 230,
+  "jp": "「いや、そうじゃなくて、推理が」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 267,
+  "jp": "「わたしの推理に何か問題でも？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 304,
+  "jp": "「問題だらけだろ。偶然毒を持ってるようなヤツって、\nどんなヤツだよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 376,
+  "jp": "「それが分かれば事件解決なんだけどね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 423,
+  "jp": "「そんなヤツいねえって。大体、偶然通りかかったヤツ\nが犯人だったら、さっき言ってた２－Ｃの関係者が怪し\nいって推理がどうでもよくなっちまうだろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 570,
+  "jp": "「あ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 581,
+  "jp": "「これは最初から烏丸を狙った計画的犯行なんじゃねえ\nか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 643,
+  "jp": "「そうね。そうよ。これは計画的犯行よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

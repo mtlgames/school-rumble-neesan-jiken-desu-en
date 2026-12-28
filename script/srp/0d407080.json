@@ -1,0 +1,100 @@
+[
+ {
+  "id": "0d407080:0000",
+  "slots": [
+   0,
+   4
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「今鳥に電話……だけは絶対にイヤだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407080:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 52,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 61,
+  "jp": "「そんなに力強く拒否せんでも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 100,
+  "jp": "「だって、とことんイヤなんだもん！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 143,
+  "jp": "「分かった、分かった。今鳥には僕が連絡しよう。\nお前は沢近君にでも連絡しろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407080:0008",
+  "slots": [
+   8
+  ],
+  "offset": 223,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 232,
+  "jp": "「姉さんのケータイに番号が登録してあると思いま\nすから……高野先輩には私が連絡します」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

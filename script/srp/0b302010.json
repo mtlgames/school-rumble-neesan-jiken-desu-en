@@ -1,0 +1,581 @@
+[
+ {
+  "id": "0b302010:0000",
+  "slots": [
+   0,
+   82,
+   83
+  ],
+  "offset": 0,
+  "jp": "置いてきぼりな俺",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:0001",
+  "slots": [
+   1,
+   17,
+   19,
+   23,
+   25,
+   27,
+   39,
+   43,
+   47,
+   49
+  ],
+  "offset": 17,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 26,
+  "jp": "「ほら見て、播磨君……！\nすっごくいい眺めだよね～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:0003",
+  "slots": [
+   3,
+   21,
+   29,
+   33,
+   35,
+   37,
+   41,
+   53,
+   55,
+   57,
+   59,
+   61,
+   65,
+   67,
+   73,
+   77
+  ],
+  "offset": 82,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 91,
+  "jp": "「あ、ああ……そーだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:0005",
+  "slots": [
+   5,
+   7,
+   9,
+   11,
+   13,
+   15,
+   31,
+   45,
+   51,
+   63,
+   69,
+   71,
+   75,
+   79
+  ],
+  "offset": 120,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 131,
+  "jp": "「おっ……？\n気が付いてみれば、まわりに誰もいねぇ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 191,
+  "jp": "「まあ、眺めの良さ以外は特に何もねーし、\n高さ的に危険な香りがプンプンするしな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 275,
+  "jp": "「人が近づこうとしないってのも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 316,
+  "jp": "「はっ！？　ま、まさか……！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 353,
+  "jp": "「今日の天満ちゃん、やけに強引だと思やぁ……\n人気のないところに俺を誘ったのか……！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 445,
+  "jp": "「そうだ……それですべての説明がつくぜ！\n泳げもしないのに、\nダイビングなんて言い出したのもな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 546,
+  "jp": "「播磨君……実はわたし、\nダイビングがしたくて\nここに来たワケじゃないの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 623,
+  "jp": "「播磨君とね……二人きりになりたくて……。\nその……迷惑だったかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 697,
+  "jp": "「迷惑なワケねーだろ！\n俺だって、お前と二人だけで……よぉ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 765,
+  "jp": "「よかった……♪\nわたし、男の子をこんな風に誘ったことないから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 837,
+  "jp": "「播磨君……伝わってるかな……？\nこの、ドキドキする気持ち……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 905,
+  "jp": "「これはみんな、播磨君への想いなんだよ？\nこの想い……受け止めてくれる……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 987,
+  "jp": "「ああ、バッチ来いだぜ……塚本！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 1028,
+  "jp": "「………………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 1049,
+  "jp": "「あれっ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 1070,
+  "jp": "「おーい、塚本さーん……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 1103,
+  "jp": "「俺……いつから一人に……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 1138,
+  "jp": "「播磨くーーーん！\nこっちだよ、こっち！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:002a",
+  "slots": [
+   42
+  ],
+  "offset": 1184,
+  "jp": "「えっ……？\nどこだ……塚本……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:002c",
+  "slots": [
+   44
+  ],
+  "offset": 1224,
+  "jp": "「うわ～～～っ！\nこうしてみると、やっぱりたっか～い！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:002e",
+  "slots": [
+   46
+  ],
+  "offset": 1284,
+  "jp": "「うおっ！？\n天満ちゃん、いつの間に崖っぷちに！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:0030",
+  "slots": [
+   48
+  ],
+  "offset": 1340,
+  "jp": "「それじゃ、いっくよーーーっ♪」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:0032",
+  "slots": [
+   50
+  ],
+  "offset": 1377,
+  "jp": "「え～～～い！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:0034",
+  "slots": [
+   52
+  ],
+  "offset": 1400,
+  "jp": "「おいおい天満ちゃん……。\n君には躊躇って言葉がないのかよ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:0036",
+  "slots": [
+   54
+  ],
+  "offset": 1470,
+  "jp": "「待ってろよ。\n俺もすぐに続くからな……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:0038",
+  "slots": [
+   56
+  ],
+  "offset": 1518,
+  "jp": "「……って、高っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:003a",
+  "slots": [
+   58
+  ],
+  "offset": 1545,
+  "jp": "「天満ちゃん……。アンタ、すげェよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:003c",
+  "slots": [
+   60
+  ],
+  "offset": 1590,
+  "jp": "「ま、いざってコトもあるし……\nここで待機するのもアリだよな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:003e",
+  "slots": [
+   62
+  ],
+  "offset": 1656,
+  "jp": "「ちょっと時間掛かりすぎだぜ……。\nまだ浮いてこないぞ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:0040",
+  "slots": [
+   64
+  ],
+  "offset": 1718,
+  "jp": "「……ん？\n誰か浮かんできたが……あれは天満ちゃんか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:0042",
+  "slots": [
+   66
+  ],
+  "offset": 1778,
+  "jp": "「…………！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:0044",
+  "slots": [
+   68
+  ],
+  "offset": 1799,
+  "jp": "「おいおい……ありゃヤバいぜ。\nカンペキに気を失ってるみてぇだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:0046",
+  "slots": [
+   70
+  ],
+  "offset": 1871,
+  "jp": "「クソッ……やっぱ止めるべきだった。\nまともに泳げねぇ天満ちゃんに、\nあんな無謀なマネさせるなんてよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:0048",
+  "slots": [
+   72
+  ],
+  "offset": 1978,
+  "jp": "「だが、後悔は後回しだ……。\n待ってろよ！　いま助けにいくぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:004a",
+  "slots": [
+   74
+  ],
+  "offset": 2046,
+  "jp": "「うぉりゃーーーっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:004c",
+  "slots": [
+   76
+  ],
+  "offset": 2075,
+  "jp": "「天満ちゃんは……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:004e",
+  "slots": [
+   78
+  ],
+  "offset": 2102,
+  "jp": "「……あそこか！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:0050",
+  "slots": [
+   80
+  ],
+  "offset": 2127,
+  "jp": "「この状況は、一刻を争うぜ……。\n早く天満ちゃんを、近くの砂浜に引き上げねぇと」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302010:0051",
+  "slots": [
+   81
+  ],
+  "offset": 2211,
+  "jp": "がむしゃらに泳ぐ\nアザラシを呼び出す\n必殺技で波を起こす{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

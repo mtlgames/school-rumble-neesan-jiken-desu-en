@@ -1,0 +1,154 @@
+[
+ {
+  "id": "0f101040:0000",
+  "slots": [
+   0,
+   2,
+   12,
+   18
+  ],
+  "offset": 0,
+  "jp": "【サラ★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「はっ！　心なしか八雲が沈んでいるように見える！\nきっと私よりも遅かったことを気にしているのね！\n大したことじゃないのに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 140,
+  "jp": "「なんか、面白いことを言って\n八雲を笑わせてみようかな……よし、やってみよう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101040:0004",
+  "slots": [
+   4,
+   6,
+   10,
+   16
+  ],
+  "offset": 224,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 233,
+  "jp": "「……そんな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 256,
+  "jp": "「そんな気にすることナイアガラ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101040:0008",
+  "slots": [
+   8,
+   14
+  ],
+  "offset": 295,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101040:0009",
+  "slots": [
+   9,
+   11
+  ],
+  "offset": 304,
+  "jp": "「…………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 321,
+  "jp": "「……やっぱり無茶だったかしら……\n私のキャラじゃないわよね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 391,
+  "jp": "「……サラ、ありがとう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 424,
+  "jp": "「う、うん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 445,
+  "jp": "「日本の言葉、分不相応って意味を\n初めて体感した気がする……ま、いっか。\n八雲の気持ちが少しは晴れたみたいだから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

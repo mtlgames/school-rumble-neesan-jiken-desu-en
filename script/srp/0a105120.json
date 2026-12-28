@@ -1,0 +1,139 @@
+[
+ {
+  "id": "0a105120:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105120:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「最初は谷先生に話を聞いてみよっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105120:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 50,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105120:0003",
+  "slots": [
+   3
+  ],
+  "offset": 59,
+  "jp": "「役に立つのか？\nいつもボーッとしてるようなヤツだぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105120:0005",
+  "slots": [
+   5
+  ],
+  "offset": 117,
+  "jp": "「２－Ｃの担任だもん。\nわたしたちの知らない烏丸君の情報を持ってるかも」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105120:0007",
+  "slots": [
+   7
+  ],
+  "offset": 193,
+  "jp": "「過大評価だと思うけどな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105120:0009",
+  "slots": [
+   9
+  ],
+  "offset": 228,
+  "jp": "「じゃあ、他に有力な情報を持ってそうな先生は？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105120:000a",
+  "slots": [
+   10,
+   14
+  ],
+  "offset": 281,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105120:000b",
+  "slots": [
+   11
+  ],
+  "offset": 288,
+  "jp": "「笹倉先生は？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105120:000d",
+  "slots": [
+   13
+  ],
+  "offset": 309,
+  "jp": "「笹倉先生か……どこに行けば会えるかな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105120:000f",
+  "slots": [
+   15
+  ],
+  "offset": 354,
+  "jp": "「たぶん、美術室にいると思うよ。\n個展が近いらしいし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,319 @@
+[
+ {
+  "id": "0a105080:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   16,
+   20,
+   24,
+   28,
+   32,
+   36
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ねえねえ、播磨君はどれが一番おいしいと思う？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105080:0002",
+  "slots": [
+   2,
+   6,
+   14,
+   18,
+   22,
+   26,
+   30,
+   34,
+   40
+  ],
+  "offset": 62,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 71,
+  "jp": "「そいつは難問だな……だが、俺が食うとしたら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 126,
+  "jp": "「……したら？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 147,
+  "jp": "「モンブランだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 168,
+  "jp": "「じゃあ、わたしもモンブラン！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105080:000a",
+  "slots": [
+   10
+  ],
+  "offset": 205,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 214,
+  "jp": "「姉さんと播磨さんはモンブランですね。\nはい……どうぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 274,
+  "jp": "「さんきゅー、八雲」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 299,
+  "jp": "「悪いな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105080:0011",
+  "slots": [
+   17
+  ],
+  "offset": 314,
+  "jp": "「うん、おいし～い。\n播磨君に選んでもらって正解だったよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105080:0013",
+  "slots": [
+   19
+  ],
+  "offset": 376,
+  "jp": "「なーに、これぐれーのことだったら、\nいつでも聞いてくれよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105080:0015",
+  "slots": [
+   21
+  ],
+  "offset": 440,
+  "jp": "「あ、播磨君、ほっぺにクリームついてるよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105080:0017",
+  "slots": [
+   23
+  ],
+  "offset": 487,
+  "jp": "「いけね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105080:0019",
+  "slots": [
+   25
+  ],
+  "offset": 502,
+  "jp": "「わたしが取ってあげるね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105080:001b",
+  "slots": [
+   27
+  ],
+  "offset": 533,
+  "jp": "「！！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105080:001d",
+  "slots": [
+   29
+  ],
+  "offset": 548,
+  "jp": "「動かないでね…………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105080:001f",
+  "slots": [
+   31
+  ],
+  "offset": 577,
+  "jp": "「お、おう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105080:0021",
+  "slots": [
+   33
+  ],
+  "offset": 598,
+  "jp": "「……はい、取れたよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105080:0023",
+  "slots": [
+   35
+  ],
+  "offset": 625,
+  "jp": "「あ、あ、ありがとうよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105080:0025",
+  "slots": [
+   37
+  ],
+  "offset": 658,
+  "jp": "「どういたしまして」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105080:0026",
+  "slots": [
+   38
+  ],
+  "offset": 683,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105080:0027",
+  "slots": [
+   39
+  ],
+  "offset": 690,
+  "jp": "「播磨君、顔が真っ赤よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105080:0029",
+  "slots": [
+   41
+  ],
+  "offset": 719,
+  "jp": "「う、うるせー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

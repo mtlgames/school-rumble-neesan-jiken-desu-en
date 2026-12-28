@@ -1,0 +1,230 @@
+[
+ {
+  "id": "0b108040:0000",
+  "slots": [
+   0,
+   4,
+   6,
+   12,
+   20,
+   22,
+   26
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「塚本、この絵を見ろ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108040:0002",
+  "slots": [
+   2,
+   14,
+   16,
+   18,
+   24,
+   28
+  ],
+  "offset": 38,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 47,
+  "jp": "「……？\nこれって、笹倉先生の……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 87,
+  "jp": "「俺に絵の善し悪しは分からねーが、\nこの絵がすげェってことだけは分かるぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 165,
+  "jp": "「これを完成させるには、\n何度も失敗を繰り返しただろうってこともな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108040:0008",
+  "slots": [
+   8,
+   10
+  ],
+  "offset": 237,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 248,
+  "jp": "「ああ、俺には分かるぜ。\n描いては破り、破いてはまた描くを繰り返し……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 324,
+  "jp": "「それでも、漫画を描くことはやめられねぇ！\nこの胸に湧き上がる衝動があるかぎりな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 412,
+  "jp": "「だから塚本も、一度や二度の失敗で……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 457,
+  "jp": "「あっ、思い出した！\nこの絵ってたしか、\n笹倉先生がササッと描いたやつだよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 538,
+  "jp": "「あれはすごかったよ～！\n美術の授業中に描き上げちゃうんだもん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 606,
+  "jp": "「播磨君にも見せたかった……\nって、どうしたの、急に暗い顔して？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 676,
+  "jp": "「いや……なんでもねぇ。\n軽く実力差を思い知らされただけだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 744,
+  "jp": "「ところで塚本、さっきのハナシだけどよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108040:0019",
+  "slots": [
+   25
+  ],
+  "offset": 793,
+  "jp": "「ありがとう……播磨君」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108040:001b",
+  "slots": [
+   27
+  ],
+  "offset": 822,
+  "jp": "「えっ……？　ありがとうって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b108040:001d",
+  "slots": [
+   29
+  ],
+  "offset": 861,
+  "jp": "「わたし、もう大丈夫だよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

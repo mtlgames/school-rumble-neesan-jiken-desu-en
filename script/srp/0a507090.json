@@ -1,0 +1,486 @@
+[
+ {
+  "id": "0a507090:0000",
+  "slots": [
+   0,
+   14,
+   20,
+   30,
+   34,
+   44,
+   48,
+   52,
+   60
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「今鳥君がおごってくれるよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:0002",
+  "slots": [
+   2,
+   6,
+   8,
+   12,
+   18,
+   24,
+   36,
+   58
+  ],
+  "offset": 44,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 53,
+  "jp": "「え？　オレ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:0004",
+  "slots": [
+   4,
+   26,
+   32,
+   40,
+   50,
+   54
+  ],
+  "offset": 78,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 87,
+  "jp": "「いーじゃねーか、おごってやんなよ今鳥！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 134,
+  "jp": "「仕方ないねぇ、君たちは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 169,
+  "jp": "「まぁ、今日はハーレムデートってことだし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:000a",
+  "slots": [
+   10,
+   28,
+   38,
+   42,
+   64
+  ],
+  "offset": 220,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 227,
+  "jp": "「君の心の中だけね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 252,
+  "jp": "「みんなにおごってやるよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 283,
+  "jp": "「え～！　ほんとー！？\n今鳥君、太っ腹～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:0010",
+  "slots": [
+   16,
+   22,
+   46,
+   56,
+   62
+  ],
+  "offset": 331,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 340,
+  "jp": "「さっすが、今鳥君ね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:0013",
+  "slots": [
+   19
+  ],
+  "offset": 369,
+  "jp": "「ほら、みんな好きなの選べよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:0015",
+  "slots": [
+   21
+  ],
+  "offset": 404,
+  "jp": "「じゃあわたしはねぇ、ん～と……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:0017",
+  "slots": [
+   23
+  ],
+  "offset": 443,
+  "jp": "「ちょっと天満、私が先よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:0019",
+  "slots": [
+   25
+  ],
+  "offset": 476,
+  "jp": "「ほら、美コちんと高野も選びなよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:001b",
+  "slots": [
+   27
+  ],
+  "offset": 515,
+  "jp": "「あたしはいいよ、小銭あるし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:001d",
+  "slots": [
+   29
+  ],
+  "offset": 550,
+  "jp": "「私も借りは作りたくないから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:001f",
+  "slots": [
+   31
+  ],
+  "offset": 589,
+  "jp": "「きゃあっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:0021",
+  "slots": [
+   33
+  ],
+  "offset": 610,
+  "jp": "「どうした！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:0023",
+  "slots": [
+   35
+  ],
+  "offset": 631,
+  "jp": "「当たった！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:0025",
+  "slots": [
+   37
+  ],
+  "offset": 652,
+  "jp": "「うっそ！　ラッキ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:0027",
+  "slots": [
+   39
+  ],
+  "offset": 679,
+  "jp": "「じゃあ、コーラ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:0029",
+  "slots": [
+   41
+  ],
+  "offset": 702,
+  "jp": "「結局おごってもらうのかよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:002b",
+  "slots": [
+   43
+  ],
+  "offset": 737,
+  "jp": "「これはおごりじゃないよ、当たりよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:002d",
+  "slots": [
+   45
+  ],
+  "offset": 778,
+  "jp": "「わかった。晶ちゃんはコーラね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:002f",
+  "slots": [
+   47
+  ],
+  "offset": 817,
+  "jp": "「あら？　まだ当たりのランプがついてるわよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:0031",
+  "slots": [
+   49
+  ],
+  "offset": 868,
+  "jp": "「押してみよっか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:0033",
+  "slots": [
+   51
+  ],
+  "offset": 895,
+  "jp": "「出た！　まだランプついてるぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:0035",
+  "slots": [
+   53
+  ],
+  "offset": 934,
+  "jp": "「押してみる！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:0037",
+  "slots": [
+   55
+  ],
+  "offset": 955,
+  "jp": "「まだだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:0039",
+  "slots": [
+   57
+  ],
+  "offset": 972,
+  "jp": "「まだよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:003b",
+  "slots": [
+   59
+  ],
+  "offset": 989,
+  "jp": "「すっげぇ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:003d",
+  "slots": [
+   61
+  ],
+  "offset": 1008,
+  "jp": "「あ……止まっちゃった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:003f",
+  "slots": [
+   63
+  ],
+  "offset": 1041,
+  "jp": "「充分よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507090:0041",
+  "slots": [
+   65
+  ],
+  "offset": 1058,
+  "jp": "「止まってよかったわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

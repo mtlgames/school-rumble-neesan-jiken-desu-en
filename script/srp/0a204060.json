@@ -1,0 +1,241 @@
+[
+ {
+  "id": "0a204060:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   20
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「じゃあ、愛理ちゃん、一緒に烏丸君を捜そっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204060:0002",
+  "slots": [
+   2,
+   6,
+   12,
+   16,
+   24
+  ],
+  "offset": 60,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 69,
+  "jp": "「えっ、私？　私は一人でいいわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 106,
+  "jp": "「えーっ、どうして？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 133,
+  "jp": "「足手まといはいらないもの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 166,
+  "jp": "「がーーーん、愛理ちゃん、ヒドイ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204060:000a",
+  "slots": [
+   10,
+   14,
+   18,
+   22,
+   26
+  ],
+  "offset": 205,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 214,
+  "jp": "「キツイな沢近。もうちょっとオブラートに包めよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 267,
+  "jp": "「そんなこと言うなら、\n美琴が天満と組めばいいでしょ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 325,
+  "jp": "「なっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 340,
+  "jp": "「あら、ヤなの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 363,
+  "jp": "「バ、バカ言うなよ。\nいいぜ、あたしが塚本と組むよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 419,
+  "jp": "「美コちゃんよろしくね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 448,
+  "jp": "「お、おお……よろしくな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204060:0019",
+  "slots": [
+   25
+  ],
+  "offset": 479,
+  "jp": "「さすが美琴、頼りになるわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204060:001b",
+  "slots": [
+   27
+  ],
+  "offset": 512,
+  "jp": "「ま、まかせろよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204060:001c",
+  "slots": [
+   28
+  ],
+  "offset": 539,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204060:001d",
+  "slots": [
+   29
+  ],
+  "offset": 546,
+  "jp": "「顔が引きつってるよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

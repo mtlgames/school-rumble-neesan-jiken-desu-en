@@ -1,0 +1,50 @@
+[
+ {
+  "id": "0d403060:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「よし、分かった！\nそんなに言うなら相手になってやる！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403060:0002",
+  "slots": [
+   2
+  ],
+  "offset": 71,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 80,
+  "jp": "「それでこそ、周防さん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

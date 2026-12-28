@@ -1,0 +1,139 @@
+[
+ {
+  "id": "0e110090:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「は……花井先輩！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110090:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14
+  ],
+  "offset": 36,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 45,
+  "jp": "「八雲く──っ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110090:0004",
+  "slots": [
+   4,
+   8,
+   12
+  ],
+  "offset": 68,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 77,
+  "jp": "「どこ見てやがる──！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 108,
+  "jp": "「何っ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 125,
+  "jp": "「いくぞ！　播拳龍襲──っ！！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 164,
+  "jp": "「ぬおっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 183,
+  "jp": "「おう。もうおしまいか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 214,
+  "jp": "「笑止……これくらいの攻撃で勝てると思ったか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

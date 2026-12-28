@@ -1,0 +1,152 @@
+[
+ {
+  "id": "0e505010:0000",
+  "slots": [
+   0,
+   16,
+   17
+  ],
+  "offset": 0,
+  "jp": "播磨さん発見",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505010:0001",
+  "slots": [
+   1,
+   3,
+   5,
+   7,
+   13
+  ],
+  "offset": 13,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 22,
+  "jp": "「播磨さん……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 45,
+  "jp": "「こ、これは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 68,
+  "jp": "「ま、まさか……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 93,
+  "jp": "「は、播磨さん！　しっかりしてください！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505010:0009",
+  "slots": [
+   9
+  ],
+  "offset": 140,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 149,
+  "jp": "「う………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505010:000b",
+  "slots": [
+   11
+  ],
+  "offset": 166,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 177,
+  "jp": "「よかった……意識はあるみたい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 218,
+  "jp": "「でも……どうして播磨さんが姉さんの部屋に……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505010:000f",
+  "slots": [
+   15
+  ],
+  "offset": 271,
+  "jp": "机を見る\n播磨さんを見る\n床を見る{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

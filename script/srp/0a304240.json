@@ -1,0 +1,126 @@
+[
+ {
+  "id": "0a304240:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304240:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「塚本っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304240:0002",
+  "slots": [
+   2,
+   6,
+   8
+  ],
+  "offset": 26,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304240:0003",
+  "slots": [
+   3
+  ],
+  "offset": 35,
+  "jp": "「八雲、行くわよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304240:0004",
+  "slots": [
+   4,
+   10,
+   12
+  ],
+  "offset": 60,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304240:0005",
+  "slots": [
+   5
+  ],
+  "offset": 69,
+  "jp": "「はいっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304240:0007",
+  "slots": [
+   7
+  ],
+  "offset": 86,
+  "jp": "「くらえ！　必殺アタック前のトスッ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304240:0009",
+  "slots": [
+   9
+  ],
+  "offset": 129,
+  "jp": "「八雲、スパイク！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304240:000b",
+  "slots": [
+   11
+  ],
+  "offset": 154,
+  "jp": "「はっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304240:000d",
+  "slots": [
+   13
+  ],
+  "offset": 169,
+  "jp": "「やぁっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

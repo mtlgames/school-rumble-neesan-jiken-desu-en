@@ -1,0 +1,334 @@
+[
+ {
+  "id": "0a403090:0000",
+  "slots": [
+   0,
+   2,
+   6,
+   10,
+   14,
+   20,
+   24,
+   28,
+   32,
+   36,
+   42
+  ],
+  "offset": 0,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 7,
+  "jp": "「簡単なことよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 28,
+  "jp": "「カレーライスはカレー付きのライス、ライスカレーは\nライス付きのカレーってこと」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403090:0004",
+  "slots": [
+   4,
+   8,
+   12,
+   16,
+   18,
+   22,
+   26,
+   30,
+   34,
+   40,
+   44
+  ],
+  "offset": 112,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 121,
+  "jp": "「ん？　それってつまり……どゆこと？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 164,
+  "jp": "「主役が違うのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 187,
+  "jp": "「主役？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 202,
+  "jp": "「カレー付きのライスって言われれば、主役はライスで\nしょ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 264,
+  "jp": "「じゃあ、ライス付きのカレーなら主役はカレーなんだ\nね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 326,
+  "jp": "「そうね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 341,
+  "jp": "「でも……それなら違いは言い方だけなの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403090:0013",
+  "slots": [
+   19
+  ],
+  "offset": 388,
+  "jp": "「それとも心意気だけの違い？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403090:0015",
+  "slots": [
+   21
+  ],
+  "offset": 423,
+  "jp": "「量が違うのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403090:0017",
+  "slots": [
+   23
+  ],
+  "offset": 444,
+  "jp": "「量？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403090:0019",
+  "slots": [
+   25
+  ],
+  "offset": 457,
+  "jp": "「当然、主役のほうが多い」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403090:001b",
+  "slots": [
+   27
+  ],
+  "offset": 488,
+  "jp": "「そっか、ならカレーライスはご飯が多くて、ライスカ\nレーはカレーが多いのね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403090:001d",
+  "slots": [
+   29
+  ],
+  "offset": 570,
+  "jp": "「そういうことよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403090:001f",
+  "slots": [
+   31
+  ],
+  "offset": 593,
+  "jp": "「でもそれって……\n片方食べただけじゃわかんないよね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403090:0021",
+  "slots": [
+   33
+  ],
+  "offset": 653,
+  "jp": "「あの店のは違いが微妙だから、両方注文して見比べな\nいと分からないのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403090:0023",
+  "slots": [
+   35
+  ],
+  "offset": 729,
+  "jp": "「へえ～！\n晶ちゃんて物知りなんだね～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403090:0025",
+  "slots": [
+   37
+  ],
+  "offset": 775,
+  "jp": "「でも、つまんないことよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403090:0026",
+  "slots": [
+   38
+  ],
+  "offset": 806,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403090:0027",
+  "slots": [
+   39
+  ],
+  "offset": 817,
+  "jp": "「ン？　でも、そんなこと知ってるってことは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403090:0029",
+  "slots": [
+   41
+  ],
+  "offset": 870,
+  "jp": "「晶ちゃん、もしかして両方注文して確かめたの！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403090:002b",
+  "slots": [
+   43
+  ],
+  "offset": 925,
+  "jp": "「まぁね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403090:002d",
+  "slots": [
+   45
+  ],
+  "offset": 940,
+  "jp": "「意外……\nだけどなんか親近感もてて嬉しいかも！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

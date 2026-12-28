@@ -1,0 +1,204 @@
+[
+ {
+  "id": "0a206130:0000",
+  "slots": [
+   0,
+   10,
+   18,
+   22
+  ],
+  "offset": 0,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206130:0001",
+  "slots": [
+   1
+  ],
+  "offset": 7,
+  "jp": "「愛理が手掛かりを見つけてくれてるといいんだけど」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206130:0002",
+  "slots": [
+   2,
+   6,
+   12,
+   16,
+   24
+  ],
+  "offset": 62,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206130:0003",
+  "slots": [
+   3
+  ],
+  "offset": 71,
+  "jp": "「もうそれだけが頼りだよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206130:0004",
+  "slots": [
+   4,
+   8,
+   14,
+   20
+  ],
+  "offset": 106,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206130:0005",
+  "slots": [
+   5
+  ],
+  "offset": 115,
+  "jp": "「おまたせ……。\n沢近と駅前で合流することにしたよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206130:0007",
+  "slots": [
+   7
+  ],
+  "offset": 171,
+  "jp": "「愛理ちゃん、何か分かったって？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206130:0009",
+  "slots": [
+   9
+  ],
+  "offset": 210,
+  "jp": "「さあな……。\nただ、誰か男と一緒みたいだったぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206130:000b",
+  "slots": [
+   11
+  ],
+  "offset": 264,
+  "jp": "「誰かな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206130:000d",
+  "slots": [
+   13
+  ],
+  "offset": 281,
+  "jp": "「もしかして……烏丸君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206130:000f",
+  "slots": [
+   15
+  ],
+  "offset": 312,
+  "jp": "「どうかな、分からないけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206130:0011",
+  "slots": [
+   17
+  ],
+  "offset": 349,
+  "jp": "「じゃあ、早く駅前に行って確かめよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206130:0013",
+  "slots": [
+   19
+  ],
+  "offset": 392,
+  "jp": "「あ……今鳥君はどうする？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206130:0015",
+  "slots": [
+   21
+  ],
+  "offset": 425,
+  "jp": "「そのまま道に寝かしといてやれ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206130:0017",
+  "slots": [
+   23
+  ],
+  "offset": 462,
+  "jp": "「そうね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206130:0019",
+  "slots": [
+   25
+  ],
+  "offset": 477,
+  "jp": "「二人とも、早く行くよ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,137 @@
+[
+ {
+  "id": "0d601020:0000",
+  "slots": [
+   0,
+   4,
+   8
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「どうして、花井が容疑者から外れるんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601020:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 56,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 65,
+  "jp": "「失敬な！　この僕が犯罪などに走るわけがなかろう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 120,
+  "jp": "「そんなの、分かんねーだろ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 155,
+  "jp": "「では、周防は僕が犯人だと言いたいのか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 204,
+  "jp": "「そうじゃねーけどさ。\n塚本が容疑者から外した理由が知りたいだけだよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601020:000a",
+  "slots": [
+   10
+  ],
+  "offset": 278,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 287,
+  "jp": "「花井君は、烏丸君を襲った犯人じゃないわっ。\nだって、花井君には悪だくみなんてできないもの。\nつまり、烏丸君に知られて困ることがない。\n動機がないってことね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601020:000c",
+  "slots": [
+   12
+  ],
+  "offset": 447,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 458,
+  "jp": "「それ……理由になってねーよ、塚本……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

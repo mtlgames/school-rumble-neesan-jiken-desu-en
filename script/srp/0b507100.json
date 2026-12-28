@@ -1,0 +1,139 @@
+[
+ {
+  "id": "0b507100:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   14
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「それから、姉さんのことをよろしくお願いします」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507100:0002",
+  "slots": [
+   2,
+   6,
+   12
+  ],
+  "offset": 62,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 71,
+  "jp": "「妹さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 90,
+  "jp": "「は、はいっ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 115,
+  "jp": "「いまの言葉、もう一度聞かせてもらえないか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 166,
+  "jp": "「あの……\n姉さんのことをよろしくお願いします……ですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507100:000a",
+  "slots": [
+   10
+  ],
+  "offset": 230,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507100:000b",
+  "slots": [
+   11
+  ],
+  "offset": 241,
+  "jp": "「姉のことをよろしく……。\nあぁ……なんて甘美な響きなんだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507100:000d",
+  "slots": [
+   13
+  ],
+  "offset": 307,
+  "jp": "「よろしく頼まれたぜ、妹さん！\nじゃ、アディオス！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507100:000f",
+  "slots": [
+   15
+  ],
+  "offset": 363,
+  "jp": "「アディオス……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

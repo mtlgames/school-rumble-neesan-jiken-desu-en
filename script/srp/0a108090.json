@@ -1,0 +1,206 @@
+[
+ {
+  "id": "0a108090:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   16,
+   20,
+   24
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「播磨君はどう思う？　この事件の動機について」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108090:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   18,
+   22,
+   26
+  ],
+  "offset": 60,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 69,
+  "jp": "「そうだな……。\n計画的な犯行ってことは、烏丸はよっぽど相手に恨まれ\nていたってことだよな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 164,
+  "jp": "「でも、殺意が生まれるほど恨まれるようなことを烏丸\n君がしたなんて信じられないよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 254,
+  "jp": "「ああ、おかしな野郎だったが、悪いヤツじゃなかった\nからな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 322,
+  "jp": "「意外と犯人の動機は些細なことがキッカケなのかもし\nれない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 386,
+  "jp": "「例えば？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 403,
+  "jp": "「えーっと、足を踏んだとか、肩がぶつかったとか…」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 458,
+  "jp": "「それぐらいじゃ、殺人計画なんて立てないだろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 509,
+  "jp": "「やっぱり……そうだよね。\nう～ん、もう少し材料がないと推理のしようがないよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108090:0013",
+  "slots": [
+   19
+  ],
+  "offset": 591,
+  "jp": "「何か手掛かりがあればな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108090:0015",
+  "slots": [
+   21
+  ],
+  "offset": 626,
+  "jp": "「手掛かりか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108090:0017",
+  "slots": [
+   23
+  ],
+  "offset": 649,
+  "jp": "「どうする？　また聞き込みするか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108090:0019",
+  "slots": [
+   25
+  ],
+  "offset": 690,
+  "jp": "「……２－Ｃの教室に戻ろう。\n行き詰った時は原点に帰る。捜査の基本は現場百辺よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a108090:001b",
+  "slots": [
+   27
+  ],
+  "offset": 774,
+  "jp": "「そうだな。もう一度現場で何か手掛かり探そうぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

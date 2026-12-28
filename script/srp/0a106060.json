@@ -1,0 +1,152 @@
+[
+ {
+  "id": "0a106060:0000",
+  "slots": [
+   0,
+   4,
+   12,
+   16
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「どう、先生。完璧な推理でしょ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106060:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14
+  ],
+  "offset": 46,
+  "jp": "【姉ヶ崎】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 57,
+  "jp": "「う～ん、でも、宿題を見せるの断わられたくらいで\n相手を襲うかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 129,
+  "jp": "「襲わないですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 154,
+  "jp": "「ちょっと無理があるんじゃないかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106060:0008",
+  "slots": [
+   8
+  ],
+  "offset": 197,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 206,
+  "jp": "「だよな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 221,
+  "jp": "「それに他の人に知られたくないから早朝の教室に呼び\n出したっていうのもおかしいと思うの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 313,
+  "jp": "「そうかな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 330,
+  "jp": "「だって、それなら直接、烏丸くんの家に借りに行けば\nいいだけの話しだし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 406,
+  "jp": "「あ、そっか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

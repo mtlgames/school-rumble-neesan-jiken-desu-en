@@ -1,0 +1,241 @@
+[
+ {
+  "id": "0c505100:0000",
+  "slots": [
+   0,
+   10,
+   12,
+   18,
+   24
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「それはやっぱり……\n天満が倒れたカレーショップじゃない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505100:0002",
+  "slots": [
+   2,
+   16
+  ],
+  "offset": 73,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 82,
+  "jp": "「うん。あたしもそー思うな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505100:0004",
+  "slots": [
+   4,
+   6,
+   14,
+   22,
+   26
+  ],
+  "offset": 117,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 126,
+  "jp": "「だよねぇ！\n播磨君はカレースパイスが欲しかった。\nそこで、つい出来心で……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 207,
+  "jp": "「おお～っ、我ながら完璧な推理ね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505100:0008",
+  "slots": [
+   8,
+   20,
+   28
+  ],
+  "offset": 248,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 255,
+  "jp": "「そのカレー屋に播磨君がいた理由は？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505100:000b",
+  "slots": [
+   11
+  ],
+  "offset": 298,
+  "jp": "「えっと……\nヒゲは普通にカレーを食べたくて、偶然\nそのカレー屋に行ったんじゃないかしら」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505100:000d",
+  "slots": [
+   13
+  ],
+  "offset": 391,
+  "jp": "「そしたら、他と違う味のカレーが出てきた。\nヒゲは事件の手掛かりになると思って\nどうにかしてスパイスを手に入れた……\nって言うのは、どう？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505100:000f",
+  "slots": [
+   15
+  ],
+  "offset": 533,
+  "jp": "「あ……愛理ちゃんの推理のほうが\nホントっぽい。とほほ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505100:0011",
+  "slots": [
+   17
+  ],
+  "offset": 595,
+  "jp": "「いい線じゃねーか？　沢近もやるなァ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505100:0013",
+  "slots": [
+   19
+  ],
+  "offset": 638,
+  "jp": "「そのカレー屋さんで倒れた天満を\nヒゲがおぶって帰ったんでしょ？\nそのコトとも、つじつまが合うわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505100:0015",
+  "slots": [
+   21
+  ],
+  "offset": 739,
+  "jp": "「どうかしら。\n今の話だと天満と播磨君は、ほぼ同時に\n同じ店内にいたことになるでしょ。\n天満は播磨君に気付いたの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505100:0017",
+  "slots": [
+   23
+  ],
+  "offset": 857,
+  "jp": "「ええっと、それは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505100:0019",
+  "slots": [
+   25
+  ],
+  "offset": 886,
+  "jp": "「カレーを食べるのに夢中だったんじゃない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505100:001b",
+  "slots": [
+   27
+  ],
+  "offset": 935,
+  "jp": "「あ、そーよ！　お腹も頭の中も\nカレーでイッパイだったもん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505100:001d",
+  "slots": [
+   29
+  ],
+  "offset": 1001,
+  "jp": "「……なるほど」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

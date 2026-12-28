@@ -1,0 +1,228 @@
+[
+ {
+  "id": "0c203040:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   12
+  ],
+  "offset": 0,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「でも……天満の話がほんとなら……\n私が見たのは烏丸君じゃなかったのかも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 93,
+  "jp": "「まぁ死んだりはしてないにしても……\nぐったり倒れてた人が、あんなにテクテク\n歩けるかしら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 192,
+  "jp": "「……すれ違っただけだもんね。\n後ろ姿が烏丸君に似てるだけかも知れないし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203040:0006",
+  "slots": [
+   6,
+   18,
+   26
+  ],
+  "offset": 270,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 279,
+  "jp": "「沢近、なに考え込んでんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203040:0008",
+  "slots": [
+   8,
+   14,
+   20,
+   24
+  ],
+  "offset": 314,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 323,
+  "jp": "「えっ……ううん、何でもない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203040:000a",
+  "slots": [
+   10,
+   16,
+   22
+  ],
+  "offset": 358,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 367,
+  "jp": "「愛理ちゃん、\n今はどんな小さな手掛かりでも欲しいの。\n楽しいはずの夏休みなのに、ごめんね～っ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 466,
+  "jp": "「……手掛かり……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 493,
+  "jp": "「ねぇ天満……\n役に立つかどうか分からないけど\n聞きたい？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 556,
+  "jp": "「え！？　なになに！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 585,
+  "jp": "「なにか知ってんのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 614,
+  "jp": "「見たのよ。烏丸君」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 639,
+  "jp": "「……えぇぇぇーっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203040:0019",
+  "slots": [
+   25
+  ],
+  "offset": 668,
+  "jp": "「ただし、すれ違っただけなのよ。\nＹＡＧＡＭＩ銀座で、さっきね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c203040:001b",
+  "slots": [
+   27
+  ],
+  "offset": 740,
+  "jp": "「おいおい……どーいうことだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

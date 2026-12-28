@@ -1,0 +1,256 @@
+[
+ {
+  "id": "0d305020:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   18,
+   22,
+   26
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「あのさ、今鳥」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305020:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   20,
+   24,
+   28,
+   32
+  ],
+  "offset": 30,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 39,
+  "jp": "「なになに、美コちん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 68,
+  "jp": "「その……悪かったな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 95,
+  "jp": "「へ？　何のこと？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 120,
+  "jp": "「だから……そのタンコブをさ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 159,
+  "jp": "「タンコブ、こぶこぶ、こぶとりじいさん～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 206,
+  "jp": "「人の話、聞く気あんのか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 241,
+  "jp": "「きゃー、殴られるぅ～っ、タンコブ増えちゃう～っ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305020:0010",
+  "slots": [
+   16,
+   30
+  ],
+  "offset": 296,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 307,
+  "jp": "「面白がられてるのか、あたし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 346,
+  "jp": "「とにかく！\nつい、乱暴なことしちゃって悪かったよ、ごめん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 412,
+  "jp": "「……ホントに悪いと思ってる？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305020:0017",
+  "slots": [
+   23
+  ],
+  "offset": 449,
+  "jp": "「うん、すまなかった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305020:0019",
+  "slots": [
+   25
+  ],
+  "offset": 476,
+  "jp": "「ホントにホントに？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305020:001b",
+  "slots": [
+   27
+  ],
+  "offset": 503,
+  "jp": "「だから、謝ってるだろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305020:001d",
+  "slots": [
+   29
+  ],
+  "offset": 532,
+  "jp": "「うーーーーーーーーん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305020:001f",
+  "slots": [
+   31
+  ],
+  "offset": 565,
+  "jp": "「な、何、真剣に考えてんだ、こいつ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305020:0021",
+  "slots": [
+   33
+  ],
+  "offset": 608,
+  "jp": "「じゃあ、お詫びの印に、そのムネを……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

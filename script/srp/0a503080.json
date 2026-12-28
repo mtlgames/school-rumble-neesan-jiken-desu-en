@@ -1,0 +1,375 @@
+[
+ {
+  "id": "0a503080:0000",
+  "slots": [
+   0,
+   16,
+   18,
+   20,
+   22,
+   32,
+   41,
+   42
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「犯人はこの中にいる！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503080:0002",
+  "slots": [
+   2,
+   24
+  ],
+  "offset": 40,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 49,
+  "jp": "「なんだと！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503080:0004",
+  "slots": [
+   4,
+   26
+  ],
+  "offset": 70,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 79,
+  "jp": "「姉さん……！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503080:0006",
+  "slots": [
+   6,
+   28
+  ],
+  "offset": 102,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 111,
+  "jp": "「まさか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503080:0008",
+  "slots": [
+   8,
+   30
+  ],
+  "offset": 128,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 137,
+  "jp": "「私たちの……！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503080:000a",
+  "slots": [
+   10
+  ],
+  "offset": 162,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 169,
+  "jp": "「この中に……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503080:000c",
+  "slots": [
+   12
+  ],
+  "offset": 190,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 199,
+  "jp": "「犯人がいるって……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503080:000e",
+  "slots": [
+   14
+  ],
+  "offset": 228,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 237,
+  "jp": "「そう言うのか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503080:0011",
+  "slots": [
+   17
+  ],
+  "offset": 262,
+  "jp": "「そうよ！　それしか考えられない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503080:0013",
+  "slots": [
+   19
+  ],
+  "offset": 303,
+  "jp": "「だって犯人は、２－Ｃの教室で怪しまれずに\n烏丸君を待ち伏せする事ができ、\n烏丸君の事件に模して\n今鳥君を倒す事ができる人物！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503080:0015",
+  "slots": [
+   21
+  ],
+  "offset": 433,
+  "jp": "「そして、わたしがカレー職人を捜していることを\n知っている人物なのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503080:0017",
+  "slots": [
+   23
+  ],
+  "offset": 509,
+  "jp": "「その条件を満たすのは、ここにいる人たちだけよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503080:0019",
+  "slots": [
+   25
+  ],
+  "offset": 564,
+  "jp": "「見事な推理だぜ、塚本！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503080:001b",
+  "slots": [
+   27
+  ],
+  "offset": 595,
+  "jp": "「姉さんにしては、まっとうな推理だけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503080:001d",
+  "slots": [
+   29
+  ],
+  "offset": 644,
+  "jp": "「聞きずてならねぇな！　一緒に捜してやってんのに\n犯人にされちゃあ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503080:001f",
+  "slots": [
+   31
+  ],
+  "offset": 716,
+  "jp": "「そうね、じゃあこの中の誰が犯人だって言うのよ。\nちゃんと説明してもらおうじゃない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503080:0021",
+  "slots": [
+   33
+  ],
+  "offset": 806,
+  "jp": "「それは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503080:0022",
+  "slots": [
+   34,
+   36,
+   38
+  ],
+  "offset": 825,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503080:0023",
+  "slots": [
+   35
+  ],
+  "offset": 836,
+  "jp": "「まだ特定まではしていなかったんだけど……\nでも答えないとすごくマズそう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503080:0025",
+  "slots": [
+   37
+  ],
+  "offset": 916,
+  "jp": "「でもこの中に犯人がいることは間違いないのよ！\nてことは、この中でいちばん怪しい人よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503080:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1008,
+  "jp": "「この中でいちばん怪しい人といえば……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503080:0028",
+  "slots": [
+   40
+  ],
+  "offset": 1053,
+  "jp": "犯人は今鳥君だ！\n犯人は花井君だ！\n犯人は晶ちゃんだ！{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

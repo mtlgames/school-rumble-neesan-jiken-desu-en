@@ -1,0 +1,176 @@
+[
+ {
+  "id": "0c503030:0000",
+  "slots": [
+   0,
+   4,
+   10,
+   14,
+   18
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「……ねえ。\n晶は今の、どー思う？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503030:0002",
+  "slots": [
+   2,
+   8,
+   12
+  ],
+  "offset": 49,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 56,
+  "jp": "「ん、どうして私に訊くの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 89,
+  "jp": "「どーしてって……そりゃー晶なら\n天満より冷静に分析できそうだなーって\n思ったから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503030:0006",
+  "slots": [
+   6
+  ],
+  "offset": 180,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 191,
+  "jp": "「……なんで私が答えてんのよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 230,
+  "jp": "「それはそうかも知れないけど……\n少しでも情報を持ってる方が有利よ。\n私は何も知らないから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 329,
+  "jp": "「あぅ……そっか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 356,
+  "jp": "「今までの天満の推理、当たってないとは\n言い切れないし……部分部分では\n核心に迫ってるかも知れないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 461,
+  "jp": "「……言われてみると……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503030:0010",
+  "slots": [
+   16
+  ],
+  "offset": 492,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 501,
+  "jp": "「ホラそこ！　おしゃべりしない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 540,
+  "jp": "「あっ……ごめん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

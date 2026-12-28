@@ -1,0 +1,191 @@
+[
+ {
+  "id": "0b105080:0000",
+  "slots": [
+   0,
+   4,
+   6,
+   12,
+   20,
+   22
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「悪いのは俺だ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105080:0002",
+  "slots": [
+   2,
+   10,
+   18
+  ],
+  "offset": 32,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 41,
+  "jp": "「播磨君……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 62,
+  "jp": "「あいつのそばの席に座ってた俺が、\nもう少し気を遣っていれば……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 132,
+  "jp": "「すまねぇ、烏丸！\n恨むなら、俺を恨みやがれ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105080:0008",
+  "slots": [
+   8,
+   14,
+   16
+  ],
+  "offset": 184,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 195,
+  "jp": "「って、なに言ってんだ、俺！？\n天満ちゃんを励ますためとはいえ、\n心にもねぇことを……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 286,
+  "jp": "「ありがとう……。\n播磨君って、優しいんだね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 336,
+  "jp": "「あ……いや……。\nそんなこたぁねェけどよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 388,
+  "jp": "「おっ！？\nよく分からんが、なにやら好感触だぞ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105080:0011",
+  "slots": [
+   17
+  ],
+  "offset": 442,
+  "jp": "「感謝するぜ、烏丸。\n記憶にはないが、お前はたぶんいい奴だ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105080:0013",
+  "slots": [
+   19
+  ],
+  "offset": 506,
+  "jp": "「でも、知らなかったな。\n播磨君と烏丸君が、\nそんなに仲良しだったなんて！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105080:0015",
+  "slots": [
+   21
+  ],
+  "offset": 585,
+  "jp": "「ま、まぁな。\n烏丸は俺にとって、心の友ってヤツさ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105080:0017",
+  "slots": [
+   23
+  ],
+  "offset": 641,
+  "jp": "「だから、俺には分かるぜ。\nきっとあいつは、塚本が悪いだなんて\n思ってないはずだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

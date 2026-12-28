@@ -1,0 +1,176 @@
+[
+ {
+  "id": "0a107070:0000",
+  "slots": [
+   0,
+   6,
+   10,
+   16,
+   19
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「いえ、なんでもないです」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107070:0002",
+  "slots": [
+   2
+  ],
+  "offset": 40,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 49,
+  "jp": "「そう、こっちの話だ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107070:0004",
+  "slots": [
+   4,
+   8,
+   12
+  ],
+  "offset": 76,
+  "jp": "【絃子】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 85,
+  "jp": "「ふ～ん……。\nさてと、私が監督してやるから、今から教室に戻って補\n習を始めようか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 172,
+  "jp": "「えーっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 189,
+  "jp": "「今日はそのために貴重な夏休みを一日つぶして、わざ\nわざ登校して来たんだろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 269,
+  "jp": "「それは……そうですけど」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 300,
+  "jp": "「なら、公式の一つも覚えて帰らなきゃ、もったいない\nだろう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107070:000e",
+  "slots": [
+   14
+  ],
+  "offset": 364,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 375,
+  "jp": "「もう、それどころじゃないのに……。\n何とかごまかしてここから逃げ出さないと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 461,
+  "jp": "「あ、あの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107070:0012",
+  "slots": [
+   18
+  ],
+  "offset": 482,
+  "jp": "言い訳をする\n播磨君に任せる{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

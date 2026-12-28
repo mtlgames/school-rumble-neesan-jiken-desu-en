@@ -1,0 +1,566 @@
+[
+ {
+  "id": "0e109080:0000",
+  "slots": [
+   0,
+   10,
+   14,
+   20,
+   38,
+   58,
+   62,
+   66,
+   70,
+   79
+  ],
+  "offset": 0,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 7,
+  "jp": "「……お待たせ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:0002",
+  "slots": [
+   2,
+   8,
+   12,
+   16,
+   18,
+   22,
+   24,
+   28,
+   32,
+   34,
+   40,
+   42,
+   46,
+   48,
+   54,
+   74
+  ],
+  "offset": 28,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 37,
+  "jp": "「ずいぶんと時間がかかったな……って、おい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:0004",
+  "slots": [
+   4,
+   60,
+   68,
+   72
+  ],
+  "offset": 88,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 97,
+  "jp": "「ど、どうも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:0006",
+  "slots": [
+   6,
+   30,
+   36,
+   44,
+   50
+  ],
+  "offset": 120,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 129,
+  "jp": "「はい、まだまだありますよぉ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 164,
+  "jp": "「な、何なんだ、この茶碗の数は！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 203,
+  "jp": "「二次試験はこの茶の中から、八雲のいれたお茶\nを選んで当ててもらう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 275,
+  "jp": "「ぬ、ぬわにぃ～っ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 304,
+  "jp": "「どうした花井君。乗り越える壁が高いほど、男は燃\nえるものじゃなかったのかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:0011",
+  "slots": [
+   17
+  ],
+  "offset": 388,
+  "jp": "「ぐぬぬ……しかし、この数は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:0013",
+  "slots": [
+   19
+  ],
+  "offset": 427,
+  "jp": "「よかろう！　僕の八雲君への思いを遂げるためにも\nこの試練、見事乗り切ってみせる」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:0015",
+  "slots": [
+   21
+  ],
+  "offset": 513,
+  "jp": "「……健闘を祈る」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:0017",
+  "slots": [
+   23
+  ],
+  "offset": 536,
+  "jp": "「では行くぞ──！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:0019",
+  "slots": [
+   25,
+   33
+  ],
+  "offset": 563,
+  "jp": "「んぐ、んぐ、んぐ……ぷはーっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:001a",
+  "slots": [
+   26,
+   52,
+   56,
+   64,
+   76
+  ],
+  "offset": 602,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:001b",
+  "slots": [
+   27
+  ],
+  "offset": 613,
+  "jp": "「あんなに勢いよく飲んで、味がわかるのかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:001d",
+  "slots": [
+   29
+  ],
+  "offset": 664,
+  "jp": "「サラ君！　次！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:001f",
+  "slots": [
+   31
+  ],
+  "offset": 687,
+  "jp": "「えっ……は、はい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:0023",
+  "slots": [
+   35
+  ],
+  "offset": 714,
+  "jp": "「サラ君、どんどん持ってきたまえ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:0025",
+  "slots": [
+   37
+  ],
+  "offset": 755,
+  "jp": "「わ、わかりましたぁ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:0027",
+  "slots": [
+   39
+  ],
+  "offset": 784,
+  "jp": "「まるでわんこそばだな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:0029",
+  "slots": [
+   41
+  ],
+  "offset": 817,
+  "jp": "「んぐ、んぐ、んぐ、んぐ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:002b",
+  "slots": [
+   43
+  ],
+  "offset": 852,
+  "jp": "「ぷっふぁあああっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:002d",
+  "slots": [
+   45
+  ],
+  "offset": 879,
+  "jp": "「ほれぼれするような飲みっぷりですね、花井先輩！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:002f",
+  "slots": [
+   47
+  ],
+  "offset": 934,
+  "jp": "「ふははは、そうか！　理由はわからんが、なんだか\n無性に気分がいいのだ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1014,
+  "jp": "「さあ、どんどん持ってきたまえ、サラ君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1061,
+  "jp": "「はい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1076,
+  "jp": "「……あれ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1095,
+  "jp": "「いやあ、何なのだろうな、このフワフワと宙に浮く\nような不思議な感覚は……あは、あははは～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1191,
+  "jp": "「なんだか花井先輩の様子がおかしい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:003b",
+  "slots": [
+   59
+  ],
+  "offset": 1236,
+  "jp": "「………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:003d",
+  "slots": [
+   61
+  ],
+  "offset": 1251,
+  "jp": "「高野先輩、お茶になにかいれたんですか……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:003f",
+  "slots": [
+   63
+  ],
+  "offset": 1302,
+  "jp": "「安心しなさい。なにもいれてないから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:0041",
+  "slots": [
+   65
+  ],
+  "offset": 1345,
+  "jp": "「よかった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:0043",
+  "slots": [
+   67
+  ],
+  "offset": 1366,
+  "jp": "「それにしても、インドベラマッチャ地方の幻の茶葉が\nこんなにも効くとは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:0045",
+  "slots": [
+   69
+  ],
+  "offset": 1446,
+  "jp": "「……えっ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:0047",
+  "slots": [
+   71
+  ],
+  "offset": 1465,
+  "jp": "「どうやら人によってその効果はまちまちということ\nらしいな……奥が深い」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:0049",
+  "slots": [
+   73
+  ],
+  "offset": 1541,
+  "jp": "「せ、先輩！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:004b",
+  "slots": [
+   75
+  ],
+  "offset": 1562,
+  "jp": "「あは、あはは、あはっ♪　意味もなく、楽しいなぁ～♪」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:004d",
+  "slots": [
+   77
+  ],
+  "offset": 1621,
+  "jp": "「たいへん……早く止めないと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109080:004e",
+  "slots": [
+   78
+  ],
+  "offset": 1660,
+  "jp": "花井先輩を止める\nこのままにしておく{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

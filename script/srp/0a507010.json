@@ -1,0 +1,442 @@
+[
+ {
+  "id": "0a507010:0000",
+  "slots": [
+   0,
+   54
+  ],
+  "offset": 0,
+  "jp": "花井君の尾行開始",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:0001",
+  "slots": [
+   1,
+   17,
+   51
+  ],
+  "offset": 17,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 26,
+  "jp": "「とりあえず、この矢神坂から尾行開始してみようよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:0003",
+  "slots": [
+   3,
+   7
+  ],
+  "offset": 81,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 90,
+  "jp": "「夏休みだっていうのに地味に近所の散歩か……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:0005",
+  "slots": [
+   5,
+   11
+  ],
+  "offset": 141,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 150,
+  "jp": "「デートだと思えばいいじゃん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 187,
+  "jp": "「思わない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:0009",
+  "slots": [
+   9,
+   21,
+   29,
+   43
+  ],
+  "offset": 204,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 211,
+  "jp": "「今鳥君にはハーレムデートね、\n女の子４人に囲まれて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 269,
+  "jp": "「ハハッ、やっべ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:000d",
+  "slots": [
+   13,
+   23,
+   27,
+   35,
+   39,
+   45
+  ],
+  "offset": 294,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 303,
+  "jp": "「まったく、幸せモノね～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:000f",
+  "slots": [
+   15,
+   19,
+   25,
+   31,
+   33,
+   37,
+   41,
+   47
+  ],
+  "offset": 334,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 343,
+  "jp": "「君たち、それはどうでもいいのだが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 388,
+  "jp": "「ん？　どうしたの、花井君？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 423,
+  "jp": "「なんで八雲君がいないんだあ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 460,
+  "jp": "「ついに気づいてしまったね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 493,
+  "jp": "「バレてないと思ったのにね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 530,
+  "jp": "「バレるに決まっているだろう！\n僕は可能な限り、八雲君を瞳の中に\nキャッチする事ばかりを考えて生きているのだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 645,
+  "jp": "「けっこーつまんないことばかり考えて生きてるのね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 700,
+  "jp": "「そんな気はしてたけどね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 731,
+  "jp": "「これでは……\nこれでは僕がおとりをやる意味がないぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 791,
+  "jp": "「犯人を締め上げる勇姿を\n八雲君に見てもらえないのでは……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 857,
+  "jp": "「それに、よく考えたら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 890,
+  "jp": "「ン？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 903,
+  "jp": "「家に二人きり……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:002a",
+  "slots": [
+   42
+  ],
+  "offset": 928,
+  "jp": "「そ、そうだあ！！　ダメだぁ、そんなのは！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:002c",
+  "slots": [
+   44
+  ],
+  "offset": 977,
+  "jp": "「播磨君、気絶してるのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:002e",
+  "slots": [
+   46
+  ],
+  "offset": 1008,
+  "jp": "「でも、じきに目覚めるわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:0030",
+  "slots": [
+   48
+  ],
+  "offset": 1041,
+  "jp": "「すぐに引き返すぞ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1070,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:0032",
+  "slots": [
+   50
+  ],
+  "offset": 1081,
+  "jp": "「たいへん！\nなんとか花井君を静めて捜査を続けないと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:0034",
+  "slots": [
+   52
+  ],
+  "offset": 1143,
+  "jp": "「花井君、心配しなくても大丈夫だよ！\n八雲は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507010:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1197,
+  "jp": "期待してると言っていたよ\nすぐに来ると言っていたよ{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

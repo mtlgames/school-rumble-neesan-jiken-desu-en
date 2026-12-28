@@ -1,0 +1,128 @@
+[
+ {
+  "id": "0a206030:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「実は今鳥君、晶ちゃんにナンパされてるところだった\nりして……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206030:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14
+  ],
+  "offset": 77,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 86,
+  "jp": "「逆だろ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 103,
+  "jp": "「でも、今まで、今鳥君から晶ちゃんに声をかけてると\nころって、見たことないような気がするけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 205,
+  "jp": "「そう言われてみると、確かにないな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 250,
+  "jp": "「でしょ。貴重なツーショットだわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 289,
+  "jp": "「どうする？\nこのまま見なかったことにして、別のところに聞き込み\nしに行くか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 372,
+  "jp": "「ううん。もしかしたら、晶ちゃんが烏丸君の新情報を\nどこかでキャッチしてきたかもしれないし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 468,
+  "jp": "「じゃあ……合流するか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,34 @@
+[
+ {
+  "id": "boot:045754",
+  "offset": 284500,
+  "base": 284500,
+  "refs": [
+   88396,
+   89052
+  ],
+  "encoding": "cp932",
+  "max": 35,
+  "jp": "{C:80} %02d 　　 　　　　　(NO DATA)",
+  "box": "save_slot",
+  "en": "",
+  "status": "keep",
+  "notes": ""
+ },
+ {
+  "id": "boot:045778",
+  "offset": 284536,
+  "base": 284536,
+  "refs": [
+   88544,
+   88568
+  ],
+  "encoding": "cp932",
+  "max": 55,
+  "jp": "{C:80} %02d 　　 Chapter%d   %4d{slash}%02d{slash}%02d    %02d:%02d",
+  "box": "save_slot",
+  "en": "",
+  "status": "keep",
+  "notes": ""
+ }
+]

@@ -1,0 +1,284 @@
+[
+ {
+  "id": "0a503090:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   10,
+   14,
+   16,
+   20,
+   22,
+   24,
+   30,
+   34,
+   38
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「犯人は今鳥君よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503090:0002",
+  "slots": [
+   2,
+   6,
+   12,
+   18,
+   26,
+   28,
+   32,
+   36
+  ],
+  "offset": 34,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 43,
+  "jp": "「ええ～～～～！？　オレ～～～～！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 86,
+  "jp": "「そうよ、今鳥君！　あなたは限りなく怪しいのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 141,
+  "jp": "「そんなぁ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 160,
+  "jp": "「……今鳥君……\nわたしにはすべてお見通しよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 212,
+  "jp": "「あなたは烏丸君のカレーが美味しいことが\n妬ましかった！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 274,
+  "jp": "「へっ？　なんだそれ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 303,
+  "jp": "「意味が分からないふりしてごまかしたってだめよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 358,
+  "jp": "「あなたは烏丸君のカレーの人気が出ることを恐れた！\nなぜかって、それは美味しいカレーに女の子たちが\n夢中になってしまうからよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503090:0013",
+  "slots": [
+   19
+  ],
+  "offset": 489,
+  "jp": "「いいじゃん、食べ物が美味しけりゃ\nデートも盛りあがるっしょ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503090:0015",
+  "slots": [
+   21
+  ],
+  "offset": 555,
+  "jp": "「そう、最初はそう思うの……しか～し！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503090:0017",
+  "slots": [
+   23
+  ],
+  "offset": 600,
+  "jp": "「あなたは気づいてしまった！\nせっかくデートに誘っても、相手の女の子は\n烏丸君のカレーを食べた途端、今鳥君なんか\n眼中になくなってしまう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503090:0019",
+  "slots": [
+   25
+  ],
+  "offset": 742,
+  "jp": "「それに嫉妬したのね！\nどう？　何か反論できる！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503090:001b",
+  "slots": [
+   27
+  ],
+  "offset": 798,
+  "jp": "「なぁぁ～？　なんだぁ？　そのヘンテコな推理は」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503090:001d",
+  "slots": [
+   29
+  ],
+  "offset": 851,
+  "jp": "「よくそんなこと思いついたな……\n逆に感心するぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503090:001f",
+  "slots": [
+   31
+  ],
+  "offset": 905,
+  "jp": "「え……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503090:0021",
+  "slots": [
+   33
+  ],
+  "offset": 922,
+  "jp": "「だいたいオレだって、被害者になったんだかんね～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503090:0023",
+  "slots": [
+   35
+  ],
+  "offset": 977,
+  "jp": "「あそっか……そうだった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503090:0025",
+  "slots": [
+   37
+  ],
+  "offset": 1012,
+  "jp": "「カンベンしてよ、もー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503090:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1041,
+  "jp": "「今鳥君、ごめん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

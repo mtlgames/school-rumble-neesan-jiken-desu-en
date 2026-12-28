@@ -1,0 +1,139 @@
+[
+ {
+  "id": "0e110080:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「は……播磨さん！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110080:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14
+  ],
+  "offset": 36,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 45,
+  "jp": "「──っ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110080:0004",
+  "slots": [
+   4,
+   8,
+   12
+  ],
+  "offset": 62,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 71,
+  "jp": "「隙アリ──！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 94,
+  "jp": "「ちぃぃぃっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 117,
+  "jp": "「吠えろ！　奥義・百花虎撃──っ！！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 162,
+  "jp": "「ぬおおっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 183,
+  "jp": "「勝負の最中によそ見とは……僕も舐められたものだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 240,
+  "jp": "「へっ……それぐらいのハンデをやらないと、勝負に\nならないからな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

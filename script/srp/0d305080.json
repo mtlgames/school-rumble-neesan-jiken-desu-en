@@ -1,0 +1,243 @@
+[
+ {
+  "id": "0d305080:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   16,
+   20,
+   28
+  ],
+  "offset": 0,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「美～コちんっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305080:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   18,
+   22
+  ],
+  "offset": 30,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 41,
+  "jp": "「うるせーんだよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 68,
+  "jp": "「ねぇねぇ、美コちーんったらぁ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 109,
+  "jp": "「も～、しつこいなぁ……\nこうなりゃトコトン無視してやるっきゃないか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 185,
+  "jp": "「あれぇ？　オレの声、聞こえないの？\nじゃ、聞こえるように、もっとそばに寄って……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 273,
+  "jp": "「近寄るな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 292,
+  "jp": "「へへへっ、美コちーん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 321,
+  "jp": "「寄るなと言うのに！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305080:0011",
+  "slots": [
+   17
+  ],
+  "offset": 348,
+  "jp": "「一緒にカレー食べよっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305080:0013",
+  "slots": [
+   19
+  ],
+  "offset": 377,
+  "jp": "「ベタベタするんじゃねーってば！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305080:0015",
+  "slots": [
+   21
+  ],
+  "offset": 416,
+  "jp": "「美コちんのムネを眺めながら\n食べるカレーライスって格別に旨いだろーなー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305080:0017",
+  "slots": [
+   23
+  ],
+  "offset": 494,
+  "jp": "「むっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305080:0018",
+  "slots": [
+   24,
+   26,
+   30
+  ],
+  "offset": 509,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305080:0019",
+  "slots": [
+   25
+  ],
+  "offset": 518,
+  "jp": "「いい加減に……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305080:001b",
+  "slots": [
+   27
+  ],
+  "offset": 541,
+  "jp": "「しろーーーーーーっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305080:001d",
+  "slots": [
+   29
+  ],
+  "offset": 572,
+  "jp": "「一緒にカレー食ってくれてもいいじゃんかーぁ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305080:001f",
+  "slots": [
+   31
+  ],
+  "offset": 625,
+  "jp": "「だからって、ムネに手ぇ出すんじゃねーよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

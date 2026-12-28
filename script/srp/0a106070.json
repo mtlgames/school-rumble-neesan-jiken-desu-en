@@ -1,0 +1,139 @@
+[
+ {
+  "id": "0a106070:0000",
+  "slots": [
+   0,
+   4,
+   10,
+   14
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「どう、完璧な推理でしょ。\n夏休みといえば宿題だもんね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106070:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 69,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 78,
+  "jp": "「でもよ、宿題を見せるのを断られたぐらいで、相手を\n襲うか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 144,
+  "jp": "「襲わないかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 167,
+  "jp": "「普通は襲わねえな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106070:0008",
+  "slots": [
+   8,
+   12
+  ],
+  "offset": 192,
+  "jp": "【姉ヶ崎】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 203,
+  "jp": "「それに他の人に知られたくないから早朝の教室に呼び\n出したっていう推理にも無理があると思うの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 301,
+  "jp": "「えっ、どうして？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 326,
+  "jp": "「だって、それなら直接、烏丸くんの家に借りに行けば\nいいわけだし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 396,
+  "jp": "「あ、そっか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

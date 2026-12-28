@@ -1,0 +1,308 @@
+[
+ {
+  "id": "0d406080:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「素直に謝られると、何か却ってシャクだな。\nイヤミのひとつでも言ってやるか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406080:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   18,
+   22,
+   26,
+   30,
+   34,
+   38
+  ],
+  "offset": 95,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 104,
+  "jp": "「やっぱり……許してもらえないかしら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406080:0004",
+  "slots": [
+   4,
+   8,
+   12,
+   16,
+   20,
+   24,
+   28,
+   32,
+   36,
+   40
+  ],
+  "offset": 151,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 160,
+  "jp": "「あたしだって、カレー屋ばっかハシゴするのは辛かっ\nたんだぞ。けど、塚本のためだから頑張っていたのに。\nそれを、アンタは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 289,
+  "jp": "「ご、ごめん……なさい。\n本当に悪かったと思ってるわ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 351,
+  "jp": "「反省してるか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 374,
+  "jp": "「ええ。今からでも遅くなければ、私も協力するわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 427,
+  "jp": "「本当だな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 446,
+  "jp": "「ええ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406080:0011",
+  "slots": [
+   17
+  ],
+  "offset": 463,
+  "jp": "「あたしが食った倍の量は食べてもらわないと困るぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406080:0013",
+  "slots": [
+   19
+  ],
+  "offset": 518,
+  "jp": "「２倍でも３倍でも、持ってらっしゃい！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406080:0015",
+  "slots": [
+   21
+  ],
+  "offset": 565,
+  "jp": "「持って来させるんじゃなくって、食いに行くんだけど\nな～……その辺のこと、分かってる？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406080:0017",
+  "slots": [
+   23
+  ],
+  "offset": 657,
+  "jp": "「も～っ、分かってるわよ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406080:0019",
+  "slots": [
+   25
+  ],
+  "offset": 692,
+  "jp": "「おっと、怒るなよ。冗談だからさ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406080:001b",
+  "slots": [
+   27
+  ],
+  "offset": 731,
+  "jp": "「怒るわよ！　美琴のイジワルっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406080:001d",
+  "slots": [
+   29
+  ],
+  "offset": 768,
+  "jp": "「ははははは……ごめん、ごめん。\nでも、本当に反省してくれてるみたいで嬉しいよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406080:001f",
+  "slots": [
+   31
+  ],
+  "offset": 852,
+  "jp": "「じゃあ、許してくれるのね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406080:0021",
+  "slots": [
+   33
+  ],
+  "offset": 889,
+  "jp": "「もちろんさ。\n愚痴を聞くっていうのも、友達の特権ってヤツだしな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406080:0023",
+  "slots": [
+   35
+  ],
+  "offset": 959,
+  "jp": "「ありがとう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406080:0025",
+  "slots": [
+   37
+  ],
+  "offset": 978,
+  "jp": "「まぁ、いいってことよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406080:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1009,
+  "jp": "「美琴って……ときどきカッコイイこと言うわよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406080:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1062,
+  "jp": "「“ときどき”は、余計だ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

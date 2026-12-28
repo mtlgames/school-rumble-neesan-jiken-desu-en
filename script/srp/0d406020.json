@@ -1,0 +1,207 @@
+[
+ {
+  "id": "0d406020:0000",
+  "slots": [
+   0,
+   4,
+   6,
+   10,
+   14,
+   18,
+   22,
+   24,
+   27,
+   28
+  ],
+  "offset": 0,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ん……こ、ここは……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406020:0002",
+  "slots": [
+   2,
+   8,
+   12,
+   16,
+   20
+  ],
+  "offset": 40,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 49,
+  "jp": "「気がついたか、花井」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 76,
+  "jp": "「周防……？　あれ？　僕は何をして……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 123,
+  "jp": "「なっ！　なぜ、僕は周防の背中にいるのだ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 174,
+  "jp": "「アンタ、気絶したまま動かなかったからさ。\n放っておくわけにもいかねーだろ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 256,
+  "jp": "「あ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 271,
+  "jp": "「あの場合、やっぱ、あたしが連れて帰るのがスジって\nモンだろ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 339,
+  "jp": "「す、すまないな……。\nその……重くはないか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 391,
+  "jp": "「そりゃ、重いけど……しゃーねぇよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 436,
+  "jp": "「かたじけない……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 461,
+  "jp": "「いや、その……あたしの身代わりになっちまったよう\nなものだし……な」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406020:0017",
+  "slots": [
+   23
+  ],
+  "offset": 535,
+  "jp": "「……も、もういいぞ、降ろしてくれ。自分で歩ける」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406020:0019",
+  "slots": [
+   25
+  ],
+  "offset": 590,
+  "jp": "「しかし、なぜ一条君と果たし合いなど？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406020:001a",
+  "slots": [
+   26
+  ],
+  "offset": 635,
+  "jp": "訳が解らない\nただケンカを買っただけ\nあれはスパーリングだ{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,355 @@
+[
+ {
+  "id": "0c510050:0000",
+  "slots": [
+   0,
+   4,
+   10,
+   14,
+   18,
+   20,
+   36,
+   43,
+   44
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ぬおおおおおおーっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510050:0002",
+  "slots": [
+   2,
+   6,
+   22,
+   28,
+   40
+  ],
+  "offset": 38,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 49,
+  "jp": "「……この声は！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 74,
+  "jp": "「塚本ッ！　どーしたァ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 107,
+  "jp": "「ヒゲ……！\n{T:FA818080}良かった……意識が戻ったのね……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510050:0008",
+  "slots": [
+   8,
+   12,
+   16,
+   26,
+   32
+  ],
+  "offset": 167,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 176,
+  "jp": "「あ、播磨君。なに？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 203,
+  "jp": "「おろっ……な、何ともネーのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 242,
+  "jp": "「え、別に？\n播磨君こそ、もう平気なの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 288,
+  "jp": "「お、俺はピンピンしてるぜ。\nこれでも健康には気を遣ってるからな……。\n{T:FB818080}じゃなくて、今の悲鳴は何事だッ！？」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 407,
+  "jp": "「あっ！　……実は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 436,
+  "jp": "「ん……うおッ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 461,
+  "jp": "「メガネ！\nチィ……まさかオメーまで\n犠牲になるとはな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 524,
+  "jp": "「ヒゲったら……憎まれ口ばかり叩いてるクセに、\nそんなに花井君を……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510050:0018",
+  "slots": [
+   24,
+   30
+  ],
+  "offset": 598,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 607,
+  "jp": "「姉さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 626,
+  "jp": "「あっ、八雲～。たいへんなの～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510050:001d",
+  "slots": [
+   29
+  ],
+  "offset": 665,
+  "jp": "「八雲……そっか、ヒゲが目を覚ましたから\n二人で私たちを追って来たのね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510050:001f",
+  "slots": [
+   31
+  ],
+  "offset": 741,
+  "jp": "「花井先輩……！？\nそ、そのことなんだけど、あの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510050:0021",
+  "slots": [
+   33
+  ],
+  "offset": 799,
+  "jp": "「やはりここはわたしの推理パワーを\nフルスロットルにするしかなさそうね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510050:0022",
+  "slots": [
+   34
+  ],
+  "offset": 877,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510050:0023",
+  "slots": [
+   35
+  ],
+  "offset": 886,
+  "jp": "{T:FC818080}「あっ！　また今鳥がいねー！\nアンニャロー！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510050:0025",
+  "slots": [
+   37
+  ],
+  "offset": 944,
+  "jp": "「メガネ……あとのコトは俺に任せろや」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510050:0026",
+  "slots": [
+   38
+  ],
+  "offset": 987,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510050:0027",
+  "slots": [
+   39
+  ],
+  "offset": 994,
+  "jp": "「さて物証捜しの続きを……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510050:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1027,
+  "jp": "「や、ややこしくなって来たわ～。\nでも……どーすればいいのかしら？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510050:002a",
+  "slots": [
+   42
+  ],
+  "offset": 1099,
+  "jp": "花井君は生きてると説明\n天満の推理を訊いてあげる\n今鳥君と物証、両方を捜す{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

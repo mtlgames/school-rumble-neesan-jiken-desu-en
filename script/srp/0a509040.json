@@ -1,0 +1,317 @@
+[
+ {
+  "id": "0a509040:0000",
+  "slots": [
+   0,
+   10,
+   16,
+   20,
+   39
+  ],
+  "offset": 0,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「見失っちゃったのはオレらなんだしさぁ、\n地道に捜すしかねぇんじゃねーの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509040:0002",
+  "slots": [
+   2,
+   6,
+   14,
+   36
+  ],
+  "offset": 89,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 98,
+  "jp": "「そうだな、足使って捜すのが一番だな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509040:0004",
+  "slots": [
+   4,
+   8
+  ],
+  "offset": 141,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 150,
+  "jp": "「だからって、これ以上ただ歩き回っても\nしょうがないわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 212,
+  "jp": "「じゃあどうするんだよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 241,
+  "jp": "「なんかないのかしらね、\n探し物の位置を特定する装置とか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 307,
+  "jp": "「レーダーとかってこと？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509040:000c",
+  "slots": [
+   12,
+   18,
+   22,
+   24,
+   28,
+   34
+  ],
+  "offset": 338,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 347,
+  "jp": "「レーダー？　それどんなの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 382,
+  "jp": "「あれだろ？　魚の群れを探知したりするやつ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 431,
+  "jp": "「あ～たぶん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 450,
+  "jp": "「それで、そのレーダーは簡単に手に入るものなの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 505,
+  "jp": "「入んねーだろーな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 530,
+  "jp": "「なんだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509040:0019",
+  "slots": [
+   25
+  ],
+  "offset": 549,
+  "jp": "「何か花井君の居場所を探知する方法ないのかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509040:001a",
+  "slots": [
+   26,
+   30,
+   32
+  ],
+  "offset": 604,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509040:001b",
+  "slots": [
+   27
+  ],
+  "offset": 615,
+  "jp": "「絶対に何かあるはずだよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509040:001d",
+  "slots": [
+   29
+  ],
+  "offset": 650,
+  "jp": "「なんかすごい方法があったような気がするの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509040:001f",
+  "slots": [
+   31
+  ],
+  "offset": 703,
+  "jp": "「ん～、テレビで観たことあるような……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509040:0021",
+  "slots": [
+   33
+  ],
+  "offset": 748,
+  "jp": "「確かカタカナの単語で……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509040:0023",
+  "slots": [
+   35
+  ],
+  "offset": 781,
+  "jp": "「わかった！　思い出したよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509040:0025",
+  "slots": [
+   37
+  ],
+  "offset": 816,
+  "jp": "「なんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509040:0026",
+  "slots": [
+   38
+  ],
+  "offset": 833,
+  "jp": "ダウジングだ！\nチャネリングだ！{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

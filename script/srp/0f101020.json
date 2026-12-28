@@ -1,0 +1,204 @@
+[
+ {
+  "id": "0f101020:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   10
+  ],
+  "offset": 0,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「う～～ん、それはちょっと問題じゃない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101020:0002",
+  "slots": [
+   2,
+   6,
+   12
+  ],
+  "offset": 56,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 65,
+  "jp": "「問題？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 80,
+  "jp": "「そう、八雲に問題があるのか、それとも\nお姉さんにあるのか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 148,
+  "jp": "「そんな……姉さんは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 179,
+  "jp": "「たとえ八雲が部活に遅れたり、欠席したりしても\n大したことじゃないけど……このままでいいの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 277,
+  "jp": "「塚本先輩には\nもう少しちゃんとしてもらっても\nイイと思うなぁ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 344,
+  "jp": "「…………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101020:000e",
+  "slots": [
+   14,
+   16,
+   18,
+   20,
+   22,
+   24
+  ],
+  "offset": 361,
+  "jp": "【サラ★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 372,
+  "jp": "「それから……八雲はずっと黙ったままだった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 425,
+  "jp": "「部活中も部活が終わった後の帰り道もずっと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 478,
+  "jp": "「次の日、八雲は\nいつもどおりに戻っていたけど、私は\nなんか違っていた……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 557,
+  "jp": "「私たちの間で\n塚本先輩のコトが話題に挙がる数も、\nぐんと減ってしまった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101020:0017",
+  "slots": [
+   23
+  ],
+  "offset": 638,
+  "jp": "「私、ちょっと言い過ぎちゃったかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101020:0019",
+  "slots": [
+   25
+  ],
+  "offset": 683,
+  "jp": "「……ごめん、八雲……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

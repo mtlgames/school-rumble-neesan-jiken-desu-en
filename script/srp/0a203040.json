@@ -1,0 +1,256 @@
+[
+ {
+  "id": "0a203040:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   6,
+   10,
+   14,
+   18,
+   22,
+   26,
+   30
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「そうだ。美コちゃんを呼ぼう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 46,
+  "jp": "「確か番号がメモリーの中にあったはず……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 93,
+  "jp": "「美コちゃん、美コちゃん……あった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 134,
+  "jp": "「早く早く……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203040:0008",
+  "slots": [
+   8,
+   12,
+   16,
+   20,
+   24,
+   28
+  ],
+  "offset": 155,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 164,
+  "jp": "「はい、周防です……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 191,
+  "jp": "「あ、美コちゃん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 216,
+  "jp": "「なんだ塚本か、どうした？\n夏休みの宿題ならあたしもまだ終わってないぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 292,
+  "jp": "「それどころじゃないよ、\n緊急事態、緊急事態なんだから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 352,
+  "jp": "「なんだ？　緊急事態って……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 387,
+  "jp": "「それが……。\n電話だと説明しにくいんだけど、事件なの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 447,
+  "jp": "「事件？　何のことかサッパリ分からないけど、\nとにかくそっち行くよ。今どこにいるんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 539,
+  "jp": "「えっと、えっと……坂があるところ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203040:0019",
+  "slots": [
+   25
+  ],
+  "offset": 580,
+  "jp": "「坂？　矢神坂のことか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203040:001b",
+  "slots": [
+   27
+  ],
+  "offset": 611,
+  "jp": "「そう。矢神坂矢神坂」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203040:001d",
+  "slots": [
+   29
+  ],
+  "offset": 638,
+  "jp": "「分かった。すぐ行くからそこで待ってな。それじゃ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203040:001f",
+  "slots": [
+   31
+  ],
+  "offset": 693,
+  "jp": "「さすが美コちゃん。頼りになるなあ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203040:0020",
+  "slots": [
+   32
+  ],
+  "offset": 734,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203040:0021",
+  "slots": [
+   33
+  ],
+  "offset": 745,
+  "jp": "「そうだ。\n折角だから、愛理ちゃんや晶ちゃんも呼ぼう。\n人手は多い方がいいし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

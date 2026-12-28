@@ -1,0 +1,295 @@
+[
+ {
+  "id": "0a302060:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   24
+  ],
+  "offset": 0,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「テレビドラマとかでよくある\n男性がヒロインを守るっていうアレのことかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 91,
+  "jp": "「例えば……万石が\n命を狙われている武家の娘を守るために\n四六時中一緒にいるっていうアレかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 190,
+  "jp": "「だとしたら嬉しいなぁ……でも……確かアレって\n最後……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302060:0006",
+  "slots": [
+   6,
+   10,
+   14,
+   18,
+   22,
+   26,
+   30,
+   34,
+   38
+  ],
+  "offset": 252,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 261,
+  "jp": "「播磨君……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302060:0008",
+  "slots": [
+   8,
+   12,
+   16,
+   20,
+   28,
+   32,
+   36
+  ],
+  "offset": 280,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 289,
+  "jp": "「お、おう…」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 308,
+  "jp": "「播磨君は…わたしを……斬りたいの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 351,
+  "jp": "「は？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 364,
+  "jp": "「それとも何者かに斬らせたいの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 403,
+  "jp": "「塚本……一体、なにを……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 436,
+  "jp": "「だって、あのとき万石は守りきれなかったんだよ？\n武家の娘は悪代官に斬られちゃって……だから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 538,
+  "jp": "「何のことだ？　確かにその回は俺も見たが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 589,
+  "jp": "「だから播磨君がわたしについているってことは\n最後にわたしは悪代官に斬られちゃって……あれ？\nわたしなに言ってんだろ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302060:0019",
+  "slots": [
+   25
+  ],
+  "offset": 712,
+  "jp": "「あのときの話、結構悲しかったから……\n何度も思い出しちゃうんだよね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302060:001b",
+  "slots": [
+   27
+  ],
+  "offset": 790,
+  "jp": "「ごめんね、なんかこんがらがっちゃった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302060:001d",
+  "slots": [
+   29
+  ],
+  "offset": 839,
+  "jp": "「いや、なんかわかるぜ……心配するな、\n俺はお前を斬らないし、\n誰にも斬らせないからよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302060:001f",
+  "slots": [
+   31
+  ],
+  "offset": 934,
+  "jp": "「あ、それ万石のセリフだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302060:0021",
+  "slots": [
+   33
+  ],
+  "offset": 965,
+  "jp": "「俺なんかが口にするのは\nおこがましいかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302060:0023",
+  "slots": [
+   35
+  ],
+  "offset": 1017,
+  "jp": "「ううん、なんかタイミング合っててよかったよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302060:0025",
+  "slots": [
+   37
+  ],
+  "offset": 1068,
+  "jp": "「そっか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a302060:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1085,
+  "jp": "「うんうん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,230 @@
+[
+ {
+  "id": "0c208020:0000",
+  "slots": [
+   0,
+   10,
+   28
+  ],
+  "offset": 0,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「そう言えばヒゲは……天満と補習を\n受けるはずだったのよね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208020:0002",
+  "slots": [
+   2,
+   6,
+   12,
+   16,
+   20,
+   24
+  ],
+  "offset": 79,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 88,
+  "jp": "「あんた、もう少し勉強したら？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208020:0004",
+  "slots": [
+   4,
+   8,
+   14,
+   18,
+   22,
+   26
+  ],
+  "offset": 125,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 134,
+  "jp": "「あ？\nん、ん～……頭わりぃからな、俺。\nなんでそう思うんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 201,
+  "jp": "「勉強すれば補習を受ける必要もないでしょ？\nそのほうが夏休みを楽しめるじゃない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 285,
+  "jp": "「いや……俺は補習の方が楽しめるっつーか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 336,
+  "jp": "「え？\n時々はっきり喋らないのよね……こいつ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 386,
+  "jp": "「ま、天満もそーなんだけどね。\n応用が効かないと言うか、飲み込み悪いと言うか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 468,
+  "jp": "「いや！　塚本はやればできるんだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 509,
+  "jp": "「はあ？　……急にどーしたの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 546,
+  "jp": "「え、えっとー……\nと、隣に座ってっと分かんだよ……何となくな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 614,
+  "jp": "「ああ……そういうものかも知れないわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208020:0017",
+  "slots": [
+   23
+  ],
+  "offset": 659,
+  "jp": "「お嬢はその……成績良すぎてよ、\n塚本のことがいまいち分かってねーんじゃ\nねぇかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208020:0019",
+  "slots": [
+   25
+  ],
+  "offset": 750,
+  "jp": "「……言うわね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208020:001b",
+  "slots": [
+   27
+  ],
+  "offset": 773,
+  "jp": "「あっと……また口が滑ったぜ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208020:001d",
+  "slots": [
+   29
+  ],
+  "offset": 812,
+  "jp": "「……天満のことが分かってない？\nなーに言ってんだか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,174 @@
+[
+ {
+  "id": "0a306070:0000",
+  "slots": [
+   0,
+   8,
+   16
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「烏丸君を救い出すコトよ！！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306070:0002",
+  "slots": [
+   2
+  ],
+  "offset": 46,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 55,
+  "jp": "「つつつつ……塚本……そんなに烏丸のことを……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306070:0004",
+  "slots": [
+   4,
+   12
+  ],
+  "offset": 108,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 117,
+  "jp": "「なんか大きく出たなぁ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306070:0006",
+  "slots": [
+   6,
+   10
+  ],
+  "offset": 146,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 155,
+  "jp": "「この子の得意技ね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 180,
+  "jp": "「見てなさい、わたしの全てを賭けて\n救い出してみせるわ！　烏丸君を！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 254,
+  "jp": "「烏丸君本人がいないトコでは、\n凄すぎるほどのパワーよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 316,
+  "jp": "「まぁ、そんなもんだって。個人差はあるが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306070:000e",
+  "slots": [
+   14
+  ],
+  "offset": 367,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 376,
+  "jp": "「姉さん、これからどうするの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 413,
+  "jp": "「八雲、それは愚問というものよ……\n決まってるじゃない！\nそれは……それは……あれ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

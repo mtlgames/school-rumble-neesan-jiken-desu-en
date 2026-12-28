@@ -1,0 +1,165 @@
+[
+ {
+  "id": "0a306030:0000",
+  "slots": [
+   0,
+   4,
+   10
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「わたし、カレー食べてない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306030:0002",
+  "slots": [
+   2,
+   6,
+   12,
+   16
+  ],
+  "offset": 44,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 53,
+  "jp": "「はあ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 68,
+  "jp": "「今鳥君のカレーを見て思い出したの！\n海の家って言えば、ラーメンとかカレーとかよね！\nそんなの海じゃなくても食べられるだろってヤツを\n食べないと海に来たって気がしないじゃない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 248,
+  "jp": "「じゃない…って言われても……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306030:0008",
+  "slots": [
+   8,
+   14,
+   18
+  ],
+  "offset": 285,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 294,
+  "jp": "「天満、大丈夫？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 317,
+  "jp": "「ああ……めまいがする……知恵熱かしら……\n頭が混乱してる～～～～～～っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 399,
+  "jp": "「ある意味、今鳥よりも重傷だな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 436,
+  "jp": "「そういうアナタは大丈夫なの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 473,
+  "jp": "「ああ、全然」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 492,
+  "jp": "「あっそ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

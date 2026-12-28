@@ -1,0 +1,381 @@
+[
+ {
+  "id": "0c508010:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "ヒマなので何かする？",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508010:0001",
+  "slots": [
+   1,
+   7,
+   21,
+   27,
+   47
+  ],
+  "offset": 21,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 30,
+  "jp": "「それにしても、だいぶ歩いたわねー。\nどこまで行けばいいんだか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508010:0003",
+  "slots": [
+   3,
+   11,
+   15,
+   19,
+   33,
+   41
+  ],
+  "offset": 102,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 111,
+  "jp": "「それは犯人にしか分からないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508010:0005",
+  "slots": [
+   5,
+   13,
+   17,
+   25,
+   31,
+   35,
+   39,
+   45
+  ],
+  "offset": 148,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 157,
+  "jp": "「みんなも同感なんだ。こらえろ沢近」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 198,
+  "jp": "「あうう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508010:0009",
+  "slots": [
+   9,
+   23,
+   37,
+   43
+  ],
+  "offset": 217,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 224,
+  "jp": "「でも……ヒマなのも確かね。\nこのままだと精神的にきついかも」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 290,
+  "jp": "「うん、そーだね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 313,
+  "jp": "「じゃー例えば……交替で休憩するとか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 356,
+  "jp": "「だめー。何か起きたら大変だもん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 397,
+  "jp": "「そっか……じゃあ、この場で\nできることに限られるワケだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 461,
+  "jp": "「あれっ？　……あれ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 492,
+  "jp": "「どうしたの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 513,
+  "jp": "「急に花井君の姿が……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 542,
+  "jp": "「消えちまったってか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 573,
+  "jp": "「ええっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508010:001d",
+  "slots": [
+   29
+  ],
+  "offset": 592,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 603,
+  "jp": "「うん……確かにいないわ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 638,
+  "jp": "「マズッたな！\nちょっと目を逸らした隙に！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 686,
+  "jp": "「ど、どーしよう？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 711,
+  "jp": "「落ち着け塚本！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 734,
+  "jp": "「この先は道が三つに分かれてるわね。\n手分けして追い掛けましょう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 804,
+  "jp": "「だな！\nまっすぐ行く道と右、左か」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508010:002a",
+  "slots": [
+   42
+  ],
+  "offset": 844,
+  "jp": "「よし、わたし、まっすぐの道！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508010:002c",
+  "slots": [
+   44
+  ],
+  "offset": 881,
+  "jp": "「じゃ、左で」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508010:002e",
+  "slots": [
+   46
+  ],
+  "offset": 900,
+  "jp": "「てことはあたしは右だな。\n沢近、どっちに行く？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c508010:0030",
+  "slots": [
+   48
+  ],
+  "offset": 954,
+  "jp": "「え、えっと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

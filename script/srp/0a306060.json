@@ -1,0 +1,176 @@
+[
+ {
+  "id": "0a306060:0000",
+  "slots": [
+   0,
+   8,
+   14,
+   18
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「烏丸君を見つけ出すコトよ！！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306060:0002",
+  "slots": [
+   2
+  ],
+  "offset": 48,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 57,
+  "jp": "「つつつつ……塚本……そんなに烏丸のことを……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306060:0004",
+  "slots": [
+   4,
+   10
+  ],
+  "offset": 110,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 119,
+  "jp": "「やっと思い出したようね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306060:0006",
+  "slots": [
+   6,
+   12,
+   16
+  ],
+  "offset": 150,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 159,
+  "jp": "「…っていうか忘れてたんだ…」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 194,
+  "jp": "「わたしは取り返しの付かないことを\nしてしまうところだったわ！\nでも、もう大丈夫！\nわたしはわたしを取り戻したわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 312,
+  "jp": "「そうかしら」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 331,
+  "jp": "「うーむ、まだ取り戻していないような気が……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 382,
+  "jp": "「こうなったら、やるべきコトはひとつ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 427,
+  "jp": "「なにをするんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 452,
+  "jp": "「決まってるじゃない、それは…………あれ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

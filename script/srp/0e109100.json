@@ -1,0 +1,304 @@
+[
+ {
+  "id": "0e109100:0000",
+  "slots": [
+   0,
+   2,
+   34
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「早く、花井先輩を止めないと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 50,
+  "jp": "「でも、どうしたら止めてもらえるか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109100:0004",
+  "slots": [
+   4,
+   8,
+   14,
+   18,
+   24,
+   30
+  ],
+  "offset": 95,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 104,
+  "jp": "「うは、うははは！　どうだ八雲君、キミもいっしょ\nに飲まないか、この美味なる茶を！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109100:0006",
+  "slots": [
+   6,
+   10,
+   16,
+   20,
+   28
+  ],
+  "offset": 194,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 203,
+  "jp": "「え、えっと、ですからそれを……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 242,
+  "jp": "「この、身体の奥底からふつふつと沸き起こる\nパッション！！　思わず叫びたくなってきたよ、\n八雲君！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109100:000b",
+  "slots": [
+   11
+  ],
+  "offset": 347,
+  "jp": "「え……ええっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109100:000c",
+  "slots": [
+   12,
+   22,
+   26,
+   36
+  ],
+  "offset": 372,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109100:000d",
+  "slots": [
+   13
+  ],
+  "offset": 381,
+  "jp": "「は、花井先輩！　そんなに窓から身を乗り出したら\n危ないですよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109100:000f",
+  "slots": [
+   15
+  ],
+  "offset": 451,
+  "jp": "「八雲君、好きだぁぁぁ──っ！！　だだだ、大好き\nだぁぁぁぁ──っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109100:0011",
+  "slots": [
+   17
+  ],
+  "offset": 527,
+  "jp": "「せ、先輩……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109100:0013",
+  "slots": [
+   19
+  ],
+  "offset": 550,
+  "jp": "「さあ、八雲君！！　僕のこのあふれんばかりの愛を\nその身体で受け止めてくれぇぇぇ～っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109100:0015",
+  "slots": [
+   21
+  ],
+  "offset": 644,
+  "jp": "「──きゃっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109100:0017",
+  "slots": [
+   23
+  ],
+  "offset": 667,
+  "jp": "「もう、いい加減にしてくださ──いっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109100:0019",
+  "slots": [
+   25
+  ],
+  "offset": 714,
+  "jp": "「ぐぎゃっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109100:001b",
+  "slots": [
+   27
+  ],
+  "offset": 735,
+  "jp": "「あ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109100:001d",
+  "slots": [
+   29
+  ],
+  "offset": 750,
+  "jp": "「せ、先輩！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109100:001f",
+  "slots": [
+   31
+  ],
+  "offset": 771,
+  "jp": "「む～ん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109100:0020",
+  "slots": [
+   32
+  ],
+  "offset": 790,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109100:0021",
+  "slots": [
+   33
+  ],
+  "offset": 797,
+  "jp": "「お見事……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109100:0023",
+  "slots": [
+   35
+  ],
+  "offset": 816,
+  "jp": "「す、すごい……錯乱しているとはいえ、合気道の有\n段者の花井先輩を、一撃でノックアウトするなんて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e109100:0025",
+  "slots": [
+   37
+  ],
+  "offset": 918,
+  "jp": "「やっちゃった……はあ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,76 @@
+[
+ {
+  "id": "0c204080:0000",
+  "slots": [
+   0,
+   2,
+   4
+  ],
+  "offset": 0,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「そうね……\nメルカドの方から捜してみよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 59,
+  "jp": "「さすがにＹＡＧＡＭＩ銀座ほど\n人は多くないわね。\nそれだけに捜しやすいような気がするわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 152,
+  "jp": "「メルカドか……。\n烏丸君、案外ここにいたりして……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204080:0006",
+  "slots": [
+   6
+  ],
+  "offset": 210,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 219,
+  "jp": "「うーん……あり得るわね。\nちょっと覗いてみようっと」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

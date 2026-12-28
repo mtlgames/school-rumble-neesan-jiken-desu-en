@@ -1,0 +1,228 @@
+[
+ {
+  "id": "0a102040:0000",
+  "slots": [
+   0,
+   4,
+   12,
+   16,
+   22,
+   27
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「こうなったら、烏丸君をこんな目に遭わせた犯人をわ\nたしが見つけるんだから！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102040:0002",
+  "slots": [
+   2,
+   8,
+   14,
+   20
+  ],
+  "offset": 91,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 98,
+  "jp": "「本気？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 113,
+  "jp": "「本気よ。わたしの決意は誰にも止められないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102040:0006",
+  "slots": [
+   6,
+   10,
+   18
+  ],
+  "offset": 164,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 173,
+  "jp": "「俺も手伝うぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 194,
+  "jp": "「あら、優しい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 215,
+  "jp": "「悪を見過ごすわけにはいかねえからな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 258,
+  "jp": "「ありがとう、播磨君」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 285,
+  "jp": "「それで……どうするの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 316,
+  "jp": "「えっと……どうしよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 345,
+  "jp": "「こういう時は、まず現場検証とかいうのをやるんじゃ\nねえのか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 411,
+  "jp": "「それが常道ね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 432,
+  "jp": "「そっか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102040:0018",
+  "slots": [
+   24
+  ],
+  "offset": 447,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102040:0019",
+  "slots": [
+   25
+  ],
+  "offset": 458,
+  "jp": "「どこを調べようかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102040:001a",
+  "slots": [
+   26
+  ],
+  "offset": 489,
+  "jp": "烏丸君を調べる\n烏丸君の周りを調べる{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

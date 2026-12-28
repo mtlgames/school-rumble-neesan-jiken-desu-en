@@ -1,0 +1,89 @@
+[
+ {
+  "id": "0b204070:0000",
+  "slots": [
+   0,
+   2,
+   4
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「そうだ、似顔絵ポスターを貼ろう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 52,
+  "jp": "「急いで家に帰って、\n天満ちゃんの似顔絵を描くぞ！\nこの愛を込めた会心の作品に仕上げてやる」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 147,
+  "jp": "「それをコンビニでカラーコピーして、\n街中の至るところに貼り出せば――」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204070:0006",
+  "slots": [
+   6,
+   8
+  ],
+  "offset": 223,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 232,
+  "jp": "「ガーーッ！！\nンなことしてたら、日が暮れちまうじゃねーか！！\n気付けよ、俺！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 315,
+  "jp": "「クソッ！　どうすればいい……！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

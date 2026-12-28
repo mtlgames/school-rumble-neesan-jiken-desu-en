@@ -1,0 +1,76 @@
+[
+ {
+  "id": "0b510030:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「いつもみてーにバカにしないのか？\n天罰が下りたとか、なんだとかよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510030:0002",
+  "slots": [
+   2,
+   4,
+   6
+  ],
+  "offset": 81,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 90,
+  "jp": "「天罰って言えば、そうかもね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 129,
+  "jp": "「まあ、いいわ。\nアンタも充分痛い目に遭ったみたいだし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 193,
+  "jp": "「今日のコトは全部水に流してあげる」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

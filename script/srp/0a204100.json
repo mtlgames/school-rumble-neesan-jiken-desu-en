@@ -1,0 +1,189 @@
+[
+ {
+  "id": "0a204100:0000",
+  "slots": [
+   0,
+   4,
+   18
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「愛理ちゃんは何か食べたいものある？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204100:0002",
+  "slots": [
+   2,
+   6,
+   12,
+   16,
+   20
+  ],
+  "offset": 52,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 61,
+  "jp": "「そうね……じゃあ、アイスは？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 98,
+  "jp": "「アイスね。分かった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 125,
+  "jp": "「ただし、ちゃんとカップに入ってるやつよ。\n棒アイスは却下だからね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204100:0008",
+  "slots": [
+   8
+  ],
+  "offset": 197,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 204,
+  "jp": "「細かい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204100:000a",
+  "slots": [
+   10,
+   14
+  ],
+  "offset": 219,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204100:000b",
+  "slots": [
+   11
+  ],
+  "offset": 228,
+  "jp": "「アイスなんて、どれも同じだろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204100:000d",
+  "slots": [
+   13
+  ],
+  "offset": 265,
+  "jp": "「何と言われようとも、こればっかりは譲れないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204100:000f",
+  "slots": [
+   15
+  ],
+  "offset": 318,
+  "jp": "「家に帰ればいくらでも高級なヤツが食べられるだろう\nに」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204100:0011",
+  "slots": [
+   17
+  ],
+  "offset": 378,
+  "jp": "「人にご馳走してもらうところに意味があるのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204100:0013",
+  "slots": [
+   19
+  ],
+  "offset": 429,
+  "jp": "「じゃあ、烏丸君を見つけてくれた人には、好きなアイ\nスをご馳走してあげる」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204100:0015",
+  "slots": [
+   21
+  ],
+  "offset": 507,
+  "jp": "「オーケー、これで少しだけやる気が出てきたわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

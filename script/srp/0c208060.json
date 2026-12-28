@@ -1,0 +1,256 @@
+[
+ {
+  "id": "0c208060:0000",
+  "slots": [
+   0,
+   18,
+   20,
+   24,
+   32
+  ],
+  "offset": 0,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「うーん……。\n美琴に誤解されると困るわね……。\n仕方ない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208060:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   22,
+   28
+  ],
+  "offset": 76,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 85,
+  "jp": "「美琴、ちょっと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208060:0004",
+  "slots": [
+   4,
+   8,
+   12,
+   16,
+   26,
+   30
+  ],
+  "offset": 112,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 121,
+  "jp": "「なんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 138,
+  "jp": "「実はね……\nヒゲがまたワケ分かんない病気にかかって\n私を誰かと勘違いしたみたいなのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 229,
+  "jp": "「誰かって……誰だ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 256,
+  "jp": "「それは……う～ん……烏丸君かな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 297,
+  "jp": "「何だそりゃ？\n人違いにも程があるぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 339,
+  "jp": "「私に言ったってー。\nヒゲが捜してたのは烏丸君なんだから、\nそー考えるのが自然でしょ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 430,
+  "jp": "「……ん～……\nまー仮にそうだとして、どんなふうに間違えたんだ？\n『よっ烏丸！』って声掛けられたとか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 537,
+  "jp": "「あ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 552,
+  "jp": "「とてもそんな感じじゃなかったわよね。\nでも……こんなこと言えないし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 630,
+  "jp": "「そーなの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208060:0019",
+  "slots": [
+   25
+  ],
+  "offset": 647,
+  "jp": "「ああ……ウソついちゃった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208060:001b",
+  "slots": [
+   27
+  ],
+  "offset": 684,
+  "jp": "「しょーがねー奴だな！\nよし、一言注意してやる！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208060:001d",
+  "slots": [
+   29
+  ],
+  "offset": 738,
+  "jp": "「えっ！？　い、いいのいいの！\n反省してるみたいだから、ホントに」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208060:001f",
+  "slots": [
+   31
+  ],
+  "offset": 808,
+  "jp": "「ん……そっか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208060:0021",
+  "slots": [
+   33
+  ],
+  "offset": 831,
+  "jp": "「……どーしてこんなに\nヒヤヒヤしなきゃいけないのよ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,578 @@
+[
+ {
+  "id": "0b702010:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "ささやかな幸せ",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:0001",
+  "slots": [
+   1,
+   9,
+   15,
+   21,
+   27,
+   31,
+   35,
+   41,
+   47,
+   51,
+   65,
+   69,
+   73,
+   75
+  ],
+  "offset": 15,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 24,
+  "jp": "「……播磨君……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:0003",
+  "slots": [
+   3,
+   11,
+   17,
+   19,
+   23,
+   29,
+   33,
+   43,
+   53,
+   57,
+   67,
+   71,
+   77
+  ],
+  "offset": 47,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 56,
+  "jp": "「塚本……その……、あんまり気にすんなよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:0005",
+  "slots": [
+   5,
+   7,
+   13,
+   25,
+   37,
+   39,
+   45,
+   61,
+   63,
+   79
+  ],
+  "offset": 103,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 114,
+  "jp": "「マイガッ！　なんだよ、この陳腐なセリフは！？\nもっと気の利いたことは言えねーのかよ！！\nだが……いざとなると言葉が出てこねぇ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 245,
+  "jp": "「だって、何て言やーいい？\n『お前の推理もなかなか良かった』か？\n『恥かかせちまったな』か？\nどれもこれも傷口にネリカラシじゃねーか！！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 387,
+  "jp": "「……わたし……恥ずかしい……。\nみんなに迷惑かけちゃったし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 457,
+  "jp": "「そんなことねーよ。\nアイツらだって気にしてねぇしな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 515,
+  "jp": "「ていうか、恥ずかしさのあまり\n逃げ出す天満ちゃんも、\n失敗を恥じて落ち込む天満ちゃんも、\nビッグバン級にラブリーだぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 637,
+  "jp": "「…………そう、かな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 664,
+  "jp": "「ああ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 677,
+  "jp": "「……ん？　塚本、お前、なにもって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 722,
+  "jp": "「これ？　カレーのスパイス。烏丸君にもらったの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 775,
+  "jp": "「そ、そうか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 798,
+  "jp": "「烏丸のヤロー、いつの間に……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 837,
+  "jp": "「播磨君、カレー好き？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 866,
+  "jp": "「あ……ああ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 885,
+  "jp": "「良かった！\n{T:BF818080}じゃあ、一緒に食べよう」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 935,
+  "jp": "「え」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 946,
+  "jp": "「一緒に食べよう……\n一緒に食べよう……\n一緒に食べよう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 1011,
+  "jp": "「一緒に……！？\nい、今、そう言ったよな！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 1061,
+  "jp": "「これは夢か？　幻か？……いいや、現実だ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:002a",
+  "slots": [
+   42
+  ],
+  "offset": 1110,
+  "jp": "「行こう、播磨君」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:002c",
+  "slots": [
+   44
+  ],
+  "offset": 1133,
+  "jp": "「あ、ああ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:002e",
+  "slots": [
+   46
+  ],
+  "offset": 1150,
+  "jp": "「神様、ありがとう！\nありがとう！\nありがとう！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:0030",
+  "slots": [
+   48
+  ],
+  "offset": 1205,
+  "jp": "{T:C0818080}「んーっ！　おいしーい！\n八雲の作るカレーって最高だけど、今日のはいつもより\n何十倍も何百倍も美味しく感じるよ！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:0031",
+  "slots": [
+   49,
+   55,
+   59
+  ],
+  "offset": 1330,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:0032",
+  "slots": [
+   50
+  ],
+  "offset": 1339,
+  "jp": "「烏丸さんのスパイスを使っているから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:0034",
+  "slots": [
+   52
+  ],
+  "offset": 1386,
+  "jp": "「うんうん、烏丸君って本当にすごいよねー。\nこんな美味しいスパイスを調合しちゃうなんて！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:0036",
+  "slots": [
+   54
+  ],
+  "offset": 1480,
+  "jp": "「……………………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:0038",
+  "slots": [
+   56
+  ],
+  "offset": 1505,
+  "jp": "{T:C1818080}「あ、あの……播磨さん、\nお口に合いませんでしたか？」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:003a",
+  "slots": [
+   58
+  ],
+  "offset": 1571,
+  "jp": "「い、いや、美味いッス。\n最高ッスよ、妹さん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:003c",
+  "slots": [
+   60
+  ],
+  "offset": 1621,
+  "jp": "「…………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:003e",
+  "slots": [
+   62
+  ],
+  "offset": 1638,
+  "jp": "「烏丸が作ったってところがシャクに触るが、\nマジで美味ぇ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:0040",
+  "slots": [
+   64
+  ],
+  "offset": 1704,
+  "jp": "「それにしても……\n一体何なんだろうな、あいつは。\n烏丸だし、二条だし、カレー職人だしよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:0042",
+  "slots": [
+   66
+  ],
+  "offset": 1801,
+  "jp": "「あの……播磨君、今日は色々とゴメンね。\nわたし、迷惑かけっぱなしで……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:0044",
+  "slots": [
+   68
+  ],
+  "offset": 1879,
+  "jp": "「いや、そんなことはねぇよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:0046",
+  "slots": [
+   70
+  ],
+  "offset": 1912,
+  "jp": "「…………あ、食べ終わった？\nどう、おかわりするでしょ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:0048",
+  "slots": [
+   72
+  ],
+  "offset": 1974,
+  "jp": "「お、おう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:004a",
+  "slots": [
+   74
+  ],
+  "offset": 1991,
+  "jp": "「そうこなくっちゃ！\nあ、八雲～、播磨君とわたしの分、おかわりね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:004c",
+  "slots": [
+   76
+  ],
+  "offset": 2063,
+  "jp": "「今日は疲れたもんね～。\nこれ食べて、明日からの補習もガンバロっ！\nねっ、播磨君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:004e",
+  "slots": [
+   78
+  ],
+  "offset": 2150,
+  "jp": "「そうだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b702010:0050",
+  "slots": [
+   80
+  ],
+  "offset": 2167,
+  "jp": "「なぁ、天満ちゃん。こういうのをきっと……\n{T:C2818080}『幸せ』って言うんだろうな……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

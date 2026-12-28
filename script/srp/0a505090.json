@@ -1,0 +1,402 @@
+[
+ {
+  "id": "0a505090:0000",
+  "slots": [
+   0,
+   8,
+   20,
+   22,
+   24,
+   32,
+   34,
+   42
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「もしかして、播磨君はうちのトイレの秘密を\n知ってしまったのかも！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505090:0002",
+  "slots": [
+   2,
+   6,
+   14,
+   30,
+   38,
+   40,
+   46
+  ],
+  "offset": 81,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 90,
+  "jp": "「なんだ！？　トイレの秘密って！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505090:0004",
+  "slots": [
+   4,
+   12,
+   36
+  ],
+  "offset": 129,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 138,
+  "jp": "「姉さん、なんのこと？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 167,
+  "jp": "「なにぃ！？　八雲君も知らない秘密なのか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 218,
+  "jp": "「そっか、八雲も気づいてなかったんだね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505090:000a",
+  "slots": [
+   10
+  ],
+  "offset": 267,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 278,
+  "jp": "「八雲でも発見していないのに見つけるなんて……\n播磨君、けっこうやるね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 356,
+  "jp": "「姉さん、その秘密ってなんなの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 395,
+  "jp": "「そうだぞ塚本君、早く明かしたまえ！\n八雲君が気になっているじゃないか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505090:0010",
+  "slots": [
+   16
+  ],
+  "offset": 473,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 482,
+  "jp": "「気になってるのはお前のほうだろ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505090:0012",
+  "slots": [
+   18
+  ],
+  "offset": 523,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505090:0013",
+  "slots": [
+   19
+  ],
+  "offset": 532,
+  "jp": "「そうゆー言い方されるとオレも気になるな～。\nなになに？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505090:0015",
+  "slots": [
+   21
+  ],
+  "offset": 594,
+  "jp": "「これはなるべく明かしたくなかったんだけど……\n事件解明のためには仕方がない……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505090:0017",
+  "slots": [
+   23
+  ],
+  "offset": 680,
+  "jp": "「実はトイレからわたしの部屋へは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505090:0019",
+  "slots": [
+   25
+  ],
+  "offset": 723,
+  "jp": "「ワープできるの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505090:001a",
+  "slots": [
+   26
+  ],
+  "offset": 748,
+  "jp": "【全員】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505090:001b",
+  "slots": [
+   27
+  ],
+  "offset": 757,
+  "jp": "「……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505090:001c",
+  "slots": [
+   28,
+   44
+  ],
+  "offset": 770,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505090:001d",
+  "slots": [
+   29
+  ],
+  "offset": 779,
+  "jp": "「期待して損したわね、花井君」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505090:001f",
+  "slots": [
+   31
+  ],
+  "offset": 814,
+  "jp": "「いや……僕は別に……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505090:0021",
+  "slots": [
+   33
+  ],
+  "offset": 843,
+  "jp": "「あ～！　信じてな～い！\nほんとなんだからね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505090:0023",
+  "slots": [
+   35
+  ],
+  "offset": 895,
+  "jp": "「トイレにいると思ったのに、気がついたら\n自分の部屋にいたってこと、よくあるんだから！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505090:0025",
+  "slots": [
+   37
+  ],
+  "offset": 987,
+  "jp": "「姉さん、それはぼんやりしてたんじゃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505090:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1034,
+  "jp": "「よし、わかった塚本君！\nトイレから君の部屋へはワープできるとしよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505090:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1108,
+  "jp": "「しかし、播磨にはできないと思う！\nなぜならやつは塚本君じゃないからだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505090:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1186,
+  "jp": "「ん？　どーゆーこと？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505090:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1215,
+  "jp": "「つまり、ワープしたんじゃなくて\n部屋を間違えただけってことよ。でしょ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505090:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1293,
+  "jp": "「だな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

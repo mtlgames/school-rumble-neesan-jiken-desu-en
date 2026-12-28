@@ -1,0 +1,527 @@
+[
+ {
+  "id": "0a102050:0000",
+  "slots": [
+   0,
+   4,
+   10,
+   14,
+   18,
+   34,
+   46,
+   50,
+   54,
+   62,
+   66,
+   70
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「まずは被害者である烏丸君を調べよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:0002",
+  "slots": [
+   2,
+   12,
+   16,
+   22,
+   26,
+   30,
+   38,
+   42,
+   44,
+   52,
+   58,
+   64,
+   72
+  ],
+  "offset": 52,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 59,
+  "jp": "「身体に触っちゃダメよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 88,
+  "jp": "「うん、分かってる」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:0006",
+  "slots": [
+   6
+  ],
+  "offset": 113,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 124,
+  "jp": "「烏丸君……こんな姿になっても、あなたはやっぱりス\nテキだわ。……犯人はわたしが必ず捕まえるから安らか\nに眠ってね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:0008",
+  "slots": [
+   8,
+   20,
+   24,
+   28,
+   32,
+   36,
+   40,
+   48,
+   56,
+   60,
+   68
+  ],
+  "offset": 247,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 256,
+  "jp": "「それにしても……一体どんな手口でやられたんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 309,
+  "jp": "「う～ん、鈍器で頭を殴られたとか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 352,
+  "jp": "「その場合は頭が血だらけのはず」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 389,
+  "jp": "「鋭利な刃物で刺されたとか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 426,
+  "jp": "「にしては外傷が見当たらないわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 465,
+  "jp": "「じゃあ、どうやって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 496,
+  "jp": "「口から血を吐いているってことは、強烈なボディブロー\nでも食らったんじゃねえのか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 582,
+  "jp": "「ということは、犯人はかなりの腕力の持ち主というこ\nとになるわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 652,
+  "jp": "「ああ、そうだな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 679,
+  "jp": "「この学校で腕力が強い人間といったら、\n播磨君……あなたよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:001d",
+  "slots": [
+   29
+  ],
+  "offset": 745,
+  "jp": "「まあ、俺も弱い方じゃねえな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:001f",
+  "slots": [
+   31
+  ],
+  "offset": 780,
+  "jp": "「犯人は播磨君ね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:0021",
+  "slots": [
+   33
+  ],
+  "offset": 805,
+  "jp": "「なっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:0023",
+  "slots": [
+   35
+  ],
+  "offset": 820,
+  "jp": "「えーっ！　播磨君が！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:0025",
+  "slots": [
+   37
+  ],
+  "offset": 849,
+  "jp": "「お、俺じゃねえよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:0027",
+  "slots": [
+   39
+  ],
+  "offset": 874,
+  "jp": "「本当に？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:0029",
+  "slots": [
+   41
+  ],
+  "offset": 891,
+  "jp": "「ずっと一緒にいたじゃねえか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:002b",
+  "slots": [
+   43
+  ],
+  "offset": 926,
+  "jp": "「私たちと会う前に犯行を犯したのかもしれない……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:002d",
+  "slots": [
+   45
+  ],
+  "offset": 981,
+  "jp": "「そして、何食わぬ顔で探偵役として、事件を調べる側\nにまわる……よく考えられたトリックだわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1077,
+  "jp": "「播磨君、そうなの？\nわたしたちをアリバイ作りの道具にしたの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1145,
+  "jp": "「だぁー、俺はやってねえ！\n無実だぁ！　信じてくれ、塚本！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1209,
+  "jp": "「晶ちゃん、播磨君は犯人じゃないよ。\nだって……こんなに真剣に否定してるもん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1291,
+  "jp": "「分かってる、冗談よ。ちょっと遊んだだけ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1338,
+  "jp": "「えっ、冗談だったの？　なんだ、びっくりした～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1391,
+  "jp": "「ちょ、ちょっと待て……てめぇ、冗談で俺を犯人扱い\nしやがったのか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:003b",
+  "slots": [
+   59
+  ],
+  "offset": 1463,
+  "jp": "「まあまあ、落ち着いて……犯人は分からないけど、犯\n行の手口は見当がついたわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:003d",
+  "slots": [
+   61
+  ],
+  "offset": 1545,
+  "jp": "「なにぃ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:003f",
+  "slots": [
+   63
+  ],
+  "offset": 1562,
+  "jp": "「本当？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:0041",
+  "slots": [
+   65
+  ],
+  "offset": 1577,
+  "jp": "「ええ、これは恐らく毒殺よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:0043",
+  "slots": [
+   67
+  ],
+  "offset": 1610,
+  "jp": "「毒殺！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:0045",
+  "slots": [
+   69
+  ],
+  "offset": 1627,
+  "jp": "「それで外傷がねえのか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:0047",
+  "slots": [
+   71
+  ],
+  "offset": 1660,
+  "jp": "「でも、誰が烏丸君に毒を盛ったの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102050:0049",
+  "slots": [
+   73
+  ],
+  "offset": 1701,
+  "jp": "「そこまでは分からないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

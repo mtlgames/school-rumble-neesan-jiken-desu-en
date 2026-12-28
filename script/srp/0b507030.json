@@ -1,0 +1,102 @@
+[
+ {
+  "id": "0b507030:0000",
+  "slots": [
+   0,
+   2,
+   10
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「まさか……天満ちゃんか……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 48,
+  "jp": "「そうか……。\n天満ちゃん、俺が襲われたコトに責任を感じて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507030:0004",
+  "slots": [
+   4,
+   6,
+   8
+  ],
+  "offset": 116,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 125,
+  "jp": "「播磨君……。\n私の身代わりになって、こんな目に……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 183,
+  "jp": "「ゴメンなさい……。\nいつもいつも、迷惑ばかり掛けちゃって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 251,
+  "jp": "「わたしに出来ることといえば……\n播磨君が目覚めるまで、\n介抱してあげるくらいだよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 342,
+  "jp": "「いっそのこと、一生眠ってよーかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,163 @@
+[
+ {
+  "id": "0a204020:0000",
+  "slots": [
+   0,
+   10
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「さっきから何度も言ってるけど、私が見たのは烏丸君\nに間違いないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204020:0002",
+  "slots": [
+   2,
+   14
+  ],
+  "offset": 81,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 90,
+  "jp": "「てことは、烏丸は死んでないってことだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204020:0004",
+  "slots": [
+   4,
+   8,
+   12,
+   16
+  ],
+  "offset": 137,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 144,
+  "jp": "「よかったね、天満」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204020:0006",
+  "slots": [
+   6
+  ],
+  "offset": 169,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 178,
+  "jp": "「うん……でも、それだと教室で倒れていた烏丸君はな\nんだったんだろう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 252,
+  "jp": "「白昼夢かな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 271,
+  "jp": "「晶、あんた人ごとみたいに言ってるけど、天満と一緒\nに見たんでしょ、その……血まみれの烏丸君を」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 371,
+  "jp": "「目に見えるものが全てじゃないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 410,
+  "jp": "「もっともらしい言葉でごまかす気だな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 453,
+  "jp": "「分かる？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

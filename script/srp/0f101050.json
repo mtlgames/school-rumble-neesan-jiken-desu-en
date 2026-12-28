@@ -1,0 +1,489 @@
+[
+ {
+  "id": "0f101050:0000",
+  "slots": [
+   0,
+   6,
+   67,
+   68
+  ],
+  "offset": 0,
+  "jp": "【サラ★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「よし、準備が整ったわ。\nこれで高野先輩がいつ来ても大丈夫ね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:0002",
+  "slots": [
+   2,
+   8,
+   12,
+   16,
+   22,
+   30,
+   36,
+   52
+  ],
+  "offset": 77,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 84,
+  "jp": "{T:E2828080}「おはよう」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:0004",
+  "slots": [
+   4,
+   10,
+   20,
+   24,
+   28,
+   34,
+   38,
+   44,
+   46,
+   54,
+   64
+  ],
+  "offset": 109,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:0005",
+  "slots": [
+   5,
+   37
+  ],
+  "offset": 118,
+  "jp": "「おはようございます」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 145,
+  "jp": "「グッドタイミングね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 176,
+  "jp": "「どうしたの？　タイミングが良かったって顔して」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 229,
+  "jp": "「すごい、よくわかりましたね！　エスパーですね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 284,
+  "jp": "「ちょっと洞察力を働かせただけよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:000e",
+  "slots": [
+   14,
+   18,
+   26,
+   42,
+   48,
+   56,
+   60
+  ],
+  "offset": 323,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 332,
+  "jp": "「おはようございます、高野先輩」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 369,
+  "jp": "「おはよう。起こしちゃったかしら」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 408,
+  "jp": "「いいえ、大丈夫です」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 435,
+  "jp": "「それじゃあ、お茶いれますね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 470,
+  "jp": "「これを使って。インドから取り寄せたの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 515,
+  "jp": "「あ、ダージリン、セカンドフラッシュですね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 564,
+  "jp": "「私、いれます」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:001d",
+  "slots": [
+   29
+  ],
+  "offset": 585,
+  "jp": "「さすが、高野先輩ですね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:001f",
+  "slots": [
+   31
+  ],
+  "offset": 616,
+  "jp": "「たまたまよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:0020",
+  "slots": [
+   32,
+   40,
+   50,
+   58,
+   62
+  ],
+  "offset": 635,
+  "jp": "【絃子】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:0021",
+  "slots": [
+   33
+  ],
+  "offset": 644,
+  "jp": "{T:E3828080}「お、みんなそろってるな」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:0023",
+  "slots": [
+   35
+  ],
+  "offset": 683,
+  "jp": "「刑部先生、おはようございます」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:0027",
+  "slots": [
+   39
+  ],
+  "offset": 720,
+  "jp": "「今、ちょうど八雲がダージリンをいれてます」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:0029",
+  "slots": [
+   41
+  ],
+  "offset": 769,
+  "jp": "{T:E4828080}「そうか」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:002b",
+  "slots": [
+   43
+  ],
+  "offset": 792,
+  "jp": "「お待たせしました……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:002d",
+  "slots": [
+   45
+  ],
+  "offset": 821,
+  "jp": "「いただきます……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:002f",
+  "slots": [
+   47
+  ],
+  "offset": 846,
+  "jp": "「美味しい……さすが高野先輩！\nそこらのダージリンとは違いますね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:0031",
+  "slots": [
+   49
+  ],
+  "offset": 916,
+  "jp": "「ホント……美味しい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:0033",
+  "slots": [
+   51
+  ],
+  "offset": 947,
+  "jp": "「この独特の渋みは……なかなかだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:0035",
+  "slots": [
+   53
+  ],
+  "offset": 988,
+  "jp": "「八雲のいれかたも上手だわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1021,
+  "jp": "「うん、美味しいよ八雲」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1050,
+  "jp": "「そんな…」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:003b",
+  "slots": [
+   59
+  ],
+  "offset": 1067,
+  "jp": "「インド紅茶といえば大きく分けて三種類だが……\n八雲君わかるか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:003d",
+  "slots": [
+   61
+  ],
+  "offset": 1137,
+  "jp": "「はい、ダージリン、アッサム、ニルギリです…」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:003f",
+  "slots": [
+   63
+  ],
+  "offset": 1188,
+  "jp": "「では、その名前の由来は？　サラ君」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:0041",
+  "slots": [
+   65
+  ],
+  "offset": 1229,
+  "jp": "「えっと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101050:0042",
+  "slots": [
+   66
+  ],
+  "offset": 1248,
+  "jp": "生産地の名前からとった！\n開発者の名前からとった！\nカレーの名前からとった！{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

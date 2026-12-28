@@ -1,0 +1,126 @@
+[
+ {
+  "id": "0a106030:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   6,
+   8
+  ],
+  "offset": 0,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「実は恋人同士だったりして……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 48,
+  "jp": "「でも、年の差があり過ぎるかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 89,
+  "jp": "「ううん、愛があれば年の差なんて関係ないよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 138,
+  "jp": "「同じ学校の生徒と保健医……。\n二人の関係は周囲には秘密なんだわ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 212,
+  "jp": "「正に禁断の恋ね。燃える、燃えるわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106030:000a",
+  "slots": [
+   10
+  ],
+  "offset": 253,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 262,
+  "jp": "「どうした塚本？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106030:000c",
+  "slots": [
+   12
+  ],
+  "offset": 285,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 294,
+  "jp": "「な、なんでもないよ。\nちょっと事件のことを考えてただけ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

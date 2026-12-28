@@ -1,0 +1,347 @@
+[
+ {
+  "id": "0a503100:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   10,
+   14,
+   18,
+   20,
+   24,
+   30,
+   38,
+   44
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「犯人は花井君よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503100:0002",
+  "slots": [
+   2,
+   6,
+   12,
+   16,
+   22,
+   26,
+   28,
+   32,
+   34,
+   36,
+   46
+  ],
+  "offset": 34,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 43,
+  "jp": "「なに！？　この僕が犯人だと！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 82,
+  "jp": "「そうよ、花井君！　あなたは動機があるのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 133,
+  "jp": "「よ、よし！　じゃあその推理を聞こうじゃないか！\n僕は逃げも隠れもせんぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 213,
+  "jp": "「いい覚悟ね、花井君！\n心して聞くのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503100:000b",
+  "slots": [
+   11
+  ],
+  "offset": 259,
+  "jp": "「花井君、あなた、お料理ができるわよね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503100:000d",
+  "slots": [
+   13
+  ],
+  "offset": 308,
+  "jp": "「まあ、多少はな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503100:000f",
+  "slots": [
+   15
+  ],
+  "offset": 331,
+  "jp": "「みんなで遊びに出かけたりすると、進んで\nお料理係をするタイプよね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503100:0011",
+  "slots": [
+   17
+  ],
+  "offset": 405,
+  "jp": "「うむ、そうかもしれんな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503100:0013",
+  "slots": [
+   19
+  ],
+  "offset": 436,
+  "jp": "「鍋では鍋奉行に徹し、\nバーべキューではお肉を焼くタイプ！\nそしてそれはつまり……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503100:0015",
+  "slots": [
+   21
+  ],
+  "offset": 523,
+  "jp": "「キャンプではカレーを作るタイプよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503100:0017",
+  "slots": [
+   23
+  ],
+  "offset": 566,
+  "jp": "「それがどうした！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503100:0019",
+  "slots": [
+   25
+  ],
+  "offset": 591,
+  "jp": "「キャンプで美味しいカレーを作りたいあなたは、\n烏丸君の発明したオリジナルスパイスを\n手に入れたかったのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503100:001b",
+  "slots": [
+   27
+  ],
+  "offset": 704,
+  "jp": "「なっ、なんという強引な推理！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503100:001d",
+  "slots": [
+   29
+  ],
+  "offset": 741,
+  "jp": "「しかし塚本君！\n君は重要なところを誤解しているぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503100:001f",
+  "slots": [
+   31
+  ],
+  "offset": 799,
+  "jp": "「え……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503100:0021",
+  "slots": [
+   33
+  ],
+  "offset": 816,
+  "jp": "「僕は確かにキャンプで美味しいカレーを作りたいと\n思うだろう。\n僕が参加したということは、八雲君が参加している\nキャンプなのだろうからな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503100:0023",
+  "slots": [
+   35
+  ],
+  "offset": 958,
+  "jp": "「しかし、僕には烏丸のオリジナルスパイスなど\n必要ない……なぜなら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503100:0025",
+  "slots": [
+   37
+  ],
+  "offset": 1034,
+  "jp": "「僕には八雲君への愛があるからだ！\n愛こそが最高のスパイスなのだ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503100:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1108,
+  "jp": "「なっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503100:0028",
+  "slots": [
+   40,
+   42
+  ],
+  "offset": 1125,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503100:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1136,
+  "jp": "「確かに……確かに愛に勝るスパイスはない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503100:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1185,
+  "jp": "「そうよね！　そうよね、花井君！\nわたしったらそんな花井君を疑ったりして……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503100:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1269,
+  "jp": "「ごめんなさい！　花井君！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503100:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1304,
+  "jp": "「わかってくれたか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

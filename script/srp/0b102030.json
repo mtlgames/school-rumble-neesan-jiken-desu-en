@@ -1,0 +1,76 @@
+[
+ {
+  "id": "0b102030:0000",
+  "slots": [
+   0,
+   4
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b102030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「落ち着け！\n死ぬわけねぇだろ、そいつが！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b102030:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 57,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b102030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 66,
+  "jp": "「でも……血が……こんなにたくさん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b102030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 109,
+  "jp": "「事件の香りがする！\nこいつは何かヤバイ事件に巻き込まれたんだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b102030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 179,
+  "jp": "「事件……！？\nまさか、そんな……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

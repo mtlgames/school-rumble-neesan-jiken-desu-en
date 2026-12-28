@@ -1,0 +1,102 @@
+[
+ {
+  "id": "0b404020:0000",
+  "slots": [
+   0,
+   4,
+   8
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b404020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ああ……。\nちょっと、嫌なヤツと会っちまってな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b404020:0002",
+  "slots": [
+   2,
+   6,
+   10
+  ],
+  "offset": 63,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b404020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 72,
+  "jp": "「もしかして……ケンカになったんですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b404020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 119,
+  "jp": "「まあ、そうだな……。\n決着は付かず仕舞いだったけどよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b404020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 179,
+  "jp": "「………………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b404020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 200,
+  "jp": "「あ……違うって。\n口げんかだから……そう怖がるなよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b404020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 258,
+  "jp": "「はい……すいません」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

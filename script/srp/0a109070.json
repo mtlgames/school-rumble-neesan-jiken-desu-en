@@ -1,0 +1,141 @@
+[
+ {
+  "id": "0a109070:0000",
+  "slots": [
+   0,
+   4,
+   12,
+   16
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「例えば……その教卓の下とか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109070:0002",
+  "slots": [
+   2,
+   6,
+   8,
+   10,
+   14
+  ],
+  "offset": 48,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 57,
+  "jp": "「な、なんだと！　そんなに近くに！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 98,
+  "jp": "「うまく隠れたつもりでしょうけど……わたしの目はご\nまかせないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 168,
+  "jp": "「塚本、下がってろ。\n俺が教卓ごとふっとばしてやる」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 224,
+  "jp": "「行くぜぇ！　播拳蹴！！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 257,
+  "jp": "「どうだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 274,
+  "jp": "「あれ？　誰もいない……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 305,
+  "jp": "「いない……な」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 326,
+  "jp": "「おっかしーな。\n絶好の隠れ場所だと思ったんだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

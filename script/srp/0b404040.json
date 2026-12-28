@@ -1,0 +1,128 @@
+[
+ {
+  "id": "0b404040:0000",
+  "slots": [
+   0,
+   4,
+   6,
+   14
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b404040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ああ……。\n漫画のアイデアが浮かんでな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b404040:0002",
+  "slots": [
+   2,
+   8,
+   10,
+   12
+  ],
+  "offset": 55,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b404040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 64,
+  "jp": "「すごいですね……。\nどんなアイデアか、お聞きしてもいいですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b404040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 134,
+  "jp": "「驚くなよ？\nヒロインを争う主人公のライバルキャラが、\n実はヒロインの父親だったんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b404040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 223,
+  "jp": "「しかも、こいつが主人公たちと同じ高校生！\nどうよ、斬新だろ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b404040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 291,
+  "jp": "「………………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b404040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 312,
+  "jp": "「すいません……\nもう一度お話ししてもらえますか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b404040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 368,
+  "jp": "「きっと、すごいアイデアだと思うんですけど……。\n私の理解が足りないみたいで……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b404040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 454,
+  "jp": "「悪ィ……今のは忘れてくれ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

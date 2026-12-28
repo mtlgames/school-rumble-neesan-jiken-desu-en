@@ -1,0 +1,87 @@
+[
+ {
+  "id": "0b110100:0000",
+  "slots": [
+   0,
+   2
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「一発で決めてやる！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 36,
+  "jp": "「喰らえっ！　必殺……播拳龍襲！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110100:0004",
+  "slots": [
+   4
+  ],
+  "offset": 77,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 86,
+  "jp": "「行くぞ！　奥義、百花虎撃！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110100:0006",
+  "slots": [
+   6
+  ],
+  "offset": 123,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 132,
+  "jp": "「…………！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

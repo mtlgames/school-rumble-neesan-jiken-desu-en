@@ -1,0 +1,382 @@
+[
+ {
+  "id": "0b402030:0000",
+  "slots": [
+   0,
+   6,
+   10,
+   44
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「あの……具体例とかいただけますか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402030:0002",
+  "slots": [
+   2,
+   4,
+   8,
+   42
+  ],
+  "offset": 52,
+  "jp": "【編集者】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 63,
+  "jp": "「そうだねぇ……。\nたとえば、ヒロインが主人公のライバルキャラに\nフラれるとか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 150,
+  "jp": "「で、傷ついたヒロインを主人公が慰める……と」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 201,
+  "jp": "「なるほど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 222,
+  "jp": "「ラストを主人公とヒロインのキスシーンで\n終わらせれば、ラブコメとして完璧かな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 308,
+  "jp": "「キスシーン！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402030:000c",
+  "slots": [
+   12,
+   38,
+   40,
+   46,
+   48
+  ],
+  "offset": 331,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 342,
+  "jp": "「そうか……\n漫画の中なら、なんでもできるんだよな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402030:000e",
+  "slots": [
+   14,
+   22,
+   26,
+   28,
+   30,
+   34,
+   36
+  ],
+  "offset": 402,
+  "jp": "【ヒロイン】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 415,
+  "jp": "「ありがとう……。\nわたしのこと、励ましてくれたんだよね……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402030:0010",
+  "slots": [
+   16,
+   18,
+   20,
+   24,
+   32
+  ],
+  "offset": 483,
+  "jp": "【主人公】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 494,
+  "jp": "「まあ、な。\n一度や二度フラれたくらいで、落ち込むなよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 554,
+  "jp": "「っつても、俺はオメーにはフラれちまって、\nかなりヘコんだけどな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 624,
+  "jp": "「じゃ、元気出すんだぞ。\nあばよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 666,
+  "jp": "「待って……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402030:0019",
+  "slots": [
+   25
+  ],
+  "offset": 687,
+  "jp": "「どうしたんだよ、急に……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402030:001b",
+  "slots": [
+   27
+  ],
+  "offset": 722,
+  "jp": "「わたし……やっと気づいた……。\n本当に好きなのが、誰かって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402030:001d",
+  "slots": [
+   29
+  ],
+  "offset": 792,
+  "jp": "「あの人のことは、ただ憧れていただけ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402030:001f",
+  "slots": [
+   31
+  ],
+  "offset": 839,
+  "jp": "「本当に好きなのは……キミなの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402030:0021",
+  "slots": [
+   33
+  ],
+  "offset": 876,
+  "jp": "「オメー……本気なのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402030:0023",
+  "slots": [
+   35
+  ],
+  "offset": 907,
+  "jp": "「うん、本気だよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402030:0025",
+  "slots": [
+   37
+  ],
+  "offset": 934,
+  "jp": "「いまから……本気の証拠を見せるね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402030:0027",
+  "slots": [
+   39
+  ],
+  "offset": 975,
+  "jp": "「くっ……！\n神聖な漫画にありもしねぇ願望を持ち込むなんて！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402030:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1041,
+  "jp": "「それに、この漫画は未練を断ち切るために\n描いたんだろーが！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402030:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1107,
+  "jp": "「ま、まあ……ウチの雑誌を何度も読んでみてよ。\nきっと、明るい要素も浮かんでくるからさ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402030:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1199,
+  "jp": "「はぁ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402030:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1216,
+  "jp": "「アドバイスはありがたいが……\nそれは俺の描きたい話じゃねーしな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402030:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1286,
+  "jp": "「はぁ……プロを目指すってのも、\n厳しい道のりだぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

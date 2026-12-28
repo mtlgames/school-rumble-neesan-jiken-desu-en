@@ -1,0 +1,193 @@
+[
+ {
+  "id": "0e507070:0000",
+  "slots": [
+   0,
+   4,
+   10,
+   14,
+   16,
+   20,
+   24
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「今回の事件について、気になる人がいるんです」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507070:0002",
+  "slots": [
+   2,
+   6,
+   8,
+   12,
+   18,
+   22
+  ],
+  "offset": 60,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 69,
+  "jp": "「おう、そりゃあ誰だ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 98,
+  "jp": "「……高野先輩、です」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 125,
+  "jp": "「高野……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 144,
+  "jp": "「ああ。塚本たちといつもいっしょの、影の薄い、\n何考えているのかよくわからんアイツな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 234,
+  "jp": "「は、播磨さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 259,
+  "jp": "「その、高木がどうしたんだよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 296,
+  "jp": "「高野です……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 317,
+  "jp": "「高野先輩、朝からちょっとヘンだったんです。\n部活に来る前に烏丸さんと会ったと言ってたのに、\n姉さんの前では会っていないって言っていたり……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 462,
+  "jp": "「あの女、塚本と違って妙にひねくれているからな。\nいつものことじゃないのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 544,
+  "jp": "「それ以外にも、何かとても思わせぶりなことを\n口にしていたり……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 614,
+  "jp": "「それも毎度のことだろ？\n別に気にするこたぁねぇんじゃねぇのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 684,
+  "jp": "「は、はあ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

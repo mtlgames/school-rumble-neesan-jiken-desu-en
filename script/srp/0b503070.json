@@ -1,0 +1,87 @@
+[
+ {
+  "id": "0b503070:0000",
+  "slots": [
+   0,
+   6
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「塚本、目を覚ませ！\n美味しいカレーができたぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503070:0002",
+  "slots": [
+   2
+  ],
+  "offset": 63,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 72,
+  "jp": "「う～～～ん……\nカレーはもうやめてぇ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503070:0004",
+  "slots": [
+   4
+  ],
+  "offset": 120,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 129,
+  "jp": "「播磨さん……！\n今の姉さんに、カレーは禁句です」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 183,
+  "jp": "「悪ィ……妹さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

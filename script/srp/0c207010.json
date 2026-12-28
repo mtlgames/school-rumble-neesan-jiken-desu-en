@@ -1,0 +1,695 @@
+[
+ {
+  "id": "0c207010:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "天満からの電話",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0001",
+  "slots": [
+   1,
+   11,
+   43,
+   47,
+   51,
+   55,
+   61,
+   65,
+   69,
+   73,
+   77,
+   83,
+   87,
+   91,
+   97
+  ],
+  "offset": 15,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 24,
+  "jp": "「……ううっ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0003",
+  "slots": [
+   3,
+   5,
+   25,
+   57,
+   75,
+   79,
+   93
+  ],
+  "offset": 47,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 58,
+  "jp": "「ヨロヨロしちゃって\nでも、自業自得よ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 108,
+  "jp": "「あっ。天満だわ、きっと」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0007",
+  "slots": [
+   7,
+   13,
+   17,
+   21,
+   27,
+   31,
+   35,
+   39
+  ],
+  "offset": 139,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 148,
+  "jp": "「もしもーし、愛理ちゃん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0009",
+  "slots": [
+   9,
+   15,
+   19,
+   23,
+   29,
+   33,
+   37,
+   41,
+   45,
+   49,
+   53,
+   59,
+   63,
+   67,
+   71,
+   81,
+   85,
+   89,
+   95
+  ],
+  "offset": 181,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 190,
+  "jp": "「あっ、天満……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 213,
+  "jp": "{T:DC818080}「おおっ……ムグムグ……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 252,
+  "jp": "「あれ、どーしたの？　元気ないよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 293,
+  "jp": "{T:DD818080}「あ、ううん。何でも……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 332,
+  "jp": "「そう？　えっと、何か見つけられた？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 375,
+  "jp": "「あー、ごめんね。\n烏丸君もだけど……\n手掛かり一つ見つかってないのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 450,
+  "jp": "「そう……こっちもなんだ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 483,
+  "jp": "「力になれなかったみたいね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 516,
+  "jp": "「……ヒゲったら……\n何をソワソワしてるのかしら？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 572,
+  "jp": "「あっ、気にしないで。\nムリ言って手伝ってもらってホントにありがと！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 646,
+  "jp": "「いいのよ、別に」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 669,
+  "jp": "「それでね、一度みんな集合してほしいの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 716,
+  "jp": "「ああ、そうなの。どこに？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 749,
+  "jp": "「駅前で待ってるわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 776,
+  "jp": "「分かったわ。すぐ行く」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 805,
+  "jp": "「じゃ、あとでねー！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:002a",
+  "slots": [
+   42
+  ],
+  "offset": 832,
+  "jp": "{T:DE818080}「……落ち着きのない人ねー」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:002c",
+  "slots": [
+   44
+  ],
+  "offset": 873,
+  "jp": "「う、うっせーな。\nそーゆータチなんだよ！\nそれより今の電話、塚本からだろ？\n集まるのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:002e",
+  "slots": [
+   46
+  ],
+  "offset": 967,
+  "jp": "「そうよ？　天満に用事でもあるの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0030",
+  "slots": [
+   48
+  ],
+  "offset": 1008,
+  "jp": "「用事っつーか……。\n俺、塚本と一緒に烏丸の行方を追ってたんだ。\n途中ではぐれちまったけどな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0032",
+  "slots": [
+   50
+  ],
+  "offset": 1105,
+  "jp": "「へー……そうだったの。\nってことは……あんたも補習だったのね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0034",
+  "slots": [
+   52
+  ],
+  "offset": 1175,
+  "jp": "「ま、まぁな……。それで烏丸のヤローが\nぶっ倒れてたもんだからよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0036",
+  "slots": [
+   54
+  ],
+  "offset": 1249,
+  "jp": "「天満はあんたのこと、\n一言も言ってなかったけど」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0038",
+  "slots": [
+   56
+  ],
+  "offset": 1303,
+  "jp": "「…………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:003a",
+  "slots": [
+   58
+  ],
+  "offset": 1320,
+  "jp": "「ん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:003c",
+  "slots": [
+   60
+  ],
+  "offset": 1333,
+  "jp": "「ちょっと？\nどーしたの、急に固まって？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:003e",
+  "slots": [
+   62
+  ],
+  "offset": 1379,
+  "jp": "{T:DF818080}「……おっ？\nああ、なんでもねえ……。\nちょっと立ち眩みがしてな」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0040",
+  "slots": [
+   64
+  ],
+  "offset": 1456,
+  "jp": "「はあ？\nちゃんと栄養のある食事とってるの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0042",
+  "slots": [
+   66
+  ],
+  "offset": 1506,
+  "jp": "「う……うーん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0044",
+  "slots": [
+   68
+  ],
+  "offset": 1531,
+  "jp": "「はあっ……。\nとにかく私、天満のとこ行くから。\nこれで失礼するわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0046",
+  "slots": [
+   70
+  ],
+  "offset": 1602,
+  "jp": "「ちょ、ちょっと待て！\nあ、いや、待ってくれ。俺も行く」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0048",
+  "slots": [
+   72
+  ],
+  "offset": 1662,
+  "jp": "「あんたが来ると……\nろくなことにならないよーな気がするけど？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:004a",
+  "slots": [
+   74
+  ],
+  "offset": 1730,
+  "jp": "「うぐっ……。\nそ、そー言われると返す言葉もねぇ……。\nしかしだ、俺も烏丸のことが心配なんだ。\nここで降りるワケにはいかねぇ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:004c",
+  "slots": [
+   76
+  ],
+  "offset": 1860,
+  "jp": "「……なによ、いきなり本気になって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:004e",
+  "slots": [
+   78
+  ],
+  "offset": 1905,
+  "jp": "「一緒に行きたくねぇって言うんなら、\n塚本がどこにいるのか、教えてくれる\nだけでもいい。なっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0050",
+  "slots": [
+   80
+  ],
+  "offset": 2006,
+  "jp": "「よく分からない奴だけど……\nクラスメートのために何かしてあげよう\nっていう気持ちは……本物みたいね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0052",
+  "slots": [
+   82
+  ],
+  "offset": 2111,
+  "jp": "「仕方ない人ね……。\nじゃあ、一緒に行きましょうか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0054",
+  "slots": [
+   84
+  ],
+  "offset": 2167,
+  "jp": "「お……おう！　恩にきるぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0056",
+  "slots": [
+   86
+  ],
+  "offset": 2200,
+  "jp": "「それにしても……あんた\nそんなに烏丸君と仲良かったかしら？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0058",
+  "slots": [
+   88
+  ],
+  "offset": 2266,
+  "jp": "「お嬢……言っておくがな。\n{T:E0818080}俺の行動はすべて、烏丸の身を案じてのことだ。\n実に純粋な動機によるものなのだ！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:005a",
+  "slots": [
+   90
+  ],
+  "offset": 2385,
+  "jp": "「……そう……。\nそんなに強調することないじゃない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:005c",
+  "slots": [
+   92
+  ],
+  "offset": 2443,
+  "jp": "「ん？　……ま、まーそうだな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:005e",
+  "slots": [
+   94
+  ],
+  "offset": 2482,
+  "jp": "「……やっぱりワケ分かんない奴ね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0060",
+  "slots": [
+   96
+  ],
+  "offset": 2521,
+  "jp": "「もういいわ。早く行きましょ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c207010:0062",
+  "slots": [
+   98
+  ],
+  "offset": 2556,
+  "jp": "「お……おう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

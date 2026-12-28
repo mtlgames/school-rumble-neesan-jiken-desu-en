@@ -1,0 +1,139 @@
+[
+ {
+  "id": "0e111060:0000",
+  "slots": [
+   0,
+   6,
+   14
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「あ、あの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111060:0002",
+  "slots": [
+   2,
+   8,
+   12
+  ],
+  "offset": 30,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 41,
+  "jp": "「きちんとお礼を言わないと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111060:0004",
+  "slots": [
+   4,
+   10
+  ],
+  "offset": 78,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 87,
+  "jp": "「う……ん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 108,
+  "jp": "「あ……先輩……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 133,
+  "jp": "「播磨さん、行ってしまった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 170,
+  "jp": "「や、やくも……くん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 201,
+  "jp": "「そうだ、花井先輩のことを忘れていた……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 248,
+  "jp": "「花井先輩、しっかりしてください」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

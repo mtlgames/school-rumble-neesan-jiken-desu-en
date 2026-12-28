@@ -1,0 +1,152 @@
+[
+ {
+  "id": "0d306120:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306120:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「放っておくわけにもいかないだろう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306120:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14
+  ],
+  "offset": 56,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306120:0003",
+  "slots": [
+   3
+  ],
+  "offset": 65,
+  "jp": "「今鳥、おい、今鳥。しっかりしろよっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306120:0004",
+  "slots": [
+   4,
+   8,
+   12,
+   16
+  ],
+  "offset": 108,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306120:0005",
+  "slots": [
+   5
+  ],
+  "offset": 117,
+  "jp": "「ううう……う～ん…………。\nあ……美コちん？　オレ、どうしてたんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306120:0007",
+  "slots": [
+   7
+  ],
+  "offset": 193,
+  "jp": "「カレー食ってて、急に倒れたんだ。\n大丈夫か？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306120:0009",
+  "slots": [
+   9
+  ],
+  "offset": 245,
+  "jp": "「ひょっとして、美コちん、\nオレのこと～心配してくれたの～？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306120:000b",
+  "slots": [
+   11
+  ],
+  "offset": 311,
+  "jp": "「あ、ああ。まぁな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306120:000d",
+  "slots": [
+   13
+  ],
+  "offset": 336,
+  "jp": "「ありがとー、美コちーんっ！！\n感激のあまり君のＤに飛び込むオレを、\nしっかり受け止めておくれ～！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306120:000f",
+  "slots": [
+   15
+  ],
+  "offset": 441,
+  "jp": "「少しは懲りんかぃ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d306120:0011",
+  "slots": [
+   17
+  ],
+  "offset": 470,
+  "jp": "「き、効いたぁぁぁぁっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

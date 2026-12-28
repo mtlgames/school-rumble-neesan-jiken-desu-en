@@ -1,0 +1,308 @@
+[
+ {
+  "id": "0a509080:0000",
+  "slots": [
+   0,
+   4,
+   10,
+   14,
+   16,
+   18,
+   22,
+   28,
+   32,
+   34,
+   40
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「右の路地裏から入ろう！\n何かが居そうな気配がする！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509080:0002",
+  "slots": [
+   2,
+   8,
+   26,
+   36
+  ],
+  "offset": 67,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 76,
+  "jp": "「よし！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509080:0005",
+  "slots": [
+   5,
+   17
+  ],
+  "offset": 91,
+  "jp": "「……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509080:0006",
+  "slots": [
+   6,
+   30,
+   38
+  ],
+  "offset": 104,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 113,
+  "jp": "「……何もいないわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 140,
+  "jp": "「ここは違うみたいだな、次行くぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 179,
+  "jp": "「待って！　もうちょっと先まで進んでみようよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509080:000c",
+  "slots": [
+   12,
+   20,
+   24
+  ],
+  "offset": 232,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 241,
+  "jp": "「あれ？　今なんか音したんじゃね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 282,
+  "jp": "「えっ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509080:0013",
+  "slots": [
+   19
+  ],
+  "offset": 297,
+  "jp": "「しないみたい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509080:0015",
+  "slots": [
+   21
+  ],
+  "offset": 322,
+  "jp": "「変だな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509080:0017",
+  "slots": [
+   23
+  ],
+  "offset": 341,
+  "jp": "「どんな音だったの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509080:0019",
+  "slots": [
+   25
+  ],
+  "offset": 368,
+  "jp": "「なんか、ガサガサッて……\nあ！　ほら！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509080:001b",
+  "slots": [
+   27
+  ],
+  "offset": 414,
+  "jp": "「ほんとだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509080:001d",
+  "slots": [
+   29
+  ],
+  "offset": 433,
+  "jp": "「こっちのほうから音がする……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509080:001f",
+  "slots": [
+   31
+  ],
+  "offset": 470,
+  "jp": "「天満、気をつけて！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509080:0021",
+  "slots": [
+   33
+  ],
+  "offset": 497,
+  "jp": "「きゃっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509080:0023",
+  "slots": [
+   35
+  ],
+  "offset": 516,
+  "jp": "「きゃああっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509080:0025",
+  "slots": [
+   37
+  ],
+  "offset": 537,
+  "jp": "「塚本！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509080:0027",
+  "slots": [
+   39
+  ],
+  "offset": 554,
+  "jp": "「……猫……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509080:0029",
+  "slots": [
+   41
+  ],
+  "offset": 575,
+  "jp": "「なんだ……びっくりした……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

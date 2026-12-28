@@ -1,0 +1,326 @@
+[
+ {
+  "id": "0a505030:0000",
+  "slots": [
+   0,
+   4,
+   6,
+   10,
+   14,
+   22,
+   26,
+   30,
+   34,
+   36
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「愛理ちゃんが来た時には、播磨君は\nもう倒れていたのね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505030:0002",
+  "slots": [
+   2,
+   32
+  ],
+  "offset": 71,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 80,
+  "jp": "「え？　あの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 103,
+  "jp": "「てことは、愛理ちゃんよりも先に\nこの部屋に入った人がいるってことよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 179,
+  "jp": "「それができるのは、この中の誰かしかいない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505030:0008",
+  "slots": [
+   8
+  ],
+  "offset": 230,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 239,
+  "jp": "「僕は、無断で女性の部屋に入るような\n真似はしないぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 299,
+  "jp": "「じゃあ、今鳥君はどう？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505030:000c",
+  "slots": [
+   12,
+   18
+  ],
+  "offset": 330,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 339,
+  "jp": "「え～、オレは天満ちゃんと一緒に来たじゃんよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 390,
+  "jp": "「廊下でわたしと会う前よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505030:0010",
+  "slots": [
+   16,
+   20
+  ],
+  "offset": 423,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 432,
+  "jp": "「あーそれなら、ないと思うよ。\nずっとあたしの後ろでなんか言ってたから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 508,
+  "jp": "「だよねー。美コちん、頼りになるぅ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 551,
+  "jp": "「うるさい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 570,
+  "jp": "「じゃあ、晶ちゃん、あなたは？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505030:0018",
+  "slots": [
+   24
+  ],
+  "offset": 607,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505030:0019",
+  "slots": [
+   25
+  ],
+  "offset": 614,
+  "jp": "「来てないよ。私は別の部屋に行ってたから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505030:001b",
+  "slots": [
+   27
+  ],
+  "offset": 661,
+  "jp": "「八雲は？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505030:001c",
+  "slots": [
+   28
+  ],
+  "offset": 678,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505030:001d",
+  "slots": [
+   29
+  ],
+  "offset": 687,
+  "jp": "「私は台所でお茶の用意を……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505030:001f",
+  "slots": [
+   31
+  ],
+  "offset": 722,
+  "jp": "「そっか……\nじゃあ、やっぱりいちばん最初に入ったのは\n愛理ちゃんなんだね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505030:0021",
+  "slots": [
+   33
+  ],
+  "offset": 803,
+  "jp": "「だと思うわ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505030:0023",
+  "slots": [
+   35
+  ],
+  "offset": 826,
+  "jp": "「その時は播磨君はすでに倒れていたわけで……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505030:0025",
+  "slots": [
+   37
+  ],
+  "offset": 877,
+  "jp": "「ああっ！　謎は深まるばかりね！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

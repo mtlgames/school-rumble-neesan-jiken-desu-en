@@ -1,0 +1,295 @@
+[
+ {
+  "id": "0b204030:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   6,
+   12,
+   16,
+   20,
+   24,
+   28,
+   34,
+   36
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「とりあえず聞き込みだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 40,
+  "jp": "「えーと、誰かいねぇかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 75,
+  "jp": "「んーと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 94,
+  "jp": "「でやっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204030:0008",
+  "slots": [
+   8,
+   10,
+   14,
+   18,
+   22,
+   26,
+   30
+  ],
+  "offset": 113,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 122,
+  "jp": "「きゃっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 139,
+  "jp": "「ご、ごめんなさい、播磨さん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 176,
+  "jp": "「は～、なんだ、一条かよ、何やってんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 223,
+  "jp": "「走り込みです！\nこれで３周目なんですけど、\nちょっとよそ見しちゃって……。\n本当にごめんなさい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 323,
+  "jp": "「いや、別に怒ってねーよ。\nそれより……、３周目っつったな。\n同じルートをずっと走ってたってことか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 428,
+  "jp": "「は、はい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 445,
+  "jp": "「じゃあ、塚本見てねぇか？\nここら辺までは来てると思うんだが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 515,
+  "jp": "「塚本さんですか？\nごめんなさい、見てないです」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204030:0019",
+  "slots": [
+   25
+  ],
+  "offset": 567,
+  "jp": "「そうか……、じゃ、もし見かけたら、\n俺が捜してたって伝えてくれるか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204030:001b",
+  "slots": [
+   27
+  ],
+  "offset": 643,
+  "jp": "「わかりました。\nそれじゃ……あの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204030:001d",
+  "slots": [
+   29
+  ],
+  "offset": 687,
+  "jp": "「おう、じゃあな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204030:001f",
+  "slots": [
+   31
+  ],
+  "offset": 710,
+  "jp": "「はい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204030:0020",
+  "slots": [
+   32,
+   38
+  ],
+  "offset": 725,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204030:0021",
+  "slots": [
+   33
+  ],
+  "offset": 736,
+  "jp": "「ダメモトだが、\nこれで一条が天満ちゃんを見つけてくれれば……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204030:0023",
+  "slots": [
+   35
+  ],
+  "offset": 804,
+  "jp": "「あ～～っ！　しまったぁぁ！　『捜してた』って\nだけじゃ、合流できねーじゃねーか！　おい、一条！\n伝言に追加だ！　待ってくれ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204030:0025",
+  "slots": [
+   37
+  ],
+  "offset": 935,
+  "jp": "「って……もう姿見えねー……。\nは～……大失敗だぜ、ったく……。\nまぁ、俺が捜してたことだけは伝わるか。\nあんま役には立たなそうだが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b204030:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1075,
+  "jp": "「しかし、これからどーすりゃいーんだ？\n天満ちゃんの手掛かり、\nひとつもねぇじゃねえか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

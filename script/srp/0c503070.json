@@ -1,0 +1,252 @@
+[
+ {
+  "id": "0c503070:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「……八雲にしては珍しく\n天満に意見しようとしたわね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503070:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   20,
+   26
+  ],
+  "offset": 73,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 82,
+  "jp": "「ね、八雲。今の天満の推理、どう思う？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503070:0004",
+  "slots": [
+   4,
+   8,
+   12,
+   16,
+   24,
+   28
+  ],
+  "offset": 127,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 136,
+  "jp": "「え？\nえっと……姉さんらしいな……と」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 180,
+  "jp": "「それって……良い意味で？\n悪い意味で？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 226,
+  "jp": "「良い意味で、です……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 255,
+  "jp": "「でも、何か言いたそうだったでしょ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 298,
+  "jp": "「え？　あ……それは……\n姉さんの話すペースに、みなさんが\n付いて行けないような気がして……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 395,
+  "jp": "「そう思うんなら早く言ってあげなさいよ。\nこのままじゃ天満の暴走は止まらないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 479,
+  "jp": "「でも……話の腰を折るのも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503070:0012",
+  "slots": [
+   18
+  ],
+  "offset": 516,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 525,
+  "jp": "「む、沢近君。何の話だ？\n八雲君を困らせると、この僕が黙ってないぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 597,
+  "jp": "「え？　いやーね、困らせてないわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503070:0016",
+  "slots": [
+   22
+  ],
+  "offset": 638,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 647,
+  "jp": "「ちょっと～！\nわたしが推理してるんだから、\nちゃんと聞いてくれなきゃダメよ～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 732,
+  "jp": "「ご、ごめんなさい、姉さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503070:001b",
+  "slots": [
+   27
+  ],
+  "offset": 769,
+  "jp": "「あ……八雲、ごめんね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503070:001d",
+  "slots": [
+   29
+  ],
+  "offset": 802,
+  "jp": "「いえ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

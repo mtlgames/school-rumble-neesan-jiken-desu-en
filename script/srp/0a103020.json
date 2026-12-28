@@ -1,0 +1,76 @@
+[
+ {
+  "id": "0a103020:0000",
+  "slots": [
+   0,
+   2,
+   4
+  ],
+  "offset": 0,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「映画なんてどうかな……。\n真っ暗な空間に隣同士で座る二人。\n肘掛けに置いたわたしの手に烏丸君が手を重ねるの…」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 126,
+  "jp": "「そうなったら、\nもう映画の内容なんて頭に入らないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 184,
+  "jp": "「いつしか二人の視線は、スクリーンから\nお互いの顔に……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103020:0006",
+  "slots": [
+   6
+  ],
+  "offset": 246,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a103020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 255,
+  "jp": "「は、恥ずかしーーー！！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

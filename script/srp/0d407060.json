@@ -1,0 +1,111 @@
+[
+ {
+  "id": "0d407060:0000",
+  "slots": [
+   0,
+   4
+  ],
+  "offset": 0,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「今鳥には、僕から連絡をしよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407060:0002",
+  "slots": [
+   2
+  ],
+  "offset": 46,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 55,
+  "jp": "「じゃ、あたしは沢近のところにかけるよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 100,
+  "jp": "「播磨は高野君のところを頼む」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407060:0006",
+  "slots": [
+   6
+  ],
+  "offset": 135,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 144,
+  "jp": "「高野？　それって誰だ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407060:0008",
+  "slots": [
+   8
+  ],
+  "offset": 175,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 184,
+  "jp": "「あ、いいです。\n高野先輩の番号、姉さんのケータイに登録してあるはず\nですから、私が……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

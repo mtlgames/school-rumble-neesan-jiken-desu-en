@@ -1,0 +1,139 @@
+[
+ {
+  "id": "0a106100:0000",
+  "slots": [
+   0,
+   4,
+   8
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「まさか烏丸君、世をはかなんで自殺したんじゃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106100:0002",
+  "slots": [
+   2,
+   10,
+   14
+  ],
+  "offset": 64,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 73,
+  "jp": "「アイツはそういうタイプじゃねえような気がするけど\nな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 137,
+  "jp": "「そうだよね……。\nでも、もしかしたら、他人には見せない弱さがあったの\nかも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106100:0006",
+  "slots": [
+   6,
+   12
+  ],
+  "offset": 222,
+  "jp": "【姉ヶ崎】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 233,
+  "jp": "「自殺なら遺書があるんじゃない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 272,
+  "jp": "「遺書は……なかったよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106100:000b",
+  "slots": [
+   11
+  ],
+  "offset": 303,
+  "jp": "「ああ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106100:000d",
+  "slots": [
+   13
+  ],
+  "offset": 316,
+  "jp": "「じゃあ、自殺じゃないわよ。\nそれに普通、自殺するなら教室じゃなくて、屋上から飛\nび降りたりするんじゃないかしら」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106100:000f",
+  "slots": [
+   15
+  ],
+  "offset": 433,
+  "jp": "「ぶっそうな話だが、まあそうだろうな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,193 @@
+[
+ {
+  "id": "0e507110:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   16,
+   20,
+   24
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507110:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「待ってください、播磨さん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507110:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   18,
+   22
+  ],
+  "offset": 42,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507110:0003",
+  "slots": [
+   3
+  ],
+  "offset": 51,
+  "jp": "「ん？　なんだ。止めてもムダだぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507110:0005",
+  "slots": [
+   5
+  ],
+  "offset": 90,
+  "jp": "「はい……ですから、止めません」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507110:0007",
+  "slots": [
+   7
+  ],
+  "offset": 127,
+  "jp": "「おう、話が判るぜ、妹さん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507110:0009",
+  "slots": [
+   9
+  ],
+  "offset": 160,
+  "jp": "「その代わり、私もごいっしょします」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507110:000b",
+  "slots": [
+   11
+  ],
+  "offset": 201,
+  "jp": "「へ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507110:000d",
+  "slots": [
+   13
+  ],
+  "offset": 214,
+  "jp": "「播磨さんがどうしても行くというのなら、私も\nごいっしょしますと言ったのですが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507110:000f",
+  "slots": [
+   15
+  ],
+  "offset": 302,
+  "jp": "「い、妹さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507110:0011",
+  "slots": [
+   17
+  ],
+  "offset": 325,
+  "jp": "「あ、あの……だめでしょうか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507110:0013",
+  "slots": [
+   19
+  ],
+  "offset": 362,
+  "jp": "「……わかった。断る理由はねぇな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507110:0015",
+  "slots": [
+   21
+  ],
+  "offset": 401,
+  "jp": "「じゃあ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507110:0017",
+  "slots": [
+   23
+  ],
+  "offset": 420,
+  "jp": "「ついて来な」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507110:0019",
+  "slots": [
+   25
+  ],
+  "offset": 439,
+  "jp": "「は、はい……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

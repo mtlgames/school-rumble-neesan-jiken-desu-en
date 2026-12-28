@@ -1,0 +1,267 @@
+[
+ {
+  "id": "0b104030:0000",
+  "slots": [
+   0,
+   6,
+   12,
+   14,
+   22,
+   24
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「それに、あの烏丸のことだ……。\nそんなワケの分かんねぇ死に方しても、\n不思議じゃないからな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104030:0002",
+  "slots": [
+   2,
+   16
+  ],
+  "offset": 108,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 117,
+  "jp": "「すげぇぞ、塚本！\nこんな早く事件を解決させるとは……。\nひょっとして、頭いいんじゃねぇか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104030:0004",
+  "slots": [
+   4,
+   8,
+   10,
+   20,
+   28,
+   32
+  ],
+  "offset": 214,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 223,
+  "jp": "「ふっふっふ……。\nもっと褒めてもよいのぢゃよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 275,
+  "jp": "「天満ちゃん、マジ最高だぜ。\n自爆した烏丸をとっとと片付けたら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 347,
+  "jp": "「播磨君……。\n今日は誘ってくれて、ありがとう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 403,
+  "jp": "「実はわたし、ずっと前から播磨君のことが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 454,
+  "jp": "「これだよ、これ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 479,
+  "jp": "「さあ、天満ちゃん、\n青い珊瑚礁まで、サンダーロードをぶっちぎろうぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 555,
+  "jp": "「なぁ、塚本……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104030:0012",
+  "slots": [
+   18,
+   26,
+   30
+  ],
+  "offset": 578,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 587,
+  "jp": "「あの……塚本さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 616,
+  "jp": "「なになにっ！？\nカレリンも褒めてくれるの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 666,
+  "jp": "「チッ……！\n肝心なところに割り込んできやがって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104030:0019",
+  "slots": [
+   25
+  ],
+  "offset": 720,
+  "jp": "「まあいい、好きなだけ話せばいいさ。\n海はどこにも逃げやしないからな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104030:001b",
+  "slots": [
+   27
+  ],
+  "offset": 794,
+  "jp": "「ちょっと言いづらいんだけど……。\n今日の朝練、筋トレ中心で、\nスパーリングはなかったの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104030:001d",
+  "slots": [
+   29
+  ],
+  "offset": 891,
+  "jp": "「えっ……！？\nってことは、もしかして……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104030:001f",
+  "slots": [
+   31
+  ],
+  "offset": 939,
+  "jp": "「うん。\n見学してたとしても、\n多分、ひとりでアマレスすることは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104030:0021",
+  "slots": [
+   33
+  ],
+  "offset": 1012,
+  "jp": "「……ない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

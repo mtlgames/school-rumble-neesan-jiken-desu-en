@@ -1,0 +1,219 @@
+[
+ {
+  "id": "0a109050:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   20,
+   24,
+   28
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「例えば……そのロッカーの中とか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109050:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   16,
+   18,
+   22,
+   26
+  ],
+  "offset": 48,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 57,
+  "jp": "「な、なんだと！\nこの掃除用具入れの中に犯人がいるって言うのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 127,
+  "jp": "「調べてみよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 148,
+  "jp": "「待ちな……そいつは俺の仕事だぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 187,
+  "jp": "「……播磨君」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 206,
+  "jp": "「塚本は俺の後ろに下がってろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 241,
+  "jp": "「うん、わかった。……播磨君、気をつけてね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 290,
+  "jp": "「なーに、心配はいらねえ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 321,
+  "jp": "「……それじゃ、開けるぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 352,
+  "jp": "「ぐわっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 369,
+  "jp": "「ど、どうしたの播磨君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 400,
+  "jp": "「いててててっ……ロッカーの中に立てかけてあった\nモップの柄が、デコに当たりやがったぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 492,
+  "jp": "「びっくりした。\n隠れてた犯人に襲われたのかと思ったよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 552,
+  "jp": "「ワリイワリイ。\nこの中には誰もいねえな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109050:001d",
+  "slots": [
+   29
+  ],
+  "offset": 598,
+  "jp": "「そっか。\n絶好の隠れ場所だと思ったんだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

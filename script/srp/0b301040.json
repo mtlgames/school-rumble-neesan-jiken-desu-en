@@ -1,0 +1,191 @@
+[
+ {
+  "id": "0b301040:0000",
+  "slots": [
+   0,
+   4,
+   12,
+   16,
+   20
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「いや、やっぱり謝らねー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301040:0002",
+  "slots": [
+   2,
+   8,
+   14,
+   18,
+   22
+  ],
+  "offset": 40,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 49,
+  "jp": "「……なっ！？\nこの期に及んで、まだそんなコトを……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 109,
+  "jp": "「つーか、あれに関しちゃ、\nやましい気持ちは\nこれっぽっちもないからな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301040:0006",
+  "slots": [
+   6,
+   10
+  ],
+  "offset": 184,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 195,
+  "jp": "「純粋に、天満ちゃんと間違えただけで、\nおめーをどうこうしようなんて、思うわけないだろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 287,
+  "jp": "「それって……\n本気だったとでも言いたいわけ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 339,
+  "jp": "「だから、本気で天満ちゃんと間違えたんだよ！\nまぁ、ちょっとボンヤリしてたけどな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 429,
+  "jp": "「……だとしたら、どーよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 462,
+  "jp": "「ア、アンタ……イキナリ何を言い出すの！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 511,
+  "jp": "「あん？\n俺はショージキに話しただけだぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 557,
+  "jp": "「ジョ、ジョーダンでしょ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 592,
+  "jp": "「……ん？\n顔が赤いみてーだが……日射病か？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 642,
+  "jp": "「ふん……\nなんでもないわよっ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,113 @@
+[
+ {
+  "id": "0d404130:0000",
+  "slots": [
+   0,
+   8,
+   11
+  ],
+  "offset": 0,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404130:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「しかし、こっちから攻撃したら、話し合いにならなく\nなっちまう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404130:0002",
+  "slots": [
+   2,
+   4
+  ],
+  "offset": 83,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404130:0003",
+  "slots": [
+   3
+  ],
+  "offset": 92,
+  "jp": "「まだまだぁ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404130:0005",
+  "slots": [
+   5
+  ],
+  "offset": 113,
+  "jp": "「そこっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404130:0006",
+  "slots": [
+   6
+  ],
+  "offset": 130,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404130:0007",
+  "slots": [
+   7
+  ],
+  "offset": 139,
+  "jp": "「しまった！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404130:0009",
+  "slots": [
+   9
+  ],
+  "offset": 158,
+  "jp": "「くぅ……っ。\nこのあたしが後ろを取られるとは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404130:000a",
+  "slots": [
+   10
+  ],
+  "offset": 214,
+  "jp": "ひじ鉄を喰らわせる\n投げ技を使う{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

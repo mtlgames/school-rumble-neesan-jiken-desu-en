@@ -1,0 +1,89 @@
+[
+ {
+  "id": "0c206040:0000",
+  "slots": [
+   0,
+   2,
+   4
+  ],
+  "offset": 0,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「もしかすると私……\nトランポリンの上にいるんじゃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 71,
+  "jp": "「って、じゃあどーして\nいつまでも浮いたままなのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 127,
+  "jp": "「だいたい足元に\nそんなもの見えないし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206040:0006",
+  "slots": [
+   6,
+   8
+  ],
+  "offset": 175,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 184,
+  "jp": "「ダメ……暑さのせいかしら。\n発想が変だわ。変すぎる……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 246,
+  "jp": "「だけど空に浮いてるのは事実じゃない！\nもうっ、何なのよ、いったい！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,164 @@
+[
+ {
+  "id": "0d601090:0000",
+  "slots": [
+   0,
+   17,
+   18
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「だけど、姉さん……播磨さんは\n第三の犠牲者でもあるんだよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601090:0002",
+  "slots": [
+   2,
+   4,
+   6,
+   10
+  ],
+  "offset": 73,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 82,
+  "jp": "「それは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 101,
+  "jp": "「播磨君の事件は、今鳥君の事件を真似たものよ。\n今鳥君の様子を一番近くで確認した人物が\n犯人に違いないわ。つまり……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 222,
+  "jp": "「播磨君を殺した犯人は……あなたよ！\n花井君っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601090:0008",
+  "slots": [
+   8,
+   12
+  ],
+  "offset": 278,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 287,
+  "jp": "「な、なんとぉ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 312,
+  "jp": "「花井君！\nあなたは、倒れている今鳥君の姿を\nじっくりと検証していたわ。\nそれが何よりの証拠よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 412,
+  "jp": "「僕じゃないっ、断じて僕が犯人などではない！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601090:000e",
+  "slots": [
+   14
+  ],
+  "offset": 465,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 476,
+  "jp": "「しかし、よくもまぁ、いろいろと思いつくよな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601090:0010",
+  "slots": [
+   16
+  ],
+  "offset": 531,
+  "jp": "花井は播磨の行き先を知らなかったはず\n花井にウソはつけない\n花井事件の推理も聞きたい{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

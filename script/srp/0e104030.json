@@ -1,0 +1,176 @@
+[
+ {
+  "id": "0e104030:0000",
+  "slots": [
+   0,
+   2,
+   6,
+   18
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「こ、これはちょっと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 42,
+  "jp": "「たしかに口当たりは悪くないけど、香りが強烈で味も\n何も打ち消してしまって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104030:0004",
+  "slots": [
+   4
+  ],
+  "offset": 126,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 135,
+  "jp": "「……先輩、なかなかおいしいじゃないですか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 186,
+  "jp": "「そ、そうなの……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104030:0008",
+  "slots": [
+   8,
+   12,
+   16
+  ],
+  "offset": 213,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 220,
+  "jp": "「そうか……八雲、キミはどうかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104030:000a",
+  "slots": [
+   10,
+   14
+  ],
+  "offset": 261,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 270,
+  "jp": "「あ、そ、その……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 295,
+  "jp": "「その感じでは、お口に合わなかったみたいね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 344,
+  "jp": "「す、すみません……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 371,
+  "jp": "「謝ることはないよ。人それぞれ、好みは色々という\nことだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 435,
+  "jp": "「せっかくおすそわけしてもらったのに、悪いことを\nしちゃったかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

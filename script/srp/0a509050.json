@@ -1,0 +1,497 @@
+[
+ {
+  "id": "0a509050:0000",
+  "slots": [
+   0,
+   18,
+   20,
+   24,
+   44,
+   52,
+   54,
+   56,
+   58,
+   60,
+   64
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ダウジングだよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:0002",
+  "slots": [
+   2,
+   16,
+   30,
+   34,
+   38
+  ],
+  "offset": 34,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 43,
+  "jp": "「ダウジング？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:0004",
+  "slots": [
+   4,
+   8,
+   12,
+   22,
+   40,
+   46,
+   62
+  ],
+  "offset": 64,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 73,
+  "jp": "「何だ？　それ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:0006",
+  "slots": [
+   6,
+   10,
+   32,
+   36,
+   50
+  ],
+  "offset": 94,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 101,
+  "jp": "「占い棒を使って、水脈や鉱脈をさぐり当てることよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 156,
+  "jp": "「いま水脈や鉱脈見つけてどーすんだよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 201,
+  "jp": "「最近では超能力のある人が\n探し物をするのに使うみたいよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 263,
+  "jp": "「へえ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:000e",
+  "slots": [
+   14,
+   42,
+   48
+  ],
+  "offset": 278,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 287,
+  "jp": "「あ～それ知ってるかも！　テレビで観た」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 332,
+  "jp": "「もしかして、失踪した人捜したりしてるやつ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 383,
+  "jp": "「そうそう！\n何十年も前の事件現場を捜し当てたりするんだよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 449,
+  "jp": "「ほんとすごいんだから、ダウジング！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 492,
+  "jp": "「……で？　それを塚本がするのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 533,
+  "jp": "{T:BF808080}「う……うん」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:001a",
+  "slots": [
+   26,
+   28
+  ],
+  "offset": 560,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 571,
+  "jp": "「そういえば自分が超能力者じゃないこと\n忘れてた……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:001d",
+  "slots": [
+   29
+  ],
+  "offset": 629,
+  "jp": "「けど、こうなったらやるしかない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:001f",
+  "slots": [
+   31
+  ],
+  "offset": 670,
+  "jp": "「晶のほうができそうな気がするけど……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:0021",
+  "slots": [
+   33
+  ],
+  "offset": 717,
+  "jp": "「いーよ、私は」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:0023",
+  "slots": [
+   35
+  ],
+  "offset": 738,
+  "jp": "「いーよ、って……できるんだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:0025",
+  "slots": [
+   37
+  ],
+  "offset": 777,
+  "jp": "「…………できないよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:0027",
+  "slots": [
+   39
+  ],
+  "offset": 804,
+  "jp": "「気になる間、ね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:0029",
+  "slots": [
+   41
+  ],
+  "offset": 827,
+  "jp": "「塚本、ほんとにできんのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:002b",
+  "slots": [
+   43
+  ],
+  "offset": 862,
+  "jp": "「だいじょーぶ、だいじょーぶ！\n天満ちゃん、ちょい変わってるからできそうじゃん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:002d",
+  "slots": [
+   45
+  ],
+  "offset": 946,
+  "jp": "{T:C0808080}「やっぱりそう思う？　今鳥君ありがとー！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1001,
+  "jp": "「今のは褒め言葉なのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1032,
+  "jp": "「本人喜んでるんだから気にしないの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1075,
+  "jp": "「それで、天満の占い棒は？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1108,
+  "jp": "「え？　えっと……\nあ、あの木の枝でいいかな……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1164,
+  "jp": "「うん、これでいいみたい！\nでは、始めるよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1214,
+  "jp": "{T:C1808080}「……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:003b",
+  "slots": [
+   59
+  ],
+  "offset": 1235,
+  "jp": "「……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:003d",
+  "slots": [
+   61
+  ],
+  "offset": 1248,
+  "jp": "「うーん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:003f",
+  "slots": [
+   63
+  ],
+  "offset": 1267,
+  "jp": "「何かわかるか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a509050:0041",
+  "slots": [
+   65
+  ],
+  "offset": 1292,
+  "jp": "「なんにもわかんない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

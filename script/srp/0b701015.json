@@ -1,0 +1,167 @@
+[
+ {
+  "id": "0b701015:0000",
+  "slots": [
+   0,
+   2,
+   12,
+   16,
+   18,
+   20
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b701015:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「オイ、塚本！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b701015:0003",
+  "slots": [
+   3
+  ],
+  "offset": 32,
+  "jp": "「チッ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b701015:0004",
+  "slots": [
+   4,
+   6,
+   8,
+   10,
+   14
+  ],
+  "offset": 51,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b701015:0005",
+  "slots": [
+   5
+  ],
+  "offset": 62,
+  "jp": "「天満ちゃん……\n君の推理を全否定しちまって本当に悪ィ……！\n裏切るつもりなんかなかったんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b701015:0007",
+  "slots": [
+   7
+  ],
+  "offset": 159,
+  "jp": "「だが、あのまま――\nぬれぎぬを着せられたまま黙っていることは、\n俺には出来なかった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b701015:0009",
+  "slots": [
+   9
+  ],
+  "offset": 248,
+  "jp": "「この事件に全力を傾けた天満ちゃんには、\n真実を伝えなきゃならねぇ。\nたとえそれが君を苦しめることになっても……\n俺が潔白であることを伝えたかったんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b701015:000b",
+  "slots": [
+   11
+  ],
+  "offset": 402,
+  "jp": "「だから、俺には責任がある。\n傷心の君を受け止める責任が……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b701015:000d",
+  "slots": [
+   13
+  ],
+  "offset": 470,
+  "jp": "「あの音……屋上かっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b701015:000f",
+  "slots": [
+   15
+  ],
+  "offset": 501,
+  "jp": "「天満ちゃんを慰めることができるのは\nこの俺しかいねぇ！\n待ってろよ、天満ちゃん！　今行くぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b701015:0011",
+  "slots": [
+   17
+  ],
+  "offset": 600,
+  "jp": "「うおぉぉぉぉぉ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b701015:0013",
+  "slots": [
+   19
+  ],
+  "offset": 625,
+  "jp": "「塚本……！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b701015:0015",
+  "slots": [
+   21
+  ],
+  "offset": 646,
+  "jp": "「塚本！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

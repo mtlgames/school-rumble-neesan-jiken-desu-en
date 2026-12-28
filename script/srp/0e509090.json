@@ -1,0 +1,458 @@
+[
+ {
+  "id": "0e509090:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   18,
+   26,
+   30,
+   54,
+   56,
+   58
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「高野先輩と烏丸さん、たしかこっちの方に……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 62,
+  "jp": "【？？？】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 73,
+  "jp": "「いったい、こんなところに呼び出して何事だ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 124,
+  "jp": "「この声は……花井先輩？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 155,
+  "jp": "「悪いわね、花井君……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 184,
+  "jp": "「いっしょにいるのは、高野先輩……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:000a",
+  "slots": [
+   10
+  ],
+  "offset": 227,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 236,
+  "jp": "「……いた！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:000c",
+  "slots": [
+   12,
+   20,
+   24,
+   28,
+   32,
+   36,
+   38,
+   44
+  ],
+  "offset": 255,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 264,
+  "jp": "「しかし……本当にそんなにすごいものなのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:000e",
+  "slots": [
+   14,
+   34,
+   42,
+   48,
+   52
+  ],
+  "offset": 315,
+  "jp": "【烏丸】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 324,
+  "jp": "「うん。試しにこれを食べてみて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:0010",
+  "slots": [
+   16,
+   22,
+   40,
+   46,
+   50
+  ],
+  "offset": 361,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 368,
+  "jp": "「このスパイスを使って作った特製カレーよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:0013",
+  "slots": [
+   19
+  ],
+  "offset": 415,
+  "jp": "「特製カレー……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:0015",
+  "slots": [
+   21
+  ],
+  "offset": 440,
+  "jp": "「うむ……確かにこのかぐわしい香りは、\n食欲をそそるな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:0017",
+  "slots": [
+   23
+  ],
+  "offset": 500,
+  "jp": "「さあ、遠慮せず一気に、ぐいっと」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:0019",
+  "slots": [
+   25
+  ],
+  "offset": 539,
+  "jp": "「うむ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:001b",
+  "slots": [
+   27
+  ],
+  "offset": 556,
+  "jp": "「花井先輩、そ、それは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:001d",
+  "slots": [
+   29
+  ],
+  "offset": 589,
+  "jp": "{T:C8828080}「はぐはぐ……うん、辛さの中になんともいえない\nまろやかさがあって……これはなかなか……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:001f",
+  "slots": [
+   31
+  ],
+  "offset": 691,
+  "jp": "「ああ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:0021",
+  "slots": [
+   33
+  ],
+  "offset": 708,
+  "jp": "「んぐんぐ……こ、これはなんという味……\n未知なる世界の扉が開くようだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:0023",
+  "slots": [
+   35
+  ],
+  "offset": 786,
+  "jp": "「気に入ってもらえてうれしいよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:0025",
+  "slots": [
+   37
+  ],
+  "offset": 823,
+  "jp": "「はぐはぐはぐ……な、なんというカレーなんだ\nコレは……うっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:0027",
+  "slots": [
+   39
+  ],
+  "offset": 893,
+  "jp": "「ぶぶ、ぶふ──っ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:0029",
+  "slots": [
+   41
+  ],
+  "offset": 922,
+  "jp": "「あ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:002b",
+  "slots": [
+   43
+  ],
+  "offset": 933,
+  "jp": "「………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:002d",
+  "slots": [
+   45
+  ],
+  "offset": 948,
+  "jp": "{T:C9828080}「む、無念……がくっ」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:002f",
+  "slots": [
+   47
+  ],
+  "offset": 983,
+  "jp": "「……あともう一歩というところね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1022,
+  "jp": "「ああ……そうだね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1047,
+  "jp": "「天満たちが来ると面倒だから、ここは一時\n退却しましょう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1109,
+  "jp": "「うん……しかたないね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1138,
+  "jp": "「あっ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1155,
+  "jp": "{T:CA828080}「……行ってしまった」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e509090:003b",
+  "slots": [
+   59
+  ],
+  "offset": 1190,
+  "jp": "「そ、それよりも早く花井先輩を介抱しなくちゃ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

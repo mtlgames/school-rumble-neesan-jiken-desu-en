@@ -1,0 +1,74 @@
+[
+ {
+  "id": "0b110130:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110130:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「くぉぉっ……！！\nや、やるな、播磨……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110130:0002",
+  "slots": [
+   2
+  ],
+  "offset": 55,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110130:0003",
+  "slots": [
+   3
+  ],
+  "offset": 64,
+  "jp": "「うぐぅっ……！！\nテ、テメーこそ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110130:0004",
+  "slots": [
+   4
+  ],
+  "offset": 108,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110130:0005",
+  "slots": [
+   5
+  ],
+  "offset": 117,
+  "jp": "「あ、あの……だ、大丈夫……ですか？\nし、しっかり！\n播磨さん、花井先輩……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

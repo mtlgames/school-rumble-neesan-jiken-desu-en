@@ -1,0 +1,462 @@
+[
+ {
+  "id": "0d304030:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   18,
+   22,
+   30,
+   38,
+   42,
+   46,
+   50
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「やけに準備がいいけど……何か企んでるのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   20,
+   52
+  ],
+  "offset": 60,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 67,
+  "jp": "「別に何も」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 84,
+  "jp": "「本当に？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 101,
+  "jp": "「本当…………多分」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 126,
+  "jp": "「多分って何だ、多分って！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 161,
+  "jp": "「ちなみに、男子にはもう引いてもらったから、\n残り５本。他に質問は？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 235,
+  "jp": "「そんな目で見るなよ。\nわかった、わかった。疑ったりして悪かったよ。\n引けばいいんだろ、引けば」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 334,
+  "jp": "「はい、どうぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:0010",
+  "slots": [
+   16,
+   26,
+   34,
+   54,
+   58,
+   62
+  ],
+  "offset": 355,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 366,
+  "jp": "「棒の先に、文字か何かが書いてあるんだろうな。\n同じ文字を引いたヤツ同士が組まされるのか……\nあのヤローとだけは、絶対イヤだぞ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 501,
+  "jp": "「ええと…………\nじゃあ……これだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 543,
+  "jp": "「……Ｄ、ね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 562,
+  "jp": "「あ、ああ、Ｄだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:0018",
+  "slots": [
+   24,
+   28,
+   32,
+   36,
+   40,
+   44,
+   48,
+   56,
+   60
+  ],
+  "offset": 585,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:0019",
+  "slots": [
+   25
+  ],
+  "offset": 594,
+  "jp": "「Ｄぃ～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:001b",
+  "slots": [
+   27
+  ],
+  "offset": 611,
+  "jp": "「……こ、この声は……まさかっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:001d",
+  "slots": [
+   29
+  ],
+  "offset": 652,
+  "jp": "「美コちんもＤ？　なら、オレと一緒だねっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:001f",
+  "slots": [
+   31
+  ],
+  "offset": 703,
+  "jp": "「げっ、マジ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:0021",
+  "slots": [
+   33
+  ],
+  "offset": 726,
+  "jp": "「マジ、マジ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:0023",
+  "slots": [
+   35
+  ],
+  "offset": 747,
+  "jp": "「くそ～っ、\nよりによって、いちばん組みたくないヤツと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:0025",
+  "slots": [
+   37
+  ],
+  "offset": 811,
+  "jp": "「美コちーんっ、Ｄ組カップルのＤカップパワーで\n勝利を掴もうぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:0027",
+  "slots": [
+   39
+  ],
+  "offset": 881,
+  "jp": "「クネクネするなっ、気色悪い！\nだいたい誰がＤカップだ、誰が！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:0029",
+  "slots": [
+   41
+  ],
+  "offset": 949,
+  "jp": "「美コちんに決まってるじゃんっ。この辺りが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1002,
+  "jp": "「触るな！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1021,
+  "jp": "「ぢょっどぐらび、びびぢゃんがぁ！！\n（訳：ちょっとくらい、いいじゃんかぁ！！）」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1107,
+  "jp": "「よくないっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1130,
+  "jp": "「ぐむぶふふ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1153,
+  "jp": "「た、た、高野ぉ！　やっぱ仕組んだのか！？\n残りのクジも全部Ｄだとか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1231,
+  "jp": "「さあ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1248,
+  "jp": "「い、陰謀だ……絶対、陰謀だ……！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1291,
+  "jp": "「冗談はさておき……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:003b",
+  "slots": [
+   59
+  ],
+  "offset": 1318,
+  "jp": "「あ、復活しやがった……。\nってゆーか冗談で触ろうとしてたのか、こいつ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:003d",
+  "slots": [
+   61
+  ],
+  "offset": 1400,
+  "jp": "「やるからには絶対に勝とうぜ、美コちん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304030:003f",
+  "slots": [
+   63
+  ],
+  "offset": 1447,
+  "jp": "「今鳥のくせに、妙にまともなこと言うじゃねぇか。\nやっぱ、勝負事には負けたくないのが男なのか！？\nこんな今鳥の姿を見られるのも、\n高野のインチキくじのおかげかもしれねぇな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

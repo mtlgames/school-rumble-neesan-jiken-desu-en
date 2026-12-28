@@ -1,0 +1,334 @@
+[
+ {
+  "id": "0c201060:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   6,
+   34,
+   36,
+   42,
+   44
+  ],
+  "offset": 0,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c201060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「つい烏丸君に気を取られちゃった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c201060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 54,
+  "jp": "「……それと言うのも、\nこの男とデートするのに飽きたからよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c201060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 120,
+  "jp": "「私の夏休みって……こんなのでいいの？\n何だかバカバカしくなってきたわ。\nもう別れようかな、ホント……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c201060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 227,
+  "jp": "「あら？　天満だわ……。\n変ね。こんなに早く補習は\n終わらないと思うけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c201060:0008",
+  "slots": [
+   8,
+   12,
+   16,
+   20,
+   24,
+   28,
+   32
+  ],
+  "offset": 308,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c201060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 317,
+  "jp": "「もしもーし。愛理ちゃん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c201060:000a",
+  "slots": [
+   10,
+   14,
+   18,
+   22,
+   26,
+   30,
+   38,
+   40
+  ],
+  "offset": 350,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c201060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 359,
+  "jp": "「あっ、うん。なに？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c201060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 386,
+  "jp": "「愛理ちゃん今、ヒマ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c201060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 415,
+  "jp": "「んー……まあね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c201060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 438,
+  "jp": "{T:CE818080}「一生のお願い！\n手を貸してほしいの、愛理ちゃん！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c201060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 502,
+  "jp": "「えっ……ど、どうかしたの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c201060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 537,
+  "jp": "{T:CF818080}「それが……ううっ……。\nしたいの、ケッコンが～！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c201060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 601,
+  "jp": "「……なにそれ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c201060:0019",
+  "slots": [
+   25
+  ],
+  "offset": 626,
+  "jp": "「とにかく矢神坂で待ってるから！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c201060:001b",
+  "slots": [
+   27
+  ],
+  "offset": 665,
+  "jp": "「……ＯＫ、すぐ行くわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c201060:001d",
+  "slots": [
+   29
+  ],
+  "offset": 694,
+  "jp": "「ほんと！？\nありがとー、お願いね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c201060:001f",
+  "slots": [
+   31
+  ],
+  "offset": 736,
+  "jp": "「ええ。じゃ、あとでね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c201060:0021",
+  "slots": [
+   33
+  ],
+  "offset": 765,
+  "jp": "「うん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c201060:0023",
+  "slots": [
+   35
+  ],
+  "offset": 780,
+  "jp": "「……なんて安請け合いしちゃったけど\nこれで良かったのかしら？\nさっぱり意味が分からないのに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c201060:0025",
+  "slots": [
+   37
+  ],
+  "offset": 881,
+  "jp": "「……まあいいか。\n直接、事情を聞けば済むことだもの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c201060:0027",
+  "slots": [
+   39
+  ],
+  "offset": 939,
+  "jp": "「ね、いきなりで悪いんだけど\nここで別れてくれない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c201060:0029",
+  "slots": [
+   41
+  ],
+  "offset": 997,
+  "jp": "「ちょっと急用ができたの。\nごめんなさいね。楽しかったわ。\nじゃ……またいつか、ね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c201060:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1084,
+  "jp": "{T:D0818080}「……すんなり別れてくれたわ。{t}\n{T:D1818080}こんな時、未練がましい男だと厄介だけど\nそういう意味ではイイヒトだったわね」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c201060:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1211,
+  "jp": "「それにしても……\nうだるような暑さって、このことね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

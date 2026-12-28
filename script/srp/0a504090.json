@@ -1,0 +1,215 @@
+[
+ {
+  "id": "0a504090:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   8,
+   14,
+   20
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「女の子は胸じゃないのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 42,
+  "jp": "「た、確かに胸はあるに越したことないかも\nしれないけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 106,
+  "jp": "「そんなことよりももっと大事なものがあるの！\nわかる？　今鳥君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504090:0006",
+  "slots": [
+   6,
+   10,
+   12,
+   22
+  ],
+  "offset": 176,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 185,
+  "jp": "「え～？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 200,
+  "jp": "「胸の中よ！　ハートよ、ハート！\nこれが一番大切なの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 260,
+  "jp": "「わかってるよ～、そんなこと。\nでもさ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 306,
+  "jp": "「ほれっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 323,
+  "jp": "「きゃっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504090:0010",
+  "slots": [
+   16,
+   24
+  ],
+  "offset": 342,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 351,
+  "jp": "「おい、塚本！　大丈夫か！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504090:0012",
+  "slots": [
+   18
+  ],
+  "offset": 386,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504090:0013",
+  "slots": [
+   19
+  ],
+  "offset": 397,
+  "jp": "「美コちゃんの胸、おっきー……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504090:0015",
+  "slots": [
+   21
+  ],
+  "offset": 434,
+  "jp": "「やっぱり美コちゃん、ずるーい！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504090:0017",
+  "slots": [
+   23
+  ],
+  "offset": 475,
+  "jp": "「ほらね？　やっぱいいっしょ？　それ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504090:0019",
+  "slots": [
+   25
+  ],
+  "offset": 518,
+  "jp": "「おまえらなぁ～～～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

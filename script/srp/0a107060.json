@@ -1,0 +1,202 @@
+[
+ {
+  "id": "0a107060:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   6,
+   8
+  ],
+  "offset": 0,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「こういうときは犯人の気持ちになって考えるのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 64,
+  "jp": "「まずは進路の相談とか何とか言って、誰もいない朝\nの早い時間に烏丸君を教室に呼び出し……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 158,
+  "jp": "「なんだかんだと話をしつつ、\n彼のスキをうかがう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 216,
+  "jp": "「そして、完全に油断しているところを見計らって、獲\n物を狙う獣のように一気に襲いかかる！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 310,
+  "jp": "「なんて、恐ろしい犯行なの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107060:000a",
+  "slots": [
+   10,
+   16,
+   20
+  ],
+  "offset": 347,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 356,
+  "jp": "「刑部先生……犯人はあなたね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107060:000c",
+  "slots": [
+   12,
+   22
+  ],
+  "offset": 393,
+  "jp": "【絃子】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 402,
+  "jp": "「ん？　何の話だ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107060:000e",
+  "slots": [
+   14,
+   18
+  ],
+  "offset": 425,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 434,
+  "jp": "「ちょ、ちょっと待てよ、塚本。\nそんなわけないだろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 490,
+  "jp": "「えっ？　どうして？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 517,
+  "jp": "「動機がないだろうが、動機が」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 552,
+  "jp": "「あ……そうか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a107060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 573,
+  "jp": "「二人とも、何をコソコソ話してるのかな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

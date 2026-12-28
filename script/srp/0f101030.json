@@ -1,0 +1,518 @@
+[
+ {
+  "id": "0f101030:0000",
+  "slots": [
+   0,
+   16,
+   36,
+   38,
+   40,
+   74
+  ],
+  "offset": 0,
+  "jp": "【サラ★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「全然、気にしてないんだけど……\n八雲は気にしているのかも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:0002",
+  "slots": [
+   2,
+   4,
+   8,
+   10,
+   14,
+   20,
+   22,
+   26,
+   30,
+   34,
+   42,
+   46,
+   50,
+   54,
+   58,
+   62,
+   66,
+   70,
+   72
+  ],
+  "offset": 79,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 88,
+  "jp": "「私、お掃除好きだし、一番乗りって\nちょっといいかなぁって、思ってるの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 164,
+  "jp": "「私が茶道部に入部したときからの伝統だし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:0006",
+  "slots": [
+   6,
+   12,
+   18,
+   24,
+   28,
+   32,
+   44,
+   48,
+   52,
+   56,
+   60,
+   64,
+   68
+  ],
+  "offset": 215,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 224,
+  "jp": "「サラ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 241,
+  "jp": "「まだ一年も経ってないのに、伝統はないか！\nうふふ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 301,
+  "jp": "「高野先輩は、塚本先輩の補習をするので\n遅くなるって言ってたから、\nまずは二人でお茶にしましょ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 400,
+  "jp": "「うん。私、紅茶をいれるね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 433,
+  "jp": "「ありがと」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 450,
+  "jp": "「八雲のいれた紅茶って美味しいんだよね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 499,
+  "jp": "「おまたせ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 520,
+  "jp": "「いい香り……いただきます……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 557,
+  "jp": "「……うん、やっぱり美味しい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:0019",
+  "slots": [
+   25
+  ],
+  "offset": 592,
+  "jp": "「やっぱり？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:001b",
+  "slots": [
+   27
+  ],
+  "offset": 611,
+  "jp": "「うん、八雲のいれてくれた紅茶は\nやっぱり美味しいなって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:001d",
+  "slots": [
+   29
+  ],
+  "offset": 673,
+  "jp": "「サラのいれてくれた紅茶の方が美味しいよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:001f",
+  "slots": [
+   31
+  ],
+  "offset": 720,
+  "jp": "「う～む……ようするに、お互いに\nいれてもらった紅茶が\n美味しいってことね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:0021",
+  "slots": [
+   33
+  ],
+  "offset": 799,
+  "jp": "「そうかな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:0023",
+  "slots": [
+   35
+  ],
+  "offset": 816,
+  "jp": "「うん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:0025",
+  "slots": [
+   37
+  ],
+  "offset": 829,
+  "jp": "「はぁ……八雲とこうしてお茶を飲んでいるときが\n一番安らぐ感じ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:0027",
+  "slots": [
+   39
+  ],
+  "offset": 901,
+  "jp": "「高野先輩が補習を終わらせる時間まで、\n部活を始める時間をずらそうとも思ったけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:0029",
+  "slots": [
+   41
+  ],
+  "offset": 991,
+  "jp": "「八雲とこうしてゆったりするのが\n私の元気の素なんだね、きっと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1063,
+  "jp": "「八雲、夏休みの計画は？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1094,
+  "jp": "「茶道部だけかな、今のところは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1135,
+  "jp": "「今度さ、一緒に宿題やらない？\n高野先輩と塚本先輩が補習している間にここで」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1215,
+  "jp": "「うん。そうしよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1240,
+  "jp": "「それで……ちょっと、\n教えてもらいたいトコがあるんだ……\n古典とか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1317,
+  "jp": "「うん。いいよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1338,
+  "jp": "「やった！　じゃあ、今度、\n新しくできたカフェに行かない？\nお礼にごちそうするわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1423,
+  "jp": "「そんな……いいよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:003b",
+  "slots": [
+   59
+  ],
+  "offset": 1448,
+  "jp": "「遠慮しないの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:003d",
+  "slots": [
+   61
+  ],
+  "offset": 1469,
+  "jp": "「私も……英語、教えて欲しいし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:003f",
+  "slots": [
+   63
+  ],
+  "offset": 1510,
+  "jp": "「そっか！　じゃ、お互い教えっこして、その後\nカフェね、決まり！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:0041",
+  "slots": [
+   65
+  ],
+  "offset": 1580,
+  "jp": "「うん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:0043",
+  "slots": [
+   67,
+   69
+  ],
+  "offset": 1597,
+  "jp": "「…………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:0047",
+  "slots": [
+   71
+  ],
+  "offset": 1614,
+  "jp": "「八雲……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:0049",
+  "slots": [
+   73
+  ],
+  "offset": 1633,
+  "jp": "「八雲っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0f101030:004b",
+  "slots": [
+   75
+  ],
+  "offset": 1650,
+  "jp": "「……眠っちゃった……ちょうどいいわ、\n紅茶も飲み終わったし、片づけよう……\n静かにね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

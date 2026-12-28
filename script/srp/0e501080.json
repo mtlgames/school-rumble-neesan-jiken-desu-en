@@ -1,0 +1,128 @@
+[
+ {
+  "id": "0e501080:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「こういうときは、何を言っても\n聞いてもらえないんだろうな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501080:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14
+  ],
+  "offset": 79,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 88,
+  "jp": "「ぬぐぐ……むぎぎ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 117,
+  "jp": "「な、悩んでいる……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 144,
+  "jp": "「ぐるるるる……がるるるる……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 181,
+  "jp": "「悩んでいる……のかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 212,
+  "jp": "「……ああっ、もう、やめたぁぁぁぁ──っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 263,
+  "jp": "「……！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 280,
+  "jp": "「くそっ、ウジウジ悩んでいるなんて、\nまったく俺らしくもねぇぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

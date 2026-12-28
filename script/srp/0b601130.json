@@ -1,0 +1,407 @@
+[
+ {
+  "id": "0b601130:0000",
+  "slots": [
+   0,
+   40,
+   51,
+   52
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601130:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「な、なぁ、塚本。\nどうして俺が犯人だと思うんだ？\n俺は塚本の助手じゃないか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601130:0002",
+  "slots": [
+   2,
+   8,
+   12,
+   14,
+   20,
+   22,
+   30,
+   34,
+   36,
+   38,
+   44
+  ],
+  "offset": 90,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601130:0003",
+  "slots": [
+   3
+  ],
+  "offset": 99,
+  "jp": "「そこが盲点だったのよ。\n播磨君に限ってそんなことはないって\n頭から信じていたから……。\nすっかり騙されたわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601130:0004",
+  "slots": [
+   4,
+   10,
+   18,
+   26,
+   48
+  ],
+  "offset": 211,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601130:0005",
+  "slots": [
+   5
+  ],
+  "offset": 222,
+  "jp": "「てゆーか、騙してないし！\n俺は潔白！　真っ白け！\nいや、むしろ透明！　スケスケ！\nまさにぬれぎぬだよ、天満ちゃん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601130:0006",
+  "slots": [
+   6,
+   16,
+   28,
+   32
+  ],
+  "offset": 342,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601130:0007",
+  "slots": [
+   7
+  ],
+  "offset": 351,
+  "jp": "「で……播磨が怪しいと睨んだ、その理由は？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601130:0009",
+  "slots": [
+   9
+  ],
+  "offset": 400,
+  "jp": "「うん。播磨君と今鳥君って\n仲良しなのかどうかよく分からないのよね。\nわたしたちみたいに普段、\n仲良くお喋りしてるところとかって見ないし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601130:000b",
+  "slots": [
+   11
+  ],
+  "offset": 540,
+  "jp": "「そりゃそうだろ、\n別に話すことなんかねーしよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601130:000d",
+  "slots": [
+   13
+  ],
+  "offset": 592,
+  "jp": "「だけど、今日、その二人が揃って\nわたしたちと一緒に海へ来たじゃない！\nそれで確信したの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601130:000f",
+  "slots": [
+   15
+  ],
+  "offset": 685,
+  "jp": "「二人には接点がないようにみえるけど……\n実は見えないところで\nドロドロでグチャグチャな確執があったのよ！\nそう、そうに違いないわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601130:0011",
+  "slots": [
+   17,
+   25
+  ],
+  "offset": 821,
+  "jp": "「………………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601130:0013",
+  "slots": [
+   19
+  ],
+  "offset": 842,
+  "jp": "「え……そ、それだけ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601130:0015",
+  "slots": [
+   21
+  ],
+  "offset": 873,
+  "jp": "「そして、ついに今日、播磨君は\n日頃の積もり積もった怨みを晴らした……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601130:0017",
+  "slots": [
+   23
+  ],
+  "offset": 949,
+  "jp": "「これが第二の事件の真相よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601130:0018",
+  "slots": [
+   24
+  ],
+  "offset": 982,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601130:001b",
+  "slots": [
+   27
+  ],
+  "offset": 989,
+  "jp": "「はぁ……天満ちゃんの想像力には感服するぜ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601130:001d",
+  "slots": [
+   29
+  ],
+  "offset": 1042,
+  "jp": "「だけどさ、塚本……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601130:001f",
+  "slots": [
+   31
+  ],
+  "offset": 1069,
+  "jp": "「ストーップ。……話にはまだ続きがあるわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601130:0021",
+  "slots": [
+   33
+  ],
+  "offset": 1116,
+  "jp": "「…………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601130:0023",
+  "slots": [
+   35
+  ],
+  "offset": 1133,
+  "jp": "「第三の事件は、よりによって\nわたしの家で起こりました」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601130:0025",
+  "slots": [
+   37
+  ],
+  "offset": 1193,
+  "jp": "「被害者は、第二の事件の犯人、播磨君……。\nそして、彼をあんな目に遭わせた\n不届き千万な犯人……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601130:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1294,
+  "jp": "「それは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601130:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1313,
+  "jp": "「そ、それは……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601130:002a",
+  "slots": [
+   42
+  ],
+  "offset": 1338,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601130:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1347,
+  "jp": "「……！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601130:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1364,
+  "jp": "「花井君！　あなたよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601130:002e",
+  "slots": [
+   46
+  ],
+  "offset": 1393,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601130:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1402,
+  "jp": "「僕が？　馬鹿な！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601130:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1427,
+  "jp": "「なにぃ！？\nあ、あの時、俺の後頭部を殴りやがった不審者は……\n花井だったのかよ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601130:0032",
+  "slots": [
+   50
+  ],
+  "offset": 1516,
+  "jp": "て、天満ちゃん…\n信ぴょう性はあるな\nそんな卑怯者じゃない{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

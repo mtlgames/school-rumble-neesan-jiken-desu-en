@@ -1,0 +1,126 @@
+[
+ {
+  "id": "0b107020:0000",
+  "slots": [
+   0,
+   2,
+   8
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「絃子……先生！\nここは黙って、塚本に任せてやってくれねーか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 75,
+  "jp": "「頼む！　このとーりだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107020:0004",
+  "slots": [
+   4,
+   6
+  ],
+  "offset": 106,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 115,
+  "jp": "「播磨君……。\nこの事件に、そこまで懸けていたんだね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 177,
+  "jp": "「それなのに、わたしのせいで……ゴメンなさいっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 232,
+  "jp": "「塚本……。\nいーんだよ、気にすんな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107020:000a",
+  "slots": [
+   10,
+   12
+  ],
+  "offset": 274,
+  "jp": "【絃子】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 283,
+  "jp": "「ふっ……\n俺は俺だけのモンだ……\nそうトガってた君が、人に頭を下げるとは」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 362,
+  "jp": "「まいったな……\nそんなものを見せられたら、\nこちらも折れるしかないじゃないか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

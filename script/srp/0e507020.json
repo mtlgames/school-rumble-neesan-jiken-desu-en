@@ -1,0 +1,360 @@
+[
+ {
+  "id": "0e507020:0000",
+  "slots": [
+   0,
+   4
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「頭を冷やした方がいいのかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507020:0002",
+  "slots": [
+   2,
+   16,
+   20,
+   24,
+   28,
+   32,
+   36,
+   38,
+   42,
+   46
+  ],
+  "offset": 48,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 57,
+  "jp": "「う……ん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 78,
+  "jp": "「播磨さん、ちょっと待っててくださいね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507020:0006",
+  "slots": [
+   6,
+   8,
+   10,
+   12,
+   14,
+   18,
+   22,
+   26,
+   30,
+   34,
+   40,
+   44,
+   48
+  ],
+  "offset": 123,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 132,
+  "jp": "「えっと、タオルは……あった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 167,
+  "jp": "「よいしょ……っと」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 192,
+  "jp": "「これで、よし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 213,
+  "jp": "「えっと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 232,
+  "jp": "「氷じゃないから、あんまり冷たくないですけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 287,
+  "jp": "「……うひゃっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 312,
+  "jp": "「あっ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 329,
+  "jp": "「ちち、ちべたいちべたい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507020:0017",
+  "slots": [
+   23
+  ],
+  "offset": 362,
+  "jp": "「ご、ごめんなさい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507020:0019",
+  "slots": [
+   25
+  ],
+  "offset": 389,
+  "jp": "「ななな、何だなんだ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507020:001b",
+  "slots": [
+   27
+  ],
+  "offset": 420,
+  "jp": "「播磨さん……だいじょうぶですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507020:001d",
+  "slots": [
+   29
+  ],
+  "offset": 461,
+  "jp": "「ぬ……い、妹さん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507020:001f",
+  "slots": [
+   31
+  ],
+  "offset": 488,
+  "jp": "「よかった、気が付いて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507020:0021",
+  "slots": [
+   33
+  ],
+  "offset": 517,
+  "jp": "「こ、ここは……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507020:0023",
+  "slots": [
+   35
+  ],
+  "offset": 542,
+  "jp": "「うちの居間です。\n播磨さん、二階の姉さんの部屋で\n倒れていたんです。それで……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507020:0025",
+  "slots": [
+   37
+  ],
+  "offset": 627,
+  "jp": "「塚本の部屋……倒れてた……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507020:0027",
+  "slots": [
+   39
+  ],
+  "offset": 662,
+  "jp": "「あ、あれは……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507020:0029",
+  "slots": [
+   41
+  ],
+  "offset": 687,
+  "jp": "「な、何があったんですか、あの部屋で？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507020:002b",
+  "slots": [
+   43
+  ],
+  "offset": 732,
+  "jp": "「思い出せねぇ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507020:002d",
+  "slots": [
+   45
+  ],
+  "offset": 757,
+  "jp": "「えっ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507020:002f",
+  "slots": [
+   47
+  ],
+  "offset": 776,
+  "jp": "「その部分だけ、ぽっかり\n記憶喪失になっちまったみたいに思い出せねぇんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507020:0031",
+  "slots": [
+   49
+  ],
+  "offset": 854,
+  "jp": "「それは困りました……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

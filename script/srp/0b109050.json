@@ -1,0 +1,191 @@
+[
+ {
+  "id": "0b109050:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   8,
+   12,
+   14
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「もう一度考えてみるわね……。\n烏丸君は、血を流してた。なのに、消えた……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 89,
+  "jp": "「ということは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 114,
+  "jp": "「！！\n血……血だわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109050:0006",
+  "slots": [
+   6,
+   10,
+   16,
+   18,
+   22
+  ],
+  "offset": 140,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 149,
+  "jp": "「ど、どうした？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 172,
+  "jp": "「見て、播磨君。\n廊下の方まで赤い点々が続いてるわ……\nこれ……血の跡じゃない？\n烏丸君の」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 266,
+  "jp": "「あー……言われてみれば、\n血の跡に見えなくもねぇな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 324,
+  "jp": "「ううん、間違いないわ、これは烏丸君のものよ！\nどこへ行ったのかしら……。\nそれとも、誰かに連れて行かれた？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 437,
+  "jp": "「このケッコンが手掛かりだわ、間違いない！\n後を追いましょうっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 507,
+  "jp": "「ちょっ、オイ、塚本！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 538,
+  "jp": "「ケッコン……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109050:0014",
+  "slots": [
+   20
+  ],
+  "offset": 561,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 572,
+  "jp": "「結婚が手掛かりって、どういうことだ、天満ちゃん？\nなんて謎めいた言葉を残して行ってしまうんだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 676,
+  "jp": "「っと、ボーッとしてる場合じゃねぇ。\n待てよ、塚本！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

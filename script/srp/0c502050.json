@@ -1,0 +1,140 @@
+[
+ {
+  "id": "0c502050:0000",
+  "slots": [
+   0,
+   4,
+   10,
+   15,
+   16
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ま……何はともあれ、\n元のサヤに収まったみてーだな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502050:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 69,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 78,
+  "jp": "「収まった収まったー！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 107,
+  "jp": "「ところでさ、せっかく集まったんだから\nみんなの捜査結果をいっぺん\nまとめといたらどーかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 204,
+  "jp": "「グッ！！　美コちゃん、それグッ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502050:0008",
+  "slots": [
+   8,
+   12
+  ],
+  "offset": 247,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 256,
+  "jp": "「うん。いいわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 279,
+  "jp": "「誰から発表する？\nま、結局みんな言うんだけど\n沢近、決めなよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 346,
+  "jp": "「そーね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502050:000e",
+  "slots": [
+   14
+  ],
+  "offset": 365,
+  "jp": "天満の行動を訊く\n美琴の行動を訊く\n自分の行動から話す{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

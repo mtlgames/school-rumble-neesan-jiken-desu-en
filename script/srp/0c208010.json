@@ -1,0 +1,191 @@
+[
+ {
+  "id": "0c208010:0000",
+  "slots": [
+   0,
+   22,
+   23
+  ],
+  "offset": 0,
+  "jp": "二人で天満たちの元へ",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208010:0001",
+  "slots": [
+   1,
+   5,
+   9,
+   13,
+   17
+  ],
+  "offset": 21,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 30,
+  "jp": "「…………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208010:0003",
+  "slots": [
+   3,
+   11,
+   19
+  ],
+  "offset": 47,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 58,
+  "jp": "「何かしら、この気まずい沈黙……。\nやっぱりヒゲと一緒に行こうなんて\n言うんじゃなかったわ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 157,
+  "jp": "「お嬢……なんか話してくれねーか……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208010:0007",
+  "slots": [
+   7,
+   15
+  ],
+  "offset": 202,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 211,
+  "jp": "「はあ？　……何を？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 238,
+  "jp": "「いやー……この沈黙が気まずいっつーか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 287,
+  "jp": "「……あ、あんたもそー思ってたの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 330,
+  "jp": "「そうだ、俺の悪口だって構わねぇ。\n甘んじて受けるぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 388,
+  "jp": "「私のこと、根に持つタイプだと思ってるの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 437,
+  "jp": "「いや、違う！\nそーゆー意味じゃねぇ、ほんとーだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 493,
+  "jp": "「……んー……どうしようかしら……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208010:0015",
+  "slots": [
+   21
+  ],
+  "offset": 536,
+  "jp": "天満のことを話す\n自分のことを話す\nヒゲに話させる{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

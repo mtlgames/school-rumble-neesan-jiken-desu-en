@@ -1,0 +1,150 @@
+[
+ {
+  "id": "0e104050:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   15
+  ],
+  "offset": 0,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「それにしても高野先輩、こんなお茶の葉をどこで手に\n入れたんですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104050:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 83,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 90,
+  "jp": "「……聞きたい？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 113,
+  "jp": "「え、ええ、まぁ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 140,
+  "jp": "「どうしても、聞きたい？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 171,
+  "jp": "「そ、そう言われてしまうと余計に……ねぇ、八雲？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104050:000a",
+  "slots": [
+   10
+  ],
+  "offset": 226,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 235,
+  "jp": "「えっ？　そ、それは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104050:000c",
+  "slots": [
+   12
+  ],
+  "offset": 266,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 277,
+  "jp": "「高野先輩のことだから、本当のことは話してくれない\nような気もするんだけれど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104050:000e",
+  "slots": [
+   14
+  ],
+  "offset": 363,
+  "jp": "聞いてみる\n聞かない{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

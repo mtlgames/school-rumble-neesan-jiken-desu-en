@@ -1,0 +1,393 @@
+[
+ {
+  "id": "0a304110:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   14,
+   20,
+   24,
+   28,
+   32,
+   36
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304110:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「けっこうやるじゃない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304110:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   30
+  ],
+  "offset": 38,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304110:0003",
+  "slots": [
+   3
+  ],
+  "offset": 45,
+  "jp": "「そうね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304110:0005",
+  "slots": [
+   5
+  ],
+  "offset": 60,
+  "jp": "「晶、そろそろいいんじゃない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304110:0007",
+  "slots": [
+   7
+  ],
+  "offset": 97,
+  "jp": "「なにが？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304110:0009",
+  "slots": [
+   9
+  ],
+  "offset": 114,
+  "jp": "「なにがって、逆転の方法とか作戦とか攻略法とか\nないの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304110:000b",
+  "slots": [
+   11
+  ],
+  "offset": 176,
+  "jp": "「そうねぇ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304110:000c",
+  "slots": [
+   12,
+   16,
+   22,
+   26,
+   34
+  ],
+  "offset": 197,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304110:000d",
+  "slots": [
+   13
+  ],
+  "offset": 206,
+  "jp": "「タイムアウトよ！　愛理ちゃん、晶ちゃん\nちょっと来なさい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304110:000f",
+  "slots": [
+   15
+  ],
+  "offset": 270,
+  "jp": "「は？　何よ急に……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304110:0011",
+  "slots": [
+   17
+  ],
+  "offset": 297,
+  "jp": "「いいから来る！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304110:0012",
+  "slots": [
+   18,
+   40,
+   44
+  ],
+  "offset": 320,
+  "jp": "【審判】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304110:0013",
+  "slots": [
+   19
+  ],
+  "offset": 329,
+  "jp": "「タイムアウトは３０秒です」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304110:0015",
+  "slots": [
+   21
+  ],
+  "offset": 362,
+  "jp": "「何よ一体！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304110:0017",
+  "slots": [
+   23
+  ],
+  "offset": 383,
+  "jp": "「あなたたちに、良い作戦を教えてあげるわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304110:0019",
+  "slots": [
+   25
+  ],
+  "offset": 432,
+  "jp": "「作戦？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304110:001b",
+  "slots": [
+   27
+  ],
+  "offset": 447,
+  "jp": "「その名もズバリ……\n今鳥君を集中攻撃して疲労させちゃおう作戦……よ！\n説明するとね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304110:001d",
+  "slots": [
+   29
+  ],
+  "offset": 540,
+  "jp": "「いいわよ、しなくても。\n晶、どお？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304110:001f",
+  "slots": [
+   31
+  ],
+  "offset": 582,
+  "jp": "「いいかもね、彼も大分疲れてきているみたいだから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304110:0021",
+  "slots": [
+   33
+  ],
+  "offset": 637,
+  "jp": "「やってみましょうか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304110:0023",
+  "slots": [
+   35
+  ],
+  "offset": 664,
+  "jp": "「がんばるんだぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304110:0025",
+  "slots": [
+   37
+  ],
+  "offset": 689,
+  "jp": "「なんなのよ\nその言い方……ま、いいわ。\nありがと天満」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304110:0026",
+  "slots": [
+   38,
+   42,
+   46
+  ],
+  "offset": 748,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304110:0027",
+  "slots": [
+   39
+  ],
+  "offset": 757,
+  "jp": "「はぁ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304110:0029",
+  "slots": [
+   41
+  ],
+  "offset": 774,
+  "jp": "「晶・愛理ペア、ポイント！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304110:002b",
+  "slots": [
+   43
+  ],
+  "offset": 807,
+  "jp": "「ひぃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304110:002d",
+  "slots": [
+   45
+  ],
+  "offset": 824,
+  "jp": "「イン！　晶・愛理ペア、ポイント！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304110:002f",
+  "slots": [
+   47
+  ],
+  "offset": 865,
+  "jp": "「ふぅ……疲れたよオレ～～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304110:0030",
+  "slots": [
+   48
+  ],
+  "offset": 898,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304110:0031",
+  "slots": [
+   49
+  ],
+  "offset": 909,
+  "jp": "「わたしの作戦は的中した……\n今鳥君は疲労のためミスを連発！\n晶・愛理ペアはポイントを重ねていくのだった……\nやるねぇ、わたし！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,232 @@
+[
+ {
+  "id": "0a501030:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   12,
+   16,
+   18,
+   22,
+   26,
+   28,
+   30
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「これはカレーショップに逃げるしかない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 56,
+  "jp": "「カレーはカレーの場所に帰りなさいっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 101,
+  "jp": "「誰か助けて～～～！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 130,
+  "jp": "「……あれ？\nなんだかここ、見覚えがあるような……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 186,
+  "jp": "「か、烏丸君！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501030:000a",
+  "slots": [
+   10,
+   14,
+   20,
+   24
+  ],
+  "offset": 209,
+  "jp": "【烏丸】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 218,
+  "jp": "「いらっしゃいませー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 245,
+  "jp": "「……ど、どうして烏丸君がここに？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 286,
+  "jp": "「それは僕がカレー職人だから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 321,
+  "jp": "「ええ～～～！？　一体どうなってるの！？\n烏丸君を誘拐したのはカレー職人で、\nカレー職人は烏丸君で、それで烏丸君は……？？？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 450,
+  "jp": "「……って、気が遠くなってる場合じゃない！！\n助けて、烏丸君！\nカレーライスに追われてるの！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 549,
+  "jp": "「カレー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 564,
+  "jp": "「きゃあ～～！！　もうだめだ～！\n追いつかれるよぅ～！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501030:0019",
+  "slots": [
+   25
+  ],
+  "offset": 626,
+  "jp": "「大丈夫」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501030:001b",
+  "slots": [
+   27
+  ],
+  "offset": 641,
+  "jp": "「……え？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501030:001d",
+  "slots": [
+   29
+  ],
+  "offset": 658,
+  "jp": "「……烏丸君……\nわたしのためにカレーを食べてくれてる……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501030:001f",
+  "slots": [
+   31
+  ],
+  "offset": 722,
+  "jp": "「ありがと～、烏丸君～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

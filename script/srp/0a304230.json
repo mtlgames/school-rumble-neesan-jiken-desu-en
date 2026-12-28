@@ -1,0 +1,63 @@
+[
+ {
+  "id": "0a304230:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304230:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「行け、塚本っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304230:0002",
+  "slots": [
+   2,
+   4
+  ],
+  "offset": 32,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304230:0003",
+  "slots": [
+   3
+  ],
+  "offset": 41,
+  "jp": "「いくわよ～～っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304230:0005",
+  "slots": [
+   5
+  ],
+  "offset": 66,
+  "jp": "「くらえ！　必殺アタ～～ック！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

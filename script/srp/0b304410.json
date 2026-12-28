@@ -1,0 +1,148 @@
+[
+ {
+  "id": "0b304410:0000",
+  "slots": [
+   0,
+   4,
+   12
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304410:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「天満ちゃん……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304410:0002",
+  "slots": [
+   2
+  ],
+  "offset": 36,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304410:0003",
+  "slots": [
+   3
+  ],
+  "offset": 45,
+  "jp": "「いけーっ、晶ちゃんっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304410:0005",
+  "slots": [
+   5
+  ],
+  "offset": 76,
+  "jp": "「１つのことにあんなに夢中になれる君は、\nあのギラつく太陽よりも眩しいぜ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304410:0006",
+  "slots": [
+   6
+  ],
+  "offset": 160,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304410:0007",
+  "slots": [
+   7
+  ],
+  "offset": 169,
+  "jp": "「高野君のアタックだ！\n強烈な回転が加わっている！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304410:0008",
+  "slots": [
+   8
+  ],
+  "offset": 225,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304410:0009",
+  "slots": [
+   9
+  ],
+  "offset": 234,
+  "jp": "「ガ……っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304410:000a",
+  "slots": [
+   10
+  ],
+  "offset": 253,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304410:000b",
+  "slots": [
+   11
+  ],
+  "offset": 262,
+  "jp": "「なにやってんのよ、ヒゲ！\n頭少し冷やしたら！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304410:000d",
+  "slots": [
+   13
+  ],
+  "offset": 316,
+  "jp": "「いいんだ、これで……。\n俺は天満ちゃんに心底……\nのぼせちまってるんだからよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

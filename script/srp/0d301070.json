@@ -1,0 +1,193 @@
+[
+ {
+  "id": "0d301070:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   16,
+   20,
+   24
+  ],
+  "offset": 0,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ねぇってばぁ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301070:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   18,
+   22
+  ],
+  "offset": 32,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 41,
+  "jp": "「ああっ、うるさい！\nアンタ、何しにここまでついて来たわけ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 107,
+  "jp": "「何って？　海だもん、決まってるじゃん。\n胸の観賞……ただし、可愛いコに限る」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 189,
+  "jp": "「分かった、分かった。訊いたあたしがバカだったよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 244,
+  "jp": "「分かってくれたの？　じゃあ、美コちんのＤを……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 299,
+  "jp": "「アホかーーーーーーーッ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 334,
+  "jp": "「あぶしっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 355,
+  "jp": "「いっつもいっつもＤ、Ｄ、Ｄ、Ｄ！\nいい加減にしろってーの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 421,
+  "jp": "「だっででーだじ……\n（訳：だってＤだし……）」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 473,
+  "jp": "「そう言いながら、イジケるなぁ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 512,
+  "jp": "「げど、なんがぶれぢび……でー……\n（訳：けど、なんか嬉しい……Ｄ……）」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 590,
+  "jp": "「ちっとは女の子の気持ちを考えろーーっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 637,
+  "jp": "「びびでばびでぶ～～～～っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

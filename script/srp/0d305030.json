@@ -1,0 +1,230 @@
+[
+ {
+  "id": "0d305030:0000",
+  "slots": [
+   0,
+   4,
+   10,
+   14,
+   18,
+   22,
+   26
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ちょっと見せてみろよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305030:0002",
+  "slots": [
+   2,
+   6,
+   12,
+   16,
+   20,
+   24,
+   28
+  ],
+  "offset": 38,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 47,
+  "jp": "「何を？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 62,
+  "jp": "「脳天のタンコブ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 85,
+  "jp": "「え？　え？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305030:0008",
+  "slots": [
+   8
+  ],
+  "offset": 104,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 115,
+  "jp": "「どれどれ？　んーと、思ったほどは\n酷くないみたいだなぁ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 177,
+  "jp": "「これくらいなら、放っておきゃ治るだろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 222,
+  "jp": "「え～っ、もっとよく見てくれよぉ……。\nタンコブの裂け目から脳味噌はみ出たりしてな～い？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 316,
+  "jp": "「はみ出るか、そんなモン！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 349,
+  "jp": "「だけどさぁ、すっげー痛いよ。唾つけておくれよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 402,
+  "jp": "「甘ったれるな、バカ者が！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 435,
+  "jp": "「ちっ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 454,
+  "jp": "「でも、まぁ、大したことなくてよかったよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305030:0019",
+  "slots": [
+   25
+  ],
+  "offset": 501,
+  "jp": "「うん、よかったぁ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305030:001b",
+  "slots": [
+   27
+  ],
+  "offset": 530,
+  "jp": "「？　何、ニマニマしてんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d305030:001d",
+  "slots": [
+   29
+  ],
+  "offset": 565,
+  "jp": "「いやぁ～、美コちんのムネが背中に当たって……\n今のオレ、死ぬほど幸せだったよ～ん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

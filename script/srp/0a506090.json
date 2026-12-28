@@ -1,0 +1,352 @@
+[
+ {
+  "id": "0a506090:0000",
+  "slots": [
+   0,
+   12,
+   16,
+   24,
+   26,
+   32,
+   34,
+   36
+  ],
+  "offset": 0,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「犯人の居そうなところに目星が付けばな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506090:0002",
+  "slots": [
+   2,
+   6,
+   8,
+   14
+  ],
+  "offset": 58,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 67,
+  "jp": "「う～ん、まだ家の中にいるんじゃないのかなぁ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506090:0004",
+  "slots": [
+   4,
+   18
+  ],
+  "offset": 120,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 129,
+  "jp": "「え？　家の中に！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 156,
+  "jp": "「うん。だって犯行現場はどんどん\nわたしたちの近くになってるじゃない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 232,
+  "jp": "「次はわたしたちの目の前でって可能性だって\nあるでしょ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506090:000a",
+  "slots": [
+   10,
+   22
+  ],
+  "offset": 294,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 303,
+  "jp": "「やだっ！　やめてよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 332,
+  "jp": "「この家の中だとすると、どこに居るのがいいんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 387,
+  "jp": "「そうだねぇ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 410,
+  "jp": "「や、八雲君の部屋がいいんじゃないかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506090:0013",
+  "slots": [
+   19
+  ],
+  "offset": 459,
+  "jp": "「え？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506090:0014",
+  "slots": [
+   20,
+   30,
+   38
+  ],
+  "offset": 472,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506090:0015",
+  "slots": [
+   21
+  ],
+  "offset": 481,
+  "jp": "「やらしー！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506090:0017",
+  "slots": [
+   23
+  ],
+  "offset": 500,
+  "jp": "「下心みえみえね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506090:0019",
+  "slots": [
+   25
+  ],
+  "offset": 523,
+  "jp": "「何を言うのだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506090:001b",
+  "slots": [
+   27
+  ],
+  "offset": 546,
+  "jp": "「僕はただ、塚本君の部屋の次は\n八雲君の部屋になる可能性もあると思ってだな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506090:001c",
+  "slots": [
+   28
+  ],
+  "offset": 630,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506090:001d",
+  "slots": [
+   29
+  ],
+  "offset": 637,
+  "jp": "「言い訳は見苦しいわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506090:001f",
+  "slots": [
+   31
+  ],
+  "offset": 666,
+  "jp": "「そゆこと」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506090:0021",
+  "slots": [
+   33
+  ],
+  "offset": 683,
+  "jp": "「そうじゃなくて……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506090:0023",
+  "slots": [
+   35
+  ],
+  "offset": 712,
+  "jp": "「フッ……まぁいい。\nならば……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506090:0025",
+  "slots": [
+   37
+  ],
+  "offset": 750,
+  "jp": "「脱衣所なんかどうだろう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506090:0027",
+  "slots": [
+   39
+  ],
+  "offset": 781,
+  "jp": "「ハハッ、おもしろいねー花井～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506090:0028",
+  "slots": [
+   40
+  ],
+  "offset": 818,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506090:0029",
+  "slots": [
+   41
+  ],
+  "offset": 827,
+  "jp": "「この期に及んで！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

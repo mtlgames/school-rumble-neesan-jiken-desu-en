@@ -1,0 +1,135 @@
+[
+ {
+  "id": "0c504030:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「あっ……！　みんなが来る！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504030:0002",
+  "slots": [
+   2,
+   10
+  ],
+  "offset": 48,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 57,
+  "jp": "「あっ、愛理ちゃん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504030:0004",
+  "slots": [
+   4
+  ],
+  "offset": 84,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 93,
+  "jp": "「今の大声、なんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504030:0006",
+  "slots": [
+   6
+  ],
+  "offset": 120,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 129,
+  "jp": "「あ、あの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504030:0008",
+  "slots": [
+   8
+  ],
+  "offset": 150,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 157,
+  "jp": "「あ……部屋の中に横たわってるのは\nもしや……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 209,
+  "jp": "「えっ、播磨君っ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

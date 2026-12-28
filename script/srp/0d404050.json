@@ -1,0 +1,218 @@
+[
+ {
+  "id": "0d404050:0000",
+  "slots": [
+   0,
+   4,
+   12,
+   20,
+   24,
+   27,
+   28
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「今度はこっちから行くぞっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404050:0002",
+  "slots": [
+   2,
+   8,
+   16,
+   18,
+   22
+  ],
+  "offset": 42,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 51,
+  "jp": "「どうぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 68,
+  "jp": "「はあぁぁぁぁぁぁっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404050:0006",
+  "slots": [
+   6,
+   10,
+   14
+  ],
+  "offset": 97,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 108,
+  "jp": "「き、消えた！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 131,
+  "jp": "「どこを狙ってるんですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 164,
+  "jp": "「くっそ～！　いつの間にあんなところに！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 213,
+  "jp": "「たあぁぁぁぁぁぁっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 242,
+  "jp": "「ま、またっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 265,
+  "jp": "「遅い、遅いっ！　遅すぎます！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 304,
+  "jp": "「私に捕らえさせないとは、やりますね……。\nでも、いつまでもかわしていられるものじゃないですよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 404,
+  "jp": "「う、うるさい……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 431,
+  "jp": "「今度は逃がしませんっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 464,
+  "jp": "「させるかぁぁぁぁ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404050:001a",
+  "slots": [
+   26
+  ],
+  "offset": 491,
+  "jp": "難なくかわす\n何とかかわす\nかわしきれない{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

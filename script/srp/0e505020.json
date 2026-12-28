@@ -1,0 +1,104 @@
+[
+ {
+  "id": "0e505020:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10,
+   12
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「何か変わったことは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 42,
+  "jp": "「姉さんの机の上は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 71,
+  "jp": "「……特に変わったところはないよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 112,
+  "jp": "「播磨さんは、どうして姉さんの部屋なんかに\n入ったのかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 176,
+  "jp": "「あれ？　何か落ちてる……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 209,
+  "jp": "「……なんだろう、これ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e505020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 238,
+  "jp": "「それにこの匂い……香辛料のような……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

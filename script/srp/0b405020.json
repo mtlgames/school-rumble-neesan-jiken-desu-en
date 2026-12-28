@@ -1,0 +1,128 @@
+[
+ {
+  "id": "0b405020:0000",
+  "slots": [
+   0,
+   4,
+   6,
+   10
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「よく言ってくれた、妹さん！\n今の感想、ズシッときたぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405020:0002",
+  "slots": [
+   2,
+   8,
+   12,
+   14
+  ],
+  "offset": 71,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 80,
+  "jp": "「あっ……いえ……。\n描いた人の前で、偉そうなことを……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 142,
+  "jp": "「いや、そんなコトねぇよ！\nやっぱアンタ、いい目してるぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 206,
+  "jp": "「主人公の微妙な恋心が分かるとは……\n妹さんにも好きなヤツがいるんだな、きっと」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 290,
+  "jp": "「そ、そんなことは……！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 323,
+  "jp": "「いないのか……？\n妹さんくらいの年頃なら、好きな男の一人や二人……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 397,
+  "jp": "「一人も二人もいません……。\n私には、まだ早いというか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b405020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 461,
+  "jp": "「恋愛には興味ありますけど……\nさっきのは、思ったことを言っただけですから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "id": "0a204110:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   16,
+   20
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204110:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「そうだ。\n烏丸君を見つけてくれたら、\nわたしお手製の冷やし中華をご馳走しちゃう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204110:0002",
+  "slots": [
+   2,
+   6,
+   22
+  ],
+  "offset": 94,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204110:0003",
+  "slots": [
+   3
+  ],
+  "offset": 103,
+  "jp": "「お手製って……冷やし中華なんて、材料切ったら出来\n上がりみたいなもんじゃない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204110:0005",
+  "slots": [
+   5
+  ],
+  "offset": 187,
+  "jp": "「むーっ。じゃあ、わたしの特製の肉ジャガでどう？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204110:0007",
+  "slots": [
+   7
+  ],
+  "offset": 242,
+  "jp": "「天満の作った肉ジャガか……それって賞品っていうよ\nりもバツゲームみたいね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204110:0009",
+  "slots": [
+   9
+  ],
+  "offset": 322,
+  "jp": "「う、愛理ちゃん、ひどい～。\nそりゃ確かに料理はあんまり得意じゃないけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204110:000a",
+  "slots": [
+   10
+  ],
+  "offset": 404,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204110:000b",
+  "slots": [
+   11
+  ],
+  "offset": 411,
+  "jp": "「あんまりというかかなり得意じゃないよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204110:000d",
+  "slots": [
+   13
+  ],
+  "offset": 458,
+  "jp": "「晶ちゃんまで……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204110:000e",
+  "slots": [
+   14,
+   18
+  ],
+  "offset": 483,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204110:000f",
+  "slots": [
+   15
+  ],
+  "offset": 492,
+  "jp": "「塚本、大丈夫だって。\n作るのあたしも手伝ってやるから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204110:0011",
+  "slots": [
+   17
+  ],
+  "offset": 552,
+  "jp": "「ありがとう、美コちゃん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204110:0013",
+  "slots": [
+   19
+  ],
+  "offset": 583,
+  "jp": "「なーに、気にすんなって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204110:0015",
+  "slots": [
+   21
+  ],
+  "offset": 614,
+  "jp": "「じゃあ、烏丸君を見つけたら、みんなで肉ジャガパー\nティーね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204110:0017",
+  "slots": [
+   23
+  ],
+  "offset": 680,
+  "jp": "「肉ジャガでパーティーか……。\nなんか無理やりな気もするけど、まあいいわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

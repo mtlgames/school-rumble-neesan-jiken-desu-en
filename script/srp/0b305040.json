@@ -1,0 +1,113 @@
+[
+ {
+  "id": "0b305040:0000",
+  "slots": [
+   0,
+   10
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「ムーディに決めるぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305040:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 40,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 49,
+  "jp": "「……ったく、かなわねぇな、塚本には」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305040:0004",
+  "slots": [
+   4,
+   8
+  ],
+  "offset": 92,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 101,
+  "jp": "「えっ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 116,
+  "jp": "「そんなに淋しそうに言われたら、\n嫌だとは言えなくなるじゃねぇか。\n俺でよければ、また付き合うぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 217,
+  "jp": "「いいの！？　播磨君、ありがとう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b305040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 258,
+  "jp": "「っしゃーー！　決まったぁぁぁ！\nどうよ、この前代未聞のラブラブな空気は！？\n他の奴らなんか、水平線の彼方へ\n置いてけぼりだぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

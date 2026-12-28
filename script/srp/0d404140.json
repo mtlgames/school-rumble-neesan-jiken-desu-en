@@ -1,0 +1,126 @@
+[
+ {
+  "id": "0d404140:0000",
+  "slots": [
+   0,
+   4,
+   6,
+   13
+  ],
+  "offset": 0,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404140:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「とにかく、体勢を整えねーと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404140:0002",
+  "slots": [
+   2,
+   8
+  ],
+  "offset": 50,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404140:0003",
+  "slots": [
+   3
+  ],
+  "offset": 59,
+  "jp": "「逃がさないっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404140:0005",
+  "slots": [
+   5
+  ],
+  "offset": 82,
+  "jp": "「うっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404140:0007",
+  "slots": [
+   7
+  ],
+  "offset": 99,
+  "jp": "「い、いけねー！　倒されちまった！！\nこれじゃ、アマレス技が俄然有利だ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404140:0009",
+  "slots": [
+   9
+  ],
+  "offset": 179,
+  "jp": "「フォールします！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404140:000a",
+  "slots": [
+   10
+  ],
+  "offset": 204,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404140:000b",
+  "slots": [
+   11
+  ],
+  "offset": 213,
+  "jp": "「むざむざ押さえ込まれてたまるかよ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404140:000c",
+  "slots": [
+   12
+  ],
+  "offset": 258,
+  "jp": "倒れたまま正拳突き\n転がってよける{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

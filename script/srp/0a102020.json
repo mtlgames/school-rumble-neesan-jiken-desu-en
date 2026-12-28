@@ -1,0 +1,165 @@
+[
+ {
+  "id": "0a102020:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   14
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「烏丸君、目を覚まして！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102020:0002",
+  "slots": [
+   2,
+   6,
+   12,
+   16
+  ],
+  "offset": 40,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 47,
+  "jp": "「触れてはダメ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 70,
+  "jp": "「晶ちゃん……どうして？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 101,
+  "jp": "「現場保存が捜査の鉄則よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 132,
+  "jp": "「それじゃあ、まるで……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102020:000a",
+  "slots": [
+   10,
+   18
+  ],
+  "offset": 163,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 172,
+  "jp": "「殺人事件みてえだな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 203,
+  "jp": "「その可能性がないとは言えないわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 244,
+  "jp": "「一体、誰が烏丸君をこんな姿に……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 285,
+  "jp": "「……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a102020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 298,
+  "jp": "「こりゃあ、補習どころの騒ぎじゃねえな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "id": "0a105040:0000",
+  "slots": [
+   0,
+   4,
+   12
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「バイトでもしてたんじゃねえか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105040:0002",
+  "slots": [
+   2,
+   8,
+   14
+  ],
+  "offset": 46,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 55,
+  "jp": "「アルバイト？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 76,
+  "jp": "「ああ、新聞配達とか、牛乳配達とか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105040:0006",
+  "slots": [
+   6,
+   10,
+   16
+  ],
+  "offset": 117,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 124,
+  "jp": "「でも、アルバイトするのに制服姿っていうのは\nどうかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 186,
+  "jp": "「ちょっと……不自然かな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 217,
+  "jp": "「かなり不自然」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 238,
+  "jp": "「すまねえ塚本、力になれなくて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 275,
+  "jp": "「そんな、気にしないで……。\n播磨君は一生懸命考えてくれたんだから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 347,
+  "jp": "「無駄だったけどね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

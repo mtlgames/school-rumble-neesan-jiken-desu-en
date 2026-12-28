@@ -1,0 +1,247 @@
+[
+ {
+  "id": "0a504060:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24,
+   26,
+   28,
+   30,
+   32,
+   34
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「播磨君！　ここに居るなら出てらっしゃい！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 60,
+  "jp": "「…………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 77,
+  "jp": "「ここじゃ、ないのかな……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 112,
+  "jp": "「でも一応、何か証拠品がないか調べてみよ～っと」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 165,
+  "jp": "「今回の事件のポイントはスパイス……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 208,
+  "jp": "「てことは、怪しいのは洗面台かな。\nスパイスを捨てた形跡があるかもしれない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 288,
+  "jp": "「一粒の粉末も見逃しちゃだめよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 329,
+  "jp": "「播磨君は、ああ見えて意外と几帳面に\n作業をする人って気がするのよね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 407,
+  "jp": "「慎重に調べなきゃね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 438,
+  "jp": "「歯ブラシ立ての後ろもね……\n鏡の裏もね……ン？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 492,
+  "jp": "「やだ！　わたしったら髪ボサボサじゃない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 541,
+  "jp": "「え～？\nいったいいつからこんなにボサボサなの～？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504060:0019",
+  "slots": [
+   25
+  ],
+  "offset": 597,
+  "jp": "「倒れて寝かされてたからかなぁ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504060:001b",
+  "slots": [
+   27
+  ],
+  "offset": 638,
+  "jp": "「ハッ！　もしかして！\n烏丸君のカレーショップに行った時、\nすでにボサボサだったのかな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504060:001d",
+  "slots": [
+   29
+  ],
+  "offset": 731,
+  "jp": "「烏丸君に見られたかも！？\nどうしよぅ～～～！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504060:001f",
+  "slots": [
+   31
+  ],
+  "offset": 785,
+  "jp": "「それにしたって、みんな教えてくれたら\nいいのにさぁ～、誰もなんにも言わないんだもんな～。\nひどいよぉ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504060:0021",
+  "slots": [
+   33
+  ],
+  "offset": 894,
+  "jp": "「これでよし、と」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504060:0023",
+  "slots": [
+   35
+  ],
+  "offset": 917,
+  "jp": "「……って、こんなことしてる場合じゃないんだった！\n播磨君を捜しに行かなきゃ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

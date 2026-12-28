@@ -1,0 +1,150 @@
+[
+ {
+  "id": "0a406090:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   10
+  ],
+  "offset": 0,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a406090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「おそらく犯人はこのカレーを作ったカレー職人……\nそいつをここに呼び出すのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a406090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 95,
+  "jp": "「何も知らないふりをしてカレー職人から、このスパ\nイスについて聞き出す……\nさらには、事件についても何か聞き出せるかもしれな\nい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a406090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 231,
+  "jp": "「いえ、絶対に聞き出さなきゃならないのよ！\nまずは店員さんに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a406090:0006",
+  "slots": [
+   6,
+   14
+  ],
+  "offset": 301,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a406090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 310,
+  "jp": "「あのー、すみませーん……\nこのカレーを作ったカレー職人をここに呼んでいただ\nけませんか……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a406090:0008",
+  "slots": [
+   8
+  ],
+  "offset": 409,
+  "jp": "【店員】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a406090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 418,
+  "jp": "「カレー職人ですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a406090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 445,
+  "jp": "「いよいよこの時が来たのね……烏丸君、いま助けて\nあげるからね……あなたにこれ以上つらい思いはさせ\nない！　さあ犯人、覚悟しなさい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a406090:000c",
+  "slots": [
+   12
+  ],
+  "offset": 584,
+  "jp": "【烏丸】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a406090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 593,
+  "jp": "「カレー職人は僕ですが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a406090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 626,
+  "jp": "「え……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

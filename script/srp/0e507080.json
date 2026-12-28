@@ -1,0 +1,236 @@
+[
+ {
+  "id": "0e507080:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   10,
+   12,
+   16,
+   20,
+   24,
+   28,
+   30,
+   35
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「まぁ、結局どれも疑惑どまりで\n事件の真相に迫るってもんではない……って\nことだよな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507080:0002",
+  "slots": [
+   2,
+   6,
+   14,
+   18,
+   22,
+   26,
+   32
+  ],
+  "offset": 98,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 107,
+  "jp": "「はい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 124,
+  "jp": "「うーん、なんかひらめきそうなんだけどな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 175,
+  "jp": "「播磨さん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 194,
+  "jp": "「うーん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507080:000b",
+  "slots": [
+   11,
+   19
+  ],
+  "offset": 213,
+  "jp": "「………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507080:000d",
+  "slots": [
+   13,
+   17
+  ],
+  "offset": 228,
+  "jp": "「…………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 245,
+  "jp": "「あ、あの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507080:0015",
+  "slots": [
+   21
+  ],
+  "offset": 266,
+  "jp": "「……うがああああああ──っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507080:0017",
+  "slots": [
+   23
+  ],
+  "offset": 305,
+  "jp": "「きゃっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507080:0019",
+  "slots": [
+   25
+  ],
+  "offset": 320,
+  "jp": "「くそっ、無い知恵絞ってても時間のムダだ！\n俺ぁこれから塚本たちを追いかける！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507080:001b",
+  "slots": [
+   27
+  ],
+  "offset": 406,
+  "jp": "「で、でもまだ頭のケガが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507080:001d",
+  "slots": [
+   29
+  ],
+  "offset": 441,
+  "jp": "「そんなのはツバでも付けておけば、\nそのうち治らぁ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507080:001f",
+  "slots": [
+   31
+  ],
+  "offset": 499,
+  "jp": "「とにかく俺ぁ行くぜ。世話になったな、妹さん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507080:0021",
+  "slots": [
+   33
+  ],
+  "offset": 550,
+  "jp": "「……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e507080:0022",
+  "slots": [
+   34
+  ],
+  "offset": 563,
+  "jp": "止める\n行かせる{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

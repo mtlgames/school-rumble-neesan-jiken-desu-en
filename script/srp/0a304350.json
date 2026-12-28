@@ -1,0 +1,276 @@
+[
+ {
+  "id": "0a304350:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304350:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「そして、ついにマッチポイント……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304350:0002",
+  "slots": [
+   2,
+   10,
+   12,
+   18,
+   22,
+   26,
+   30
+  ],
+  "offset": 52,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304350:0003",
+  "slots": [
+   3
+  ],
+  "offset": 61,
+  "jp": "「八雲っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304350:0004",
+  "slots": [
+   4,
+   6,
+   20,
+   24,
+   28
+  ],
+  "offset": 78,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304350:0005",
+  "slots": [
+   5
+  ],
+  "offset": 87,
+  "jp": "「はいっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304350:0007",
+  "slots": [
+   7
+  ],
+  "offset": 104,
+  "jp": "「姉さんっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304350:0008",
+  "slots": [
+   8
+  ],
+  "offset": 123,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304350:0009",
+  "slots": [
+   9
+  ],
+  "offset": 132,
+  "jp": "「いいトコに上がった、トドメだ塚本！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304350:000b",
+  "slots": [
+   11
+  ],
+  "offset": 175,
+  "jp": "「行くわよ～～それっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304350:000d",
+  "slots": [
+   13
+  ],
+  "offset": 204,
+  "jp": "「これが最後の……天満アターック！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304350:000e",
+  "slots": [
+   14
+  ],
+  "offset": 245,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304350:000f",
+  "slots": [
+   15
+  ],
+  "offset": 254,
+  "jp": "「くっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304350:0010",
+  "slots": [
+   16
+  ],
+  "offset": 269,
+  "jp": "【審判】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304350:0011",
+  "slots": [
+   17
+  ],
+  "offset": 278,
+  "jp": "「試合終了！\n勝者、天満・八雲ペア！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304350:0013",
+  "slots": [
+   19
+  ],
+  "offset": 322,
+  "jp": "「やった～～～～～～～～～～～～っ！！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304350:0015",
+  "slots": [
+   21
+  ],
+  "offset": 369,
+  "jp": "「姉さんっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304350:0017",
+  "slots": [
+   23
+  ],
+  "offset": 390,
+  "jp": "「やったね、八雲っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304350:0019",
+  "slots": [
+   25
+  ],
+  "offset": 419,
+  "jp": "「よかったね、姉さん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304350:001b",
+  "slots": [
+   27
+  ],
+  "offset": 448,
+  "jp": "「よかったよ～～～～っ！\nこれで心おきなく引退できます！\nビーチバレー界に旋風を巻き起こした塚本姉妹は\n永遠に不滅です！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304350:001d",
+  "slots": [
+   29
+  ],
+  "offset": 574,
+  "jp": "「姉さんったら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304350:001f",
+  "slots": [
+   31
+  ],
+  "offset": 599,
+  "jp": "「みんなありがと～～～～～～～～っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

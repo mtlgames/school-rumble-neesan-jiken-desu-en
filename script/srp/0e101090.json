@@ -1,0 +1,155 @@
+[
+ {
+  "id": "0e101090:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   16,
+   19,
+   20
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「そういえば、途中でお茶菓子を買ってきたって言っ\nてたけれど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101090:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14
+  ],
+  "offset": 79,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 88,
+  "jp": "「うん。今日はちょっと珍しいお菓子を買ってきたん\nだよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 148,
+  "jp": "「これって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 169,
+  "jp": "「フォーチュンクッキー……知ってる？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 212,
+  "jp": "「中におみくじが入っているクッキーだよね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 261,
+  "jp": "「そうそう、運試しに八雲もひとつ、やってみなよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 314,
+  "jp": "「う、うん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 335,
+  "jp": "「どう？　何が出た？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 362,
+  "jp": "「こ、これは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101090:0012",
+  "slots": [
+   18
+  ],
+  "offset": 385,
+  "jp": "大吉\n中吉\n吉{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

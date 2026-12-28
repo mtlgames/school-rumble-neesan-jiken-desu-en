@@ -1,0 +1,1189 @@
+[
+ {
+  "id": "0c702010:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "伝えたい",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0001",
+  "slots": [
+   1,
+   5,
+   9,
+   15,
+   27,
+   31,
+   35,
+   39,
+   43,
+   47,
+   51,
+   55,
+   59,
+   63,
+   65,
+   69,
+   73,
+   77,
+   81,
+   89,
+   93,
+   101,
+   113,
+   115,
+   119,
+   123,
+   127,
+   131,
+   135,
+   141,
+   145,
+   151,
+   155,
+   159,
+   163,
+   167,
+   171
+  ],
+  "offset": 9,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 18,
+  "jp": "「……播磨…君……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0003",
+  "slots": [
+   3
+  ],
+  "offset": 43,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 52,
+  "jp": "「ん？　何か言ったか、沢近？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 87,
+  "jp": "「屋上……ここにいるかしら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0007",
+  "slots": [
+   7,
+   13,
+   17,
+   21,
+   25,
+   29,
+   33,
+   37,
+   41,
+   45,
+   49,
+   53,
+   57,
+   61,
+   67,
+   71,
+   75,
+   79,
+   83,
+   85,
+   91,
+   95,
+   99,
+   111,
+   117,
+   121,
+   125,
+   129,
+   133,
+   137,
+   143,
+   147,
+   149,
+   153,
+   157,
+   161,
+   165,
+   169
+  ],
+  "offset": 124,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 133,
+  "jp": "「お嬢じゃねーか。ンなトコで何してんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 180,
+  "jp": "「あっ！　……えっと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:000b",
+  "slots": [
+   11,
+   19,
+   23,
+   87,
+   97,
+   103,
+   105,
+   107,
+   109,
+   139,
+   173
+  ],
+  "offset": 211,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 222,
+  "jp": "「……どう切り出せばいいのかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 263,
+  "jp": "「ん？　俺に用でもあんのか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 296,
+  "jp": "「……あの……も、もう……具合いいの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 341,
+  "jp": "「具合？　……ああ、烏丸のスパイスのことか。\nそーだな、もうへーきだが、\nん～……なんか大事なことが思い出せねえっつーか……\nちと気分がすぐれねぇな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 493,
+  "jp": "「大事なこと……\nやっぱりスパイスが原因じゃないって知ってるんだわ。\nだけど……思い出せないのね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 594,
+  "jp": "「んなこと訊いてどーすんだよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 629,
+  "jp": "「……言わないと……今、言わないと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 674,
+  "jp": "「……もういいんなら俺、行くわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 711,
+  "jp": "「……待って！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 732,
+  "jp": "「あ？　だから何だ！\n俺ァこれでも忙しいんだぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 784,
+  "jp": "「あの……さっきの……えっと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 823,
+  "jp": "「ハッキリしねーな。お嬢らしくもねェ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 866,
+  "jp": "「あ……謝りたいのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 895,
+  "jp": "「謝る？　何のことだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 924,
+  "jp": "「……アンタが気を失ったこと……\nあれ……スパイスのせいじゃないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:002a",
+  "slots": [
+   42
+  ],
+  "offset": 996,
+  "jp": "「……なに？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:002c",
+  "slots": [
+   44
+  ],
+  "offset": 1015,
+  "jp": "「……私なの……。\n私が蹴ったの……。\n私がアンタを蹴り倒したのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:002e",
+  "slots": [
+   46
+  ],
+  "offset": 1088,
+  "jp": "「なッ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0030",
+  "slots": [
+   48
+  ],
+  "offset": 1105,
+  "jp": "「気付かれないように忍び寄って後ろから……。\nふふっ……卑怯者ね、私は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0032",
+  "slots": [
+   50
+  ],
+  "offset": 1185,
+  "jp": "「……待ってくれ。なぜだ……。\nお嬢がンなことする理由がどこにある？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0034",
+  "slots": [
+   52
+  ],
+  "offset": 1259,
+  "jp": "「それは……天満の部屋でアンタを見つけて\nあやしいことしてるに決まってるって思ったから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0036",
+  "slots": [
+   54
+  ],
+  "offset": 1355,
+  "jp": "{T:8E828080}「うっ……！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0038",
+  "slots": [
+   56
+  ],
+  "offset": 1382,
+  "jp": "「……でも、そうじゃなかった。\n私の勝手な勘違いで……アンタを……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:003a",
+  "slots": [
+   58
+  ],
+  "offset": 1454,
+  "jp": "「……お嬢」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:003c",
+  "slots": [
+   60
+  ],
+  "offset": 1471,
+  "jp": "「ごめんなさい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:003e",
+  "slots": [
+   62
+  ],
+  "offset": 1494,
+  "jp": "「……う……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0040",
+  "slots": [
+   64
+  ],
+  "offset": 1513,
+  "jp": "「それだけじゃないわ……。\nアンタが全部忘れてるのをいいことに……\n私ったらずっと……知らんぷりしてた……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0042",
+  "slots": [
+   66
+  ],
+  "offset": 1624,
+  "jp": "「このままバレないで済んだらラッキー！\nなんて……思ってた」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0044",
+  "slots": [
+   68
+  ],
+  "offset": 1688,
+  "jp": "「……よせよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0046",
+  "slots": [
+   70
+  ],
+  "offset": 1711,
+  "jp": "「……ごめんなさい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0048",
+  "slots": [
+   72
+  ],
+  "offset": 1740,
+  "jp": "「よせッつってんだろーが！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:004a",
+  "slots": [
+   74
+  ],
+  "offset": 1773,
+  "jp": "「えっ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:004c",
+  "slots": [
+   76
+  ],
+  "offset": 1792,
+  "jp": "「違ェよ、お嬢。やっぱ……らしくねェ。\nいつものプライドはどこ行った？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:004e",
+  "slots": [
+   78
+  ],
+  "offset": 1868,
+  "jp": "「……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0050",
+  "slots": [
+   80
+  ],
+  "offset": 1881,
+  "jp": "「事情は分かった。\nよく話してくれたな。嬉しいぜ。\nだがよ、もうナシだ……ナシにしようや」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0052",
+  "slots": [
+   82
+  ],
+  "offset": 1974,
+  "jp": "「……でも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0054",
+  "slots": [
+   84
+  ],
+  "offset": 1995,
+  "jp": "「元はと言やぁ……塚本の部屋に勝手に入った\n俺の落ち度。\nもちろん、そーとは知らずにだが……\nしかし知らねーで済むこっちゃねェよな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0056",
+  "slots": [
+   86
+  ],
+  "offset": 2129,
+  "jp": "「俺ぁスパイスのせいでぶっ飛んだのさ。\nお嬢が蹴り倒しただァ？\nウソつけ。\nおめーにンなこと、できるはずがねぇ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0058",
+  "slots": [
+   88
+  ],
+  "offset": 2243,
+  "jp": "「……こんな私を許すって言うの？\nなによ……カッコつけちゃって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:005a",
+  "slots": [
+   90
+  ],
+  "offset": 2311,
+  "jp": "「あ……ありがと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:005c",
+  "slots": [
+   92
+  ],
+  "offset": 2338,
+  "jp": "「……変なヤツだな。礼を言う相手もいねーのによ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:005e",
+  "slots": [
+   94
+  ],
+  "offset": 2391,
+  "jp": "「そう……変なヤツよ。……ふふっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0060",
+  "slots": [
+   96
+  ],
+  "offset": 2430,
+  "jp": "「……フッ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0062",
+  "slots": [
+   98
+  ],
+  "offset": 2447,
+  "jp": "「……アンタもいいとこ……あるじゃない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0064",
+  "slots": [
+   100
+  ],
+  "offset": 2492,
+  "jp": "「もう日が暮れるぜ……。帰るとすっか……なぁ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0066",
+  "slots": [
+   102
+  ],
+  "offset": 2545,
+  "jp": "{T:8F828080}「……ええ……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0068",
+  "slots": [
+   104
+  ],
+  "offset": 2574,
+  "jp": "「……それにしても……素直すぎない？\nなんか……引っ掛かるわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:006a",
+  "slots": [
+   106
+  ],
+  "offset": 2642,
+  "jp": "{T:90828080}「はあ……まーたナンパばっかり……。\nでも今はデートしてる気分じゃないのよ」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:006c",
+  "slots": [
+   108
+  ],
+  "offset": 2730,
+  "jp": "「なにしろ昨日の疲れが\nドッと押し寄せて来てるんだから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:006e",
+  "slots": [
+   110
+  ],
+  "offset": 2794,
+  "jp": "「ちょっとこのお店で休憩しよっと。\nうるさいナンパ男も、ここまでは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0070",
+  "slots": [
+   112
+  ],
+  "offset": 2870,
+  "jp": "「ん……お嬢じゃねェか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0072",
+  "slots": [
+   114
+  ],
+  "offset": 2901,
+  "jp": "「あーもう！　デートなら今度にして！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0074",
+  "slots": [
+   116
+  ],
+  "offset": 2944,
+  "jp": "「……えっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0076",
+  "slots": [
+   118
+  ],
+  "offset": 2965,
+  "jp": "「デートだぁ？　何だ、それ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0078",
+  "slots": [
+   120
+  ],
+  "offset": 3000,
+  "jp": "「ヒゲ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:007a",
+  "slots": [
+   122
+  ],
+  "offset": 3017,
+  "jp": "「……ボンヤリしてやがんなー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:007c",
+  "slots": [
+   124
+  ],
+  "offset": 3052,
+  "jp": "「こ、こんなとこで何してんのよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:007e",
+  "slots": [
+   126
+  ],
+  "offset": 3091,
+  "jp": "「何って……カレー屋でカレー食う以外、何すんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0080",
+  "slots": [
+   128
+  ],
+  "offset": 3146,
+  "jp": "「カレー屋！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0082",
+  "slots": [
+   130
+  ],
+  "offset": 3167,
+  "jp": "「知らねーで入って来たんかよ？\nやっぱりボンヤリしてんな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0084",
+  "slots": [
+   132
+  ],
+  "offset": 3233,
+  "jp": "「う……うるさいわね。ちょっと座らせてもらうわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0086",
+  "slots": [
+   134
+  ],
+  "offset": 3288,
+  "jp": "「えっ？　何でだ？\n他にも席、空いてるだろーが？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0088",
+  "slots": [
+   136
+  ],
+  "offset": 3342,
+  "jp": "「ここだって空いてるでしょ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:008a",
+  "slots": [
+   138
+  ],
+  "offset": 3379,
+  "jp": "「ま、まあ……しかし……機嫌わるそーだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:008c",
+  "slots": [
+   140
+  ],
+  "offset": 3426,
+  "jp": "「そーよ。こっちは……\nまだフに落ちないことが残ってるんだから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:008e",
+  "slots": [
+   142
+  ],
+  "offset": 3494,
+  "jp": "「ねぇ、ヒゲ……\n昨日、天満の部屋にいた理由を教えて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0090",
+  "slots": [
+   144
+  ],
+  "offset": 3552,
+  "jp": "「そっ、それは……！\n言えねェ……そいつばかりはダメだ！\n頼む……そっとしておいてくれ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0092",
+  "slots": [
+   146
+  ],
+  "offset": 3649,
+  "jp": "「あやしい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0094",
+  "slots": [
+   148
+  ],
+  "offset": 3670,
+  "jp": "「くっ……仕方ねぇ。順を追って話そう。\n{T:91828080}俺はあの時、失意のドン底にいた……。\nおっと、その理由だけは勘弁だ」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0096",
+  "slots": [
+   150
+  ],
+  "offset": 3789,
+  "jp": "「ともかく俺は、オメーらのそばにいる\n気分じゃなかった。だから、そっと姿を消したのさ。\nそしてどこか静かな場所はねぇか、と……。\n我に返ったら塚本の部屋にいた……それだけだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:0098",
+  "slots": [
+   152
+  ],
+  "offset": 3965,
+  "jp": "「……じゃあ、\nどーして烏丸君のスパイスを持ってたの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:009a",
+  "slots": [
+   154
+  ],
+  "offset": 4025,
+  "jp": "「なんつーか……\nコーフンし過ぎたから、落ち着こうと思って……だな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:009c",
+  "slots": [
+   156
+  ],
+  "offset": 4097,
+  "jp": "「え……何に興奮したの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:009e",
+  "slots": [
+   158
+  ],
+  "offset": 4128,
+  "jp": "「そりゃーよー、テ……はぅあッ！？\nな、何言わせるんだ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:00a0",
+  "slots": [
+   160
+  ],
+  "offset": 4192,
+  "jp": "「……はあ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:00a2",
+  "slots": [
+   162
+  ],
+  "offset": 4211,
+  "jp": "「た……大変だったろ、昨日は？\nちっとばかし気持ちが高ぶってた！\nまっ、そーゆーこった！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:00a4",
+  "slots": [
+   164
+  ],
+  "offset": 4304,
+  "jp": "「……ぜーったい何か隠してるわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:00a6",
+  "slots": [
+   166
+  ],
+  "offset": 4343,
+  "jp": "「か、隠してねえ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:00a8",
+  "slots": [
+   168
+  ],
+  "offset": 4370,
+  "jp": "{T:92828080}「ちょっと！　白状しなさいよ！\n私だってホントのこと言ったじゃない！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:00aa",
+  "slots": [
+   170
+  ],
+  "offset": 4452,
+  "jp": "「なんも隠しちゃいねえ！\nそう！！　俺の心は\nこの広い青空のように澄み渡っている！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:00ac",
+  "slots": [
+   172
+  ],
+  "offset": 4539,
+  "jp": "「お店の中でしょ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c702010:00ae",
+  "slots": [
+   174
+  ],
+  "offset": 4566,
+  "jp": "「……あれ？　またケンカになってる？\nどうして、こうなっちゃうのかしら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,447 @@
+[
+ {
+  "id": "0c601070:0000",
+  "slots": [
+   0,
+   2,
+   22,
+   54
+  ],
+  "offset": 0,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「天満は言ったわ、ケリをつけるって。\nよっぽど自信があるんでしょうね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 89,
+  "jp": "「でも……この強引な推理はちょっとねー。\n悪いけど、あなたのために突っ込ませてもらうわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:0004",
+  "slots": [
+   4,
+   8,
+   14,
+   18,
+   24,
+   28,
+   34,
+   40,
+   46,
+   50,
+   58
+  ],
+  "offset": 183,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 192,
+  "jp": "「ちょっといいかしら、天満」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:0006",
+  "slots": [
+   6,
+   10,
+   26,
+   32,
+   38,
+   42,
+   48,
+   52,
+   56
+  ],
+  "offset": 225,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 234,
+  "jp": "「なぁに、愛理ちゃん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 263,
+  "jp": "「最初の烏丸君の事件はどうして学校で起きたの？\nそもそも、なぜ烏丸君は学校にいたの？\nそれを今鳥君は、どうやって知ったの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 390,
+  "jp": "「あわわ、そんなにたくさん答えるの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:000c",
+  "slots": [
+   12,
+   16,
+   20,
+   36,
+   44
+  ],
+  "offset": 433,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 442,
+  "jp": "「ちと待てコラ。塚本が困ってるじゃねぇか。\n友だち甲斐のない女だぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 514,
+  "jp": "「……じゃあ何？　アンタは\n今鳥君の事件の犯人だって認めるの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 582,
+  "jp": "「それとこれとは話が別だろーが」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 619,
+  "jp": "「別じゃないわよ。全部の事件が繋がってるんでしょ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 674,
+  "jp": "「うっ！　うーむ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 701,
+  "jp": "「なんなのよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 724,
+  "jp": "「まだあるわ。\n人数分のサービスチケットは何だったの？\nどうして６枚なくなったの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:001b",
+  "slots": [
+   27
+  ],
+  "offset": 811,
+  "jp": "「ええっと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:001d",
+  "slots": [
+   29
+  ],
+  "offset": 832,
+  "jp": "「それにヒゲは、今鳥君が飲んだものが\nスパイスだと知ってたの？\nドリンクだと思ってたの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:001e",
+  "slots": [
+   30
+  ],
+  "offset": 925,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:001f",
+  "slots": [
+   31
+  ],
+  "offset": 934,
+  "jp": "「おいおい……かわいそーだぞ、塚本が」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:0021",
+  "slots": [
+   33
+  ],
+  "offset": 977,
+  "jp": "「あわわわわ～っ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:0023",
+  "slots": [
+   35
+  ],
+  "offset": 1004,
+  "jp": "「……私は別に責めてるんじゃないのよ。\n今まで一生懸命推理してきた天満のこと、\n立派だと思ってるくらい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:0025",
+  "slots": [
+   37
+  ],
+  "offset": 1111,
+  "jp": "「なっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1126,
+  "jp": "「じゃ、どうして……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1153,
+  "jp": "「簡単なことよ……。ウラを取ってほしいの！\nそれがなければ推理は推理のまま。\n永遠に真実とは呼べないわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1262,
+  "jp": "「はわわわわわわ～っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1293,
+  "jp": "「うっ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1310,
+  "jp": "「……ごめんなさい。\n言おうかどうか迷ったんだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1370,
+  "jp": "「……ありがと、愛理ちゃん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1403,
+  "jp": "「えっ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1418,
+  "jp": "「そんなにわたしのコト\n考えてくれてたなんて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1472,
+  "jp": "「……分かってくれたみたいね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1507,
+  "jp": "「愛理ちゃんも立派な女子高生探偵ね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601070:003b",
+  "slots": [
+   59
+  ],
+  "offset": 1550,
+  "jp": "「……え？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "0b507010:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "俺を呼ぶ声",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507010:0001",
+  "slots": [
+   1,
+   7,
+   9
+  ],
+  "offset": 11,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 22,
+  "jp": "「ここはどこだ……？\n暗くて何も見えやしねぇ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507010:0003",
+  "slots": [
+   3,
+   5
+  ],
+  "offset": 76,
+  "jp": "【？？？】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 87,
+  "jp": "「こんなに顔を腫らして……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 120,
+  "jp": "「大丈夫かな……？\nやっぱり、お医者さんに看てもらうべきかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 188,
+  "jp": "「遠くから聞こえるこの声……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 223,
+  "jp": "「聞き覚えがあるんだが……誰なんだ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

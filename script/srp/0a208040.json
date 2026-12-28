@@ -1,0 +1,252 @@
+[
+ {
+  "id": "0a208040:0000",
+  "slots": [
+   0,
+   29
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「姉さん、大丈夫だよ。\n一応ビデオもセットしてあるから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208040:0002",
+  "slots": [
+   2,
+   16,
+   26
+  ],
+  "offset": 73,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 82,
+  "jp": "{T:97808080}「ほ、本当？　さすが八雲だね」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208040:0004",
+  "slots": [
+   4,
+   14,
+   20
+  ],
+  "offset": 125,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 132,
+  "jp": "「持つべきものは気の利く妹ね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208040:0006",
+  "slots": [
+   6,
+   10,
+   22
+  ],
+  "offset": 167,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 176,
+  "jp": "「姉とは大違いだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208040:0008",
+  "slots": [
+   8,
+   12,
+   18,
+   24
+  ],
+  "offset": 201,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 210,
+  "jp": "{T:98808080}「素晴らしい。\nなんて素晴らしい気配りなんだ、八雲君」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 276,
+  "jp": "「げっ、花井！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 297,
+  "jp": "「地球上の人間全てが、君のような気配りを持っていれ\nば、世界はもっと平和になれるのに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 391,
+  "jp": "「ビデオ予約くらいで大げさな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 426,
+  "jp": "「花井君、どうしてここに？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 459,
+  "jp": "{T:99808080}「八雲君の香りに誘われてきた」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 502,
+  "jp": "「犬みたいね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 521,
+  "jp": "「ヘンタイだろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208040:0019",
+  "slots": [
+   25
+  ],
+  "offset": 542,
+  "jp": "「ところで君達、おそろいで何をしているのかな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208040:001b",
+  "slots": [
+   27
+  ],
+  "offset": 593,
+  "jp": "「あのね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208040:001c",
+  "slots": [
+   28
+  ],
+  "offset": 612,
+  "jp": "花井君に聞き込み\nなんでもない{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

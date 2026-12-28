@@ -1,0 +1,389 @@
+[
+ {
+  "id": "0e506080:0000",
+  "slots": [
+   0,
+   4,
+   10,
+   45
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ああっ、もう！\n何がなんだか、ワケがわかんなくなってきたよぉ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506080:0002",
+  "slots": [
+   2,
+   38
+  ],
+  "offset": 79,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 88,
+  "jp": "「姉さん、落ち着いて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 115,
+  "jp": "「あう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506080:0006",
+  "slots": [
+   6,
+   8,
+   12,
+   16,
+   20,
+   24,
+   28,
+   30,
+   34,
+   42
+  ],
+  "offset": 132,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 143,
+  "jp": "「たしかに、不可解なことが\nいろいろ立て続けに\n起きすぎるよね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 214,
+  "jp": "「一連の事件について、事情を知っている\n誰かがいるはず……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 278,
+  "jp": "「うん？　どうしたの八雲ってば。\nわたしの顔をまじまじ見ちゃって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 348,
+  "jp": "「……姉さんは違う」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506080:000e",
+  "slots": [
+   14
+  ],
+  "offset": 373,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 382,
+  "jp": "「あーもう、あたしも頭が混乱してるよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506080:0011",
+  "slots": [
+   17
+  ],
+  "offset": 425,
+  "jp": "「……周防先輩も、関わってないような気がする」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506080:0012",
+  "slots": [
+   18
+  ],
+  "offset": 476,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506080:0013",
+  "slots": [
+   19
+  ],
+  "offset": 485,
+  "jp": "「……はあ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506080:0015",
+  "slots": [
+   21
+  ],
+  "offset": 502,
+  "jp": "「沢近先輩も気になるけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506080:0016",
+  "slots": [
+   22
+  ],
+  "offset": 537,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506080:0017",
+  "slots": [
+   23
+  ],
+  "offset": 546,
+  "jp": "「うーん……謎は深まるばかりか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506080:0019",
+  "slots": [
+   25
+  ],
+  "offset": 583,
+  "jp": "「……花井先輩も違う」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506080:001a",
+  "slots": [
+   26
+  ],
+  "offset": 610,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506080:001b",
+  "slots": [
+   27
+  ],
+  "offset": 619,
+  "jp": "「ふあー、なんか飽きちまった。\n早くどっかに遊びに行こーぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506080:001d",
+  "slots": [
+   29
+  ],
+  "offset": 683,
+  "jp": "「……今鳥先輩も、違う」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506080:001f",
+  "slots": [
+   31
+  ],
+  "offset": 712,
+  "jp": "「となると、残りは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506080:0020",
+  "slots": [
+   32,
+   36,
+   40
+  ],
+  "offset": 741,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506080:0021",
+  "slots": [
+   33
+  ],
+  "offset": 748,
+  "jp": "「………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506080:0023",
+  "slots": [
+   35
+  ],
+  "offset": 763,
+  "jp": "「……この中で一番謎が多いのは、高野先輩だ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506080:0025",
+  "slots": [
+   37
+  ],
+  "offset": 816,
+  "jp": "「うん？　私の顔に何か付いてるかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506080:0027",
+  "slots": [
+   39
+  ],
+  "offset": 859,
+  "jp": "「い、いえ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506080:0029",
+  "slots": [
+   41
+  ],
+  "offset": 880,
+  "jp": "「そうか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506080:002b",
+  "slots": [
+   43
+  ],
+  "offset": 899,
+  "jp": "「何だろう、この胸騒ぎというか、\n違和感みたいなもの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506080:002c",
+  "slots": [
+   44
+  ],
+  "offset": 961,
+  "jp": "高野先輩につっこむ\n高野先輩につっこまない{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

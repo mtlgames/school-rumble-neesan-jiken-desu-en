@@ -1,0 +1,351 @@
+[
+ {
+  "id": "0a505010:0000",
+  "slots": [
+   0,
+   40
+  ],
+  "offset": 0,
+  "jp": "播磨君がやられた！？",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505010:0001",
+  "slots": [
+   1,
+   3,
+   7,
+   19,
+   21,
+   29,
+   31
+  ],
+  "offset": 21,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 30,
+  "jp": "「播磨君！　この部屋なの！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 65,
+  "jp": "「きゃあぁぁぁ～～～っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505010:0005",
+  "slots": [
+   5,
+   9,
+   23
+  ],
+  "offset": 98,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 107,
+  "jp": "「どうした、塚本！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 134,
+  "jp": "「播磨君が……播磨君までが……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 173,
+  "jp": "「うわっ！　こいつも血まみれ……\nいや、スパイスまみれか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505010:000b",
+  "slots": [
+   11
+  ],
+  "offset": 237,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 246,
+  "jp": "「え～、播磨もやられちゃったわけ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505010:000d",
+  "slots": [
+   13
+  ],
+  "offset": 287,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 296,
+  "jp": "「播磨さん……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505010:000f",
+  "slots": [
+   15,
+   25
+  ],
+  "offset": 319,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 328,
+  "jp": "「まったく、不可解な展開だな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505010:0011",
+  "slots": [
+   17,
+   27
+  ],
+  "offset": 363,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 370,
+  "jp": "「……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 383,
+  "jp": "「播磨君、大丈夫！？　しっかりして！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 426,
+  "jp": "「いったい誰がこんなことを……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 463,
+  "jp": "「誰がいちばん最初に見つけたんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 504,
+  "jp": "「僕ではないぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 527,
+  "jp": "「私も違う」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 544,
+  "jp": "「美コちゃんと今鳥君はわたしと一緒だったし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 597,
+  "jp": "「じゃあ、愛理ちゃん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505010:0021",
+  "slots": [
+   33,
+   35,
+   37
+  ],
+  "offset": 626,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 635,
+  "jp": "「……え！？　わ、私！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 666,
+  "jp": "「し、知らないわよ！\nいや、確かに私が最初に見つけたけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 732,
+  "jp": "「それは、天満の部屋に来てみたらこいつが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a505010:0027",
+  "slots": [
+   39
+  ],
+  "offset": 783,
+  "jp": "ぜひ聞いておくべきだわ\n特に聞かなくてもいいわ{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

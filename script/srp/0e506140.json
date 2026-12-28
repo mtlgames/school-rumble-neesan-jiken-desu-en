@@ -1,0 +1,326 @@
+[
+ {
+  "id": "0e506140:0000",
+  "slots": [
+   0,
+   4,
+   12,
+   16,
+   26
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506140:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「さて、花井君の協力も得られたことだし、早速\n街に出て作戦開始よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506140:0002",
+  "slots": [
+   2,
+   8,
+   10,
+   14,
+   18,
+   22
+  ],
+  "offset": 81,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506140:0003",
+  "slots": [
+   3
+  ],
+  "offset": 90,
+  "jp": "「はっはっは、まかせてくれえたまえ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506140:0005",
+  "slots": [
+   5
+  ],
+  "offset": 133,
+  "jp": "「……じゃあ、八雲はお留守番お願いね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506140:0006",
+  "slots": [
+   6,
+   20,
+   24,
+   36
+  ],
+  "offset": 176,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506140:0007",
+  "slots": [
+   7
+  ],
+  "offset": 185,
+  "jp": "「うん、わかった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506140:0009",
+  "slots": [
+   9
+  ],
+  "offset": 208,
+  "jp": "「ななな、何ぃぃ──っ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506140:000b",
+  "slots": [
+   11
+  ],
+  "offset": 241,
+  "jp": "「な、な、なぜ八雲君が留守番なんだ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506140:000d",
+  "slots": [
+   13
+  ],
+  "offset": 286,
+  "jp": "「だって、まだ播磨君が眼を覚まさないんだよ？\nこのままひとりで置いてゆくわけには\nいかないでしょ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506140:000f",
+  "slots": [
+   15
+  ],
+  "offset": 389,
+  "jp": "「そ、そうだったか──！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506140:0011",
+  "slots": [
+   17
+  ],
+  "offset": 422,
+  "jp": "「じゃあ行くわよ、花井君？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506140:0013",
+  "slots": [
+   19
+  ],
+  "offset": 455,
+  "jp": "「あ、ああ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506140:0015",
+  "slots": [
+   21
+  ],
+  "offset": 476,
+  "jp": "「花井先輩……どうか御無事で」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506140:0017",
+  "slots": [
+   23
+  ],
+  "offset": 511,
+  "jp": "「あ、ああ……八雲君、播磨のヤツが目覚めたら\n大至急合流してくれたまえ。頼んだぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506140:0019",
+  "slots": [
+   25
+  ],
+  "offset": 599,
+  "jp": "「は、はい。わかりました……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506140:001b",
+  "slots": [
+   27
+  ],
+  "offset": 634,
+  "jp": "「じゃあ、出発ーっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506140:001c",
+  "slots": [
+   28
+  ],
+  "offset": 661,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506140:001d",
+  "slots": [
+   29
+  ],
+  "offset": 670,
+  "jp": "「いってきまーす」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506140:001e",
+  "slots": [
+   30
+  ],
+  "offset": 693,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506140:001f",
+  "slots": [
+   31
+  ],
+  "offset": 702,
+  "jp": "「あとはよろしくな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506140:0020",
+  "slots": [
+   32
+  ],
+  "offset": 729,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506140:0021",
+  "slots": [
+   33
+  ],
+  "offset": 738,
+  "jp": "「じゃあな、八雲ちゃん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506140:0022",
+  "slots": [
+   34
+  ],
+  "offset": 767,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506140:0023",
+  "slots": [
+   35
+  ],
+  "offset": 774,
+  "jp": "「………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506140:0025",
+  "slots": [
+   37
+  ],
+  "offset": 789,
+  "jp": "「みなさん、いってらっしゃい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

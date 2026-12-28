@@ -1,0 +1,137 @@
+[
+ {
+  "id": "0a304320:0000",
+  "slots": [
+   0,
+   8
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304320:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「わたしが飛ぶからフォローして！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304320:0002",
+  "slots": [
+   2
+  ],
+  "offset": 48,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304320:0003",
+  "slots": [
+   3
+  ],
+  "offset": 57,
+  "jp": "「わかった！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304320:0004",
+  "slots": [
+   4,
+   6,
+   10
+  ],
+  "offset": 76,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304320:0005",
+  "slots": [
+   5
+  ],
+  "offset": 85,
+  "jp": "「いっくよ～～っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304320:0007",
+  "slots": [
+   7
+  ],
+  "offset": 110,
+  "jp": "「これで決まり……えっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304320:0009",
+  "slots": [
+   9
+  ],
+  "offset": 143,
+  "jp": "「いや～～～～っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304320:000b",
+  "slots": [
+   11
+  ],
+  "offset": 168,
+  "jp": "「塚本！　でも、あたしのが早い！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304320:000c",
+  "slots": [
+   12
+  ],
+  "offset": 207,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304320:000d",
+  "slots": [
+   13
+  ],
+  "offset": 218,
+  "jp": "「ライン際……外れて！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

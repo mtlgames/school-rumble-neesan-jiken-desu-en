@@ -1,0 +1,102 @@
+[
+ {
+  "id": "0c204090:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   8,
+   10
+  ],
+  "offset": 0,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「……いない……残念だわ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 46,
+  "jp": "「入ってそのまま出て行くわけにもいかないし\n仕方ないわ。ティータイムにしましょう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 132,
+  "jp": "「窓の向こうを人々が行ったり来たり……\n学校で見たような子も、ちらほら」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204090:0006",
+  "slots": [
+   6
+  ],
+  "offset": 208,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 217,
+  "jp": "「こうしていると……張り込みみたいね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 262,
+  "jp": "「うん、これはこれで立派な捜査だわ。\nしばらくここで粘ってみよう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 336,
+  "jp": "「サボってないわよね、私……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

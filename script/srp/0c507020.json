@@ -1,0 +1,239 @@
+[
+ {
+  "id": "0c507020:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「……やっぱり黙ってるなんて良くないわ。\nもう……話すしかない……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507020:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   18,
+   26
+  ],
+  "offset": 83,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 92,
+  "jp": "「あのね、みんな……聞いてほしいことがあるの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507020:0004",
+  "slots": [
+   4,
+   24
+  ],
+  "offset": 143,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 152,
+  "jp": "「なんだ……いつになく深刻だな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 191,
+  "jp": "「ヒゲのことだけど……\n彼が気絶したのはスパイスのせいじゃないのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507020:0008",
+  "slots": [
+   8,
+   12,
+   16,
+   22
+  ],
+  "offset": 263,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 272,
+  "jp": "「……愛理ちゃん……まさか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 309,
+  "jp": "「そう……そのまさかなの……実は私！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 352,
+  "jp": "「愛理ちゃんも探偵になるつもりでしょー！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 401,
+  "jp": "「……は？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 418,
+  "jp": "「絶対ダメー！\nわたしが探偵なんだからー！\nどーしてもとゆーなら助手見習いよ！\nいくら愛理ちゃんでも、それだけは譲れないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 544,
+  "jp": "「……いや……あの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507020:0014",
+  "slots": [
+   20
+  ],
+  "offset": 573,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 580,
+  "jp": "「天満探偵、そんなに大声出さない。\n犯人に聞こえるわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507020:0017",
+  "slots": [
+   23
+  ],
+  "offset": 640,
+  "jp": "「あわわっ……ごめんなさーい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507020:0019",
+  "slots": [
+   25
+  ],
+  "offset": 675,
+  "jp": "「沢近。スパイスのせいじゃ\nないってどうして分かるんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507020:001b",
+  "slots": [
+   27
+  ],
+  "offset": 737,
+  "jp": "「あ……いや、もういいわ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

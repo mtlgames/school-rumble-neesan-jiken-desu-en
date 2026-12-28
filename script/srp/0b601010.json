@@ -1,0 +1,243 @@
+[
+ {
+  "id": "0b601010:0000",
+  "slots": [
+   0,
+   30,
+   31
+  ],
+  "offset": 0,
+  "jp": "関係者一同、集う",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601010:0001",
+  "slots": [
+   1,
+   3,
+   5,
+   7,
+   27
+  ],
+  "offset": 17,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 28,
+  "jp": "「言われるままにやってきたものの……、\n天満ちゃんはここで何を始めようっていうんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 118,
+  "jp": "「夕方、人気のない教室に二人きり……とかだったら\nシチュエーション的には\n最高に盛り上がるところだが――」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 227,
+  "jp": "{T:AC818080}「見ての通り、全員集合だもんなー。\n甘い期待を抱く暇もねぇぜ」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 301,
+  "jp": "「ところで、天満ちゃんは……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601010:0009",
+  "slots": [
+   9,
+   13,
+   17,
+   19,
+   21,
+   25
+  ],
+  "offset": 338,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 347,
+  "jp": "「お待たせしてごめんなさい。\n皆さん、お集まりですね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601010:000b",
+  "slots": [
+   11,
+   15,
+   23
+  ],
+  "offset": 405,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 414,
+  "jp": "「ちょっと天満、どういうつもり？\nこんなところに集めて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 478,
+  "jp": "「ごめんね、愛理ちゃん。\nみんなに集まってもらわないと、意味がないのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 554,
+  "jp": "「え？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 567,
+  "jp": "「事件の謎は全て解けました……。\n今度こそ、ホントのホントのホントです」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 643,
+  "jp": "「結論から言うわね。犯人は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 680,
+  "jp": "{T:AD818080}「この中にいるっ！！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 715,
+  "jp": "「誰よ、誰だれ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 740,
+  "jp": "{T:AE818080}「慌てないで、愛理ちゃん。\n順番に説明するから」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 800,
+  "jp": "「天満ちゃん……。\n今回ばかりは随分と自信たっぷりのようだが、\nこれまでの経験と実績と俺の第六感からいくと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601010:001d",
+  "slots": [
+   29
+  ],
+  "offset": 915,
+  "jp": "嫌な予感がする\n天満ちゃんを信じよう\n期待できそうだ{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

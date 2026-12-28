@@ -1,0 +1,304 @@
+[
+ {
+  "id": "0b306010:0000",
+  "slots": [
+   0,
+   36,
+   37
+  ],
+  "offset": 0,
+  "jp": "今鳥死亡！？",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306010:0001",
+  "slots": [
+   1,
+   15,
+   21,
+   25,
+   29,
+   31
+  ],
+  "offset": 13,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 22,
+  "jp": "「なに？　どうしたの、美コちゃん！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306010:0003",
+  "slots": [
+   3,
+   19,
+   23
+  ],
+  "offset": 65,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 74,
+  "jp": "「ずいぶん大きな声だったわね～。\n何事？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306010:0005",
+  "slots": [
+   5,
+   9,
+   11
+  ],
+  "offset": 120,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 129,
+  "jp": "「ったく、人騒がせな女だな、周防は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306010:0007",
+  "slots": [
+   7,
+   27
+  ],
+  "offset": 174,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 183,
+  "jp": "「い、今鳥が……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 208,
+  "jp": "「！！！\nこ、これは……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 240,
+  "jp": "「……どこかで見たような？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306010:000d",
+  "slots": [
+   13,
+   17,
+   33
+  ],
+  "offset": 273,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 284,
+  "jp": "「ああ、そうか。\n烏丸が倒れてた時の状況に似てるのか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 342,
+  "jp": "「大変！！\nすっかり忘れてた……、烏丸君のこと！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 396,
+  "jp": "「て、天満ちゃん……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 425,
+  "jp": "「あーあ、思い出しちゃったか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 464,
+  "jp": "「愛理ちゃん！\n覚えてたなら、なんで教えてくれないの！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 526,
+  "jp": "「だって、遊びたかったし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 561,
+  "jp": "「そんな……！　ひどいよ！\n烏丸君のこと、心配じゃないの！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 627,
+  "jp": "「まあまあ、怒りなさんな、塚本。\nあんただって遊びほうけてただろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 697,
+  "jp": "「そうだけど……だからこそ、悔しいんだよ。\n烏丸君の身に何が起こったのかを知りたくて、\nここまで来たのに、\nわたしったらのんきに遊んじゃって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 845,
+  "jp": "「わたし……なんてサイテーなの！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 886,
+  "jp": "「天満ちゃんが取り乱しちまってる……！\nここは俺が落ち着かせるしかねぇ！\nだが、何て言う？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306010:0023",
+  "slots": [
+   35
+  ],
+  "offset": 981,
+  "jp": "塚本は悪くない\nそんなに自分を責めるな\nでも、楽しかったよな{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

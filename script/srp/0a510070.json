@@ -1,0 +1,265 @@
+[
+ {
+  "id": "0a510070:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   14,
+   18,
+   20,
+   24,
+   26,
+   30
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「これは花井君の大事なものだよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510070:0002",
+  "slots": [
+   2,
+   10
+  ],
+  "offset": 48,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 57,
+  "jp": "「大事なもの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 78,
+  "jp": "「はっきり言ってしまうと、お守りね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510070:0006",
+  "slots": [
+   6,
+   12,
+   22
+  ],
+  "offset": 121,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 130,
+  "jp": "「お守り？　どういうことだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 165,
+  "jp": "「花井君てば、実は意外と占い好きだったのね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 218,
+  "jp": "「そうなの？　幼なじみの美琴、知ってた？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 265,
+  "jp": "「知らない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 282,
+  "jp": "「おそらく、花井君の今日のラッキーナンバーは２！\nラッキーアルファベットはＣね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510070:0010",
+  "slots": [
+   16
+  ],
+  "offset": 368,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 377,
+  "jp": "「そんなこと……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 402,
+  "jp": "「そして、このビンの中に入っていたスパイス！\nこれこそが、彼の今日のラッキーアイテムよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 496,
+  "jp": "「つまりこのビンは、今日の花井君のお守りなのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 551,
+  "jp": "「どうせ、根拠はないんだろ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 586,
+  "jp": "「なのに……そうまでしてラッキーを求めて\n努力した花井君なのに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510070:001b",
+  "slots": [
+   27
+  ],
+  "offset": 658,
+  "jp": "「こんな目に遭ってしまうなんて！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510070:001c",
+  "slots": [
+   28
+  ],
+  "offset": 697,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510070:001d",
+  "slots": [
+   29
+  ],
+  "offset": 704,
+  "jp": "「占いなんてあてにならないわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510070:001f",
+  "slots": [
+   31
+  ],
+  "offset": 741,
+  "jp": "「ほんとに！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

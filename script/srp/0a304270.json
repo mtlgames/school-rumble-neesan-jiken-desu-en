@@ -1,0 +1,363 @@
+[
+ {
+  "id": "0a304270:0000",
+  "slots": [
+   0,
+   12,
+   16,
+   38,
+   41
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304270:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「決まれ～～～～っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304270:0002",
+  "slots": [
+   2,
+   36
+  ],
+  "offset": 36,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304270:0003",
+  "slots": [
+   3
+  ],
+  "offset": 45,
+  "jp": "「今鳥っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304270:0004",
+  "slots": [
+   4,
+   6,
+   8,
+   34
+  ],
+  "offset": 62,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304270:0005",
+  "slots": [
+   5
+  ],
+  "offset": 71,
+  "jp": "「オウ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304270:0007",
+  "slots": [
+   7
+  ],
+  "offset": 84,
+  "jp": "「よっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304270:0009",
+  "slots": [
+   9
+  ],
+  "offset": 99,
+  "jp": "「残念～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304270:000a",
+  "slots": [
+   10
+  ],
+  "offset": 114,
+  "jp": "【審判】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304270:000b",
+  "slots": [
+   11
+  ],
+  "offset": 123,
+  "jp": "「天満・八雲ペア、ポイント！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304270:000d",
+  "slots": [
+   13
+  ],
+  "offset": 158,
+  "jp": "「やった～～っ！　やったね、八雲っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304270:000e",
+  "slots": [
+   14,
+   18
+  ],
+  "offset": 201,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304270:000f",
+  "slots": [
+   15
+  ],
+  "offset": 210,
+  "jp": "「姉さんっ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304270:0011",
+  "slots": [
+   17
+  ],
+  "offset": 231,
+  "jp": "「も～～決まったんだから\nもっと嬉しそうな顔しなって！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304270:0013",
+  "slots": [
+   19
+  ],
+  "offset": 291,
+  "jp": "「充分嬉しいよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304270:0014",
+  "slots": [
+   20,
+   24,
+   28
+  ],
+  "offset": 312,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304270:0015",
+  "slots": [
+   21
+  ],
+  "offset": 321,
+  "jp": "「イイぞ～～～～っ！　塚本～～～～っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304270:0016",
+  "slots": [
+   22,
+   30
+  ],
+  "offset": 368,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304270:0017",
+  "slots": [
+   23
+  ],
+  "offset": 377,
+  "jp": "「あーもーうるさいわねっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304270:0019",
+  "slots": [
+   25
+  ],
+  "offset": 410,
+  "jp": "「お前らも、応援しろ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304270:001a",
+  "slots": [
+   26,
+   32
+  ],
+  "offset": 439,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304270:001b",
+  "slots": [
+   27
+  ],
+  "offset": 446,
+  "jp": "「浮かれているのも今のうちかもね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304270:001d",
+  "slots": [
+   29
+  ],
+  "offset": 485,
+  "jp": "「なんだと？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304270:001f",
+  "slots": [
+   31
+  ],
+  "offset": 504,
+  "jp": "「天満たちがヤバイっていうの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304270:0021",
+  "slots": [
+   33
+  ],
+  "offset": 541,
+  "jp": "「なにか起きなきゃいいけど」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304270:0023",
+  "slots": [
+   35
+  ],
+  "offset": 574,
+  "jp": "「ほいっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304270:0025",
+  "slots": [
+   37
+  ],
+  "offset": 591,
+  "jp": "「チャンス！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304270:0027",
+  "slots": [
+   39
+  ],
+  "offset": 610,
+  "jp": "「美コちゃんが来る！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304270:0028",
+  "slots": [
+   40
+  ],
+  "offset": 637,
+  "jp": "八雲ブロック！\n守りを固める！{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

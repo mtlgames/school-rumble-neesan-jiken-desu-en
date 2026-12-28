@@ -1,0 +1,126 @@
+[
+ {
+  "id": "0a104080:0000",
+  "slots": [
+   0,
+   6,
+   13
+  ],
+  "offset": 0,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「うん……がんばってみるね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104080:0002",
+  "slots": [
+   2,
+   4,
+   10
+  ],
+  "offset": 42,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 51,
+  "jp": "「なんか、頼りないな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 82,
+  "jp": "「そうだ！\nカレリンに恋を手助けしてくれるマル秘アイテムを貸し\nてあげる！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 161,
+  "jp": "「えっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104080:0008",
+  "slots": [
+   8
+  ],
+  "offset": 178,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 187,
+  "jp": "「そんなモンがあんのか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 218,
+  "jp": "「確かポケットに入れておいたと思ったんだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104080:000c",
+  "slots": [
+   12
+  ],
+  "offset": 273,
+  "jp": "覆面を探す\nハナ眼鏡を探す{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

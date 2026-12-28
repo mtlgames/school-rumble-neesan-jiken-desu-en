@@ -1,0 +1,326 @@
+[
+ {
+  "id": "0a503120:0000",
+  "slots": [
+   0,
+   6,
+   10,
+   14,
+   20,
+   22,
+   28,
+   30,
+   32,
+   36
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503120:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「それじゃあ、いったい誰？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503120:0002",
+  "slots": [
+   2
+  ],
+  "offset": 42,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503120:0003",
+  "slots": [
+   3
+  ],
+  "offset": 51,
+  "jp": "「もっと怪しい人、いるっしょ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503120:0004",
+  "slots": [
+   4,
+   16
+  ],
+  "offset": 88,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503120:0005",
+  "slots": [
+   5
+  ],
+  "offset": 97,
+  "jp": "「そうだな、冷静に推理をすべきだ、塚本君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503120:0007",
+  "slots": [
+   7
+  ],
+  "offset": 146,
+  "jp": "「うん……もう一度よく考えてみるよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503120:0008",
+  "slots": [
+   8,
+   12
+  ],
+  "offset": 191,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503120:0009",
+  "slots": [
+   9
+  ],
+  "offset": 200,
+  "jp": "「ね～天満、ものすご～く怪しい人物がいるわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503120:000b",
+  "slots": [
+   11
+  ],
+  "offset": 251,
+  "jp": "「え？　だれだれ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503120:000d",
+  "slots": [
+   13
+  ],
+  "offset": 278,
+  "jp": "「全現場に必ず最初に居合わせた人物よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503120:000f",
+  "slots": [
+   15
+  ],
+  "offset": 321,
+  "jp": "「全現場に必ず最初に居た人……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503120:0011",
+  "slots": [
+   17
+  ],
+  "offset": 360,
+  "jp": "「あ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503120:0012",
+  "slots": [
+   18
+  ],
+  "offset": 375,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503120:0013",
+  "slots": [
+   19
+  ],
+  "offset": 384,
+  "jp": "「あっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503120:0015",
+  "slots": [
+   21
+  ],
+  "offset": 399,
+  "jp": "「播磨君だ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503120:0017",
+  "slots": [
+   23
+  ],
+  "offset": 420,
+  "jp": "「播磨君は烏丸君を発見したときも\n今鳥君を発見したときも、\nカレーショップでわたしが倒れたときも、\n必ず最初から居たんだよね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503120:0018",
+  "slots": [
+   24,
+   26
+  ],
+  "offset": 550,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503120:0019",
+  "slots": [
+   25
+  ],
+  "offset": 561,
+  "jp": "「どう考えても播磨君がいちばん怪しいじゃない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503120:001b",
+  "slots": [
+   27
+  ],
+  "offset": 614,
+  "jp": "「それに何よりもあの真っ黒のサングラス！\n何かを隠している証拠よ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503120:001d",
+  "slots": [
+   29
+  ],
+  "offset": 688,
+  "jp": "「これで分かったわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503120:001f",
+  "slots": [
+   31
+  ],
+  "offset": 715,
+  "jp": "「播磨君！　あなたが犯人よ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503120:0021",
+  "slots": [
+   33
+  ],
+  "offset": 752,
+  "jp": "「え！？　播磨君は？\n確かずっとそこに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503120:0022",
+  "slots": [
+   34
+  ],
+  "offset": 800,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503120:0023",
+  "slots": [
+   35
+  ],
+  "offset": 809,
+  "jp": "「さっきトイレに行きたいって出て行ったのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503120:0025",
+  "slots": [
+   37
+  ],
+  "offset": 858,
+  "jp": "「おのれ、播磨君！　逃げたな！！\nみんなで家中を捜すのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

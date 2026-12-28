@@ -1,0 +1,204 @@
+[
+ {
+  "id": "0a306020:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   24
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「海の家のサービスチケットはどこ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306020:0002",
+  "slots": [
+   2,
+   6,
+   12,
+   16,
+   20
+  ],
+  "offset": 50,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 59,
+  "jp": "「は？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 72,
+  "jp": "「烏丸君の持っていたチケットよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 111,
+  "jp": "「使ったじゃない、ワリカンで」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 146,
+  "jp": "「あ、そーか……あれ？　そーだっけ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306020:000a",
+  "slots": [
+   10,
+   14,
+   18,
+   22
+  ],
+  "offset": 189,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 198,
+  "jp": "「塚本、大丈夫か？　気をしっかり持て！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 243,
+  "jp": "「そういうあんたは大丈夫なの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 280,
+  "jp": "「ああ、さっきはビックリして\n大声上げちゃったけど……\nもう、大丈夫だ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 355,
+  "jp": "「それにしても、美琴があんな声をだすなんて……\nどんな顔してたか見たかったわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 437,
+  "jp": "「なんだよそれ……悪かったな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 472,
+  "jp": "「女の子っぽかったなって言ってるのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306020:0017",
+  "slots": [
+   23
+  ],
+  "offset": 515,
+  "jp": "「それより塚本だよ。大丈夫か？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306020:0019",
+  "slots": [
+   25
+  ],
+  "offset": 552,
+  "jp": "「ああ……わたし、頭が混乱してる～～～～っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

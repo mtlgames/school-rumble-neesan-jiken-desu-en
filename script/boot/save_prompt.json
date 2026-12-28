@@ -1,0 +1,137 @@
+[
+ {
+  "id": "boot:045028",
+  "offset": 282664,
+  "base": 282664,
+  "refs": [
+   321628
+  ],
+  "encoding": "cp932",
+  "max": 99,
+  "jp": "セーブデータを調べています。\nメモリースティック〒を抜いたり、\n本体の電源を切ったりしないで下さい。",
+  "box": "save_prompt",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:04508c",
+  "offset": 282764,
+  "base": 282764,
+  "refs": [
+   321632
+  ],
+  "encoding": "cp932",
+  "max": 39,
+  "jp": "メモリースティック〒が見つかりません。",
+  "box": "save_prompt",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:0450b4",
+  "offset": 282804,
+  "base": 282804,
+  "refs": [
+   321636
+  ],
+  "encoding": "cp932",
+  "max": 27,
+  "jp": "セーブデータがありません。",
+  "box": "save_prompt",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:0450d0",
+  "offset": 282832,
+  "base": 282832,
+  "refs": [
+   321640
+  ],
+  "encoding": "cp932",
+  "max": 35,
+  "jp": "セ－ブを終了してよろしいですか？",
+  "box": "save_prompt",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:0450f4",
+  "offset": 282868,
+  "base": 282868,
+  "refs": [
+   321644
+  ],
+  "encoding": "cp932",
+  "max": 35,
+  "jp": "ロ－ドを終了してよろしいですか？",
+  "box": "save_prompt",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:045118",
+  "offset": 282904,
+  "base": 282904,
+  "refs": [
+   321648
+  ],
+  "encoding": "cp932",
+  "max": 19,
+  "jp": "ロードしますか？",
+  "box": "save_prompt",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:04512c",
+  "offset": 282924,
+  "base": 282924,
+  "refs": [
+   321652
+  ],
+  "encoding": "cp932",
+  "max": 35,
+  "jp": "ここまでの内容をセーブしますか？",
+  "box": "save_prompt",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:045150",
+  "offset": 282960,
+  "base": 282960,
+  "refs": [
+   321656
+  ],
+  "encoding": "cp932",
+  "max": 31,
+  "jp": "システム情報をセーブしますか？",
+  "box": "save_prompt",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:045170",
+  "offset": 282992,
+  "base": 282992,
+  "refs": [
+   321660
+  ],
+  "encoding": "cp932",
+  "max": 51,
+  "jp": "システム情報をセーブせずに\n終了してよろしいですか？",
+  "box": "save_prompt",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

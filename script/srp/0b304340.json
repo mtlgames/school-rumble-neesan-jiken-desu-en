@@ -1,0 +1,174 @@
+[
+ {
+  "id": "0b304340:0000",
+  "slots": [
+   0,
+   6
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304340:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「おやー？\nこんなところに桜貝が。\nキレイだなー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304340:0002",
+  "slots": [
+   2,
+   8
+  ],
+  "offset": 62,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304340:0003",
+  "slots": [
+   3
+  ],
+  "offset": 71,
+  "jp": "「ちょっ、ヒゲ！？\nなにやってんの！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304340:0004",
+  "slots": [
+   4,
+   14
+  ],
+  "offset": 115,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304340:0005",
+  "slots": [
+   5
+  ],
+  "offset": 124,
+  "jp": "「そーれっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304340:0007",
+  "slots": [
+   7,
+   9
+  ],
+  "offset": 143,
+  "jp": "「…………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304340:000a",
+  "slots": [
+   10
+  ],
+  "offset": 160,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304340:000b",
+  "slots": [
+   11
+  ],
+  "offset": 169,
+  "jp": "「……！\nつ、塚本君の強烈なサーブが決まった！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304340:000c",
+  "slots": [
+   12
+  ],
+  "offset": 221,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304340:000d",
+  "slots": [
+   13
+  ],
+  "offset": 230,
+  "jp": "「姉さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304340:000f",
+  "slots": [
+   15
+  ],
+  "offset": 249,
+  "jp": "「やったね！　てへっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304340:0010",
+  "slots": [
+   16
+  ],
+  "offset": 278,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304340:0011",
+  "slots": [
+   17
+  ],
+  "offset": 289,
+  "jp": "「やっぱすげぇよ、天満ちゃん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,115 @@
+[
+ {
+  "id": "0d406030:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「知らねーよ。何だか解らないけど、一条の方から突っ\nかかってきたんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406030:0002",
+  "slots": [
+   2,
+   6,
+   10
+  ],
+  "offset": 83,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 92,
+  "jp": "「本当か……？\n周防、まさかお前、気がつかないところで恨みを買って\nいるんじゃないだろうな！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 191,
+  "jp": "「そんな……人に恨まれるような憶えはないぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 240,
+  "jp": "「いや、自覚がないのが一番怖いのだ。\n少し気をつけた方がいい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 306,
+  "jp": "「そ……そうかなぁ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 331,
+  "jp": "「何でもいいが、あまり心配かけるなよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 374,
+  "jp": "「お……おう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

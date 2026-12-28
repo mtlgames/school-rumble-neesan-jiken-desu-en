@@ -1,0 +1,791 @@
+[
+ {
+  "id": "0d304040:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   24,
+   28,
+   34,
+   40,
+   48,
+   62,
+   66,
+   70,
+   72,
+   76,
+   82,
+   84,
+   88,
+   94,
+   98,
+   105,
+   106
+  ],
+  "offset": 0,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ちょっと聞いてくれたまえ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0002",
+  "slots": [
+   2,
+   6,
+   14,
+   18,
+   32,
+   42,
+   46,
+   52,
+   56,
+   60,
+   64,
+   68,
+   90
+  ],
+  "offset": 44,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 53,
+  "jp": "「何だよ、花井。やぶからぼうに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 94,
+  "jp": "「実は、海の家のサービスチケットが\n紛失してしまったのだ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 160,
+  "jp": "「何だって？　人数分、ちゃんとあったはずだろ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 215,
+  "jp": "「うむ、それがだなぁ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:000a",
+  "slots": [
+   10,
+   16,
+   20
+  ],
+  "offset": 246,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 255,
+  "jp": "「ごめ～んっ。わたしがどこかでなくしたみたい～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 308,
+  "jp": "「……と、いうわけなのだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 339,
+  "jp": "「どうして、塚本が全員のチケットを\n持ち歩いていたんだよ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 405,
+  "jp": "「だってぇ……なくしたら大変だから、\nまとめて預かっておこうと思って……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 483,
+  "jp": "「アンタがまとめてなくしたんじゃ、意味ねーよ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 538,
+  "jp": "「ご……ごめんなさい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0016",
+  "slots": [
+   22,
+   38,
+   74,
+   78
+  ],
+  "offset": 569,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 578,
+  "jp": "「姉さん、そんなに落ち込まないで……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0019",
+  "slots": [
+   25
+  ],
+  "offset": 621,
+  "jp": "「安心したまえ！\nこんなこともあろうかと、この花井春樹っ、\n自分と八雲君の分は事前に確保しておいたのだぁ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:001a",
+  "slots": [
+   26,
+   30,
+   36,
+   44
+  ],
+  "offset": 734,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:001b",
+  "slots": [
+   27
+  ],
+  "offset": 743,
+  "jp": "「たまには、役に立つこともあるのね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:001d",
+  "slots": [
+   29
+  ],
+  "offset": 784,
+  "jp": "「あーーーーっ！！\nぼ、僕と八雲君の大切なチケットを……！\n返したまえっ、沢近君！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:001f",
+  "slots": [
+   31
+  ],
+  "offset": 873,
+  "jp": "「だーめっ。\nこれはビーチバレー大会の賞品にするんだから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0021",
+  "slots": [
+   33
+  ],
+  "offset": 935,
+  "jp": "「なるほど……海の家サービスチケット争奪戦か。\nそいつは、いい考えだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0023",
+  "slots": [
+   35
+  ],
+  "offset": 1011,
+  "jp": "「よくないっ、ちっともよくない！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0025",
+  "slots": [
+   37
+  ],
+  "offset": 1052,
+  "jp": "「八雲だって、その方がいいと思うわよね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1099,
+  "jp": "「あ……はい。そうしてもらえると、助かります……\n姉さんも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1167,
+  "jp": "「では、これより、海の家サービスチケット争奪\nビーチバレー大会を開催する！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1249,
+  "jp": "「花井のヤツ、すっかり機嫌が直ったらしいぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1298,
+  "jp": "「単純な男ね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1317,
+  "jp": "「ああ、昔から分かりやすかったよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1356,
+  "jp": "「高野君が作ってくれたクジを、\nまだ引いていない者はいないな！\nでは、第１試合は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0032",
+  "slots": [
+   50,
+   54,
+   58,
+   80
+  ],
+  "offset": 1445,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1452,
+  "jp": "「Ｃチーム対Ｄチーム」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1479,
+  "jp": "「ちょっと待て！\n普通はＡとＢが先に試合するんじゃないか？\n何でＣとＤが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1560,
+  "jp": "「面白そうだから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1583,
+  "jp": "「それだけかい！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:003b",
+  "slots": [
+   59
+  ],
+  "offset": 1608,
+  "jp": "「そう、それだけ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:003d",
+  "slots": [
+   61
+  ],
+  "offset": 1631,
+  "jp": "「アンタね～っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:003f",
+  "slots": [
+   63
+  ],
+  "offset": 1656,
+  "jp": "「Ｃチームの僕は全く構わないのだが、\n何か不満でもあるのかな、周防？\nよもや、僕から逃げるなどということは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0041",
+  "slots": [
+   65
+  ],
+  "offset": 1771,
+  "jp": "「んなことあるわけねーだろ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0043",
+  "slots": [
+   67
+  ],
+  "offset": 1806,
+  "jp": "「上等だ。褒美に最初のサーブ権を譲ろう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0045",
+  "slots": [
+   69
+  ],
+  "offset": 1851,
+  "jp": "「いいのか？　後悔するぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0047",
+  "slots": [
+   71
+  ],
+  "offset": 1882,
+  "jp": "「気遣い無用！　我々は最強のチームなのだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0049",
+  "slots": [
+   73
+  ],
+  "offset": 1931,
+  "jp": "「さあ、八雲君！\n力を合わせて２人のチケットを取り戻そう！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:004b",
+  "slots": [
+   75
+  ],
+  "offset": 1997,
+  "jp": "「花井先輩……私……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:004d",
+  "slots": [
+   77
+  ],
+  "offset": 2024,
+  "jp": "「大丈夫だ！　僕を信じてくれたまえ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:004f",
+  "slots": [
+   79
+  ],
+  "offset": 2069,
+  "jp": "「い、いえ……あの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0051",
+  "slots": [
+   81
+  ],
+  "offset": 2098,
+  "jp": "「彼女は私と一緒にＢチーム」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0053",
+  "slots": [
+   83
+  ],
+  "offset": 2131,
+  "jp": "「な、なにぃ～！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0055",
+  "slots": [
+   85
+  ],
+  "offset": 2156,
+  "jp": "「そ、そんな……では、僕と組むのはいったい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0056",
+  "slots": [
+   86,
+   96
+  ],
+  "offset": 2209,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0057",
+  "slots": [
+   87
+  ],
+  "offset": 2218,
+  "jp": "「俺だ！　文句あっか！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0059",
+  "slots": [
+   89
+  ],
+  "offset": 2249,
+  "jp": "「き、貴様か……貴様なのか！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:005b",
+  "slots": [
+   91
+  ],
+  "offset": 2286,
+  "jp": "「内輪もめしてないで、さっさと始めちまおうぜ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:005c",
+  "slots": [
+   92
+  ],
+  "offset": 2341,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:005d",
+  "slots": [
+   93
+  ],
+  "offset": 2350,
+  "jp": "「美コちーん、かっちょいいっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:005f",
+  "slots": [
+   95
+  ],
+  "offset": 2385,
+  "jp": "「八雲君と僕のチケットのためだ！\nミスしたら許さんぞ、播磨！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0061",
+  "slots": [
+   97
+  ],
+  "offset": 2453,
+  "jp": "「るせーよ！　俺様のチケットだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0063",
+  "slots": [
+   99
+  ],
+  "offset": 2492,
+  "jp": "「何にしても、負けられん！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0064",
+  "slots": [
+   100,
+   102
+  ],
+  "offset": 2527,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0065",
+  "slots": [
+   101
+  ],
+  "offset": 2538,
+  "jp": "「見事なまでに利害が相反しているのに、\n何であそこまで熱くなれるんだ、あの二人？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0067",
+  "slots": [
+   103
+  ],
+  "offset": 2624,
+  "jp": "「さてと。ドサクサに紛れてサーブ権をもらったのは\nいいんだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304040:0068",
+  "slots": [
+   104
+  ],
+  "offset": 2696,
+  "jp": "今鳥が打つ\nあたしが打つ\n相談して決める{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

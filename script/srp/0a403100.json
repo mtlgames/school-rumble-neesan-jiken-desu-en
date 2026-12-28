@@ -1,0 +1,438 @@
+[
+ {
+  "id": "0a403100:0000",
+  "slots": [
+   0,
+   6,
+   10,
+   12,
+   16,
+   18,
+   20,
+   24,
+   28,
+   32,
+   38,
+   44,
+   48,
+   50
+  ],
+  "offset": 0,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「なんだ、また君たちか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403100:0002",
+  "slots": [
+   2,
+   14,
+   22,
+   26,
+   30,
+   34,
+   52,
+   54,
+   58,
+   60
+  ],
+  "offset": 38,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 47,
+  "jp": "「あっ！　花井君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403100:0004",
+  "slots": [
+   4,
+   8,
+   36,
+   40,
+   42,
+   46,
+   56
+  ],
+  "offset": 72,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 79,
+  "jp": "「なんだ、花井君か」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 104,
+  "jp": "「なんだとはなんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 129,
+  "jp": "「あなたが先に言ったのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403100:000b",
+  "slots": [
+   11
+  ],
+  "offset": 160,
+  "jp": "「……そんなことはどうでもいい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403100:000d",
+  "slots": [
+   13
+  ],
+  "offset": 197,
+  "jp": "「ともかく、僕は八雲君を捜しているのだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403100:000f",
+  "slots": [
+   15
+  ],
+  "offset": 244,
+  "jp": "「ねぇ花井君、どうしてそんなに急いで八雲に会わなく\nちゃいけないの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403100:0011",
+  "slots": [
+   17
+  ],
+  "offset": 318,
+  "jp": "「いいことを聞いてくれたな、塚本君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403100:0013",
+  "slots": [
+   19
+  ],
+  "offset": 361,
+  "jp": "「この夏休みに、僕は勝負をかけているのだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403100:0015",
+  "slots": [
+   21
+  ],
+  "offset": 410,
+  "jp": "「映画、博物館、水族館、遊園地、キャンプ場、植物公\n園、お化け屋敷……あらゆるアミューズメントのペアチ\nケットを取り揃えている！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403100:0017",
+  "slots": [
+   23
+  ],
+  "offset": 543,
+  "jp": "「ペアチケットって、誰とペアで行くの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403100:0019",
+  "slots": [
+   25
+  ],
+  "offset": 588,
+  "jp": "「八雲君に決まっている！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403100:001b",
+  "slots": [
+   27
+  ],
+  "offset": 619,
+  "jp": "「え～！　八雲はそんなにいろいろ行けないよー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403100:001d",
+  "slots": [
+   29
+  ],
+  "offset": 670,
+  "jp": "「な、なぜだ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403100:001f",
+  "slots": [
+   31
+  ],
+  "offset": 693,
+  "jp": "「だって八雲はわたしと遊んだりご飯作ったりするんだ\nも～ん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403100:0021",
+  "slots": [
+   33
+  ],
+  "offset": 757,
+  "jp": "「そんなことはいつでもできるではないか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403100:0023",
+  "slots": [
+   35
+  ],
+  "offset": 804,
+  "jp": "「いつもやってるけど、夏休みもするんだよ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403100:0025",
+  "slots": [
+   37
+  ],
+  "offset": 853,
+  "jp": "「八雲はお姉さんが好きなのよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403100:0027",
+  "slots": [
+   39
+  ],
+  "offset": 890,
+  "jp": "「むむ……なんか悔しいぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403100:0029",
+  "slots": [
+   41
+  ],
+  "offset": 921,
+  "jp": "「しかたないわね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403100:002b",
+  "slots": [
+   43
+  ],
+  "offset": 948,
+  "jp": "「どうしても八雲に会いたければ学校に居るよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403100:002d",
+  "slots": [
+   45
+  ],
+  "offset": 997,
+  "jp": "「なに、それは本当か！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403100:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1028,
+  "jp": "「さっき八雲に会った時そう言ってた」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403100:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1069,
+  "jp": "「そういうことはすぐに言いたまえ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403100:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1110,
+  "jp": "「よし、すぐにでも学校に行こうではないか。じゃ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403100:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1165,
+  "jp": "「あ、ちょっと待ってよ花井君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403100:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1202,
+  "jp": "「行っちゃった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403100:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1227,
+  "jp": "「じゃあ、私も。また後でね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403100:003b",
+  "slots": [
+   59
+  ],
+  "offset": 1260,
+  "jp": "「え？　晶ちゃんまで行っちゃうの？\nちょっと……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403100:003d",
+  "slots": [
+   61
+  ],
+  "offset": 1316,
+  "jp": "「……な、なによ……\nなんなの、２人とも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

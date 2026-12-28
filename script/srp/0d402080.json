@@ -1,0 +1,76 @@
+[
+ {
+  "id": "0d402080:0000",
+  "slots": [
+   0,
+   4
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d402080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「気持ちは分かるけどさ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d402080:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 42,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d402080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 51,
+  "jp": "「どうだか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d402080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 72,
+  "jp": "「まぁ、機嫌直せよ。\n塚本が困っているんだ、助けてやらなきゃ。\nあたしら、友達なんだぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d402080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 163,
+  "jp": "「友達だからって、無理なことに付き合う必要はないわ。\nくだらない騒ぎのせいで、夏の貴重な一日が犠牲になる\nのはイヤだもの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

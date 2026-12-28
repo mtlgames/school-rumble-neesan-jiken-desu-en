@@ -1,0 +1,161 @@
+[
+ {
+  "id": "0b304270:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304270:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「迷うことなんかねぇ！\n全力で打つべし！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304270:0002",
+  "slots": [
+   2
+  ],
+  "offset": 57,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304270:0003",
+  "slots": [
+   3
+  ],
+  "offset": 66,
+  "jp": "「ハッ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304270:0004",
+  "slots": [
+   4,
+   8
+  ],
+  "offset": 81,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304270:0005",
+  "slots": [
+   5
+  ],
+  "offset": 90,
+  "jp": "「なんと！\n播磨君の強烈サーブを拾った！\nだけど、大きく打ち上げてしまった～！\n美コちゃん、追いつくか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304270:0006",
+  "slots": [
+   6,
+   10,
+   12
+  ],
+  "offset": 200,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304270:0007",
+  "slots": [
+   7
+  ],
+  "offset": 209,
+  "jp": "「あっ……！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304270:0009",
+  "slots": [
+   9
+  ],
+  "offset": 230,
+  "jp": "「ああっ、砂に足を取られた！\n播磨君ペアの得点です！\n美コちゃん、大丈夫～！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304270:000b",
+  "slots": [
+   11
+  ],
+  "offset": 313,
+  "jp": "「った～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304270:000d",
+  "slots": [
+   13
+  ],
+  "offset": 330,
+  "jp": "「……やられた」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304270:000e",
+  "slots": [
+   14
+  ],
+  "offset": 351,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304270:000f",
+  "slots": [
+   15
+  ],
+  "offset": 360,
+  "jp": "「Ｙｅｓ！　やるじゃない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

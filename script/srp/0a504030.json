@@ -1,0 +1,232 @@
+[
+ {
+  "id": "0a504030:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   16,
+   20,
+   22,
+   24,
+   26,
+   28,
+   30
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「播磨君がいけないのよ！\nだってあまりに犯行がうますぎるんだもん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 81,
+  "jp": "「アリバイの作り方といい、犯行の素早さといい、\nわたしなんかがかなう相手じゃないのかも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 177,
+  "jp": "「う～ん、あなどれないわね……\n播磨君、あなたいったい何者なの！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 249,
+  "jp": "「そのヒゲは何のためなの！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 284,
+  "jp": "「そのサングラスの下はどんな顔なの！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 329,
+  "jp": "「それに、わたしが倒れたのを\n最初に発見したってことは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 393,
+  "jp": "「もしかして播磨君は……\nわたしの行動を見張ってるの！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504030:000e",
+  "slots": [
+   14,
+   18
+  ],
+  "offset": 455,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 464,
+  "jp": "「お嬢さん、逃げても隠れてもムダだぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 509,
+  "jp": "「どういうこと！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 534,
+  "jp": "「お前の行動はすべてお見通しだ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 575,
+  "jp": "「なんですって！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 600,
+  "jp": "「ど、どうしよう……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504030:0019",
+  "slots": [
+   25
+  ],
+  "offset": 629,
+  "jp": "「もしかして、今もどっかでわたしの行動を\n見張ってる！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504030:001b",
+  "slots": [
+   27
+  ],
+  "offset": 691,
+  "jp": "「……どこにいるの……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504030:001d",
+  "slots": [
+   29
+  ],
+  "offset": 722,
+  "jp": "「でも、この廊下にはさすがに居ないよね。\n隠れる場所ないもん。忍者じゃないんだし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504030:001f",
+  "slots": [
+   31
+  ],
+  "offset": 812,
+  "jp": "「でも播磨君のこと、すごく怖くなってきた……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

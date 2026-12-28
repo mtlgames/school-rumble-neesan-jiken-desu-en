@@ -1,0 +1,178 @@
+[
+ {
+  "id": "0a601030:0000",
+  "slots": [
+   0,
+   4,
+   12,
+   16,
+   20
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「この学校の先生なのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601030:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   18
+  ],
+  "offset": 40,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 49,
+  "jp": "「やっぱりそうだったの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 80,
+  "jp": "「愛理ちゃん、なにか心当たりがあるの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 125,
+  "jp": "「そんなことはないけど……先生なら\nかなり絞られるなぁと……例えば保健の先生とか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601030:0008",
+  "slots": [
+   8
+  ],
+  "offset": 215,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 224,
+  "jp": "「お前、あのセンセ疑ってるのか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 265,
+  "jp": "「例えばって言ったでしょ、例えばって！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 310,
+  "jp": "「落ち着いて、愛理ちゃん、播磨君……でもね、\n正確には先生じゃないの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 388,
+  "jp": "「え？　誰、誰？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 411,
+  "jp": "「簡単よ、犯人は先生に変装していたのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 458,
+  "jp": "「なんなのよ～～早く犯人を言っちゃいなさいよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 509,
+  "jp": "「落ち着いて、順番に話すから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,434 @@
+[
+ {
+  "id": "0a205070:0000",
+  "slots": [
+   0,
+   4,
+   10,
+   16,
+   24,
+   32,
+   38,
+   42,
+   46,
+   50,
+   57
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「塚本、先生に烏丸のことは聞いたのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205070:0002",
+  "slots": [
+   2,
+   6,
+   20,
+   30,
+   34
+  ],
+  "offset": 54,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 63,
+  "jp": "「あ、聞きそびれた～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 90,
+  "jp": "「しっかりしろよ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 115,
+  "jp": "「だって、美コちゃんと今鳥君が\n盛り上がってるから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205070:0008",
+  "slots": [
+   8,
+   14
+  ],
+  "offset": 175,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 184,
+  "jp": "「そうそう、恋が燃え上がっちゃって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 225,
+  "jp": "「燃えてないよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205070:000c",
+  "slots": [
+   12,
+   18,
+   22,
+   26,
+   28,
+   36,
+   40,
+   44,
+   48
+  ],
+  "offset": 248,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 257,
+  "jp": "「何が燃えてるんですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 288,
+  "jp": "「おわっ、い、一条！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 315,
+  "jp": "「び、びっくりした……いきなり現れるなよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 362,
+  "jp": "「あ、ごめんなさい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 387,
+  "jp": "「カレリン。今日の練習は終わったの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 430,
+  "jp": "「いいえ、今はランニングの途中なんです」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 475,
+  "jp": "「大変そうだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205070:001b",
+  "slots": [
+   27
+  ],
+  "offset": 496,
+  "jp": "「試合が近いから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205070:001d",
+  "slots": [
+   29
+  ],
+  "offset": 523,
+  "jp": "「あれ？　今鳥さんは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205070:001f",
+  "slots": [
+   31
+  ],
+  "offset": 554,
+  "jp": "「あれ、さっきまでそこにいたのに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205070:0021",
+  "slots": [
+   33
+  ],
+  "offset": 597,
+  "jp": "「……逃げたな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205070:0023",
+  "slots": [
+   35
+  ],
+  "offset": 618,
+  "jp": "「きっと、またナンパしにどこかへ行ったんじゃないか\nな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205070:0025",
+  "slots": [
+   37
+  ],
+  "offset": 678,
+  "jp": "「はあ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205070:0027",
+  "slots": [
+   39
+  ],
+  "offset": 695,
+  "jp": "「メーワクなヤツだろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205070:0029",
+  "slots": [
+   41
+  ],
+  "offset": 722,
+  "jp": "「そんなことないです」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205070:002b",
+  "slots": [
+   43
+  ],
+  "offset": 749,
+  "jp": "「えっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205070:002d",
+  "slots": [
+   45
+  ],
+  "offset": 762,
+  "jp": "「意外にいい人なんですよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205070:002f",
+  "slots": [
+   47
+  ],
+  "offset": 793,
+  "jp": "「へえ～、そうなんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205070:0031",
+  "slots": [
+   49
+  ],
+  "offset": 820,
+  "jp": "「な、なんです？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205070:0033",
+  "slots": [
+   51
+  ],
+  "offset": 843,
+  "jp": "「なんでもないよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205070:0034",
+  "slots": [
+   52,
+   54
+  ],
+  "offset": 866,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205070:0035",
+  "slots": [
+   53
+  ],
+  "offset": 877,
+  "jp": "「なんだか二人の様子がヘンだな……微妙な空気が流れ\nてる感じがする」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205070:0037",
+  "slots": [
+   55
+  ],
+  "offset": 949,
+  "jp": "「もしかして、原因は今鳥君？　でも、どうして……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205070:0038",
+  "slots": [
+   56
+  ],
+  "offset": 1004,
+  "jp": "まさか、美コちゃん\nまさか、カレリン{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

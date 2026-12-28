@@ -1,0 +1,245 @@
+[
+ {
+  "id": "0a403070:0000",
+  "slots": [
+   0,
+   6,
+   10,
+   14,
+   18,
+   22,
+   26,
+   30,
+   33
+  ],
+  "offset": 0,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 7,
+  "jp": "「カレー屋巡りは順調？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403070:0002",
+  "slots": [
+   2,
+   4,
+   8,
+   12,
+   16,
+   20,
+   24,
+   28
+  ],
+  "offset": 36,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 45,
+  "jp": "「うん！\nさっきもね、そこのカレー屋さんに入ったんだよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 105,
+  "jp": "「上等な感じの味でね、八雲がたまに作ってくれる『高\n級カレー店風カレー』に似てた！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 193,
+  "jp": "「高級カレー店風カレー？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 224,
+  "jp": "「晶ちゃんも食べてみたい？\nなら八雲に頼んどくよ！　今度一緒に食べよっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 302,
+  "jp": "「ありがとう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 325,
+  "jp": "「そうそう、そういえばあのカレー屋さんね、\n変なメニューがあったんだよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 403,
+  "jp": "「変なメニュー？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 426,
+  "jp": "「うん。\nカレーライスとライスカレーとあるの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 478,
+  "jp": "「あ、知ってるそれ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 503,
+  "jp": "「知ってるの！？\nじゃあ、あの２つの違いってなんだか分かる？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 569,
+  "jp": "「天満は分からなかったの？　食べたんでしょ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 620,
+  "jp": "「だって食べたのは片方だけだから、もう片方は\nどうなってんのか分かんないんだよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403070:001b",
+  "slots": [
+   27
+  ],
+  "offset": 708,
+  "jp": "「なるほど、そうよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403070:001d",
+  "slots": [
+   29
+  ],
+  "offset": 735,
+  "jp": "「晶ちゃん、分かるの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403070:001f",
+  "slots": [
+   31
+  ],
+  "offset": 764,
+  "jp": "「それは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a403070:0020",
+  "slots": [
+   32
+  ],
+  "offset": 783,
+  "jp": "晶ちゃんがヒントをくれる\n晶ちゃんが教えてくれる{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,512 @@
+[
+ {
+  "id": "boot:043b84",
+  "offset": 277380,
+  "base": 277380,
+  "refs": [
+   25528,
+   25532,
+   31876
+  ],
+  "encoding": "cp932",
+  "max": 127,
+  "jp": "ええ～　わたしの話は何も見て\nないの～。そんなぁ～",
+  "box": "completion",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:043c04",
+  "offset": 277508,
+  "base": 277380,
+  "refs": [
+   25528,
+   25532,
+   31876
+  ],
+  "encoding": "cp932",
+  "max": 127,
+  "jp": "まだまだ先は長いよ、めげずに\n頑張ってね！",
+  "box": "completion",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:043c84",
+  "offset": 277636,
+  "base": 277380,
+  "refs": [
+   25528,
+   25532,
+   31876
+  ],
+  "encoding": "cp932",
+  "max": 127,
+  "jp": "とりあえず、こんなもんかな？\nもうちょっと遊んでくれるとう\nれしいなぁ～",
+  "box": "completion",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:043d04",
+  "offset": 277764,
+  "base": 277380,
+  "refs": [
+   25528,
+   25532,
+   31876
+  ],
+  "encoding": "cp932",
+  "max": 127,
+  "jp": "ふぅ～、\nやっとここまで来たよ……。\nあともう少しかな～？",
+  "box": "completion",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:043d84",
+  "offset": 277892,
+  "base": 277380,
+  "refs": [
+   25528,
+   25532,
+   31876
+  ],
+  "encoding": "cp932",
+  "max": 127,
+  "jp": "えへへ、あともうちょっとだよ、\n頑張って～",
+  "box": "completion",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:043e04",
+  "offset": 278020,
+  "base": 277380,
+  "refs": [
+   25528,
+   25532,
+   31876
+  ],
+  "encoding": "cp932",
+  "max": 127,
+  "jp": "達成度１００％おめでとう～\n遊んでくれてありがとね",
+  "box": "completion",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:043e84",
+  "offset": 278148,
+  "base": 277380,
+  "refs": [
+   25528,
+   25532,
+   31876
+  ],
+  "encoding": "cp932",
+  "max": 127,
+  "jp": "……こいつぁ、\nどういうことだ？\nオレの話は見たくねぇってか？",
+  "box": "completion",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:043f04",
+  "offset": 278276,
+  "base": 277380,
+  "refs": [
+   25528,
+   25532,
+   31876
+  ],
+  "encoding": "cp932",
+  "max": 127,
+  "jp": "まぁ、最初はこんなもんだな。\nもちろん……続けるよな？",
+  "box": "completion",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:043f84",
+  "offset": 278404,
+  "base": 277380,
+  "refs": [
+   25528,
+   25532,
+   31876
+  ],
+  "encoding": "cp932",
+  "max": 127,
+  "jp": "意外と頑張るじゃねぇか。\nもちろん、まだまだ先は長いが\nな",
+  "box": "completion",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:044004",
+  "offset": 278532,
+  "base": 277380,
+  "refs": [
+   25528,
+   25532,
+   31876
+  ],
+  "encoding": "cp932",
+  "max": 127,
+  "jp": "とりあえず、折り返し地点って\nとこだな。気合いれてけよ",
+  "box": "completion",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:044084",
+  "offset": 278660,
+  "base": 277380,
+  "refs": [
+   25528,
+   25532,
+   31876
+  ],
+  "encoding": "cp932",
+  "max": 127,
+  "jp": "あともう少しだぜ！\n頑張って根性みせろよ",
+  "box": "completion",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:044104",
+  "offset": 278788,
+  "base": 277380,
+  "refs": [
+   25528,
+   25532,
+   31876
+  ],
+  "encoding": "cp932",
+  "max": 127,
+  "jp": "おおっ！　やるじゃねぇか。\nオレの話はこれで完了だぜ",
+  "box": "completion",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:044184",
+  "offset": 278916,
+  "base": 277380,
+  "refs": [
+   25528,
+   25532,
+   31876
+  ],
+  "encoding": "cp932",
+  "max": 127,
+  "jp": "……ちょっと、なによコレは。\nどういうこと？",
+  "box": "completion",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:044204",
+  "offset": 279044,
+  "base": 277380,
+  "refs": [
+   25528,
+   25532,
+   31876
+  ],
+  "encoding": "cp932",
+  "max": 127,
+  "jp": "とりあえずは、こんなものかし\nらね。頑張りなさいよ",
+  "box": "completion",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:044284",
+  "offset": 279172,
+  "base": 277380,
+  "refs": [
+   25528,
+   25532,
+   31876
+  ],
+  "encoding": "cp932",
+  "max": 127,
+  "jp": "まだまだ先は長いわね……\nねぇ、もうちょっと何とかなら\nないの？",
+  "box": "completion",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:044304",
+  "offset": 279300,
+  "base": 277380,
+  "refs": [
+   25528,
+   25532,
+   31876
+  ],
+  "encoding": "cp932",
+  "max": 127,
+  "jp": "まぁ、こんなものかしら。\nその調子で頑張りなさい",
+  "box": "completion",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:044384",
+  "offset": 279428,
+  "base": 277380,
+  "refs": [
+   25528,
+   25532,
+   31876
+  ],
+  "encoding": "cp932",
+  "max": 127,
+  "jp": "ふ～ん……。\nなかなかやるわねぇ、あともう\n少しよ",
+  "box": "completion",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:044404",
+  "offset": 279556,
+  "base": 277380,
+  "refs": [
+   25528,
+   25532,
+   31876
+  ],
+  "encoding": "cp932",
+  "max": 127,
+  "jp": "あら、達成度１００％じゃない。\n結構やるわねぇ",
+  "box": "completion",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:044484",
+  "offset": 279684,
+  "base": 277380,
+  "refs": [
+   25528,
+   25532,
+   31876
+  ],
+  "encoding": "cp932",
+  "max": 127,
+  "jp": "おいおい、頼むよ～。\nちょっとは遊んでくれ、な。",
+  "box": "completion",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:044504",
+  "offset": 279812,
+  "base": 277380,
+  "refs": [
+   25528,
+   25532,
+   31876
+  ],
+  "encoding": "cp932",
+  "max": 127,
+  "jp": "んまー、まずはこんなもんだよ\nな。まだまだ先は長いぜ",
+  "box": "completion",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:044584",
+  "offset": 279940,
+  "base": 277380,
+  "refs": [
+   25528,
+   25532,
+   31876
+  ],
+  "encoding": "cp932",
+  "max": 127,
+  "jp": "ふむ……もう少しで折り返し地\n点ってとこだ。",
+  "box": "completion",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:044604",
+  "offset": 280068,
+  "base": 277380,
+  "refs": [
+   25528,
+   25532,
+   31876
+  ],
+  "encoding": "cp932",
+  "max": 127,
+  "jp": "おおっ！　なかなかやるなぁ～、\nその調子だぜ",
+  "box": "completion",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:044684",
+  "offset": 280196,
+  "base": 277380,
+  "refs": [
+   25528,
+   25532,
+   31876
+  ],
+  "encoding": "cp932",
+  "max": 127,
+  "jp": "もう少しで達成度１００％だ。\n頑張れよ！",
+  "box": "completion",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:044704",
+  "offset": 280324,
+  "base": 277380,
+  "refs": [
+   25528,
+   25532,
+   31876
+  ],
+  "encoding": "cp932",
+  "max": 127,
+  "jp": "おっす！　全部見終わったみた\nいだ。頑張ったな",
+  "box": "completion",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:044784",
+  "offset": 280452,
+  "base": 277380,
+  "refs": [
+   25528,
+   25532,
+   31876
+  ],
+  "encoding": "cp932",
+  "max": 127,
+  "jp": "えっと、あの……。\nなんでもないです……。",
+  "box": "completion",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:044804",
+  "offset": 280580,
+  "base": 277380,
+  "refs": [
+   25528,
+   25532,
+   31876
+  ],
+  "encoding": "cp932",
+  "max": 127,
+  "jp": "先は長いですけど……。\n最後までお願いします",
+  "box": "completion",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:044884",
+  "offset": 280708,
+  "base": 277380,
+  "refs": [
+   25528,
+   25532,
+   31876
+  ],
+  "encoding": "cp932",
+  "max": 127,
+  "jp": "あの……、頑張って下さい",
+  "box": "completion",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:044904",
+  "offset": 280836,
+  "base": 277380,
+  "refs": [
+   25528,
+   25532,
+   31876
+  ],
+  "encoding": "cp932",
+  "max": 127,
+  "jp": "あともう少しだと……思います。\n頑張って下さい",
+  "box": "completion",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:044984",
+  "offset": 280964,
+  "base": 277380,
+  "refs": [
+   25528,
+   25532,
+   31876
+  ],
+  "encoding": "cp932",
+  "max": 127,
+  "jp": "ここまで遊んで頂いて……\nありがとうございます",
+  "box": "completion",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:044a04",
+  "offset": 281092,
+  "base": 277380,
+  "refs": [
+   25528,
+   25532,
+   31876
+  ],
+  "encoding": "cp932",
+  "max": 127,
+  "jp": "あの……おめでとうございます。\n達成度１００％です……",
+  "box": "completion",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

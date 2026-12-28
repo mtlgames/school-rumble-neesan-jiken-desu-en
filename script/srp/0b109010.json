@@ -1,0 +1,282 @@
+[
+ {
+  "id": "0b109010:0000",
+  "slots": [
+   0,
+   36,
+   37
+  ],
+  "offset": 0,
+  "jp": "消えた烏丸",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109010:0001",
+  "slots": [
+   1,
+   15
+  ],
+  "offset": 11,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 22,
+  "jp": "「チッ……結局、天満ちゃんにあまりいいところ\n見せられなかったな……。\nあんなにもチャンスはあったっていうのによ……、\n俺ってヤツぁ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109010:0003",
+  "slots": [
+   3,
+   9,
+   13,
+   17,
+   21,
+   25,
+   31
+  ],
+  "offset": 162,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 171,
+  "jp": "「あれ？\nあれれれれれれ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109010:0005",
+  "slots": [
+   5,
+   7,
+   11,
+   19,
+   23,
+   27,
+   29,
+   33
+  ],
+  "offset": 203,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 212,
+  "jp": "「ん？\nどうかしたのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 242,
+  "jp": "「どうした、塚本っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 269,
+  "jp": "「烏丸君！　烏丸君っ？\nどこぉ――！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 313,
+  "jp": "「へ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 326,
+  "jp": "「播磨君！　烏丸君が……、\n烏丸君がいなくなっちゃった！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 390,
+  "jp": "「……はぁ、なんだ、そんなことか……。\n烏丸がどうなろうが知ったこっちゃねぇが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 478,
+  "jp": "「烏丸君！　烏丸君～～！！\nどこぉ～？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 522,
+  "jp": "「イヤ……塚本、\n机や椅子の下ってんならともかく、\nその……机の中にはいねぇと思うぜ、さすがに」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 621,
+  "jp": "「じゃあ、ここかな？\n烏丸君！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 659,
+  "jp": "「イヤ、だから……\n掃除用具入れにも隠れてねぇだろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 715,
+  "jp": "「じゃあ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 734,
+  "jp": "「お、おい、塚本……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 761,
+  "jp": "「だから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 780,
+  "jp": "「じゃあ、どこにいるの？\n誰が隠したの！？\n烏丸君、あんなに血を流してたのに……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 867,
+  "jp": "「つ、塚本……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109010:0023",
+  "slots": [
+   35
+  ],
+  "offset": 888,
+  "jp": "とにかく落ち着け！\n事件は迷宮入りか？\nもう一度調べてみようぜ{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

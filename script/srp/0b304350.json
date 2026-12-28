@@ -1,0 +1,136 @@
+[
+ {
+  "id": "0b304350:0000",
+  "slots": [
+   0,
+   11,
+   12
+  ],
+  "offset": 0,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304350:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「さぁ、次は播磨ペアの攻撃だ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304350:0002",
+  "slots": [
+   2
+  ],
+  "offset": 46,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304350:0003",
+  "slots": [
+   3
+  ],
+  "offset": 55,
+  "jp": "「さぁ、かかって来い！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304350:0004",
+  "slots": [
+   4
+  ],
+  "offset": 84,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304350:0005",
+  "slots": [
+   5
+  ],
+  "offset": 91,
+  "jp": "「…………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304350:0006",
+  "slots": [
+   6
+  ],
+  "offset": 108,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304350:0007",
+  "slots": [
+   7
+  ],
+  "offset": 117,
+  "jp": "「思いっきり行きなさいよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304350:0008",
+  "slots": [
+   8
+  ],
+  "offset": 148,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304350:0009",
+  "slots": [
+   9
+  ],
+  "offset": 157,
+  "jp": "「お、おう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304350:000a",
+  "slots": [
+   10
+  ],
+  "offset": 178,
+  "jp": "まずは様子見だ\n全力で打つべし！\nここはフェイントで{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

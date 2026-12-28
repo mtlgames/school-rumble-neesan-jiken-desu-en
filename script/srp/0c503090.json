@@ -1,0 +1,292 @@
+[
+ {
+  "id": "0c503090:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   6,
+   10,
+   16,
+   22,
+   26,
+   30,
+   35,
+   36
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「そして、ここからがクライマックスよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 54,
+  "jp": "「烏丸君と今鳥君を手に掛け、着々と\nスパイス量産を押し進める真犯人……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 130,
+  "jp": "「どこかに潜んで、わたしたちの\n捜査をせせら笑ってたに違いないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 200,
+  "jp": "「それはいったい誰か！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503090:0008",
+  "slots": [
+   8
+  ],
+  "offset": 231,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 242,
+  "jp": "「じらさないで\n早く言っちゃいなさいよ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 288,
+  "jp": "「さて、ここで参考までに\nみんなの意見を聞いてみよーかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503090:000c",
+  "slots": [
+   12,
+   24,
+   28,
+   32
+  ],
+  "offset": 352,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 361,
+  "jp": "「ええっ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503090:000e",
+  "slots": [
+   14,
+   20
+  ],
+  "offset": 378,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 387,
+  "jp": "「ちょっと待て。\n犯人は分かってるんだろ？\nどーして今さら、あたしたちに訊くんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 474,
+  "jp": "「だから、いわゆる悪い見本よー。\n探偵モノだと、たいていカタブツ刑事が\n間違った推理をして、名探偵がイヤイヤ\nそれはこーですよって、やり込めちゃうでしょー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503090:0012",
+  "slots": [
+   18
+  ],
+  "offset": 632,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503090:0013",
+  "slots": [
+   19
+  ],
+  "offset": 641,
+  "jp": "「むう……こちらがカタブツ刑事役か……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503090:0015",
+  "slots": [
+   21
+  ],
+  "offset": 686,
+  "jp": "「そんなに悔しがることか、花井？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503090:0017",
+  "slots": [
+   23
+  ],
+  "offset": 725,
+  "jp": "「さーて誰に訊こうかなー？\nえーっと……じゃあ愛理ちゃん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503090:0019",
+  "slots": [
+   25
+  ],
+  "offset": 789,
+  "jp": "「うぇっ！？　私？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503090:001b",
+  "slots": [
+   27
+  ],
+  "offset": 814,
+  "jp": "「さあ、犯人はこの中の誰？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503090:001d",
+  "slots": [
+   29
+  ],
+  "offset": 847,
+  "jp": "「いや、あの……\nこのメンバーで考えないといけないの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503090:001f",
+  "slots": [
+   31
+  ],
+  "offset": 907,
+  "jp": "「もちろん。さぁ考えて！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503090:0021",
+  "slots": [
+   33
+  ],
+  "offset": 938,
+  "jp": "「答えにくい質問ね～……えっと～……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c503090:0022",
+  "slots": [
+   34
+  ],
+  "offset": 981,
+  "jp": "花井君が犯人ね\n美琴が犯人ね\n八雲が犯人ね{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,150 @@
+[
+ {
+  "id": "0a104040:0000",
+  "slots": [
+   0,
+   2
+  ],
+  "offset": 0,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「二人ともわたしの推理の素晴らしさに声も出ないみた\nい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 71,
+  "jp": "「やっぱりわたしって名探偵だわ。うんうん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104040:0004",
+  "slots": [
+   4
+  ],
+  "offset": 118,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 127,
+  "jp": "「ちょっと待った。\nうちの学校ってラジオ体操なんかやってんのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104040:0006",
+  "slots": [
+   6,
+   10,
+   14
+  ],
+  "offset": 197,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 206,
+  "jp": "「やってないです」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104040:0008",
+  "slots": [
+   8,
+   12
+  ],
+  "offset": 229,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 238,
+  "jp": "「えっ、やってないの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 267,
+  "jp": "「うん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 280,
+  "jp": "「が～～～ん。\nわたしの推理が土台から崩れていく……トホホ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a104040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 344,
+  "jp": "「塚本さん、元気出して」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

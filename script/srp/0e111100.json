@@ -1,0 +1,358 @@
+[
+ {
+  "id": "0e111100:0000",
+  "slots": [
+   0,
+   8,
+   14,
+   18,
+   28,
+   32,
+   36,
+   40,
+   44
+  ],
+  "offset": 0,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「さあ、八雲君……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111100:0002",
+  "slots": [
+   2,
+   10,
+   12,
+   16,
+   20,
+   30,
+   34,
+   38,
+   42
+  ],
+  "offset": 36,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 45,
+  "jp": "「あ、あの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111100:0004",
+  "slots": [
+   4,
+   6,
+   22,
+   26,
+   46
+  ],
+  "offset": 66,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 77,
+  "jp": "「やっぱり花井先輩を連れてゆくと、話がさらにやや\nこしくなりそうだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 153,
+  "jp": "「ここは申し訳ないけれど、やっぱり……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 198,
+  "jp": "「さあ！　さあ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111100:000b",
+  "slots": [
+   11
+  ],
+  "offset": 221,
+  "jp": "「あの……すみません、先輩」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111100:000d",
+  "slots": [
+   13
+  ],
+  "offset": 254,
+  "jp": "「お気遣いはありがたいのですが、やっぱり私一人で\n行きます……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111100:000f",
+  "slots": [
+   15
+  ],
+  "offset": 322,
+  "jp": "「いっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111100:0011",
+  "slots": [
+   17
+  ],
+  "offset": 339,
+  "jp": "「それでは、お先に失礼します」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111100:0013",
+  "slots": [
+   19
+  ],
+  "offset": 374,
+  "jp": "「あっ、や、八雲君！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111100:0015",
+  "slots": [
+   21
+  ],
+  "offset": 403,
+  "jp": "「ふぅ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111100:0017",
+  "slots": [
+   23
+  ],
+  "offset": 420,
+  "jp": "「いきなり呼び出すなんて……いったい何があったん\nだろう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111100:0018",
+  "slots": [
+   24
+  ],
+  "offset": 486,
+  "jp": "【？？？】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111100:0019",
+  "slots": [
+   25
+  ],
+  "offset": 497,
+  "jp": "「おーい、八雲君～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111100:001b",
+  "slots": [
+   27
+  ],
+  "offset": 524,
+  "jp": "「この声は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111100:001d",
+  "slots": [
+   29
+  ],
+  "offset": 545,
+  "jp": "「ま、待ってくれたまえ、八雲君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111100:001f",
+  "slots": [
+   31
+  ],
+  "offset": 584,
+  "jp": "「花井先輩……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111100:0021",
+  "slots": [
+   33
+  ],
+  "offset": 605,
+  "jp": "「これから僕も帰宅する。あくまで帰宅するのだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111100:0023",
+  "slots": [
+   35
+  ],
+  "offset": 656,
+  "jp": "「は、はあ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111100:0025",
+  "slots": [
+   37
+  ],
+  "offset": 677,
+  "jp": "「僕の帰宅ルートはいくつかあってね。たまたま八雲\n君と同じルートであっても、それはあくまでも偶然な\nのだよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111100:0027",
+  "slots": [
+   39
+  ],
+  "offset": 788,
+  "jp": "「そ、そうですか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111100:0029",
+  "slots": [
+   41
+  ],
+  "offset": 815,
+  "jp": "「というわけで、八雲君。途中までいっしょに帰ろう\nじゃないか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111100:002b",
+  "slots": [
+   43
+  ],
+  "offset": 883,
+  "jp": "「わ、わかりました……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111100:002d",
+  "slots": [
+   45
+  ],
+  "offset": 912,
+  "jp": "「いや、そうか！　じゃあ、帰ろうかいっしょに！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111100:002f",
+  "slots": [
+   47
+  ],
+  "offset": 965,
+  "jp": "「はあ……結局こうなってしまうのか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

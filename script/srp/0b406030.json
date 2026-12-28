@@ -1,0 +1,100 @@
+[
+ {
+  "id": "0b406030:0000",
+  "slots": [
+   0,
+   2,
+   6
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「オメーを見つけたからだよ！\n塚本は、必死になって捜してたんだぞ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 83,
+  "jp": "「ただでさえ、食い過ぎで苦しい状態なんだ！\nそれが、こんなトコでオメーを見つけたら……\nショックがキツ過ぎるぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406030:0004",
+  "slots": [
+   4
+  ],
+  "offset": 200,
+  "jp": "【烏丸】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 209,
+  "jp": "「それは塚本さんに悪いことしちゃったな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 258,
+  "jp": "「ああ……\nあとでオメーには、たっぷり謝ってもらうぞ！\nそれより今は、塚本の回復が先だ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406030:0008",
+  "slots": [
+   8
+  ],
+  "offset": 353,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 362,
+  "jp": "「播磨さん……\n姉さんのために、そこまで……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

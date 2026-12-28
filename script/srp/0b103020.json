@@ -1,0 +1,50 @@
+[
+ {
+  "id": "0b103020:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「２－Ａか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103020:0002",
+  "slots": [
+   2
+  ],
+  "offset": 28,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 37,
+  "jp": "「ノンノン。\n教室ひとつ分、すっ飛ばすつもり？\nまずはお隣の教室から聞き込みしなきゃ。\nさ、行こうっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

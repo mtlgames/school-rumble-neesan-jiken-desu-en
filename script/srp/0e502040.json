@@ -1,0 +1,280 @@
+[
+ {
+  "id": "0e502040:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「あまり話したことはないけれど、\n周防先輩に話しかけてみよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502040:0002",
+  "slots": [
+   2,
+   6,
+   14,
+   30,
+   34
+  ],
+  "offset": 77,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 86,
+  "jp": "「あ、あの、周防先輩」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502040:0004",
+  "slots": [
+   4,
+   10,
+   16,
+   20,
+   26,
+   28,
+   32
+  ],
+  "offset": 113,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 122,
+  "jp": "「ん？　どーした、八雲ちゃん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 157,
+  "jp": "「えっと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502040:0008",
+  "slots": [
+   8,
+   12,
+   18,
+   22,
+   24
+  ],
+  "offset": 176,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 185,
+  "jp": "「美っコち～ん♪　ヒマだよぉ～遊んでよぉ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 234,
+  "jp": "「──！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 251,
+  "jp": "「いっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 268,
+  "jp": "「あ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 283,
+  "jp": "「その呼び方は──っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 314,
+  "jp": "「ちょ、ちょっと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 341,
+  "jp": "「やめろというとるだろーがぁぁぁ──っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 390,
+  "jp": "「──ぬわあああっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502040:0019",
+  "slots": [
+   25
+  ],
+  "offset": 419,
+  "jp": "「……きゅう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502040:001b",
+  "slots": [
+   27
+  ],
+  "offset": 442,
+  "jp": "「ふう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502040:001d",
+  "slots": [
+   29
+  ],
+  "offset": 459,
+  "jp": "「……で、何の話だったっけ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502040:001f",
+  "slots": [
+   31
+  ],
+  "offset": 494,
+  "jp": "「あ、や、やっぱりいいです……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502040:0021",
+  "slots": [
+   33
+  ],
+  "offset": 531,
+  "jp": "「？　塚本もヘンだけど、あんたもどっかヘンだよな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e502040:0023",
+  "slots": [
+   35
+  ],
+  "offset": 586,
+  "jp": "「は、はあ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

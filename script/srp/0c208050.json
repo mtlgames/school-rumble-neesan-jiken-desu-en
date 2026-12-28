@@ -1,0 +1,303 @@
+[
+ {
+  "id": "0c208050:0000",
+  "slots": [
+   0,
+   26,
+   30,
+   35,
+   36
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「よー、沢近！　こっちこっち！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208050:0002",
+  "slots": [
+   2,
+   6,
+   14,
+   28
+  ],
+  "offset": 46,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 55,
+  "jp": "「あっ、みんなだわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208050:0004",
+  "slots": [
+   4,
+   8,
+   20,
+   24
+  ],
+  "offset": 80,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 89,
+  "jp": "「なんだ？\nずいぶん大勢いるみてーだな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 135,
+  "jp": "「そうね。\nきっと声掛けて手伝ってもらってたんでしょ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 193,
+  "jp": "「ちっ、メガネもいやがるぜ……。\n何回顔合わせりゃ気が済むんだ、あいつは」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208050:000a",
+  "slots": [
+   10,
+   16,
+   32
+  ],
+  "offset": 271,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 282,
+  "jp": "「……向こうもそー思ってるんじゃないの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208050:000c",
+  "slots": [
+   12,
+   18
+  ],
+  "offset": 329,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 338,
+  "jp": "「愛理ちゃん、ありがとー！\n疲れたでしょー？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 388,
+  "jp": "「ううん、それほどでも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 421,
+  "jp": "「ヒゲに抱き着かれたのが苦々しいけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 468,
+  "jp": "「あっ、播磨君！\nどこ行ってたのー！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 512,
+  "jp": "「えっと……その、なんだ。\n色々あって、はぐれちまって……すまん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208050:0016",
+  "slots": [
+   22
+  ],
+  "offset": 582,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 591,
+  "jp": "「播磨！\n貴様との決着、まだついてはおらん！\nここで会ったが百年目。\n今ここで雌雄を決しようではないか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 699,
+  "jp": "「だーーーっ！\nもういいっつーんだよ！\nしつけぇぞ、オメーわ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 768,
+  "jp": "「沢近……なんで播磨と一緒なんだよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208050:001d",
+  "slots": [
+   29
+  ],
+  "offset": 811,
+  "jp": "「な、なんでって……成り行きよ！\n妙な発想しないでよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208050:001f",
+  "slots": [
+   31
+  ],
+  "offset": 871,
+  "jp": "「いしし……分ーった分ーった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208050:0021",
+  "slots": [
+   33
+  ],
+  "offset": 906,
+  "jp": "「……ったく～。\nちゃんと説明した方がいいかしら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208050:0022",
+  "slots": [
+   34
+  ],
+  "offset": 964,
+  "jp": "美琴にだけ説明する\nみんなに説明する\n一切説明しない{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

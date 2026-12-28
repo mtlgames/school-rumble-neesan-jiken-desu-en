@@ -1,0 +1,187 @@
+[
+ {
+  "id": "0b304230:0000",
+  "slots": [
+   0,
+   4,
+   18
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304230:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「天満ちゃん……！\n俺に、力をっ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304230:0002",
+  "slots": [
+   2,
+   12,
+   16
+  ],
+  "offset": 55,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304230:0003",
+  "slots": [
+   3,
+   9
+  ],
+  "offset": 64,
+  "jp": "「ああっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304230:0005",
+  "slots": [
+   5
+  ],
+  "offset": 81,
+  "jp": "「奇跡が……！\n天満ちゃんを想う気持ちが、奇跡を……！\nいや、まだだ！　まだチャンスは続いている！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304230:0006",
+  "slots": [
+   6
+  ],
+  "offset": 184,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304230:0007",
+  "slots": [
+   7
+  ],
+  "offset": 193,
+  "jp": "「だぁぁーーっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304230:0008",
+  "slots": [
+   8
+  ],
+  "offset": 218,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304230:000a",
+  "slots": [
+   10
+  ],
+  "offset": 227,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304230:000b",
+  "slots": [
+   11
+  ],
+  "offset": 236,
+  "jp": "「くっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304230:000d",
+  "slots": [
+   13
+  ],
+  "offset": 251,
+  "jp": "「お、お見合い！\n油断してしまったか、花井君ペア！\n一歩も動けませんでした！\n播磨君ペア、起承転結のプレイでした！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304230:000e",
+  "slots": [
+   14
+  ],
+  "offset": 369,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304230:000f",
+  "slots": [
+   15
+  ],
+  "offset": 378,
+  "jp": "「ね、姉さん、それは……\n起死回生の間違いじゃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304230:0011",
+  "slots": [
+   17
+  ],
+  "offset": 434,
+  "jp": "「あれ、そうだったっけ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304230:0013",
+  "slots": [
+   19
+  ],
+  "offset": 465,
+  "jp": "「そんな君もステキだ、天満ちゃん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

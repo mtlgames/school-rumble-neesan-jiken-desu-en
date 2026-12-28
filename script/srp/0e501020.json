@@ -1,0 +1,206 @@
+[
+ {
+  "id": "0e501020:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   16,
+   20,
+   26
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「あ、あの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501020:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   18,
+   22,
+   24
+  ],
+  "offset": 30,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 39,
+  "jp": "「ん？　なんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 60,
+  "jp": "「姉さんをわざわざここまで運んでいただいて、\nありがとうございました」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 134,
+  "jp": "「お、おう。これくらいお安い御用だ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 175,
+  "jp": "「………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 190,
+  "jp": "「な、何だ？　俺の顔に何か付いてるか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 235,
+  "jp": "「い、いえ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 252,
+  "jp": "「ふん。おかしなヤツだな、あんた」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 291,
+  "jp": "「す、すみません……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 318,
+  "jp": "「時々、俺の考えていることが\nアンタにはみんなお見通しなんじゃないかって\n思うことがあるぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 413,
+  "jp": "「えっ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501020:0017",
+  "slots": [
+   23
+  ],
+  "offset": 430,
+  "jp": "「いや、何でもねぇ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501020:0019",
+  "slots": [
+   25
+  ],
+  "offset": 455,
+  "jp": "「じゃあ、遠慮なく上がらせてもらうぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501020:001b",
+  "slots": [
+   27
+  ],
+  "offset": 498,
+  "jp": "「は、はい、どうぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

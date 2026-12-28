@@ -1,0 +1,176 @@
+[
+ {
+  "id": "0a203100:0000",
+  "slots": [
+   0,
+   4,
+   14
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「愛理ちゃんの見間違いだよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203100:0002",
+  "slots": [
+   2,
+   8,
+   12,
+   18
+  ],
+  "offset": 42,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 51,
+  "jp": "「失礼ね、そんなことないわよ。\n間違いなく烏丸君だったわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 113,
+  "jp": "「でもでも、烏丸君は死んだはず……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203100:0006",
+  "slots": [
+   6,
+   10
+  ],
+  "offset": 154,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 161,
+  "jp": "「愛理は幻でも見たんじゃない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 198,
+  "jp": "「なんで私が幻なんか見なきゃいけないのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203100:000b",
+  "slots": [
+   11
+  ],
+  "offset": 245,
+  "jp": "「寝ぼけてたとか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203100:000d",
+  "slots": [
+   13
+  ],
+  "offset": 268,
+  "jp": "「天満と一緒にしないで！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203100:000f",
+  "slots": [
+   15
+  ],
+  "offset": 299,
+  "jp": "「愛理ちゃん、ひど～い」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203100:0010",
+  "slots": [
+   16
+  ],
+  "offset": 328,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203100:0011",
+  "slots": [
+   17
+  ],
+  "offset": 337,
+  "jp": "「じゃあ、本当に見間違いじゃないんだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203100:0013",
+  "slots": [
+   19
+  ],
+  "offset": 382,
+  "jp": "「ええ、間違いなく烏丸君よ。\nなんなら、今から目撃現場に行ってみる？\nもしかしたら、まだ近くにいるかもよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,353 @@
+[
+ {
+  "id": "0c507040:0000",
+  "slots": [
+   0,
+   14,
+   24,
+   36,
+   41,
+   42
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「んっ？　花井の奴、走って来るぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507040:0002",
+  "slots": [
+   2,
+   30,
+   38
+  ],
+  "offset": 48,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 57,
+  "jp": "「ほんと……どうしたのかしらね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507040:0004",
+  "slots": [
+   4,
+   10,
+   16,
+   20,
+   32
+  ],
+  "offset": 96,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 105,
+  "jp": "「作戦を練り直した方がいーんじゃないか？\n全然、手応えがないぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507040:0006",
+  "slots": [
+   6,
+   18
+  ],
+  "offset": 175,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 182,
+  "jp": "「最初はそういうもの。大切なのは粘り強さよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507040:0008",
+  "slots": [
+   8,
+   34
+  ],
+  "offset": 231,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 240,
+  "jp": "「そーよォ！\n{T:F7818080}一週間でも二週間でも張り込み続ける刑事だって、\nたくさんいるのよ！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 333,
+  "jp": "「おい、そんなに\nおとり役を続けなければならんのか、僕は！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507040:000c",
+  "slots": [
+   12,
+   28
+  ],
+  "offset": 399,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 410,
+  "jp": "「うーん……イヤよね、フツー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 445,
+  "jp": "「まー二学期にはならねーだろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 480,
+  "jp": "{T:F8818080}「当たり前だ！！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 511,
+  "jp": "「二学期になっても解決してなかったら\nそれこそ大変ね。\nみんなが安心して学校に行けるようにするのも\n委員長の役目よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 629,
+  "jp": "「ううっ、委員長の役目と来たか！\nその言葉には弱いと知ってて。ぬう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507040:0016",
+  "slots": [
+   22,
+   26
+  ],
+  "offset": 705,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 714,
+  "jp": "{T:F9818080}「おー、いたいた。そろそろ帰ろーぜー」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507040:0019",
+  "slots": [
+   25
+  ],
+  "offset": 765,
+  "jp": "「オメー、どこほっつき歩いてんだよ！\nちったぁ協力しろよな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507040:001b",
+  "slots": [
+   27
+  ],
+  "offset": 831,
+  "jp": "「協力～？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507040:001d",
+  "slots": [
+   29
+  ],
+  "offset": 848,
+  "jp": "「……しょーがないわね、今鳥君は。\nでも確かに……\n早く終わらせるに越したことはないわね。\nそうだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507040:001f",
+  "slots": [
+   31
+  ],
+  "offset": 952,
+  "jp": "「私、花井君が不安なのも分かるわ。\nこの際だから、何かハッキリ\n犯人にアピールできる手を考えてみたら？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507040:0021",
+  "slots": [
+   33
+  ],
+  "offset": 1059,
+  "jp": "「おお、沢近君！\n嬉しいフォローをありがとう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507040:0023",
+  "slots": [
+   35
+  ],
+  "offset": 1111,
+  "jp": "「そっかー。でも急に言われてもなぁ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507040:0025",
+  "slots": [
+   37
+  ],
+  "offset": 1154,
+  "jp": "「沢近、いーアイディアでもあんのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507040:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1197,
+  "jp": "「んー、そうね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c507040:0028",
+  "slots": [
+   40
+  ],
+  "offset": 1222,
+  "jp": "私とデートしてみる\n美琴とデートしてみる\n今鳥君と遊ばせる{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

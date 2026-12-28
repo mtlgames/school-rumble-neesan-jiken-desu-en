@@ -1,0 +1,304 @@
+[
+ {
+  "id": "0a508020:0000",
+  "slots": [
+   0,
+   6,
+   12,
+   26,
+   30,
+   36
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「だめだよー、先生に言わなくちゃ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508020:0002",
+  "slots": [
+   2,
+   10,
+   32
+  ],
+  "offset": 48,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 57,
+  "jp": "「な～に真面目なこと言ってんのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508020:0004",
+  "slots": [
+   4,
+   16,
+   20,
+   22
+  ],
+  "offset": 96,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 105,
+  "jp": "「そうそう、先生に言ったら後悔するぜ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 150,
+  "jp": "「え？　どうして？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508020:0008",
+  "slots": [
+   8,
+   14,
+   18,
+   28
+  ],
+  "offset": 175,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 184,
+  "jp": "「塚本！　プリント２０枚の恐ろしさを忘れたのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 239,
+  "jp": "「前にもあったじゃない！　テスト準備プリント」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 290,
+  "jp": "「そんなの、あったっけ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 325,
+  "jp": "「あれはつらかったよな～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 356,
+  "jp": "「うんうん、地獄だった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 385,
+  "jp": "「へ～？　今鳥、おまえアレ、真面目にやったんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 440,
+  "jp": "「やだなー、美コちん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508020:0017",
+  "slots": [
+   23
+  ],
+  "offset": 467,
+  "jp": "「真面目なオレだっているんだぜ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508020:0018",
+  "slots": [
+   24,
+   34
+  ],
+  "offset": 506,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508020:0019",
+  "slots": [
+   25
+  ],
+  "offset": 513,
+  "jp": "「天満、あの恐怖のプリント覚えてないの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508020:001b",
+  "slots": [
+   27
+  ],
+  "offset": 560,
+  "jp": "「う～ん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508020:001d",
+  "slots": [
+   29
+  ],
+  "offset": 579,
+  "jp": "「やってないんじゃねーか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508020:001f",
+  "slots": [
+   31
+  ],
+  "offset": 612,
+  "jp": "「え～？　ちゃんとやったはずだよー！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508020:0021",
+  "slots": [
+   33
+  ],
+  "offset": 655,
+  "jp": "「天満はノドもと過ぎた熱さは忘れるタイプよね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508020:0023",
+  "slots": [
+   35
+  ],
+  "offset": 710,
+  "jp": "「もしくは、強靭な精神力の持ち主」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508020:0025",
+  "slots": [
+   37
+  ],
+  "offset": 749,
+  "jp": "「あ～、馬鹿にしてるでしょー！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

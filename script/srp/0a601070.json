@@ -1,0 +1,228 @@
+[
+ {
+  "id": "0a601070:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   16,
+   20,
+   22,
+   26
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「犯人は……ここにいる全員です！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601070:0002",
+  "slots": [
+   2,
+   14
+  ],
+  "offset": 48,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 57,
+  "jp": "「へぇ…それって、天満以外の全員が\n犯人ってことなの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 117,
+  "jp": "「ま、まぁ…そうなるかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601070:0006",
+  "slots": [
+   6,
+   12,
+   18,
+   24
+  ],
+  "offset": 152,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 161,
+  "jp": "「ということは、塚本が黙っていれば\n迷宮入りってことだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 221,
+  "jp": "「そういうこと……なのかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601070:000a",
+  "slots": [
+   10
+  ],
+  "offset": 256,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 263,
+  "jp": "「死人に口なし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 288,
+  "jp": "「高野、イイこと言ったな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 323,
+  "jp": "「こうなったら、死んでもらおうかしら……\n本当に……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 381,
+  "jp": "「ああああああ……冗談です、冗談！！\n許して～～ちゃんと、マジメにマジメにやるから！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 471,
+  "jp": "「ふざけてたんかい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 498,
+  "jp": "「気を知り直して……\n本当の本当にまじめに言います！\n犯人は……この中にいます！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 583,
+  "jp": "「いよいよ、解決編です！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 614,
+  "jp": "「もう悪ノリするなよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601070:001b",
+  "slots": [
+   27
+  ],
+  "offset": 643,
+  "jp": "「はい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

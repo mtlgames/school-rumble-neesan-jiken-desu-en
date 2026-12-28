@@ -1,0 +1,231 @@
+[
+ {
+  "id": "0a305050:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   14,
+   18,
+   22,
+   29,
+   30
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「なんだかんだ言っても、アンタと晶って\nいいコンビよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305050:0002",
+  "slots": [
+   2,
+   6,
+   12,
+   26
+  ],
+  "offset": 69,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 78,
+  "jp": "「愛理ちゃんとだっていいコンビじゃない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 123,
+  "jp": "「えっ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 140,
+  "jp": "「美コちゃんとだって、みんないいコンビ！\nあ、四人だから……ダブルコンビ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 220,
+  "jp": "「天満……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305050:000a",
+  "slots": [
+   10,
+   16,
+   20,
+   24
+  ],
+  "offset": 237,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 246,
+  "jp": "「塚本～ジュース持ってきたぞ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 283,
+  "jp": "「あ、播磨君、ありがと！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 314,
+  "jp": "「このヒゲ……空気も読まずに入り込んできて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 367,
+  "jp": "「ん、なんのことだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 394,
+  "jp": "「天満、こいつはどうなのよ？\n天満にとってコイツはイイの？　悪いの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 468,
+  "jp": "「ななな、なにを急に言い出すんだオメーは！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 517,
+  "jp": "「で、どーなのよ天満」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 544,
+  "jp": "「……つ、塚本……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 569,
+  "jp": "「うーんとね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a305050:001c",
+  "slots": [
+   28
+  ],
+  "offset": 592,
+  "jp": "不思議\nおちゃめ\nラブビーム{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

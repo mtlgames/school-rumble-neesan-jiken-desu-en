@@ -1,0 +1,74 @@
+[
+ {
+  "id": "0b304060:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「お嬢、ここは任せたぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304060:0002",
+  "slots": [
+   2
+  ],
+  "offset": 40,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 51,
+  "jp": "「俺は次の攻撃に備える！\n花井を凌ぐほどの猛烈アタックで\n天満ちゃんのハートをゲットだぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304060:0004",
+  "slots": [
+   4
+  ],
+  "offset": 146,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 155,
+  "jp": "「……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

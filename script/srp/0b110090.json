@@ -1,0 +1,64 @@
+[
+ {
+  "id": "0b110090:0000",
+  "slots": [
+   0,
+   5,
+   6
+  ],
+  "offset": 0,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「勝負だ、播磨！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110090:0002",
+  "slots": [
+   2
+  ],
+  "offset": 32,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 41,
+  "jp": "「ったく……それどころじゃねぇんだがな……、\n仕方ねぇ……とっとと片づけて、\n先へ行かせてもらうぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110090:0004",
+  "slots": [
+   4
+  ],
+  "offset": 146,
+  "jp": "播拳龍襲\n播拳蹴\nリアル動物占い{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

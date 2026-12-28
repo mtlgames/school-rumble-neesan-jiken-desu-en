@@ -1,0 +1,232 @@
+[
+ {
+  "id": "0a501020:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14,
+   16,
+   20,
+   24,
+   30
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「これはもう２－Ｃへ逃げるしかない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 52,
+  "jp": "「２－Ｃへ行けば、みんながいるはずよ！\nみんなでカレーライスに立ち向かえば……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 136,
+  "jp": "「あんたたちなんか一瞬で\n食べられちゃうんだからね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 194,
+  "jp": "「誰か助けて～～～！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 223,
+  "jp": "「きゃあああっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 248,
+  "jp": "「烏丸君っ！　どうしたの！？\nねぇ、起きてよ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 304,
+  "jp": "「イヤ……！　……死んじゃイヤ～～～っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 353,
+  "jp": "「か、烏丸君？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 374,
+  "jp": "「大丈夫なの……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501020:0012",
+  "slots": [
+   18,
+   22,
+   26,
+   28
+  ],
+  "offset": 399,
+  "jp": "【烏丸】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 408,
+  "jp": "「うん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 421,
+  "jp": "「あ～よかったぁ！\n烏丸君が死んじゃったらどうしようと思って\nわたし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501020:0017",
+  "slots": [
+   23
+  ],
+  "offset": 498,
+  "jp": "「ありがとう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501020:0019",
+  "slots": [
+   25
+  ],
+  "offset": 517,
+  "jp": "「きゃああっ！！\nそうだった！　烏丸君、助けて！！\nカレーライスに追われてるの！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501020:001b",
+  "slots": [
+   27
+  ],
+  "offset": 604,
+  "jp": "「カレー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501020:001d",
+  "slots": [
+   29
+  ],
+  "offset": 619,
+  "jp": "「食べてあげる」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501020:001f",
+  "slots": [
+   31
+  ],
+  "offset": 640,
+  "jp": "「ほんと！？　烏丸君、うれしい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

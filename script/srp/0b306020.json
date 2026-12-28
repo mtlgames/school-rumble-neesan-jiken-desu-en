@@ -1,0 +1,87 @@
+[
+ {
+  "id": "0b306020:0000",
+  "slots": [
+   0,
+   6
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「よし、俺が責任をとろう！\n好きな子の盾になるんだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306020:0002",
+  "slots": [
+   2
+  ],
+  "offset": 69,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 78,
+  "jp": "「塚本は悪くねぇよ。\n悪ィのはむしろ俺の方だ。\n塚本の助手を請け負ったにも拘わらず、\n全く役に立ってねぇし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306020:0004",
+  "slots": [
+   4
+  ],
+  "offset": 192,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 201,
+  "jp": "「そうよ、播磨君！\nわたしの暴走を止めてくれなきゃ、\n助手の意味ないじゃない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b306020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 284,
+  "jp": "「い、意味がない……！！？\n俺の存在は……\n天満ちゃんにとって意味がないってことか……！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

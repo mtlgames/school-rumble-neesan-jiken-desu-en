@@ -1,0 +1,406 @@
+[
+ {
+  "id": "0a506030:0000",
+  "slots": [
+   0,
+   2
+  ],
+  "offset": 0,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「う～ん、なかなか犯人像がつかめないなぁ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 62,
+  "jp": "「そういえば、みんなはどう思ってるんだろ？\n晶ちゃんとか、実は何か分かってそう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506030:0004",
+  "slots": [
+   4,
+   10,
+   14,
+   20,
+   30,
+   42,
+   44,
+   48
+  ],
+  "offset": 148,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 157,
+  "jp": "「ねぇねぇ、みんなの推理も聞かせてよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506030:0006",
+  "slots": [
+   6,
+   18,
+   26,
+   34,
+   40,
+   46,
+   50
+  ],
+  "offset": 202,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506030:0007",
+  "slots": [
+   7,
+   47
+  ],
+  "offset": 211,
+  "jp": "「え？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506030:0008",
+  "slots": [
+   8,
+   16,
+   22
+  ],
+  "offset": 224,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 233,
+  "jp": "「どうしたんだ、急に？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 262,
+  "jp": "「ほら、３人いればなんかいいことあるって\n言うじゃない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506030:000c",
+  "slots": [
+   12,
+   24,
+   28
+  ],
+  "offset": 324,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 331,
+  "jp": "「文殊の知恵と言いたいのね、たぶん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 372,
+  "jp": "「そう、それそれ！\nねぇ、なんかない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 416,
+  "jp": "「あたしは、沢近が怪しいと思う」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 453,
+  "jp": "「えっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 470,
+  "jp": "「愛理ちゃんが？　どうして？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 505,
+  "jp": "「第一発見者のくせに、あまり詳しく\n状況を話さないところが怪しい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506030:0019",
+  "slots": [
+   25
+  ],
+  "offset": 577,
+  "jp": "「うん、動機もありそうだしね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506030:001b",
+  "slots": [
+   27
+  ],
+  "offset": 612,
+  "jp": "「ど、動機ってなによ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506030:001d",
+  "slots": [
+   29
+  ],
+  "offset": 643,
+  "jp": "「よく播磨君に悪態ついてる」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506030:001f",
+  "slots": [
+   31
+  ],
+  "offset": 676,
+  "jp": "「あ、そーいえば……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506030:0020",
+  "slots": [
+   32,
+   36
+  ],
+  "offset": 703,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506030:0021",
+  "slots": [
+   33
+  ],
+  "offset": 712,
+  "jp": "「愛理ちゃんが播磨のこと成敗しちゃったのかも？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506030:0023",
+  "slots": [
+   35
+  ],
+  "offset": 765,
+  "jp": "「え！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506030:0025",
+  "slots": [
+   37
+  ],
+  "offset": 780,
+  "jp": "「播磨が無断で天満ちゃんの部屋に入ったと思ってさ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506030:0026",
+  "slots": [
+   38
+  ],
+  "offset": 835,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506030:0027",
+  "slots": [
+   39
+  ],
+  "offset": 844,
+  "jp": "「なるほど……考えられるな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506030:0029",
+  "slots": [
+   41
+  ],
+  "offset": 877,
+  "jp": "「……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506030:002b",
+  "slots": [
+   43
+  ],
+  "offset": 890,
+  "jp": "「でも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506030:002d",
+  "slots": [
+   45
+  ],
+  "offset": 907,
+  "jp": "「愛理ちゃんはさっき知らないって言ったから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506030:0031",
+  "slots": [
+   49
+  ],
+  "offset": 960,
+  "jp": "「わたしは愛理ちゃんを信じるよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a506030:0033",
+  "slots": [
+   51
+  ],
+  "offset": 999,
+  "jp": "「天満……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

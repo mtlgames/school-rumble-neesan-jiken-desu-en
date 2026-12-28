@@ -1,0 +1,172 @@
+[
+ {
+  "id": "0b304400:0000",
+  "slots": [
+   0,
+   6
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304400:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「あー、太陽が眩しいなー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304400:0002",
+  "slots": [
+   2
+  ],
+  "offset": 40,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304400:0003",
+  "slots": [
+   3
+  ],
+  "offset": 47,
+  "jp": "「……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304400:0004",
+  "slots": [
+   4
+  ],
+  "offset": 60,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304400:0005",
+  "slots": [
+   5
+  ],
+  "offset": 69,
+  "jp": "「高野君のアタックだ！\n強烈な回転が加わっている！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304400:0007",
+  "slots": [
+   7
+  ],
+  "offset": 125,
+  "jp": "「ガ……っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304400:0008",
+  "slots": [
+   8
+  ],
+  "offset": 144,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304400:0009",
+  "slots": [
+   9
+  ],
+  "offset": 153,
+  "jp": "「あらら……痛そう……\n大丈夫、播磨君？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304400:000a",
+  "slots": [
+   10,
+   14
+  ],
+  "offset": 199,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304400:000b",
+  "slots": [
+   11
+  ],
+  "offset": 210,
+  "jp": "「天満ちゃん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304400:000c",
+  "slots": [
+   12
+  ],
+  "offset": 233,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304400:000d",
+  "slots": [
+   13
+  ],
+  "offset": 242,
+  "jp": "「余所見なんかしてるからよ！\n自業自得だわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304400:000f",
+  "slots": [
+   15
+  ],
+  "offset": 292,
+  "jp": "「なんと罵られても……俺は構わねぇ！\n天満ちゃんたちに勝利の女神が微笑むためなら\n俺はこの身を犠牲にしても……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,469 @@
+[
+ {
+  "id": "0e506010:0000",
+  "slots": [
+   0,
+   58,
+   59
+  ],
+  "offset": 0,
+  "jp": "再び集合",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:0001",
+  "slots": [
+   1,
+   15,
+   21,
+   25,
+   29,
+   35,
+   43,
+   45,
+   47,
+   51
+  ],
+  "offset": 9,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 18,
+  "jp": "「八雲、播磨君が見つかったって！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:0003",
+  "slots": [
+   3,
+   27,
+   31,
+   33,
+   49
+  ],
+  "offset": 59,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 68,
+  "jp": "「ね、姉さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:0005",
+  "slots": [
+   5,
+   9,
+   13,
+   17,
+   37,
+   41
+  ],
+  "offset": 91,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 100,
+  "jp": "「ホントだ！　播磨、あんた……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:0007",
+  "slots": [
+   7,
+   11
+  ],
+  "offset": 137,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 146,
+  "jp": "「げげっ！？　あ、アタマから血が……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 191,
+  "jp": "「慌てるな。これは血じゃない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 226,
+  "jp": "「え？　そうなの？　なんでぇ、おどかしやがって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 279,
+  "jp": "「よし。これで全員揃ったな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 312,
+  "jp": "「ううん。愛理ちゃんがまだだよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 351,
+  "jp": "「ホントだ。あいつ、どこ行って……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:0013",
+  "slots": [
+   19,
+   23
+  ],
+  "offset": 392,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 401,
+  "jp": "「………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 416,
+  "jp": "「あ、愛理ちゃん。どこ行ってたの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 457,
+  "jp": "「う、うん。ちょっとね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 490,
+  "jp": "「とにかくこれで全員戻ってきたんだよね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 537,
+  "jp": "「うん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 554,
+  "jp": "「じゃあ、八雲。あなたが播磨君を発見したときの\n状況をみんなに説明して」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 630,
+  "jp": "「えっと、みなさんが播磨さんを捜しに出てから、\nしばらくして、姉さんの部屋から声がしたんです」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 728,
+  "jp": "「それで慌てて部屋に行ってみると、\n播磨さんが倒れていて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 794,
+  "jp": "「そう……ありがとう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 821,
+  "jp": "「おいおい、たしか塚本の推理じゃあ\n犯人は播磨だったじゃないか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:0027",
+  "slots": [
+   39
+  ],
+  "offset": 891,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 900,
+  "jp": "「その播磨が何者かに襲撃されたとなると……\n捜査は振り出しに戻ったことになるな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:002a",
+  "slots": [
+   42
+  ],
+  "offset": 984,
+  "jp": "「どうなんだよ、塚本？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:002c",
+  "slots": [
+   44
+  ],
+  "offset": 1013,
+  "jp": "「え？　ええーっ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:002e",
+  "slots": [
+   46
+  ],
+  "offset": 1038,
+  "jp": "「そ、そんなこと言われても……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:0030",
+  "slots": [
+   48
+  ],
+  "offset": 1075,
+  "jp": "「うーん……こういうときはスタートに立ち返って、\nもういちど推理のし直しね……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:0032",
+  "slots": [
+   50
+  ],
+  "offset": 1161,
+  "jp": "「姉さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:0034",
+  "slots": [
+   52
+  ],
+  "offset": 1180,
+  "jp": "「うーん……ううーん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:0035",
+  "slots": [
+   53,
+   55
+  ],
+  "offset": 1211,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:0036",
+  "slots": [
+   54
+  ],
+  "offset": 1222,
+  "jp": "「姉さんがんばっているけれど、あまり\nあてには出来なさそう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:0038",
+  "slots": [
+   56
+  ],
+  "offset": 1290,
+  "jp": "「播磨さんについて何か知らないか、聞いてみよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506010:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1343,
+  "jp": "姉さんに話を聞く\n沢近先輩に話を聞く\n周防先輩に話を聞く{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

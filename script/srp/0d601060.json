@@ -1,0 +1,150 @@
+[
+ {
+  "id": "0d601060:0000",
+  "slots": [
+   0,
+   4,
+   8
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「犯行の手口って、簡単に分かるものなのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601060:0002",
+  "slots": [
+   2,
+   6,
+   10
+  ],
+  "offset": 58,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 67,
+  "jp": "「そ～だぜ、塚本。俺、バカだし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 108,
+  "jp": "「うん、そうだ。\n播磨みたいなバカには\nできねーやり方だと思うぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 177,
+  "jp": "「確かに俺はバカだけど、\n他人にバカ呼ばわりされるのは面白くねー……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 251,
+  "jp": "「我慢しろ！\nアンタのバカさ加減が、\n潔白を証明してくれるんだから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 322,
+  "jp": "「うう……バカで良かったのか、俺……？？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601060:000c",
+  "slots": [
+   12
+  ],
+  "offset": 369,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 378,
+  "jp": "「いいえ！　播磨君は決してバカではないわっ。\nこの犯行のために、\n日頃から頭が悪いふりをしていたのよ！！\n恐るべき知能犯ね！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601060:000e",
+  "slots": [
+   14
+  ],
+  "offset": 508,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 519,
+  "jp": "「い、いくらなんでも、それはねーだろう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

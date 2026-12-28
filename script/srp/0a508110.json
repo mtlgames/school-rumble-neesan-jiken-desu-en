@@ -1,0 +1,328 @@
+[
+ {
+  "id": "0a508110:0000",
+  "slots": [
+   0,
+   2,
+   32
+  ],
+  "offset": 0,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508110:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「あ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508110:0003",
+  "slots": [
+   3
+  ],
+  "offset": 24,
+  "jp": "「花井いねぇ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508110:0004",
+  "slots": [
+   4,
+   10,
+   20,
+   30,
+   36
+  ],
+  "offset": 47,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508110:0005",
+  "slots": [
+   5
+  ],
+  "offset": 56,
+  "jp": "「ええっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508110:0006",
+  "slots": [
+   6,
+   38
+  ],
+  "offset": 75,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508110:0007",
+  "slots": [
+   7
+  ],
+  "offset": 84,
+  "jp": "「み、見失ったのか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508110:0008",
+  "slots": [
+   8,
+   22,
+   26,
+   34
+  ],
+  "offset": 113,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508110:0009",
+  "slots": [
+   9
+  ],
+  "offset": 122,
+  "jp": "「ほんと、いないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508110:000b",
+  "slots": [
+   11
+  ],
+  "offset": 147,
+  "jp": "「見失っただけならいいけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508110:000c",
+  "slots": [
+   12,
+   14,
+   16
+  ],
+  "offset": 184,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508110:000d",
+  "slots": [
+   13
+  ],
+  "offset": 195,
+  "jp": "「いや、これは見失ったんじゃない……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508110:000f",
+  "slots": [
+   15
+  ],
+  "offset": 238,
+  "jp": "「きっと誘拐よ！\n犯人がついに現れたのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508110:0011",
+  "slots": [
+   17
+  ],
+  "offset": 286,
+  "jp": "「あぁ……なんてことなの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508110:0012",
+  "slots": [
+   18,
+   24,
+   28
+  ],
+  "offset": 319,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508110:0013",
+  "slots": [
+   19
+  ],
+  "offset": 326,
+  "jp": "「天満、えらく深刻な顔になってるけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508110:0015",
+  "slots": [
+   21
+  ],
+  "offset": 373,
+  "jp": "「花井君、きっとさらわれたんだ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508110:0017",
+  "slots": [
+   23
+  ],
+  "offset": 416,
+  "jp": "「さすがにこんなに人がいる所で、\nそんな物騒な事は起こらないでしょ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508110:0019",
+  "slots": [
+   25
+  ],
+  "offset": 488,
+  "jp": "「甘い」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508110:001b",
+  "slots": [
+   27
+  ],
+  "offset": 501,
+  "jp": "「え？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508110:001d",
+  "slots": [
+   29
+  ],
+  "offset": 514,
+  "jp": "「人の中にまぎれたほうが犯行は隠しやすいのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508110:001f",
+  "slots": [
+   31
+  ],
+  "offset": 565,
+  "jp": "「ど、どうしよう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508110:0021",
+  "slots": [
+   33
+  ],
+  "offset": 590,
+  "jp": "「単に、オレらが刑部先生と話してんのに\n気づかないで行っちまったんだと思うけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508110:0023",
+  "slots": [
+   35
+  ],
+  "offset": 678,
+  "jp": "「まぁ、そんなところよね、きっと」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508110:0025",
+  "slots": [
+   37
+  ],
+  "offset": 717,
+  "jp": "「でも……\nそうだとしても、とりあえず捜そうよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a508110:0027",
+  "slots": [
+   39
+  ],
+  "offset": 771,
+  "jp": "「そうだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

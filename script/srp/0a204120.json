@@ -1,0 +1,111 @@
+[
+ {
+  "id": "0a204120:0000",
+  "slots": [
+   0,
+   8
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204120:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「それじゃあ、烏丸君の捜索開始よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204120:0002",
+  "slots": [
+   2
+  ],
+  "offset": 48,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204120:0003",
+  "slots": [
+   3
+  ],
+  "offset": 57,
+  "jp": "「じゃあ、後でね。何かあったら、携帯に連絡して」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204120:0004",
+  "slots": [
+   4
+  ],
+  "offset": 110,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204120:0005",
+  "slots": [
+   5
+  ],
+  "offset": 117,
+  "jp": "「私も行くわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204120:0006",
+  "slots": [
+   6
+  ],
+  "offset": 136,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204120:0007",
+  "slots": [
+   7
+  ],
+  "offset": 145,
+  "jp": "「よし、あたしたちも行くか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204120:0009",
+  "slots": [
+   9
+  ],
+  "offset": 178,
+  "jp": "「うん、行こっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,191 @@
+[
+ {
+  "id": "0e110050:0000",
+  "slots": [
+   0,
+   4,
+   10,
+   14,
+   18,
+   22
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「許すも何も……最初から怒ったりしていませんよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110050:0002",
+  "slots": [
+   2,
+   6,
+   12,
+   16,
+   20
+  ],
+  "offset": 62,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 71,
+  "jp": "「……へ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 88,
+  "jp": "「私が説明する暇もなく、播磨さんが勝手にいろいろ\nと想像してしまうから、その……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 174,
+  "jp": "「そ、そうだっけか？　あは、あははは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110050:0008",
+  "slots": [
+   8
+  ],
+  "offset": 221,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 232,
+  "jp": "「なんだか播磨さん、そそっかしいところが姉さんに\nよく似ているな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 306,
+  "jp": "「ふふっ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 325,
+  "jp": "「へえ……あんたそんな顔で笑うんだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 368,
+  "jp": "「……えっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 385,
+  "jp": "「アンタの笑う顔、初めて見たぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 422,
+  "jp": "「あ、あの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 443,
+  "jp": "「お姉さんといっしょで、なかなかかわいいじゃねぇか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 500,
+  "jp": "「ど、どうも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

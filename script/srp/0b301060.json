@@ -1,0 +1,176 @@
+[
+ {
+  "id": "0b301060:0000",
+  "slots": [
+   0,
+   6,
+   16
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「何事も段階が必要だろ？\n妹さんは、どうやら人の多いトコが苦手みてーだし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301060:0002",
+  "slots": [
+   2,
+   10
+  ],
+  "offset": 87,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 96,
+  "jp": "「そうですね……。\nあまり得意ではないです」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301060:0004",
+  "slots": [
+   4,
+   8,
+   12,
+   14
+  ],
+  "offset": 144,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 153,
+  "jp": "「う～ん、ホント言うと、\n今日は八雲の人見知りをなんとかしたくて、\n海に連れ出したんだよねぇ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 254,
+  "jp": "「とりあえず、妹さんは海に付いて来たワケだし……。\nここで無理矢理連れ回すのも、どうかと思うぜ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 356,
+  "jp": "「播磨君はああ言ってるけど……どうする、八雲？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 409,
+  "jp": "「できれば……播磨さんのお言葉に甘えて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 458,
+  "jp": "「そっか……。\nお姉ちゃんとしては少し寂しいけど、\n八雲の意志は尊重しないとね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 541,
+  "jp": "「それと……播磨君、ありがとう。\n危うく、八雲に無理強いさせるトコだったよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 621,
+  "jp": "「礼なんていらないぜ……。\n俺は思ったことを口にしたまでよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301060:0012",
+  "slots": [
+   18
+  ],
+  "offset": 685,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 696,
+  "jp": "「つーことで、天満ちゃん……。\nあとはいよいよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

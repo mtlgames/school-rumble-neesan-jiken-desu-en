@@ -1,0 +1,415 @@
+[
+ {
+  "id": "0e510030:0000",
+  "slots": [
+   0,
+   4
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「みんなに\nこのことを話すべきか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510030:0002",
+  "slots": [
+   2
+  ],
+  "offset": 53,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 60,
+  "jp": "「………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 75,
+  "jp": "「高野先輩がこっちを見ている……威圧感を感じる」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510030:0006",
+  "slots": [
+   6,
+   10,
+   14,
+   30,
+   34
+  ],
+  "offset": 128,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 137,
+  "jp": "「参ったね……またしても犯行の現場を\n抑えられなかったよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510030:0008",
+  "slots": [
+   8,
+   12,
+   46
+  ],
+  "offset": 199,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 208,
+  "jp": "「あら、でも物証はあるじゃない。\n花井君が食べたらしいカレーと\nこのスパイスが」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 291,
+  "jp": "「ん？　スパイスが入っていたビンに\n何か書いてあるぞ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 351,
+  "jp": "「どれどれ……２－Ｃ、だって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 386,
+  "jp": "「２－Ｃって、なんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510030:0010",
+  "slots": [
+   16,
+   24,
+   42
+  ],
+  "offset": 415,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 424,
+  "jp": "「気温２度？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510030:0012",
+  "slots": [
+   18,
+   26,
+   38
+  ],
+  "offset": 443,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 452,
+  "jp": "「２－Ｃ……にーしー……西？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510030:0014",
+  "slots": [
+   20,
+   28,
+   32,
+   36,
+   40,
+   44
+  ],
+  "offset": 487,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 496,
+  "jp": "「……わかった。謎はすべて解けたわ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510030:0016",
+  "slots": [
+   22,
+   48
+  ],
+  "offset": 541,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 550,
+  "jp": "「ね、姉さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510030:0019",
+  "slots": [
+   25
+  ],
+  "offset": 573,
+  "jp": "「おおっ！　出るのか、天満ちゃんの迷推理が！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510030:001b",
+  "slots": [
+   27
+  ],
+  "offset": 626,
+  "jp": "「天満……塚本、何がわかったんだ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510030:001d",
+  "slots": [
+   29
+  ],
+  "offset": 669,
+  "jp": "「ふっふっふ……それはもちろん、『２－Ｃ』が\n何を表しているかについてよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510030:001f",
+  "slots": [
+   31
+  ],
+  "offset": 747,
+  "jp": "「そ、それはいったい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510030:0021",
+  "slots": [
+   33
+  ],
+  "offset": 778,
+  "jp": "「それはズバリ……２年Ｃ組のことよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510030:0023",
+  "slots": [
+   35
+  ],
+  "offset": 821,
+  "jp": "「……はあ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510030:0025",
+  "slots": [
+   37
+  ],
+  "offset": 840,
+  "jp": "「その文字こそ、犯人からわたしたちへの\n挑戦状なのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510030:0027",
+  "slots": [
+   39
+  ],
+  "offset": 900,
+  "jp": "「ど、どういうことだよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510030:0029",
+  "slots": [
+   41
+  ],
+  "offset": 931,
+  "jp": "「犯人は、学校の２年Ｃ組の教室で\nわたしたちを待つと予告してきたに違いないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510030:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1013,
+  "jp": "「ど、どうしてそんなことがわかるんだ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510030:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1060,
+  "jp": "「それは……事件の犯人は、必ず\n現場に舞い戻るという習性があるからよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510030:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1136,
+  "jp": "「た、たしかにそんな話を聞いた覚えがあるわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e510030:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1185,
+  "jp": "「姉さん、それはちょっと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

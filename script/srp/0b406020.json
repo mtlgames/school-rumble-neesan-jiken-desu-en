@@ -1,0 +1,87 @@
+[
+ {
+  "id": "0b406020:0000",
+  "slots": [
+   0,
+   4
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「この店のスパイスのせいなんだよ！\nあの状態で、ここのスパイスに耐えられるワケがねぇ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406020:0002",
+  "slots": [
+   2
+  ],
+  "offset": 99,
+  "jp": "【烏丸】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 108,
+  "jp": "「うん。\n塚本さんが注文したの、激辛みたいだね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 160,
+  "jp": "「まったく……無茶しやがって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406020:0006",
+  "slots": [
+   6
+  ],
+  "offset": 195,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b406020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 204,
+  "jp": "「姉さんって、\nときどき周りが見えなくなりますから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

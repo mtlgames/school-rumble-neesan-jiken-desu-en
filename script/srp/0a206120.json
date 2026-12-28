@@ -1,0 +1,126 @@
+[
+ {
+  "id": "0a206120:0000",
+  "slots": [
+   0,
+   4,
+   10
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206120:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「美コちゃん、どうしよう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206120:0002",
+  "slots": [
+   2,
+   8,
+   12
+  ],
+  "offset": 44,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206120:0003",
+  "slots": [
+   3
+  ],
+  "offset": 53,
+  "jp": "「そうだな……。\nもしかしたら、沢近が何か新しい情報をつかんでるかも\nしれないから、それに期待しよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206120:0005",
+  "slots": [
+   5
+  ],
+  "offset": 158,
+  "jp": "「愛理ちゃん、どうしてるかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206120:0006",
+  "slots": [
+   6
+  ],
+  "offset": 197,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206120:0007",
+  "slots": [
+   7
+  ],
+  "offset": 204,
+  "jp": "「ケータイで連絡してみたら」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206120:0009",
+  "slots": [
+   9
+  ],
+  "offset": 237,
+  "jp": "「そうだな、沢近のとこに電話してみるわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206120:000b",
+  "slots": [
+   11
+  ],
+  "offset": 282,
+  "jp": "「美コちゃん、お願い」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206120:000d",
+  "slots": [
+   13
+  ],
+  "offset": 309,
+  "jp": "「ちょっと待ってろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

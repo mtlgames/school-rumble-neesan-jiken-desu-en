@@ -1,0 +1,193 @@
+[
+ {
+  "id": "0e101070:0000",
+  "slots": [
+   0,
+   16
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「……困ったな。なんていえばいいんだろう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101070:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   18,
+   22
+  ],
+  "offset": 58,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 67,
+  "jp": "「ん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101070:0004",
+  "slots": [
+   4,
+   8,
+   12,
+   20,
+   24
+  ],
+  "offset": 80,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 89,
+  "jp": "「その、花井先輩は真面目で、いい人だと思う」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 138,
+  "jp": "「うんうん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 155,
+  "jp": "「で、でも、やっぱり……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 186,
+  "jp": "「そっか……やっぱり苦手なんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101070:000d",
+  "slots": [
+   13,
+   21
+  ],
+  "offset": 223,
+  "jp": "「う、うん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 244,
+  "jp": "「まぁ、たしかにいくら好意を寄せているっていっても\n花井先輩のはちょっとやりすぎだもんね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 338,
+  "jp": "「私の場合は、特に……その思いが眼に見えてしまう\nから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 402,
+  "jp": "「花井先輩も、もう少しあの性格を直せば、それなり\nにいいヒトだと思うんだけどな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 486,
+  "jp": "「まぁ、それに気付いていたらいつまでも八雲のこと\nをしつこく追い回さないか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 566,
+  "jp": "「サ、サラったら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

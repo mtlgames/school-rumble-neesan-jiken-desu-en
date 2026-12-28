@@ -1,0 +1,215 @@
+[
+ {
+  "id": "0b601195:0000",
+  "slots": [
+   0,
+   12,
+   16,
+   18,
+   20
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601195:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ビーチバレーで、播磨君と花井君ペアは\n負けちゃったわよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601195:0002",
+  "slots": [
+   2,
+   6,
+   10
+  ],
+  "offset": 73,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601195:0003",
+  "slots": [
+   3
+  ],
+  "offset": 82,
+  "jp": "「あ、ああ……。このメガネが不甲斐ないせいでな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601195:0004",
+  "slots": [
+   4,
+   8,
+   14,
+   22
+  ],
+  "offset": 135,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601195:0005",
+  "slots": [
+   5
+  ],
+  "offset": 144,
+  "jp": "「何だと！？\n僕に責任をなすりつけるつもりか！？\n自分の実力不足を棚に上げて\nよくもぬけぬけと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601195:0007",
+  "slots": [
+   7
+  ],
+  "offset": 246,
+  "jp": "「はぁ？\nてめーこそ、俺の足を引っ張ったこと、\nもう忘れちまったってのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601195:0009",
+  "slots": [
+   9
+  ],
+  "offset": 325,
+  "jp": "「それは僕のセリフだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601195:000b",
+  "slots": [
+   11
+  ],
+  "offset": 352,
+  "jp": "「てめぇ……俺にケンカ売ってんのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601195:000d",
+  "slots": [
+   13
+  ],
+  "offset": 395,
+  "jp": "「はいはい、そこまで！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601195:000f",
+  "slots": [
+   15
+  ],
+  "offset": 424,
+  "jp": "「む……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601195:0011",
+  "slots": [
+   17
+  ],
+  "offset": 441,
+  "jp": "「それよ、それ！　まさに、それなのよ！！\nビーチバレーで負けた二人は、\nお互いに責任を擦りつけ合ったの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601195:0013",
+  "slots": [
+   19
+  ],
+  "offset": 548,
+  "jp": "「最初は口論だったわ。\nだけど、それがだんだんエキサイトしていって\n最後には殴りあいの大喧嘩になっちゃったのね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601195:0015",
+  "slots": [
+   21
+  ],
+  "offset": 663,
+  "jp": "「そして、その喧嘩に勝利したのが、花井君……。\n負けた播磨君はその場に倒れた……というワケよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601195:0017",
+  "slots": [
+   23
+  ],
+  "offset": 761,
+  "jp": "「！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601195:0018",
+  "slots": [
+   24
+  ],
+  "offset": 774,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601195:0019",
+  "slots": [
+   25
+  ],
+  "offset": 785,
+  "jp": "「……さすがに花井も微妙な表情してんなー。\nそんな大喧嘩した記憶はねぇし……、\n大体、俺がメガネに負けるわきゃねぇし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

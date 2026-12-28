@@ -1,0 +1,687 @@
+[
+ {
+  "id": "0c601090:0000",
+  "slots": [
+   0,
+   18,
+   22,
+   44,
+   64,
+   68,
+   74,
+   82,
+   86,
+   89,
+   90
+  ],
+  "offset": 0,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「……結局、天満は自信タップリなのね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0002",
+  "slots": [
+   2,
+   12,
+   38,
+   54
+  ],
+  "offset": 54,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 63,
+  "jp": "「ん～、っつーかさぁ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0004",
+  "slots": [
+   4,
+   10,
+   30,
+   34,
+   36,
+   58,
+   76
+  ],
+  "offset": 92,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 101,
+  "jp": "「む……どう言えばいいのやら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0006",
+  "slots": [
+   6,
+   14,
+   20,
+   40,
+   42,
+   46,
+   52,
+   62,
+   70
+  ],
+  "offset": 140,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 149,
+  "jp": "「ちと言いにくいんだけどよ……。\nま、こいつばかりは仕方ねェ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0008",
+  "slots": [
+   8,
+   24,
+   26,
+   78,
+   84
+  ],
+  "offset": 215,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 224,
+  "jp": "「な……何なの、いったい？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 257,
+  "jp": "「塚本君言うところの『真犯人』だが\nもちろん僕たちの誰でもない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 325,
+  "jp": "「てか真犯人っつー感じじゃねーけどさ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 370,
+  "jp": "「塚本……それにみんな。真犯人はな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0010",
+  "slots": [
+   16,
+   66,
+   72
+  ],
+  "offset": 415,
+  "jp": "【烏丸】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 424,
+  "jp": "「…………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0013",
+  "slots": [
+   19
+  ],
+  "offset": 441,
+  "jp": "「烏丸君？　いつの間に……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0015",
+  "slots": [
+   21
+  ],
+  "offset": 476,
+  "jp": "「そう……烏丸、てめーが真犯人だ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0017",
+  "slots": [
+   23
+  ],
+  "offset": 519,
+  "jp": "「真犯人って……どういう意味なのよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0019",
+  "slots": [
+   25
+  ],
+  "offset": 562,
+  "jp": "{T:84828080}「……か……烏丸君……？」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:001b",
+  "slots": [
+   27
+  ],
+  "offset": 601,
+  "jp": "「烏丸君が……真犯人……？\nな……なんでぇ～～～～っ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:001c",
+  "slots": [
+   28,
+   80
+  ],
+  "offset": 663,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:001d",
+  "slots": [
+   29
+  ],
+  "offset": 672,
+  "jp": "「ちょっとアンタたち。\nどういうことか説明してほしいわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:001f",
+  "slots": [
+   31
+  ],
+  "offset": 734,
+  "jp": "「うむ。一言で言えば……『味見』だな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0020",
+  "slots": [
+   32,
+   50,
+   56,
+   60
+  ],
+  "offset": 777,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0021",
+  "slots": [
+   33
+  ],
+  "offset": 786,
+  "jp": "「ナンだァ？　味見だって？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0023",
+  "slots": [
+   35
+  ],
+  "offset": 819,
+  "jp": "「いかにも。\n烏丸に声を掛けられてな、新作のスパイスを使った\n特製カレーを食べてみてくれと言われて\n一口食した所、辛いの何の」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0025",
+  "slots": [
+   37
+  ],
+  "offset": 947,
+  "jp": "「男・花井、恥ずかしながら卒倒してしまった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0027",
+  "slots": [
+   39
+  ],
+  "offset": 996,
+  "jp": "「そーそー。オレもそんな感じだったなー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1041,
+  "jp": "「俺の場合は……そのスパイスだけを烏丸がくれてよ。\n嫌いじゃねーから貰っといたんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:002b",
+  "slots": [
+   43
+  ],
+  "offset": 1129,
+  "jp": "「ちとワケありで、塚本の家で少し味見したんだが\nその辺の記憶は完っ全にブッ飛んじまった。\nただ……頭にガーンと来たよーな気がする。\nまるでプロの脚蹴りを喰らったみてーにな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:002d",
+  "slots": [
+   45
+  ],
+  "offset": 1307,
+  "jp": "「違うのよ……それは私が……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1342,
+  "jp": "「塚本の妹さんには世話になった……。\nちゃんと礼を言ってなかったっけな。\nありがとうよ、恩にきる」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0030",
+  "slots": [
+   48
+  ],
+  "offset": 1443,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1452,
+  "jp": "「いえ……あの、それより……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1487,
+  "jp": "「おいおいおい！　{T:85828080}あんたら、\nどーしてそれを早く言わねーんだよ！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1565,
+  "jp": "「うっ……さっき言おうと思ったんだけどよ。\nスパイス一口なめたぐれーでノビちまったなんて\n言い出せなくて、な」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1678,
+  "jp": "「なーんも知らんかったし、オレ。\nナンでみんなで探偵ごっこしてんだ？\nって感じでー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1765,
+  "jp": "「ナンパばっかしてっからだ！\nで……花井はどーなんだ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:003b",
+  "slots": [
+   59
+  ],
+  "offset": 1827,
+  "jp": "「……言うヒマがなかった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:003d",
+  "slots": [
+   61
+  ],
+  "offset": 1862,
+  "jp": "「んあ～？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:003f",
+  "slots": [
+   63
+  ],
+  "offset": 1879,
+  "jp": "「しかしまぁ……真犯人っつー\n物騒なもんじゃねぇよな。\n烏丸は言わば職人……。\n味を追求してのことなんだからよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0041",
+  "slots": [
+   65
+  ],
+  "offset": 1993,
+  "jp": "{T:86828080}「……ああ……そんなオチだったの……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0043",
+  "slots": [
+   67
+  ],
+  "offset": 2044,
+  "jp": "「……何だか迷惑かけたみたいでごめんなさい……。\nいつかみんなに新しいカレーをご馳走させてもらうよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0045",
+  "slots": [
+   69
+  ],
+  "offset": 2148,
+  "jp": "「……烏丸君が悪いワケじゃないのね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0047",
+  "slots": [
+   71
+  ],
+  "offset": 2193,
+  "jp": "「それとな、だいたい察しは付いてるが\n今朝ここで、オメーがブッ倒れてた理由を\n言っといた方が、良いだろうぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0049",
+  "slots": [
+   73
+  ],
+  "offset": 2304,
+  "jp": "「あれは、スパイスを味見した僕自身が\n気絶しちゃって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:004b",
+  "slots": [
+   75
+  ],
+  "offset": 2366,
+  "jp": "「……何よそれ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:004d",
+  "slots": [
+   77
+  ],
+  "offset": 2391,
+  "jp": "「うんうん。聞いたか、みんな。\n烏丸本人に悪気はなかったワケだ。\nそもそも事件など起きてなかったのだよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:004f",
+  "slots": [
+   79
+  ],
+  "offset": 2498,
+  "jp": "「うっ……うっ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0051",
+  "slots": [
+   81
+  ],
+  "offset": 2523,
+  "jp": "{T:87828080}「え……？　……天満？」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0053",
+  "slots": [
+   83
+  ],
+  "offset": 2560,
+  "jp": "「そっか……せっかくガンバったのに……\n悔しいのね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0055",
+  "slots": [
+   85
+  ],
+  "offset": 2620,
+  "jp": "{T:88828080}「……くっ……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0057",
+  "slots": [
+   87
+  ],
+  "offset": 2649,
+  "jp": "「……声を掛けてあげた方がいいかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601090:0058",
+  "slots": [
+   88
+  ],
+  "offset": 2692,
+  "jp": "優しく慰める\n旅行に誘う\n一人にしてあげる{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

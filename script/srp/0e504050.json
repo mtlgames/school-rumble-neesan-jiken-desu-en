@@ -1,0 +1,148 @@
+[
+ {
+  "id": "0e504050:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「今、カエルがつぶれるような声がしなかったか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504050:0002",
+  "slots": [
+   2
+  ],
+  "offset": 62,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 71,
+  "jp": "「つーか、なにかドスンって落ちたよな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504050:0004",
+  "slots": [
+   4,
+   10,
+   12
+  ],
+  "offset": 116,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 127,
+  "jp": "「あの声は……播磨さんに間違いない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504050:0006",
+  "slots": [
+   6
+  ],
+  "offset": 168,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 177,
+  "jp": "「あれは……播磨の声じゃないか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504050:0008",
+  "slots": [
+   8
+  ],
+  "offset": 216,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 225,
+  "jp": "「うん。たしか、わたしの部屋から聞こえたよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 276,
+  "jp": "「声は……姉さんの部屋から聞こえたわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 319,
+  "jp": "「早く行かないと……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

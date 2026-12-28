@@ -1,0 +1,321 @@
+[
+ {
+  "id": "0e105020:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「やっぱり、きちんと問いただした方がいいよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105020:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   18,
+   22,
+   26,
+   40
+  ],
+  "offset": 62,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 71,
+  "jp": "「姉さん、ウソついちゃだめだよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105020:0004",
+  "slots": [
+   4,
+   8,
+   12,
+   16,
+   20,
+   24,
+   28,
+   32,
+   38,
+   42
+  ],
+  "offset": 108,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 117,
+  "jp": "「へ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 130,
+  "jp": "「そんなに都合よく、姉さんが補習を免れるはずない\nもの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 190,
+  "jp": "「うっ、するどい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 217,
+  "jp": "「姉さん、正直に答えて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 246,
+  "jp": "「あう、やっぱり八雲にウソは通じないよぉ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105020:000e",
+  "slots": [
+   14,
+   30,
+   34
+  ],
+  "offset": 297,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 306,
+  "jp": "「じゃあ、やっぱり……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 335,
+  "jp": "「あ、あのね、補習が中止になったのはホントだよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105020:0013",
+  "slots": [
+   19,
+   23,
+   27
+  ],
+  "offset": 388,
+  "jp": "「………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 403,
+  "jp": "「ちょっと予想外のトラブルがあって、急遽中止に……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105020:0019",
+  "slots": [
+   25
+  ],
+  "offset": 460,
+  "jp": "「ホントなんだからぁ、信じてぇ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105020:001d",
+  "slots": [
+   29
+  ],
+  "offset": 497,
+  "jp": "「晶ちゃん、サラちゃん、何とか言ってぇ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105020:001f",
+  "slots": [
+   31
+  ],
+  "offset": 542,
+  "jp": "「八雲、お姉さんの言うこと、信じてあげようよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105020:0021",
+  "slots": [
+   33
+  ],
+  "offset": 593,
+  "jp": "「ううっ、今日のサラちゃん、天使みたいに見えるよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105020:0023",
+  "slots": [
+   35
+  ],
+  "offset": 648,
+  "jp": "「あははっ、どうも」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105020:0024",
+  "slots": [
+   36
+  ],
+  "offset": 673,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105020:0025",
+  "slots": [
+   37
+  ],
+  "offset": 680,
+  "jp": "「まぁ、理由はどうであれ、ここで追い返してしまう\nのはしのびないな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105020:0027",
+  "slots": [
+   39
+  ],
+  "offset": 752,
+  "jp": "「晶ちゃ～ん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105020:0029",
+  "slots": [
+   41
+  ],
+  "offset": 775,
+  "jp": "「わかりました。一応、信じておきます」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105020:002b",
+  "slots": [
+   43
+  ],
+  "offset": 818,
+  "jp": "「ううっ、八雲のいぢわる……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

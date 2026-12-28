@@ -1,0 +1,317 @@
+[
+ {
+  "id": "0a510050:0000",
+  "slots": [
+   0,
+   4,
+   6,
+   10,
+   14,
+   18,
+   22,
+   39
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「姉さんたち！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510050:0002",
+  "slots": [
+   2,
+   8,
+   12,
+   20,
+   24,
+   28,
+   32,
+   36
+  ],
+  "offset": 30,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 39,
+  "jp": "「あ、八雲！　播磨君は？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 70,
+  "jp": "「播磨さん、目が覚めて姉さんたちを捜しに\n出て行ったんだけど、私見失っちゃって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 158,
+  "jp": "「姉さんたちもまだ会えてないのね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 201,
+  "jp": "「うん、まだ会ってないけど……\nでも、播磨君大丈夫なんだね！　よかった！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 279,
+  "jp": "「あの……\nどうしたの？　みんなでそこ取り囲んで……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 337,
+  "jp": "「八雲……手遅れだったよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 372,
+  "jp": "「あ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510050:0010",
+  "slots": [
+   16,
+   34
+  ],
+  "offset": 387,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 396,
+  "jp": "「おとり捜査中に見失っちゃったのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 437,
+  "jp": "「……あの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 458,
+  "jp": "「あれ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 473,
+  "jp": "「え？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 486,
+  "jp": "「花井君、何か握ってる！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510050:001a",
+  "slots": [
+   26
+  ],
+  "offset": 519,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 528,
+  "jp": "「あ！　ほんとだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510050:001d",
+  "slots": [
+   29
+  ],
+  "offset": 553,
+  "jp": "「なんだろ？\nちょっと取ってみるよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510050:001e",
+  "slots": [
+   30
+  ],
+  "offset": 597,
+  "jp": "【全員】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510050:001f",
+  "slots": [
+   31
+  ],
+  "offset": 606,
+  "jp": "「ああっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510050:0021",
+  "slots": [
+   33
+  ],
+  "offset": 623,
+  "jp": "「２－Ｃのビン！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510050:0023",
+  "slots": [
+   35
+  ],
+  "offset": 648,
+  "jp": "「な、なにこれは？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510050:0025",
+  "slots": [
+   37
+  ],
+  "offset": 673,
+  "jp": "「これでこの事件のすべてが分かったわ！\n花井君の握っているこのビン！　これは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a510050:0026",
+  "slots": [
+   38
+  ],
+  "offset": 759,
+  "jp": "カレリンの落し物だ！\n花井君の大事なものだ！{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

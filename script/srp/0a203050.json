@@ -1,0 +1,115 @@
+[
+ {
+  "id": "0a203050:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   13
+  ],
+  "offset": 0,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 7,
+  "jp": "「お待たせ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203050:0002",
+  "slots": [
+   2,
+   6,
+   10
+  ],
+  "offset": 24,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 33,
+  "jp": "「うわっ、晶ちゃん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 60,
+  "jp": "「待った？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 77,
+  "jp": "「全然……ていうかむしろ早すぎだよ。\n今電話したばっかりなのに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 149,
+  "jp": "「よかった。あら？　播磨君はどうしたの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 196,
+  "jp": "「それが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a203050:000c",
+  "slots": [
+   12
+  ],
+  "offset": 215,
+  "jp": "はぐれた\n行方不明{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

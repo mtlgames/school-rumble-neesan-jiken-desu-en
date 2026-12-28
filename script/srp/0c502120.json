@@ -1,0 +1,139 @@
+[
+ {
+  "id": "0c502120:0000",
+  "slots": [
+   0,
+   6,
+   10
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502120:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「じゃ、私から発表するわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502120:0002",
+  "slots": [
+   2,
+   12
+  ],
+  "offset": 40,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502120:0003",
+  "slots": [
+   3
+  ],
+  "offset": 49,
+  "jp": "「う、ひらめいたのか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502120:0004",
+  "slots": [
+   4,
+   8,
+   14
+  ],
+  "offset": 80,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502120:0005",
+  "slots": [
+   5
+  ],
+  "offset": 89,
+  "jp": "「待ってました！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502120:0007",
+  "slots": [
+   7
+  ],
+  "offset": 112,
+  "jp": "「問題のスパイスなんだけど……\n現物を手に入れられないのかしら」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502120:0009",
+  "slots": [
+   9
+  ],
+  "offset": 180,
+  "jp": "「ほほう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502120:000b",
+  "slots": [
+   11
+  ],
+  "offset": 197,
+  "jp": "「今まで何だかんだで\nスパイスを押収し損なってるみたいだから……\nもし今度、何かあった時は\n忘れないように気を付けるの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502120:000d",
+  "slots": [
+   13
+  ],
+  "offset": 319,
+  "jp": "「言えてるぜ、沢近！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502120:000f",
+  "slots": [
+   15
+  ],
+  "offset": 346,
+  "jp": "「貴重な意見だわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

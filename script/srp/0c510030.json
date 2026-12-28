@@ -1,0 +1,265 @@
+[
+ {
+  "id": "0c510030:0000",
+  "slots": [
+   0,
+   4,
+   22,
+   26,
+   30
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「天満、私も協力するわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510030:0002",
+  "slots": [
+   2,
+   6,
+   20,
+   24,
+   28
+  ],
+  "offset": 40,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 49,
+  "jp": "「おー、助手の愛理ちゃん！　頼むわよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 94,
+  "jp": "「助手……。ま、まあいいわ。\nさっきと同じように物証を押さえるのね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 168,
+  "jp": "「そーゆーこと！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510030:0008",
+  "slots": [
+   8,
+   18
+  ],
+  "offset": 191,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 202,
+  "jp": "「……晶、花井君は任せたわ。\nそれに美琴、今の私には\n声をかける資格が\nないような気がするの……ごめん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510030:000a",
+  "slots": [
+   10,
+   14
+  ],
+  "offset": 308,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 315,
+  "jp": "「うん、花井君は大丈夫ね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510030:000c",
+  "slots": [
+   12,
+   16
+  ],
+  "offset": 346,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 355,
+  "jp": "「ホントか、高野！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 380,
+  "jp": "「でも口臭が凄いの。\n今鳥君の時と同じじゃないかしら」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 438,
+  "jp": "「そうか……くそっ、犯人め！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 473,
+  "jp": "「花井君は平気みたいね。良かったわ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 518,
+  "jp": "「愛理ちゃん、何か手掛かりはあった？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 561,
+  "jp": "「あ、ええ……。このカードケース。\n中のポイントカードに\n花井君の名前が書いてあったわ。\n倒れた拍子にポケットから落ちたんだと思う」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510030:0019",
+  "slots": [
+   25
+  ],
+  "offset": 695,
+  "jp": "「おおっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510030:001b",
+  "slots": [
+   27
+  ],
+  "offset": 712,
+  "jp": "「カードケースは後で返してあげるとして……\n他は分からないわね……ゴミゴミしてるし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510030:001d",
+  "slots": [
+   29
+  ],
+  "offset": 800,
+  "jp": "「むむ……物証はどうしても残る。\nだったらゴミゴミした場所で事件を起こせば\n鴨南蛮できる……というワケね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510030:001f",
+  "slots": [
+   31
+  ],
+  "offset": 909,
+  "jp": "「カモフラージュね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "0b105020:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「そう言われてもな……。\nあいつのことは、正直よく知らないんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105020:0002",
+  "slots": [
+   2
+  ],
+  "offset": 77,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b105020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 86,
+  "jp": "「あ……そうだよね。\n播磨君、クラスの男子とはあまり話さないから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

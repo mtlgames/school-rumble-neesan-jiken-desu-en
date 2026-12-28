@@ -1,0 +1,89 @@
+[
+ {
+  "id": "0b404050:0000",
+  "slots": [
+   0,
+   8
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b404050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「あ……！\n播磨さん……原稿、濡れてますよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b404050:0002",
+  "slots": [
+   2,
+   4,
+   6
+  ],
+  "offset": 59,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b404050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 68,
+  "jp": "「おっと、いけね！\nそれじゃ、どっかで雨宿りも兼ねて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b404050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 130,
+  "jp": "「ああ……\nちょうどいいトコにカレーショップがあった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b404050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 188,
+  "jp": "「妹さん、あそこでいいかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b404050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 223,
+  "jp": "「あ……はい。\n播磨さんがよろしければ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

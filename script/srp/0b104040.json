@@ -1,0 +1,176 @@
+[
+ {
+  "id": "0b104040:0000",
+  "slots": [
+   0,
+   2
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「だが、なにか引っ掛かるんだよなぁ。\n天満ちゃんの推理は完璧なハズなのによ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 95,
+  "jp": "「あまり当てになるとは思えんが……。\nとりあえず、一条にでも聞いてみるか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104040:0004",
+  "slots": [
+   4
+  ],
+  "offset": 173,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 182,
+  "jp": "「なあ、一条。\nいまのハナシ聞いて、どう思う？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104040:0006",
+  "slots": [
+   6,
+   10,
+   12,
+   16
+  ],
+  "offset": 234,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 243,
+  "jp": "「私なんかが言うのはおこがましいですけど……。\n多分、違うんじゃないかと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104040:0008",
+  "slots": [
+   8,
+   14,
+   18
+  ],
+  "offset": 325,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 334,
+  "jp": "「えぇっ……！？\nいきなり、アンチわたし！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 384,
+  "jp": "「ううん、そういうワケじゃないんだけど。\nちょっと気になることがあって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 464,
+  "jp": "「今日の朝練、筋トレ中心で、\nスパーリングはなかったの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 524,
+  "jp": "「ってことは、もしかして……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 559,
+  "jp": "「うん。\n見学してたとしても、\n多分、ひとりでアマレスすることは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b104040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 632,
+  "jp": "「……ない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

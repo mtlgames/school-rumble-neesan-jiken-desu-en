@@ -1,0 +1,213 @@
+[
+ {
+  "id": "0c505020:0000",
+  "slots": [
+   0,
+   10,
+   22
+  ],
+  "offset": 0,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「く～っ……だめ、ウソは\nつけないわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505020:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 55,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 64,
+  "jp": "「あの……実は！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505020:0004",
+  "slots": [
+   4,
+   8,
+   14,
+   16,
+   20
+  ],
+  "offset": 87,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 96,
+  "jp": "「読めたァ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 115,
+  "jp": "「は？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 128,
+  "jp": "「男・花井春樹！\nこの怪事件の全貌を読み取ったりィ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 186,
+  "jp": "「そんな、せっかく白状しようと思ったのに～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505020:000c",
+  "slots": [
+   12
+  ],
+  "offset": 237,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 246,
+  "jp": "「ちょっと、どーして花井君が～？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 285,
+  "jp": "「塚本君が言うように播磨は逃げた。\nだが、きゃつはパニックに陥っていた！\n気が付けば、そこは男子禁制、乙女の花園」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 402,
+  "jp": "「播磨めはこともあろうに、\nよからぬ妄想をいだき……\nぬぬぅっ、それ以上は言えん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505020:0012",
+  "slots": [
+   18
+  ],
+  "offset": 491,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 500,
+  "jp": "「よからぬ妄想してんのは花井、お前だろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 545,
+  "jp": "「播磨……ハレンチな男よ。\nこんなに鼻血を流しおってからに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505020:0017",
+  "slots": [
+   23
+  ],
+  "offset": 613,
+  "jp": "「笑えない……私と同じ発想……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

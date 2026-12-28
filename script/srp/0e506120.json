@@ -1,0 +1,254 @@
+[
+ {
+  "id": "0e506120:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506120:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「姉さんからのお願い……やっぱり断りきれないな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506120:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 64,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506120:0003",
+  "slots": [
+   3
+  ],
+  "offset": 73,
+  "jp": "「ね？　ね？　八雲ぉ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506120:0004",
+  "slots": [
+   4,
+   8,
+   12,
+   16,
+   20,
+   24,
+   28
+  ],
+  "offset": 100,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506120:0005",
+  "slots": [
+   5
+  ],
+  "offset": 109,
+  "jp": "「……わかった、姉さん。私からもお願いしてみるね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506120:0007",
+  "slots": [
+   7
+  ],
+  "offset": 164,
+  "jp": "「ありがとう、八雲！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506120:0009",
+  "slots": [
+   9
+  ],
+  "offset": 191,
+  "jp": "「あ、あの……花井先輩」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506120:000a",
+  "slots": [
+   10,
+   14,
+   18,
+   22,
+   26,
+   30
+  ],
+  "offset": 220,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506120:000b",
+  "slots": [
+   11
+  ],
+  "offset": 229,
+  "jp": "「やあ、なんだね八雲君？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506120:000d",
+  "slots": [
+   13
+  ],
+  "offset": 260,
+  "jp": "「その……姉さんの計画に、\n協力してもらえないでしょうか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506120:000f",
+  "slots": [
+   15
+  ],
+  "offset": 324,
+  "jp": "「うっ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506120:0011",
+  "slots": [
+   17
+  ],
+  "offset": 341,
+  "jp": "「大変失礼なお願いだとはわかっています。でも、今\n頼れるのは花井先輩しかいなくて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506120:0013",
+  "slots": [
+   19
+  ],
+  "offset": 431,
+  "jp": "「ぼ、僕だけしか頼れない……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506120:0015",
+  "slots": [
+   21
+  ],
+  "offset": 468,
+  "jp": "「あの、お力を貸していただけませんか……先輩」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506120:0017",
+  "slots": [
+   23
+  ],
+  "offset": 519,
+  "jp": "「……わかった。その役、僕が引き受けよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506120:0019",
+  "slots": [
+   25
+  ],
+  "offset": 566,
+  "jp": "「それじゃあ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506120:001b",
+  "slots": [
+   27
+  ],
+  "offset": 589,
+  "jp": "「ああ、僕が喜んでおとりになろう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506120:001d",
+  "slots": [
+   29
+  ],
+  "offset": 628,
+  "jp": "「あ、ありがとうございます、先輩！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e506120:001f",
+  "slots": [
+   31
+  ],
+  "offset": 669,
+  "jp": "「なぁに、他ならぬ八雲君からのお願いだからな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

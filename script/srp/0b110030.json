@@ -1,0 +1,76 @@
+[
+ {
+  "id": "0b110030:0000",
+  "slots": [
+   0,
+   4
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「怪我はないか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110030:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 32,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 41,
+  "jp": "「は、はい……大丈夫です」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 72,
+  "jp": "「そいつは良かった。\n立てるか？　手を貸すぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 122,
+  "jp": "「あ、ありがとう……ございます」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

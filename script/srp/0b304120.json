@@ -1,0 +1,74 @@
+[
+ {
+  "id": "0b304120:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304120:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「右隅だ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304120:0002",
+  "slots": [
+   2
+  ],
+  "offset": 28,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304120:0003",
+  "slots": [
+   3
+  ],
+  "offset": 37,
+  "jp": "「どこに打ってくるつもり……！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304120:0004",
+  "slots": [
+   4
+  ],
+  "offset": 76,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304120:0005",
+  "slots": [
+   5
+  ],
+  "offset": 85,
+  "jp": "「うぉぉぉぉぉぉ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

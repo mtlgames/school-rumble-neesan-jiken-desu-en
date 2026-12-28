@@ -1,0 +1,246 @@
+[
+ {
+  "id": "0b304160:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304160:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「周防！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304160:0002",
+  "slots": [
+   2,
+   8,
+   12
+  ],
+  "offset": 24,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304160:0003",
+  "slots": [
+   3
+  ],
+  "offset": 33,
+  "jp": "「……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304160:0004",
+  "slots": [
+   4,
+   20
+  ],
+  "offset": 48,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304160:0005",
+  "slots": [
+   5
+  ],
+  "offset": 57,
+  "jp": "「っ！！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304160:0006",
+  "slots": [
+   6
+  ],
+  "offset": 74,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304160:0007",
+  "slots": [
+   7
+  ],
+  "offset": 85,
+  "jp": "「な、なにぃっ！？\n俺の播拳撃が止められた……！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304160:0009",
+  "slots": [
+   9
+  ],
+  "offset": 141,
+  "jp": "「ふぅっ。\nま、ざっとこんなものか♪」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304160:000a",
+  "slots": [
+   10
+  ],
+  "offset": 183,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304160:000b",
+  "slots": [
+   11
+  ],
+  "offset": 192,
+  "jp": "「美コちん、さいっこーーー！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304160:000d",
+  "slots": [
+   13
+  ],
+  "offset": 229,
+  "jp": "「うるさいっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304160:000e",
+  "slots": [
+   14
+  ],
+  "offset": 250,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304160:000f",
+  "slots": [
+   15
+  ],
+  "offset": 259,
+  "jp": "「美コちゃんファインプレイ！\n見事ピンチを切り抜けました、花井君ペア！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304160:0010",
+  "slots": [
+   16
+  ],
+  "offset": 335,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304160:0011",
+  "slots": [
+   17
+  ],
+  "offset": 344,
+  "jp": "「周防先輩、すごい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304160:0012",
+  "slots": [
+   18,
+   22
+  ],
+  "offset": 373,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304160:0013",
+  "slots": [
+   19
+  ],
+  "offset": 382,
+  "jp": "「何やってんのよ、この大事なところで！\n負けてもいいわけ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304160:0015",
+  "slots": [
+   21
+  ],
+  "offset": 448,
+  "jp": "「俺の渾身のアタックが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304160:0017",
+  "slots": [
+   23
+  ],
+  "offset": 481,
+  "jp": "「ちょっと、聞いてんの！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

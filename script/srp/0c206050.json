@@ -1,0 +1,293 @@
+[
+ {
+  "id": "0c206050:0000",
+  "slots": [
+   0,
+   2,
+   6,
+   8,
+   10,
+   14,
+   16,
+   20,
+   22,
+   26,
+   28,
+   36
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「あら？\nこれって……首筋が……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 49,
+  "jp": "「分かった！\n襟元が何かに引っ掛かってるんだわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206050:0004",
+  "slots": [
+   4,
+   12,
+   18
+  ],
+  "offset": 103,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 114,
+  "jp": "「でも……何に？\nそれに、何かに引っ掛かったからって\nどうして空に浮く必要があるの……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 207,
+  "jp": "「んも～っ、振り返りづらいわね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 246,
+  "jp": "「…………。\nえ…………？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 278,
+  "jp": "{T:D6818080}「わわっ！？\nなっ、なんなの！？\nキリン……これ、キリンよね！？」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 355,
+  "jp": "「で……宙に浮いてる……\n{T:D7818080}と言うことは……\nキリンに咥えられてるの！？」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 438,
+  "jp": "「きゃああああああああ～ッ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 475,
+  "jp": "「はっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 492,
+  "jp": "「だ、だめだわ……。\nジタバタしたら服が……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 542,
+  "jp": "「んもーっ、どうしよう～～？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 577,
+  "jp": "「えっ？　こ……今度は何！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206050:0018",
+  "slots": [
+   24
+  ],
+  "offset": 612,
+  "jp": "【男の声】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 623,
+  "jp": "{T:D8818080}「そこかぁ～～～～ッ！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 660,
+  "jp": "「えっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206050:001d",
+  "slots": [
+   29
+  ],
+  "offset": 677,
+  "jp": "「ヒ……ヒゲッ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206050:001e",
+  "slots": [
+   30,
+   32,
+   34
+  ],
+  "offset": 702,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206050:001f",
+  "slots": [
+   31
+  ],
+  "offset": 711,
+  "jp": "「……えっと……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206050:0021",
+  "slots": [
+   33
+  ],
+  "offset": 736,
+  "jp": "{T:D9818080}「のあああああっ！？\nわ、ワケわかんねーっ！\nどーしてピョートルがお嬢を！？」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206050:0023",
+  "slots": [
+   35
+  ],
+  "offset": 825,
+  "jp": "{T:DA818080}「……ど……どぉ……じで……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c206050:0025",
+  "slots": [
+   37
+  ],
+  "offset": 868,
+  "jp": "{T:DB818080}「……何なのよ、いったい……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

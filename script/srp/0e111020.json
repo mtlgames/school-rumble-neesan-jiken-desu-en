@@ -1,0 +1,191 @@
+[
+ {
+  "id": "0e111020:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「……うん。播磨さんを先に介抱しなくちゃ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111020:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   20
+  ],
+  "offset": 58,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 67,
+  "jp": "「しっかりしてください、播磨さん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111020:0004",
+  "slots": [
+   4,
+   8,
+   12,
+   16,
+   18,
+   22
+  ],
+  "offset": 106,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 115,
+  "jp": "「う……ん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 136,
+  "jp": "「播磨さん、播磨さん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 163,
+  "jp": "「ぬ……妹さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 188,
+  "jp": "「よかった……気が付いてくれて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 225,
+  "jp": "「も、もしかしてあんた、俺を介抱してくれたのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 280,
+  "jp": "「えっ？　ええ、一応……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 311,
+  "jp": "「そ、そりゃあ悪かったな……っと」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 350,
+  "jp": "「くっ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 367,
+  "jp": "「あっ……だいじょうぶですか？　どこか痛みません\nか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e111020:0017",
+  "slots": [
+   23
+  ],
+  "offset": 427,
+  "jp": "「ああ、これくらいどうってこたぁねぇよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

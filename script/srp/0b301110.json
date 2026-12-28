@@ -1,0 +1,87 @@
+[
+ {
+  "id": "0b301110:0000",
+  "slots": [
+   0,
+   4
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301110:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「さっき、チラッと耳にしたんだけどよ……。\nあそこの崖、今日は飛び込み禁止デーらしいぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301110:0002",
+  "slots": [
+   2
+  ],
+  "offset": 101,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301110:0003",
+  "slots": [
+   3
+  ],
+  "offset": 110,
+  "jp": "「それなら大丈夫！\n花井君が、飛び込み許可を取ってくれたもん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301110:0005",
+  "slots": [
+   5
+  ],
+  "offset": 176,
+  "jp": "「あ……そうですか。\nそれはまた、手回しのいいことで……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301110:0006",
+  "slots": [
+   6
+  ],
+  "offset": 238,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301110:0007",
+  "slots": [
+   7
+  ],
+  "offset": 249,
+  "jp": "「あのメガネ……\n次に会ったらぶっ飛ばす！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

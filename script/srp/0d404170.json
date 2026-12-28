@@ -1,0 +1,152 @@
+[
+ {
+  "id": "0d404170:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404170:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「やあぁぁぁぁ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404170:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14
+  ],
+  "offset": 34,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404170:0003",
+  "slots": [
+   3
+  ],
+  "offset": 43,
+  "jp": "「うっ！！　くっ　くう………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404170:0005",
+  "slots": [
+   5
+  ],
+  "offset": 78,
+  "jp": "「お、おい！　大丈夫か？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404170:0007",
+  "slots": [
+   7
+  ],
+  "offset": 109,
+  "jp": "「こ、これしきのことで……！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404170:0009",
+  "slots": [
+   9
+  ],
+  "offset": 146,
+  "jp": "「意地張るなって。よろけてるじゃないか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404170:000b",
+  "slots": [
+   11
+  ],
+  "offset": 191,
+  "jp": "「私を……甘く見ない方が……良いです……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404170:000d",
+  "slots": [
+   13
+  ],
+  "offset": 238,
+  "jp": "「アンタが強いのは、よく分かったよ。\nだからさ、もうやめにしないか？\nあたしにはアンタとやり合う理由がないんだから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404170:000f",
+  "slots": [
+   15
+  ],
+  "offset": 357,
+  "jp": "「周防さんになくても、私にはある！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404170:0010",
+  "slots": [
+   16
+  ],
+  "offset": 398,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404170:0011",
+  "slots": [
+   17
+  ],
+  "offset": 409,
+  "jp": "「いったい、何なんだよ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,336 @@
+[
+ {
+  "id": "0d304010:0000",
+  "slots": [
+   0,
+   36
+  ],
+  "offset": 0,
+  "jp": "組み合わせはクジ引きで",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304010:0001",
+  "slots": [
+   1,
+   15,
+   19,
+   23,
+   25,
+   29
+  ],
+  "offset": 23,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 32,
+  "jp": "「おっ！　けっこういい感じのコートじゃん！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304010:0003",
+  "slots": [
+   3
+  ],
+  "offset": 83,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 92,
+  "jp": "「さっさとチーム分けしちゃいましょう。\n男どもが騒がしいから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304010:0005",
+  "slots": [
+   5
+  ],
+  "offset": 162,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 171,
+  "jp": "「ぜってー天満ちゃんと組んでやる……\nでも、どうやって誘えばいいのか\nわからねぇ……むむむっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304010:0007",
+  "slots": [
+   7
+  ],
+  "offset": 268,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 277,
+  "jp": "「僕と八雲君なら最強のタッグが組めるぞ！\nともに勝利を目指そうじゃないか！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304010:0009",
+  "slots": [
+   9
+  ],
+  "offset": 359,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 368,
+  "jp": "「美～コちーんっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304010:000b",
+  "slots": [
+   11,
+   31
+  ],
+  "offset": 391,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 402,
+  "jp": "「あー、もう～……鬱陶しい！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304010:000d",
+  "slots": [
+   13,
+   17,
+   21
+  ],
+  "offset": 439,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 448,
+  "jp": "「あの……私は本当に見ているだけで……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 493,
+  "jp": "「だめだよ。\n八雲ちゃんが入ってくれなきゃ、人数合わないもん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 559,
+  "jp": "「でも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 576,
+  "jp": "「花井のことなんか、気にしなくていいって。\n八雲ちゃん、スポーツ苦手じゃないだろ？\nだったら、自信持って参加しろよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 697,
+  "jp": "「え、あ……はい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 720,
+  "jp": "「よーし、決まりだな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 749,
+  "jp": "「で、組み合わせなんだが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304010:001b",
+  "slots": [
+   27,
+   33
+  ],
+  "offset": 784,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 791,
+  "jp": "「はい、クジ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 810,
+  "jp": "「おおっ、サンキュッ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 841,
+  "jp": "「……って、妙に用意がいいじゃねーか……\n何か企んでるのか？\nでも、見たところ、ただのアイスの棒だよな……\n平気か……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 963,
+  "jp": "「１本引いて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d304010:0023",
+  "slots": [
+   35
+  ],
+  "offset": 982,
+  "jp": "仕組みを訊く\nツッコミを入れる{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

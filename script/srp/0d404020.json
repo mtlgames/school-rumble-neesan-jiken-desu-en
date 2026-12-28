@@ -1,0 +1,115 @@
+[
+ {
+  "id": "0d404020:0000",
+  "slots": [
+   0,
+   4,
+   6,
+   10,
+   13
+  ],
+  "offset": 0,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「あのアマレス技に捕まったら厄介だっ。\n一条を落ち着かせるためにも、こっちから一撃を喰らわ\nせる必要がありそうだぞ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404020:0002",
+  "slots": [
+   2,
+   8
+  ],
+  "offset": 134,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 143,
+  "jp": "「やあぁぁぁぁぁぁっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 174,
+  "jp": "「は、速いっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 195,
+  "jp": "「あぶねー……。\n本気を出すと、こんなに素早いのか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 255,
+  "jp": "「どうしたの、周防さん？\n私に勝つつもりはないんですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 317,
+  "jp": "「くっ、言ってくれるじゃんか……。\nあんまり気が進まないんだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404020:000c",
+  "slots": [
+   12
+  ],
+  "offset": 391,
+  "jp": "闘志に火がついた\n平和的に話し合いたい{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

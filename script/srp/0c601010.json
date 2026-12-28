@@ -1,0 +1,322 @@
+[
+ {
+  "id": "0c601010:0000",
+  "slots": [
+   0,
+   32,
+   33
+  ],
+  "offset": 0,
+  "jp": "２－Ｃに揃う８人",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601010:0001",
+  "slots": [
+   1,
+   11,
+   25,
+   29
+  ],
+  "offset": 17,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 28,
+  "jp": "「もうこんな時間……夕陽が目に染みるわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601010:0003",
+  "slots": [
+   3,
+   19
+  ],
+  "offset": 73,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 82,
+  "jp": "「花井。シャキッとしろ、シャキッと！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601010:0005",
+  "slots": [
+   5
+  ],
+  "offset": 125,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 134,
+  "jp": "「……うむ……平気平気。何のこれしき男の子ッ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601010:0007",
+  "slots": [
+   7
+  ],
+  "offset": 185,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 194,
+  "jp": "「おい、ヨロケんなよ～？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601010:0009",
+  "slots": [
+   9,
+   15,
+   23
+  ],
+  "offset": 225,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 234,
+  "jp": "「……ん～、ハゲなきゃいーが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 273,
+  "jp": "「あ……まだ頭が気になるのね、ヒゲ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601010:000d",
+  "slots": [
+   13
+  ],
+  "offset": 318,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 327,
+  "jp": "「さあ、ケリをつけるわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 358,
+  "jp": "「なにっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601010:0011",
+  "slots": [
+   17
+  ],
+  "offset": 377,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 386,
+  "jp": "「え？　それって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 413,
+  "jp": "「すべてのナゾが解けた……のか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601010:0015",
+  "slots": [
+   21
+  ],
+  "offset": 452,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 459,
+  "jp": "「いよいよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 480,
+  "jp": "「……いっつつつ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 507,
+  "jp": "「え……痛むの……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601010:001b",
+  "slots": [
+   27
+  ],
+  "offset": 534,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 543,
+  "jp": "「播磨さん……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 566,
+  "jp": "「ヒゲ……あんた……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601010:001f",
+  "slots": [
+   31
+  ],
+  "offset": 593,
+  "jp": "私が全部悪い\n部屋に入ったヒゲも悪い\nやっぱり私は悪くない！{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,316 @@
+[
+ {
+  "id": "0a208010:0000",
+  "slots": [
+   0,
+   38
+  ],
+  "offset": 0,
+  "jp": "勢揃い",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208010:0001",
+  "slots": [
+   1,
+   9,
+   17,
+   21,
+   25,
+   27,
+   33
+  ],
+  "offset": 7,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 16,
+  "jp": "「駅前にとーちゃーく。愛理ちゃんは来てるかな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208010:0003",
+  "slots": [
+   3,
+   15,
+   29
+  ],
+  "offset": 67,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 76,
+  "jp": "「まだ来てないみたいだな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208010:0005",
+  "slots": [
+   5,
+   11,
+   31
+  ],
+  "offset": 111,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 118,
+  "jp": "「ま、すぐ来るでしょ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208010:0007",
+  "slots": [
+   7,
+   13,
+   19,
+   23
+  ],
+  "offset": 145,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 154,
+  "jp": "「あれ、姉さん。こんなところで何してるの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 203,
+  "jp": "「あ、八雲」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 220,
+  "jp": "「もちろん、捜査の続きよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 251,
+  "jp": "「あ、高野先輩、周防先輩も」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 284,
+  "jp": "「おっす」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 299,
+  "jp": "「八雲は何してるの？\nこっちは帰り道じゃないのに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 357,
+  "jp": "「晩御飯の材料を買いにスーパーに寄ろうと思って……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 414,
+  "jp": "「もう八雲ったら、お姉ちゃんがいつも言ってるでしょ\nう、買い物は夕方のタイムサービスを狙いなさいって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 520,
+  "jp": "「いつもはそうしてるんだけど、今日は夕方から時代劇\nのアンコール放送があるから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 608,
+  "jp": "「あーっ、そうだ！　忘れてたぁ。\nどうしよう、まだ捜査を続けなきゃならない\nのに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 697,
+  "jp": "「でも、そうしたら、万石の活躍が見られないよ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 750,
+  "jp": "「時代劇だろ、そんな大騒ぎするようなことなのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 805,
+  "jp": "「しかもアンコール……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 834,
+  "jp": "「二人は万石の素晴らしさが分からないから、そんな風\nに言えるのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208010:0023",
+  "slots": [
+   35
+  ],
+  "offset": 904,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 915,
+  "jp": "「ああっ、時代劇の神様。\nわたしは一体どうすればいいのでしょうか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a208010:0025",
+  "slots": [
+   37
+  ],
+  "offset": 989,
+  "jp": "捜査を中断\n万石を諦める{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

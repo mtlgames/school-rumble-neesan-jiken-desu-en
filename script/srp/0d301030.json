@@ -1,0 +1,176 @@
+[
+ {
+  "id": "0d301030:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   16
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「おーい、塚本ぉ～！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301030:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14
+  ],
+  "offset": 38,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 47,
+  "jp": "「なあに、美コちゃん？　一緒にダイビングする？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 100,
+  "jp": "「だ、だいびんぐぅ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 129,
+  "jp": "「うん、きっと面白いぞぉ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 162,
+  "jp": "「そんな大胆な……アンタ、怖くないの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 207,
+  "jp": "「へーき、へーき」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301030:000c",
+  "slots": [
+   12
+  ],
+  "offset": 230,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 239,
+  "jp": "「そ、そいつは危ない、危なすぎるぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 282,
+  "jp": "「もー、播磨君ってば、臆病さんだなぁ。\n大丈夫だってばっ。いこいこ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 354,
+  "jp": "「お、おい、塚本……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301030:0012",
+  "slots": [
+   18
+  ],
+  "offset": 381,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d301030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 392,
+  "jp": "「あ……行っちゃった。ま、いっか。せいぜい、\nあたしも夏の海を楽しませてもらおう……って、\nあいつダイビングなんてできたのか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

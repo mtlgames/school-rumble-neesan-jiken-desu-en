@@ -1,0 +1,152 @@
+[
+ {
+  "id": "0c204100:0000",
+  "slots": [
+   0,
+   6,
+   10,
+   14,
+   16
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204100:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ふう……まだまだ先は長いわね～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204100:0002",
+  "slots": [
+   2
+  ],
+  "offset": 48,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204100:0003",
+  "slots": [
+   3
+  ],
+  "offset": 59,
+  "jp": "「あ……天満だわ。見つかったのかしら？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204100:0004",
+  "slots": [
+   4,
+   8,
+   12
+  ],
+  "offset": 104,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204100:0005",
+  "slots": [
+   5
+  ],
+  "offset": 113,
+  "jp": "「もしもーし、愛理ちゃん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204100:0007",
+  "slots": [
+   7
+  ],
+  "offset": 146,
+  "jp": "「こっちは収穫なしよ、残念ながら。\nそっちは……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204100:0009",
+  "slots": [
+   9
+  ],
+  "offset": 202,
+  "jp": "「こっちもダメ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204100:000b",
+  "slots": [
+   11
+  ],
+  "offset": 225,
+  "jp": "「そっか……難しいものね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204100:000d",
+  "slots": [
+   13
+  ],
+  "offset": 256,
+  "jp": "「一応、中間報告でした～。じゃーね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204100:000f",
+  "slots": [
+   15
+  ],
+  "offset": 297,
+  "jp": "「ほんと楽しそーね、あの子」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204100:0011",
+  "slots": [
+   17
+  ],
+  "offset": 330,
+  "jp": "「さて、烏丸君烏丸君……っと」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

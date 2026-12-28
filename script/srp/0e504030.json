@@ -1,0 +1,126 @@
+[
+ {
+  "id": "0e504030:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   6,
+   8
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「そういえば……伊織の姿が見えない……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 56,
+  "jp": "「そろそろご飯の時間だから、捜そう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 97,
+  "jp": "「伊織……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 114,
+  "jp": "「いない……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 133,
+  "jp": "「大勢お客様が来たから、どこか静かな場所に\nお散歩にでもでかけたのかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504030:000a",
+  "slots": [
+   10
+  ],
+  "offset": 211,
+  "jp": "【？？？】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 222,
+  "jp": "「……ぐはああっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504030:000c",
+  "slots": [
+   12
+  ],
+  "offset": 249,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e504030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 258,
+  "jp": "「……？　こ、この声は……まさか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

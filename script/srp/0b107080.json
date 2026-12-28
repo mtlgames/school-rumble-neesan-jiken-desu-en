@@ -1,0 +1,113 @@
+[
+ {
+  "id": "0b107080:0000",
+  "slots": [
+   0,
+   2
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「よく分かんねーが、\n塚本の言うとおり、\n烏丸はきっと真面目なヤツなんだろうな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 92,
+  "jp": "「ある意味、不器用とも言えるぜ。\nまったく、とんだ大バカ野郎だ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107080:0004",
+  "slots": [
+   4,
+   8
+  ],
+  "offset": 164,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 173,
+  "jp": "「播磨君……。\n烏丸君のこと、そこまで理解してたんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107080:0006",
+  "slots": [
+   6,
+   10
+  ],
+  "offset": 231,
+  "jp": "【絃子】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 240,
+  "jp": "「さて、話も一段落ついたようだし……\nそろそろ言うべき時かな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 306,
+  "jp": "「刑部先生……\nとうとう自供する気になりましたか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b107080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 362,
+  "jp": "「いや、そうじゃないよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

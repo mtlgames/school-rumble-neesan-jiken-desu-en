@@ -1,0 +1,139 @@
+[
+ {
+  "id": "0d403070:0000",
+  "slots": [
+   0,
+   10
+  ],
+  "offset": 0,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「だけど……ここで怒っちゃダメだ。\n平和的に話し合いで解決しよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403070:0002",
+  "slots": [
+   2,
+   6,
+   12
+  ],
+  "offset": 81,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 90,
+  "jp": "「な、なあ……あたしの話を聞いてくれないか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403070:0004",
+  "slots": [
+   4,
+   8,
+   14
+  ],
+  "offset": 141,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 150,
+  "jp": "「イヤです！　言い訳なんか聞きたくありませんっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 203,
+  "jp": "「い、言い訳だとぉ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 232,
+  "jp": "「悔しかったら、かかってきたらどうなんです！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 285,
+  "jp": "「くそ～っ。\n大人しくしてりゃ、つけあがりやがって……！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 349,
+  "jp": "「よし、分かった！\nそんなに言うなら相手になってやる！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 411,
+  "jp": "「それでこそ、周防さん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,235 @@
+[
+ {
+  "id": "0b304280:0000",
+  "slots": [
+   0,
+   8,
+   22
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304280:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「ここは意表をついてフェイントで行くか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304280:0002",
+  "slots": [
+   2,
+   12
+  ],
+  "offset": 56,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304280:0003",
+  "slots": [
+   3
+  ],
+  "offset": 65,
+  "jp": "「さぁ、播磨君ペアの攻撃……、\nああっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304280:0004",
+  "slots": [
+   4,
+   10
+  ],
+  "offset": 113,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304280:0005",
+  "slots": [
+   5
+  ],
+  "offset": 122,
+  "jp": "「あっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304280:0006",
+  "slots": [
+   6,
+   20
+  ],
+  "offset": 135,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304280:0007",
+  "slots": [
+   7
+  ],
+  "offset": 144,
+  "jp": "「あ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304280:0009",
+  "slots": [
+   9
+  ],
+  "offset": 159,
+  "jp": "「ああああ～～～～～～！\nた、タイミングを……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304280:000b",
+  "slots": [
+   11
+  ],
+  "offset": 211,
+  "jp": "「まーちーがーえーたー！！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304280:000d",
+  "slots": [
+   13
+  ],
+  "offset": 246,
+  "jp": "「か、空振り！\nこの大事な局面で播磨君、大ポカですっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304280:000e",
+  "slots": [
+   14
+  ],
+  "offset": 306,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304280:000f",
+  "slots": [
+   15
+  ],
+  "offset": 315,
+  "jp": "「……播磨さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304280:0010",
+  "slots": [
+   16
+  ],
+  "offset": 340,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304280:0011",
+  "slots": [
+   17
+  ],
+  "offset": 349,
+  "jp": "「はっはっはっは！\n空振りか！\nこいつは面白い！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304280:0012",
+  "slots": [
+   18
+  ],
+  "offset": 402,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304280:0013",
+  "slots": [
+   19
+  ],
+  "offset": 411,
+  "jp": "「あ～あ……やっちゃった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304280:0015",
+  "slots": [
+   21
+  ],
+  "offset": 442,
+  "jp": "「ヒゲ…………あんたってヒトは……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304280:0017",
+  "slots": [
+   23
+  ],
+  "offset": 485,
+  "jp": "「こ、こんなはずじゃあ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

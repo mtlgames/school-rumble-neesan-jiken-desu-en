@@ -1,0 +1,213 @@
+[
+ {
+  "id": "0a304140:0000",
+  "slots": [
+   0,
+   8,
+   12
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304140:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「よし、スパイクだ……はっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304140:0002",
+  "slots": [
+   2,
+   18,
+   22
+  ],
+  "offset": 44,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304140:0003",
+  "slots": [
+   3
+  ],
+  "offset": 53,
+  "jp": "「愛理ちゃん、飛んで！　ブロックよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304140:0004",
+  "slots": [
+   4,
+   6,
+   10,
+   14
+  ],
+  "offset": 96,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304140:0005",
+  "slots": [
+   5
+  ],
+  "offset": 105,
+  "jp": "「させないわ！　はっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304140:0007",
+  "slots": [
+   7
+  ],
+  "offset": 136,
+  "jp": "「止めてやる！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304140:0009",
+  "slots": [
+   9
+  ],
+  "offset": 157,
+  "jp": "「決めてやる！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304140:000b",
+  "slots": [
+   11
+  ],
+  "offset": 178,
+  "jp": "「えっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304140:000d",
+  "slots": [
+   13
+  ],
+  "offset": 195,
+  "jp": "「たぁぁぁぁぁっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304140:000f",
+  "slots": [
+   15
+  ],
+  "offset": 220,
+  "jp": "「しまった！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304140:0010",
+  "slots": [
+   16
+  ],
+  "offset": 239,
+  "jp": "【審判】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304140:0011",
+  "slots": [
+   17
+  ],
+  "offset": 248,
+  "jp": "「美琴・今鳥ペア、ポイント！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304140:0013",
+  "slots": [
+   19
+  ],
+  "offset": 283,
+  "jp": "「あれれ？　おかしいな……\n愛理ちゃんのブロックが\n決まると思ってたのに……？？？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304140:0014",
+  "slots": [
+   20
+  ],
+  "offset": 370,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304140:0015",
+  "slots": [
+   21
+  ],
+  "offset": 379,
+  "jp": "「姉さん、全然タイミングが遅かったよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304140:0017",
+  "slots": [
+   23
+  ],
+  "offset": 422,
+  "jp": "「ホント？　しまったぁ～～～～～～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

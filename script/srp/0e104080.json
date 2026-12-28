@@ -1,0 +1,330 @@
+[
+ {
+  "id": "0e104080:0000",
+  "slots": [
+   0,
+   6,
+   8,
+   12,
+   16,
+   20,
+   26,
+   32
+  ],
+  "offset": 0,
+  "jp": "【絃子】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「……ただいま」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104080:0002",
+  "slots": [
+   2,
+   24,
+   28
+  ],
+  "offset": 30,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 39,
+  "jp": "「あ、刑部先生」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104080:0004",
+  "slots": [
+   4,
+   10,
+   34,
+   38
+  ],
+  "offset": 60,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 69,
+  "jp": "「補習はもう終わったんですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 106,
+  "jp": "「ああ、それなんだが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 137,
+  "jp": "「補習が始まるなり『この夏のご予定は？』とか\n『いっしょに海に行きませんか』とかしつこく聞いて\nくるので、面倒になって自習にしてしまったよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 280,
+  "jp": "「は、はあ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 301,
+  "jp": "「それよりこの香り……インドの秘境、ベラマッチャ\n地方の茶葉だな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104080:000e",
+  "slots": [
+   14,
+   18,
+   22,
+   36
+  ],
+  "offset": 373,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 380,
+  "jp": "「さすがは刑部先生……よくわかりましたね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104080:0011",
+  "slots": [
+   17
+  ],
+  "offset": 427,
+  "jp": "「ふふっ……やはり部長の仕業か」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104080:0013",
+  "slots": [
+   19
+  ],
+  "offset": 464,
+  "jp": "「ええ、あるルートから巡ってきたもので」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104080:0015",
+  "slots": [
+   21
+  ],
+  "offset": 509,
+  "jp": "「まさかとは思うが、やばいものには手を出していな\nいだろうな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104080:0017",
+  "slots": [
+   23
+  ],
+  "offset": 577,
+  "jp": "「ええ、ご安心を。アシが付くようなシロモノではあ\nりませんから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104080:0019",
+  "slots": [
+   25
+  ],
+  "offset": 649,
+  "jp": "「あ、あのぉ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104080:001b",
+  "slots": [
+   27
+  ],
+  "offset": 672,
+  "jp": "「ああ、すまない。私もそのお茶を頂こうかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104080:001d",
+  "slots": [
+   29
+  ],
+  "offset": 723,
+  "jp": "「は、はい。今いれてきますね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104080:001e",
+  "slots": [
+   30,
+   40
+  ],
+  "offset": 758,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104080:001f",
+  "slots": [
+   31
+  ],
+  "offset": 769,
+  "jp": "「高野先輩も謎の多い人だけれど、刑部先生も時々謎\nめいたことを口にする……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104080:0021",
+  "slots": [
+   33
+  ],
+  "offset": 849,
+  "jp": "「八雲君、その顔は私たちのことがよくわからない、\nと言いたいようだね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104080:0023",
+  "slots": [
+   35
+  ],
+  "offset": 923,
+  "jp": "「い、いえ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104080:0025",
+  "slots": [
+   37
+  ],
+  "offset": 944,
+  "jp": "「ふふ……世の中には、まだまだ知らない味が埋もれ\nている……そういうこと、八雲」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104080:0027",
+  "slots": [
+   39
+  ],
+  "offset": 1028,
+  "jp": "「そ、そうですか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e104080:0029",
+  "slots": [
+   41
+  ],
+  "offset": 1055,
+  "jp": "「今日の高野先輩、いつも以上にミステリアスだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

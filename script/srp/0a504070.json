@@ -1,0 +1,262 @@
+[
+ {
+  "id": "0a504070:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24,
+   26,
+   28,
+   30,
+   32,
+   34,
+   36,
+   38
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「播磨君！　ここに居るなら出てらっしゃい！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504070:0003",
+  "slots": [
+   3,
+   25
+  ],
+  "offset": 60,
+  "jp": "「…………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 77,
+  "jp": "「ここじゃ、ないのかな……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 112,
+  "jp": "「……なんだかわたしってば……\n興奮して手に汗握っちゃってるよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 184,
+  "jp": "「手、拭こ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 205,
+  "jp": "「きゃぁっ！　タオルが！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 236,
+  "jp": "「やだ～、このタオル掛け、取れかけてたんだね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 291,
+  "jp": "「タオルが汚れちゃったよ、もう……あっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 338,
+  "jp": "「大変なもの見つけちゃったよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 377,
+  "jp": "「……こ、こんにちは……\nまたまたご無沙汰しております……体重計さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 455,
+  "jp": "「では、せっかくなので……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 488,
+  "jp": "「どうかどうか、お手柔らかに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504070:001b",
+  "slots": [
+   27
+  ],
+  "offset": 527,
+  "jp": "「ひっ！　な、何これ～～～！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504070:001d",
+  "slots": [
+   29
+  ],
+  "offset": 564,
+  "jp": "「壊れてるんでしょ！？　そうよ！　そうよね？\nそうだと言って～～～！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504070:001f",
+  "slots": [
+   31
+  ],
+  "offset": 638,
+  "jp": "「あっ、カレーよ！\n大量のカレーを食べたのがいけなかったんだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504070:0021",
+  "slots": [
+   33
+  ],
+  "offset": 706,
+  "jp": "「どうしよう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504070:0023",
+  "slots": [
+   35
+  ],
+  "offset": 729,
+  "jp": "「……悩んでもしょうがない！\nとりあえず現実逃避よ！　えっと、今から……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504070:0025",
+  "slots": [
+   37
+  ],
+  "offset": 807,
+  "jp": "「あっ！　そういえば\nわたしは播磨君を捜しているんじゃない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a504070:0027",
+  "slots": [
+   39
+  ],
+  "offset": 873,
+  "jp": "「余計なことしてないで、早く行かなきゃ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

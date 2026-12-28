@@ -1,0 +1,115 @@
+[
+ {
+  "id": "0b510040:0000",
+  "slots": [
+   0,
+   4,
+   8
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「なんか調子狂うな……。\nオメーらしくないっつーか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510040:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   12
+  ],
+  "offset": 69,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 78,
+  "jp": "「私らしくないって、どういう意味よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 121,
+  "jp": "「おっ……！\nやっとオメーらしくなったじゃねーか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 175,
+  "jp": "「なによ……。\n私だって、いつも怒ってるワケじゃないんだから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 241,
+  "jp": "「そうか？\n俺にはいっつも怒ってるじゃねーか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 291,
+  "jp": "「それは、たぶん……\n私を怒らせる何かが、アンタにあるのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 355,
+  "jp": "「でも……もういいわ。\n怒るのにも疲れたし、今日のコトは許してあげる」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

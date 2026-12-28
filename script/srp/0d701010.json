@@ -1,0 +1,465 @@
+[
+ {
+  "id": "0d701010:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "一条との和解",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:0001",
+  "slots": [
+   1,
+   3,
+   9,
+   29,
+   45,
+   55
+  ],
+  "offset": 13,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 24,
+  "jp": "「しかし、まぁ、人騒がせな事件だったな。\n結局、塚本の独り相撲のようなものだったけど」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 114,
+  "jp": "「そう言えば、一条のヤツが\nやたらと突っかかってきたのは、どうしてなんだろう？\nうーん……思い出したら、無性に気になってきたぞっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:0005",
+  "slots": [
+   5,
+   11,
+   15,
+   19,
+   23,
+   27,
+   31,
+   35,
+   39,
+   41,
+   49,
+   53,
+   57,
+   61,
+   65
+  ],
+  "offset": 247,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 256,
+  "jp": "「あ、あの……周防さん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:0007",
+  "slots": [
+   7,
+   13,
+   17,
+   21,
+   25,
+   33,
+   37,
+   43,
+   47,
+   51,
+   59,
+   63
+  ],
+  "offset": 287,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 296,
+  "jp": "「うわっ！　ビックリしたぁ！！\nい、一条じゃねーか。まだトレーニングしてたのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 382,
+  "jp": "「今、ちょうど一条のことを考えていたんだよな。\nすごいタイミングだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 456,
+  "jp": "{T:AD828080}「え……と、ちょっといい？」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 497,
+  "jp": "「何だよ、スパーリングの続きでもやろうってのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 552,
+  "jp": "「い、いえ……その……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 581,
+  "jp": "「違うのか？　じゃあ、何だ……？\nあ、いいバイトでも紹介してくれるとか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 659,
+  "jp": "{T:AE828080}「そうじゃなくって……え～と……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 706,
+  "jp": "「はっきりしろよ……。\nアマレス強いくせに、どうしてそう気弱かなぁ？\nさっきのアンタとは別人みたいだ。\n話がないなら帰るぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 832,
+  "jp": "「ま、待って！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 853,
+  "jp": "「だから、何なんだよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 882,
+  "jp": "「あのぉ………………ご、ごめんなさいっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 927,
+  "jp": "「は？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 940,
+  "jp": "「わ、私、周防さんのこと、誤解してたみたいです。\n海辺で今鳥さんをひどい目に遭わせたのは\n周防さんだとばかり……。\nだから、敵討ちのつもりで……その……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 1096,
+  "jp": "「それで、あたしと果たし合い……{T:AF828080}いや、\nスパーリングをしようと？」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 1174,
+  "jp": "「はい……。\n事情も知らないくせに失礼なことして、\n申し訳ありませんでした！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:0026",
+  "slots": [
+   38,
+   58
+  ],
+  "offset": 1255,
+  "jp": "「……………………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 1280,
+  "jp": "「許して……くれませんよね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:002a",
+  "slots": [
+   42
+  ],
+  "offset": 1315,
+  "jp": "「周防さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:002c",
+  "slots": [
+   44
+  ],
+  "offset": 1336,
+  "jp": "「……………………？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:002e",
+  "slots": [
+   46
+  ],
+  "offset": 1363,
+  "jp": "「んーと、どうも話がつながらねーぞ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:0030",
+  "slots": [
+   48
+  ],
+  "offset": 1410,
+  "jp": "「あのさ、ひとつ訊いてもいいか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:0032",
+  "slots": [
+   50
+  ],
+  "offset": 1449,
+  "jp": "「はい？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:0034",
+  "slots": [
+   52
+  ],
+  "offset": 1464,
+  "jp": "「今鳥なんかのことで、どうして\n一条が熱くなる必要があるんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:0036",
+  "slots": [
+   54
+  ],
+  "offset": 1532,
+  "jp": "「え……そ、それは……その……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:0038",
+  "slots": [
+   56
+  ],
+  "offset": 1569,
+  "jp": "{T:B0828080}「何、赤くなってんだ？　おかしなヤツだな……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:003c",
+  "slots": [
+   60
+  ],
+  "offset": 1628,
+  "jp": "「ま、話したくないなら、いいや！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:003e",
+  "slots": [
+   62
+  ],
+  "offset": 1667,
+  "jp": "「す、すみません……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:0040",
+  "slots": [
+   64
+  ],
+  "offset": 1694,
+  "jp": "「なあ、一条。もう一度、手合わせ願えねーかな？\n今度は純粋にスポーツとして」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d701010:0042",
+  "slots": [
+   66
+  ],
+  "offset": 1774,
+  "jp": "「ええ、喜んで！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

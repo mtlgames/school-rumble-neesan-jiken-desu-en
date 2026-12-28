@@ -1,0 +1,177 @@
+[
+ {
+  "id": "0e110110:0000",
+  "slots": [
+   0,
+   6,
+   12,
+   19,
+   20
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110110:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「どうした、もうおしまいか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110110:0002",
+  "slots": [
+   2,
+   8,
+   14
+  ],
+  "offset": 44,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110110:0003",
+  "slots": [
+   3
+  ],
+  "offset": 53,
+  "jp": "「そっちこそ、腰が退けてるぞ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110110:0004",
+  "slots": [
+   4
+  ],
+  "offset": 90,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110110:0005",
+  "slots": [
+   5
+  ],
+  "offset": 99,
+  "jp": "「あ、あの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110110:0007",
+  "slots": [
+   7
+  ],
+  "offset": 120,
+  "jp": "「待ってな、妹さん。もうすぐ終わるからな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110110:0009",
+  "slots": [
+   9
+  ],
+  "offset": 167,
+  "jp": "「その言葉、きっちりノシを付けて貴様に返す！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110110:000a",
+  "slots": [
+   10,
+   16
+  ],
+  "offset": 218,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110110:000b",
+  "slots": [
+   11
+  ],
+  "offset": 229,
+  "jp": "「ど、どうしよう……二人が争う理由なんてないのに」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110110:000d",
+  "slots": [
+   13
+  ],
+  "offset": 284,
+  "jp": "「行くぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110110:000f",
+  "slots": [
+   15
+  ],
+  "offset": 301,
+  "jp": "「望むところ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110110:0011",
+  "slots": [
+   17
+  ],
+  "offset": 322,
+  "jp": "「早く、止めなくちゃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110110:0012",
+  "slots": [
+   18
+  ],
+  "offset": 353,
+  "jp": "播磨さんを止める\n花井先輩を止める\n二人を止める{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

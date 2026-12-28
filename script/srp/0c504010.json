@@ -1,0 +1,88 @@
+[
+ {
+  "id": "0c504010:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "２階にあがって",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504010:0001",
+  "slots": [
+   1,
+   5
+  ],
+  "offset": 15,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 24,
+  "jp": "「さて……ヒゲはどこかしら……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504010:0003",
+  "slots": [
+   3,
+   7
+  ],
+  "offset": 63,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 74,
+  "jp": "「でも……\n仮に逃げたんだとしてもよ。\n人の家の中に隠れる……？\n逃げるならオモテに行くでしょ、フツー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 180,
+  "jp": "「天満の部屋か……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c504010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 205,
+  "jp": "「こんなとこに\nいるワケないでしょーけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

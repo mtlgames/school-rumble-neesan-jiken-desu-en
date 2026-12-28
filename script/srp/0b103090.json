@@ -1,0 +1,254 @@
+[
+ {
+  "id": "0b103090:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   16
+  ],
+  "offset": 0,
+  "jp": "【女子生徒】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 13,
+  "jp": "「何か用？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103090:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   18,
+   20,
+   24
+  ],
+  "offset": 30,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 39,
+  "jp": "「先ほど、２－Ｃで殺人事件が発生したんですが、\n何か気づいたことはありませんか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 125,
+  "jp": "「ええ？　事件！？　……そう言えば、さっき大声が\n聞こえたけど、あれって２－Ｃだったのかなぁ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 229,
+  "jp": "「大声！？\n本当ですか！？\nどんなことを言ってました！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 290,
+  "jp": "「えーとね、『死んじゃイヤー！』とかなんとかって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 345,
+  "jp": "「……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103090:000c",
+  "slots": [
+   12,
+   22,
+   26
+  ],
+  "offset": 358,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 367,
+  "jp": "「まあ……確かにあれは大声だったな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103090:000f",
+  "slots": [
+   15
+  ],
+  "offset": 408,
+  "jp": "「その前はどう？\nなにか変わったこととかは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103090:0011",
+  "slots": [
+   17
+  ],
+  "offset": 460,
+  "jp": "「別に何も……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103090:0013",
+  "slots": [
+   19
+  ],
+  "offset": 481,
+  "jp": "「そうですか……。\nどうもありがとう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103090:0015",
+  "slots": [
+   21
+  ],
+  "offset": 527,
+  "jp": "「２年の教室は一通り見て回ったけど……、\n特に有力な情報はなかったわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103090:0017",
+  "slots": [
+   23
+  ],
+  "offset": 603,
+  "jp": "「そのようだな……。\nで、これからどうする？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103090:0019",
+  "slots": [
+   25
+  ],
+  "offset": 653,
+  "jp": "「もっと手を広げて聞き込みしましょ！\n校内にはまだたくさんの人がいるはずだもん。\nもちろん付き合ってくれるわよね、\n播磨君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103090:001b",
+  "slots": [
+   27
+  ],
+  "offset": 781,
+  "jp": "「あ、ああ。当たり前だろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103090:001c",
+  "slots": [
+   28,
+   30
+  ],
+  "offset": 812,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103090:001d",
+  "slots": [
+   29
+  ],
+  "offset": 823,
+  "jp": "「天満ちゃん……生き生きしてるな。\nその瞳……いつもの３倍は輝いて見えるぜ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b103090:001f",
+  "slots": [
+   31
+  ],
+  "offset": 907,
+  "jp": "「俺はそんな天満ちゃんと一緒にいられるんだ。\n烏丸に少しは感謝しねぇとな。……少しだけだぜ。\n０．０００１ミリくらいな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

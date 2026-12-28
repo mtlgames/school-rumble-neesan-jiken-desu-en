@@ -1,0 +1,561 @@
+[
+ {
+  "id": "0a401010:0000",
+  "slots": [
+   0,
+   74
+  ],
+  "offset": 0,
+  "jp": "血じゃなくてスパイス",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:0001",
+  "slots": [
+   1,
+   23,
+   27,
+   33,
+   39,
+   43,
+   47,
+   51,
+   55,
+   61,
+   67,
+   71
+  ],
+  "offset": 21,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 30,
+  "jp": "「ねーねーどう思う？\n烏丸君だけじゃなくて今鳥君までさぁ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:0003",
+  "slots": [
+   3,
+   7,
+   11,
+   15,
+   21,
+   49,
+   57
+  ],
+  "offset": 96,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 105,
+  "jp": "「なんか気持ちわりーよなー\n２人とも血まみれなんて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:0005",
+  "slots": [
+   5,
+   9,
+   19,
+   35,
+   53,
+   63
+  ],
+  "offset": 161,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 170,
+  "jp": "「な～によ、美琴ったらしらじらしい。\n今鳥君はアンタがやったんでしょ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 244,
+  "jp": "「はあ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 261,
+  "jp": "「いくらしつこいからって、そこまでやんなく\nたってねぇ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 321,
+  "jp": "「なっ、ちがっ！　あたしはただ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:000d",
+  "slots": [
+   13,
+   17,
+   37,
+   45
+  ],
+  "offset": 362,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 369,
+  "jp": "「かかと落としをお見舞いしただけよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 410,
+  "jp": "「そ、そうだよ！！　……って、高野、見てたのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 465,
+  "jp": "「……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 478,
+  "jp": "「まぁ、百歩ゆずって今鳥君は美琴がやったんじゃない\nとしましょ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 546,
+  "jp": "「ほんとにやってないって！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 579,
+  "jp": "「やっぱ同一犯のしわざかなあ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:0019",
+  "slots": [
+   25,
+   31,
+   41,
+   65,
+   69
+  ],
+  "offset": 618,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 627,
+  "jp": "「姉さん、２つの事件をちゃんと整理してみたら？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 680,
+  "jp": "「そっか！　そうだね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:001d",
+  "slots": [
+   29,
+   59
+  ],
+  "offset": 709,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 720,
+  "jp": "「ナイスサポート、八雲！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 751,
+  "jp": "「共通点とかから何かわからないかな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 796,
+  "jp": "「共通点ね、共通点！　ん～と……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 835,
+  "jp": "「だから２人とも血まみれだったってことでしょ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 888,
+  "jp": "「あー。あれ、血じゃなかったよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 925,
+  "jp": "「ええっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:002a",
+  "slots": [
+   42
+  ],
+  "offset": 944,
+  "jp": "「高野先輩ったら、どうしてそんな大事なことを今まで\n黙って……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:002c",
+  "slots": [
+   44
+  ],
+  "offset": 1012,
+  "jp": "「じゃあ、いったいなんだったの！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:002e",
+  "slots": [
+   46
+  ],
+  "offset": 1053,
+  "jp": "「数種類の特殊なスパイスを溶かしたもの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:0030",
+  "slots": [
+   48
+  ],
+  "offset": 1098,
+  "jp": "「スパイス！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:0032",
+  "slots": [
+   50
+  ],
+  "offset": 1119,
+  "jp": "「なあんだ、ただのスパイスまみれだったってわけか。\nよかったな、塚本」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:0034",
+  "slots": [
+   52
+  ],
+  "offset": 1193,
+  "jp": "「よかった……烏丸君は生きているんだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:0036",
+  "slots": [
+   54
+  ],
+  "offset": 1236,
+  "jp": "「バカバカしい結果だったわね、まったく……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:0038",
+  "slots": [
+   56
+  ],
+  "offset": 1285,
+  "jp": "「バカバカしくないよぉ！\nだってスパイスまみれで倒れてた烏丸君は\nいなくなっちゃったんだから！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:003a",
+  "slots": [
+   58
+  ],
+  "offset": 1384,
+  "jp": "「気がついてどっか行ったんだろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:003c",
+  "slots": [
+   60
+  ],
+  "offset": 1421,
+  "jp": "「スパイスまみれの烏丸君……\nスパイスといえばカレー……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:003e",
+  "slots": [
+   62
+  ],
+  "offset": 1483,
+  "jp": "「わかった！！\nこの事件は、カレーがらみの誘拐事件よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:0040",
+  "slots": [
+   64
+  ],
+  "offset": 1543,
+  "jp": "「どうしても事件にしたいらしいわね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:0042",
+  "slots": [
+   66
+  ],
+  "offset": 1588,
+  "jp": "「姉さん、どういうこと？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:0044",
+  "slots": [
+   68
+  ],
+  "offset": 1619,
+  "jp": "「スパイスといえばカレーでしょ？\nカレーといえば烏丸君！\nだからこれはカレー好きの烏丸君を狙った\n誘拐事件なのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:0046",
+  "slots": [
+   70
+  ],
+  "offset": 1737,
+  "jp": "「よくわからないけど、やっぱり誘拐なのね……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:0048",
+  "slots": [
+   72
+  ],
+  "offset": 1790,
+  "jp": "「カレー好きの烏丸君を狙うことから考えて\n犯人は明らかよ！\nこの事件の犯人は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a401010:0049",
+  "slots": [
+   73
+  ],
+  "offset": 1875,
+  "jp": "犯人はカレーよ！\n犯人はカレー職人よ！{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

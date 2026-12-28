@@ -1,0 +1,176 @@
+[
+ {
+  "id": "0a105030:0000",
+  "slots": [
+   0,
+   4,
+   14
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「烏丸さん、部活はやってないよね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105030:0002",
+  "slots": [
+   2,
+   6,
+   12,
+   16
+  ],
+  "offset": 50,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 59,
+  "jp": "「やってない。だから朝練とかじゃないよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 104,
+  "jp": "「それじゃあ……趣味でウォーキングとか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 149,
+  "jp": "「なるほど、ウォーキングかぁ。\n長い休みでついつい運動不足になりがちだもんね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105030:0008",
+  "slots": [
+   8
+  ],
+  "offset": 231,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 240,
+  "jp": "「でもよ……。\nウォーキングするのに制服姿っておかしくねえか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105030:000a",
+  "slots": [
+   10,
+   18
+  ],
+  "offset": 306,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 313,
+  "jp": "「それに事件の現場は教室だしね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 350,
+  "jp": "「あ、そっか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 373,
+  "jp": "「ごめんね、姉さん、役に立てなくて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 414,
+  "jp": "「気にしないで八雲。\n大丈夫、事件はお姉ちゃんが解決してみせるから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a105030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 486,
+  "jp": "「その意気よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

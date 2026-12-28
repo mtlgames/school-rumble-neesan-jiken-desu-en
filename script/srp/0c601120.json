@@ -1,0 +1,224 @@
+[
+ {
+  "id": "0c601120:0000",
+  "slots": [
+   0,
+   2,
+   12
+  ],
+  "offset": 0,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601120:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「声をかけたら、かえってかわいそう。\n天満がみじめになるだけよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601120:0003",
+  "slots": [
+   3
+  ],
+  "offset": 83,
+  "jp": "「みんなもそう思ってるのかしら……\nだったら私たちが出て行ってあげれば……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601120:0004",
+  "slots": [
+   4,
+   16,
+   22
+  ],
+  "offset": 163,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601120:0005",
+  "slots": [
+   5
+  ],
+  "offset": 172,
+  "jp": "「みんな……天満を一人にしてあげましょう？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601120:0006",
+  "slots": [
+   6
+  ],
+  "offset": 221,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601120:0007",
+  "slots": [
+   7
+  ],
+  "offset": 230,
+  "jp": "「……沢近……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601120:0008",
+  "slots": [
+   8,
+   18
+  ],
+  "offset": 251,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601120:0009",
+  "slots": [
+   9
+  ],
+  "offset": 260,
+  "jp": "「……う……塚本の親友たるお嬢、オメーが\nそう言うんなら……それがいいのかもな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601120:000a",
+  "slots": [
+   10
+  ],
+  "offset": 348,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601120:000b",
+  "slots": [
+   11
+  ],
+  "offset": 357,
+  "jp": "「むう……同意する。\nみんな、委員長の僕に免じて席を外してくれ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601120:000d",
+  "slots": [
+   13
+  ],
+  "offset": 429,
+  "jp": "「……良かった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601120:000e",
+  "slots": [
+   14,
+   20
+  ],
+  "offset": 450,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601120:000f",
+  "slots": [
+   15
+  ],
+  "offset": 459,
+  "jp": "「待って……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601120:0011",
+  "slots": [
+   17
+  ],
+  "offset": 478,
+  "jp": "「え？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601120:0013",
+  "slots": [
+   19
+  ],
+  "offset": 491,
+  "jp": "「うっ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601120:0015",
+  "slots": [
+   21
+  ],
+  "offset": 510,
+  "jp": "「みんなの教室じゃない。\nどうして出て行くの……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c601120:0017",
+  "slots": [
+   23
+  ],
+  "offset": 566,
+  "jp": "「でも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

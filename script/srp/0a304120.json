@@ -1,0 +1,319 @@
+[
+ {
+  "id": "0a304120:0000",
+  "slots": [
+   0,
+   4,
+   10,
+   14,
+   18,
+   22,
+   32,
+   36
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304120:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「晶、そろそろ何とかしないとヤバイんじゃない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304120:0002",
+  "slots": [
+   2,
+   6,
+   26,
+   30
+  ],
+  "offset": 62,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304120:0003",
+  "slots": [
+   3
+  ],
+  "offset": 69,
+  "jp": "「なんとかって？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304120:0005",
+  "slots": [
+   5
+  ],
+  "offset": 92,
+  "jp": "「決まってるでしょ！　逆転するための何かよ！\n作戦とかないの！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304120:0007",
+  "slots": [
+   7
+  ],
+  "offset": 162,
+  "jp": "「そうね…ないことはないけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304120:0008",
+  "slots": [
+   8,
+   12,
+   16,
+   20,
+   24,
+   28,
+   34,
+   38
+  ],
+  "offset": 201,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304120:0009",
+  "slots": [
+   9
+  ],
+  "offset": 210,
+  "jp": "「愛理ちゃん、晶ちゃん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304120:000b",
+  "slots": [
+   11
+  ],
+  "offset": 239,
+  "jp": "「どうしたのよ天満、コートに入って来て」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304120:000d",
+  "slots": [
+   13
+  ],
+  "offset": 284,
+  "jp": "「わたしにいい考えがあるの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304120:000f",
+  "slots": [
+   15
+  ],
+  "offset": 317,
+  "jp": "「いい考え？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304120:0011",
+  "slots": [
+   17
+  ],
+  "offset": 336,
+  "jp": "「美コちゃんたちに勝つ作戦よ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304120:0013",
+  "slots": [
+   19
+  ],
+  "offset": 373,
+  "jp": "「へぇ……聞かせてもらえるかしら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304120:0015",
+  "slots": [
+   21
+  ],
+  "offset": 416,
+  "jp": "「作戦名はズバリ……今鳥君を悩殺！\n乙女のお色気あっは～んうっふ～ん作戦……よ！\n説明するとね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304120:0017",
+  "slots": [
+   23
+  ],
+  "offset": 519,
+  "jp": "「説明しなくてもわかるわよ、色仕掛けで\n今鳥君のミスを誘うってコトね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304120:0019",
+  "slots": [
+   25
+  ],
+  "offset": 593,
+  "jp": "「ぴんぽーん！　これで逆転間違いナシよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304120:001b",
+  "slots": [
+   27
+  ],
+  "offset": 640,
+  "jp": "「却下」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304120:001d",
+  "slots": [
+   29
+  ],
+  "offset": 653,
+  "jp": "「ええ～～っ！　何でよ～～っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304120:001f",
+  "slots": [
+   31
+  ],
+  "offset": 690,
+  "jp": "「今鳥君にとって最大の色気を持った者が\nあっちにいるからよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304120:0021",
+  "slots": [
+   33
+  ],
+  "offset": 754,
+  "jp": "「そうね……美コちん、美コち～んっていうのと\nペアを組んでるからね～～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304120:0023",
+  "slots": [
+   35
+  ],
+  "offset": 830,
+  "jp": "「ハッ！　しまった！　そうだった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304120:0025",
+  "slots": [
+   37
+  ],
+  "offset": 873,
+  "jp": "「さあ、部外者は観客席に戻った戻った」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304120:0027",
+  "slots": [
+   39
+  ],
+  "offset": 916,
+  "jp": "「くぅ～～～～～～っ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304120:0028",
+  "slots": [
+   40
+  ],
+  "offset": 943,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304120:0029",
+  "slots": [
+   41
+  ],
+  "offset": 954,
+  "jp": "「わたしの作戦はあっさりと却下された。\nその後、愛理ちゃんたちはがんばりを見せて、勝敗は\n誰の予測もつかないところまで展開していった……\nくぅ～～わたしっておバカさんなんだから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

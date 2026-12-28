@@ -1,0 +1,165 @@
+[
+ {
+  "id": "0d404210:0000",
+  "slots": [
+   0,
+   6,
+   10,
+   14,
+   19
+  ],
+  "offset": 0,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404210:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「やあぁぁぁぁぁ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404210:0002",
+  "slots": [
+   2,
+   4,
+   8
+  ],
+  "offset": 36,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404210:0003",
+  "slots": [
+   3
+  ],
+  "offset": 45,
+  "jp": "「うわぁぁぁぁ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404210:0005",
+  "slots": [
+   5
+  ],
+  "offset": 70,
+  "jp": "「くそ～！\nこのあたしが投げ技を喰らうとは……不覚！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404210:0007",
+  "slots": [
+   7
+  ],
+  "offset": 130,
+  "jp": "「どうです？　飛行機投げの味は！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404210:0009",
+  "slots": [
+   9
+  ],
+  "offset": 171,
+  "jp": "「分かった、分かった。降参だ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404210:000b",
+  "slots": [
+   11
+  ],
+  "offset": 206,
+  "jp": "「あっさり降参するなんて情けない！\n格闘家として恥ずかしくないんですか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404210:000c",
+  "slots": [
+   12,
+   16
+  ],
+  "offset": 286,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404210:000d",
+  "slots": [
+   13
+  ],
+  "offset": 297,
+  "jp": "「おいおい、まだやる気なのか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404210:000f",
+  "slots": [
+   15
+  ],
+  "offset": 336,
+  "jp": "「まだまだ、です！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404210:0011",
+  "slots": [
+   17
+  ],
+  "offset": 363,
+  "jp": "「いい加減にしてくれよーーーっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404210:0012",
+  "slots": [
+   18
+  ],
+  "offset": 400,
+  "jp": "攻撃をかわす\n攻撃をかわしきれない{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

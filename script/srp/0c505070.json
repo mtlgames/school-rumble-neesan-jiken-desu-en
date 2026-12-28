@@ -1,0 +1,187 @@
+[
+ {
+  "id": "0c505070:0000",
+  "slots": [
+   0,
+   10,
+   18
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「私、床を拭くわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505070:0002",
+  "slots": [
+   2,
+   8
+  ],
+  "offset": 34,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 41,
+  "jp": "「……そんなムリしなくても」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505070:0004",
+  "slots": [
+   4,
+   12,
+   16
+  ],
+  "offset": 74,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 83,
+  "jp": "「そーだよ、ちょっと落ち着け。\n何かいつもと違うぞ、沢近？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505070:0006",
+  "slots": [
+   6
+  ],
+  "offset": 147,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 158,
+  "jp": "「だって……私が床を\n汚したようなものだから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 212,
+  "jp": "「八雲が、掃除の準備をしてくれたわ。\nどうしてもと言うなら、私たちと一緒に」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 292,
+  "jp": "「ありがと……そうさせて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 323,
+  "jp": "「しかしホント……顔色悪いぞ？\nあんまり見たくねーもんを見ちまったんだから、\nしょーがねぇけど」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505070:000e",
+  "slots": [
+   14
+  ],
+  "offset": 422,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 431,
+  "jp": "「花井君たちが播磨君のこと、\n居間に運んでくれたよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 489,
+  "jp": "「よし、早いとこ拭いちまおう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 526,
+  "jp": "「ええ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

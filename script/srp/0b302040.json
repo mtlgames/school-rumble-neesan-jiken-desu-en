@@ -1,0 +1,89 @@
+[
+ {
+  "id": "0b302040:0000",
+  "slots": [
+   0,
+   2,
+   4
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「泳いであそこまで行ったら間に合わねぇ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 58,
+  "jp": "「こうなれば、イチかバチか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 95,
+  "jp": "「播拳蹴！！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302040:0006",
+  "slots": [
+   6,
+   8
+  ],
+  "offset": 116,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 127,
+  "jp": "「よっしゃ！\n播拳蹴の起こした波が、\nいい具合に天満ちゃんを浜辺に運んでるぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b302040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 210,
+  "jp": "「さーて、俺もあそこに向かうとするか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

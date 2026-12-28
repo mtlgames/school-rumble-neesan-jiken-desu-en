@@ -1,0 +1,276 @@
+[
+ {
+  "id": "0c505030:0000",
+  "slots": [
+   0,
+   4
+  ],
+  "offset": 0,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「……こ、ここはゴマかすしか……\nでも、どうやって？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505030:0002",
+  "slots": [
+   2,
+   8,
+   24,
+   28
+  ],
+  "offset": 69,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 78,
+  "jp": "「う～ん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 97,
+  "jp": "「……はッ！　こ、これだわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505030:0006",
+  "slots": [
+   6,
+   14,
+   18,
+   26
+  ],
+  "offset": 132,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 141,
+  "jp": "「私、推理できましたー！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 172,
+  "jp": "「え゛っ！？　わたしが推理する前に！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505030:000a",
+  "slots": [
+   10
+  ],
+  "offset": 217,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 226,
+  "jp": "「先を越されたね、姉さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505030:000c",
+  "slots": [
+   12,
+   20,
+   30
+  ],
+  "offset": 261,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 270,
+  "jp": "「興味深いな。ぜひ聞かせてくれ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 307,
+  "jp": "「えっと～……播磨君は\n道に迷ったんじゃないかしら？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505030:0010",
+  "slots": [
+   16,
+   22
+  ],
+  "offset": 365,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 374,
+  "jp": "「何だァ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 393,
+  "jp": "「普通なら迷ったりしないと思うんだけど、\nさっき居間で見た播磨君って、\n少しボーッとしてたの。\n何かショックを受けたみたいに！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 523,
+  "jp": "「む～……そーだったか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 554,
+  "jp": "「いやー……でも言われてみると……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505030:0019",
+  "slots": [
+   25
+  ],
+  "offset": 595,
+  "jp": "「でも、どーして……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505030:001b",
+  "slots": [
+   27
+  ],
+  "offset": 622,
+  "jp": "「どうして血を流してるか……それは、\nつまずいて転んでタンスで頭を打ったのよ！\n人のお家って、何でもないのに歩きにくく\n感じるコトってあるでしょ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505030:001d",
+  "slots": [
+   29
+  ],
+  "offset": 772,
+  "jp": "「……そーだよね。\nよく廊下で滑りそーになったりするもんね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505030:001f",
+  "slots": [
+   31
+  ],
+  "offset": 838,
+  "jp": "「……それにしては血が多いな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

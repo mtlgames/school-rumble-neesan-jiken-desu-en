@@ -1,0 +1,299 @@
+[
+ {
+  "id": "0a501060:0000",
+  "slots": [
+   0,
+   12,
+   14,
+   16,
+   22,
+   24,
+   36
+  ],
+  "offset": 0,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「烏丸君に頼りきりだなんて、そんなことでは\n乙女が廃る！　わたしも一緒に戦います！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501060:0002",
+  "slots": [
+   2,
+   4,
+   6,
+   8,
+   10,
+   18,
+   20,
+   26,
+   28,
+   30,
+   34,
+   42
+  ],
+  "offset": 99,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 108,
+  "jp": "「烏丸君！　わたしも一緒にカレー食べるよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 157,
+  "jp": "「よお～し！　いくらでも来なさい、カレーライス！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501060:0007",
+  "slots": [
+   7,
+   21
+  ],
+  "offset": 212,
+  "jp": "「いっただっきま～す！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 241,
+  "jp": "「……んんっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 264,
+  "jp": "「これは……\nお……おいしーーー！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 306,
+  "jp": "「なに、この味！　この世のものとは思えない！\nまるで夢のような……夢のような味……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 394,
+  "jp": "「これならいくらでも食べられるかも！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 437,
+  "jp": "「……あれ？　もしかして最初から逃げないで食べれば\nよかったのかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 511,
+  "jp": "「ハイ！　１つ目ごちそうさま！\n次の皿、カモン！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 565,
+  "jp": "「……それにしても烏丸君、\n食べるの速い！　速すぎる！！\nわたしが１皿食べる間に１０皿くらい食べてる！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501060:0019",
+  "slots": [
+   25
+  ],
+  "offset": 672,
+  "jp": "「だめだ……これじゃ、わたし\nちっとも役に立ってないよ……\nがんばれ天満！　もっともっと食べるのよ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501060:001b",
+  "slots": [
+   27,
+   31
+  ],
+  "offset": 779,
+  "jp": "「ごちそうさま！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501060:001d",
+  "slots": [
+   29
+  ],
+  "offset": 802,
+  "jp": "「いただきます！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501060:0020",
+  "slots": [
+   32,
+   38,
+   40
+  ],
+  "offset": 825,
+  "jp": "【烏丸】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501060:0021",
+  "slots": [
+   33
+  ],
+  "offset": 834,
+  "jp": "「おいしい？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501060:0023",
+  "slots": [
+   35
+  ],
+  "offset": 853,
+  "jp": "「う……うん、おいしい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501060:0025",
+  "slots": [
+   37
+  ],
+  "offset": 884,
+  "jp": "「おいしいけど苦しい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501060:0027",
+  "slots": [
+   39
+  ],
+  "offset": 915,
+  "jp": "「よかった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501060:0029",
+  "slots": [
+   41
+  ],
+  "offset": 932,
+  "jp": "「じゃあ、もっといっぱい作らなきゃ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501060:002b",
+  "slots": [
+   43
+  ],
+  "offset": 973,
+  "jp": "「え？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,76 @@
+[
+ {
+  "id": "0b507090:0000",
+  "slots": [
+   0,
+   6
+  ],
+  "offset": 0,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「あの、播磨さん……\nやっぱり、姉さんたちを追うんですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507090:0002",
+  "slots": [
+   2,
+   4
+  ],
+  "offset": 73,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 82,
+  "jp": "「ああ、これでも塚本の助手だからな。\n最後まで面倒は見ねぇと」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 148,
+  "jp": "「じゃ、行ってくるぜ。\n何かあったら、携帯に連絡するからな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b507090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 212,
+  "jp": "「はい……くれぐれもお気を付けて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

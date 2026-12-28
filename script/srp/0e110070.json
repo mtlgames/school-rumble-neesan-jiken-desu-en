@@ -1,0 +1,528 @@
+[
+ {
+  "id": "0e110070:0000",
+  "slots": [
+   0,
+   6,
+   10,
+   16,
+   20,
+   26,
+   30,
+   38,
+   42,
+   46,
+   50,
+   60,
+   64,
+   70,
+   73,
+   74
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「じゃあ、俺はこれで失礼するぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:0002",
+  "slots": [
+   2
+  ],
+  "offset": 46,
+  "jp": "【？？？】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 57,
+  "jp": "「──待てぇぇぇぇ──いっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:0004",
+  "slots": [
+   4,
+   8,
+   14,
+   24,
+   48,
+   54,
+   58
+  ],
+  "offset": 94,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 103,
+  "jp": "「……えっ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 122,
+  "jp": "「！？　て、てめぇは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:0009",
+  "slots": [
+   9,
+   37
+  ],
+  "offset": 153,
+  "jp": "「は、花井先輩……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 178,
+  "jp": "「メガネじゃねぇか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:000c",
+  "slots": [
+   12,
+   18,
+   22,
+   28,
+   32,
+   34,
+   40,
+   44,
+   52,
+   56,
+   62,
+   68
+  ],
+  "offset": 203,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 212,
+  "jp": "「今すぐ八雲君から離れろ……この、不埒者！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 263,
+  "jp": "「ふ、ふらちもの……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 292,
+  "jp": "「あん……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 311,
+  "jp": "「播磨！　貴様、八雲君に何をした！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 354,
+  "jp": "「何にもしてねぇよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 379,
+  "jp": "「ウソつけ！　貴様が今、八雲君にハレンチな行為を\nしようとしていたのを、僕はこの眼で確かに見た！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 483,
+  "jp": "「は、はれんち……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:001b",
+  "slots": [
+   27
+  ],
+  "offset": 508,
+  "jp": "「あんだと……！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:001d",
+  "slots": [
+   29
+  ],
+  "offset": 533,
+  "jp": "「今貴様はここで、無理矢理八雲君に、その……み、\nみだらな行為を……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:001f",
+  "slots": [
+   31
+  ],
+  "offset": 607,
+  "jp": "「バ、バカ！　どこをどう見たらそうなるんだ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:0021",
+  "slots": [
+   33
+  ],
+  "offset": 660,
+  "jp": "「とにかく！　今ここでこの花井春樹が、貴様の捻じ\n曲がった根性を正してやる！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:0023",
+  "slots": [
+   35
+  ],
+  "offset": 742,
+  "jp": "「いざ、尋常に勝負しろ──！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:0024",
+  "slots": [
+   36,
+   66
+  ],
+  "offset": 779,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:0027",
+  "slots": [
+   39
+  ],
+  "offset": 790,
+  "jp": "「いい加減にしろよ、メガネ。言いがかりもはなはだ\nしいって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:0029",
+  "slots": [
+   41
+  ],
+  "offset": 858,
+  "jp": "「とぅああああ──っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:002b",
+  "slots": [
+   43
+  ],
+  "offset": 889,
+  "jp": "「ちっ──！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:002d",
+  "slots": [
+   45
+  ],
+  "offset": 910,
+  "jp": "「ほう。僕の組み手をかわすとは……やはりウワサ以\n上の身体能力だな、播磨」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:002f",
+  "slots": [
+   47
+  ],
+  "offset": 988,
+  "jp": "「ふん。お前たちと違ってこちとら実戦で鍛えている\nんだよ、実戦っていう修羅場でな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:0031",
+  "slots": [
+   49
+  ],
+  "offset": 1074,
+  "jp": "「は、播磨さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:0033",
+  "slots": [
+   51
+  ],
+  "offset": 1099,
+  "jp": "「下がっていな、妹さん。あんたを巻き込むワケには\nいかないからな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1169,
+  "jp": "「馴れ馴れしく八雲君に話しかけるな！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1214,
+  "jp": "「ち、違うんです花井先輩、これは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1257,
+  "jp": "「話はあとでゆっくり聞くよ、八雲君。すぐに片付く\nから、ほんの少し待っていてくれたまえ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:003b",
+  "slots": [
+   59
+  ],
+  "offset": 1351,
+  "jp": "「は、播磨さんも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:003d",
+  "slots": [
+   61
+  ],
+  "offset": 1378,
+  "jp": "「悪ぃな。どんな事情があるにせよ、売られたケンカ\nは買わなくちゃ気が済まない性分なんだよ、俺ぁ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:003f",
+  "slots": [
+   63
+  ],
+  "offset": 1478,
+  "jp": "「いくぞ……播磨ぁぁぁっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:0041",
+  "slots": [
+   65
+  ],
+  "offset": 1511,
+  "jp": "「おう、どっからでも掛かって来いや、\nメガネぇぇぇ──っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:0043",
+  "slots": [
+   67
+  ],
+  "offset": 1575,
+  "jp": "「や、やめて──」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:0045",
+  "slots": [
+   69
+  ],
+  "offset": 1598,
+  "jp": "「とうりゃああああああ──っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:0047",
+  "slots": [
+   71
+  ],
+  "offset": 1637,
+  "jp": "「ぬぅおおおおおおおお──っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e110070:0048",
+  "slots": [
+   72
+  ],
+  "offset": 1676,
+  "jp": "播磨さんに声をかける\n花井先輩に声をかける\n声が出なかった{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

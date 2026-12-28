@@ -1,0 +1,128 @@
+[
+ {
+  "id": "0a109030:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「死体が忽然と姿を消すなんて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109030:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14
+  ],
+  "offset": 48,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 57,
+  "jp": "「死体は独りでに消えたりしないぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 96,
+  "jp": "「ということは、やっぱり誰かが烏丸君の亡骸を隠した\nってことになるよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 172,
+  "jp": "「ああ、おそらく犯人だろうな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 207,
+  "jp": "「犯人は校内にいたのね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 236,
+  "jp": "「俺達が聞き込みをしている隙に現場に舞い戻ってくる\nなんざ、いい度胸してるぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 318,
+  "jp": "「事件はまだ続いていたのね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a109030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 355,
+  "jp": "「問題は何のために死体を隠したか、だな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

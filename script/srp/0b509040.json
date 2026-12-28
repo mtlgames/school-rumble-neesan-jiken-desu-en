@@ -1,0 +1,141 @@
+[
+ {
+  "id": "0b509040:0000",
+  "slots": [
+   0,
+   2,
+   14,
+   16
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「ここは捜索の基本、聞き込みだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 48,
+  "jp": "「おっ、ちょうどいいトコロに、\n気の弱そうな中坊が……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509040:0004",
+  "slots": [
+   4,
+   6,
+   8,
+   10,
+   12
+  ],
+  "offset": 108,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 117,
+  "jp": "「おい、ちょっといいか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 148,
+  "jp": "「違う違う……カツアゲじゃねえよ！\nそんなビビんなって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 208,
+  "jp": "「って、逃げんじゃねぇぞ、コラァ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 249,
+  "jp": "「あ……\n街ゆくみなさん、驚かせちゃってスンマセン。\nボク、見た目は怖いけど、心は少年なんスよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 350,
+  "jp": "「なぜ俺の周りから人が消える……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 391,
+  "jp": "「クソ……声を掛ける相手を間違えたか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 436,
+  "jp": "「どうする……？\n次はお年寄りにターゲットを絞って……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

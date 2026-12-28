@@ -1,0 +1,237 @@
+[
+ {
+  "id": "0c510060:0000",
+  "slots": [
+   0,
+   8,
+   14,
+   20
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ちょっとみんな！　落ち着くのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510060:0002",
+  "slots": [
+   2
+  ],
+  "offset": 50,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 59,
+  "jp": "「うえ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510060:0004",
+  "slots": [
+   4
+  ],
+  "offset": 74,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 83,
+  "jp": "「ん……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510060:0006",
+  "slots": [
+   6,
+   12,
+   16,
+   22
+  ],
+  "offset": 100,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 109,
+  "jp": "「ナンだ……俺はいつも冷静だぜ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 148,
+  "jp": "「どこがよ！　まず言いたいのは、\n花井君が生きてるってコトなの！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510060:000a",
+  "slots": [
+   10,
+   18
+  ],
+  "offset": 218,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 227,
+  "jp": "「あっ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 244,
+  "jp": "「ん？　……だろーな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 271,
+  "jp": "「な、なによ……二人とも知ってたの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 314,
+  "jp": "「っつーか……\n最初ッから死んだとは思ってねーよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 368,
+  "jp": "「……あの……私もです」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 397,
+  "jp": "「ああ……そう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 422,
+  "jp": "「あの真っ赤な血のよーなのはスパイスだろ？\n烏丸の時と同じ色してやがんぜ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510060:0018",
+  "slots": [
+   24
+  ],
+  "offset": 504,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510060:0019",
+  "slots": [
+   25
+  ],
+  "offset": 515,
+  "jp": "「そーならそーと早く言いなさいよ。\nまぎらわしーコトばっか言って～。\n大声出して損したわ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

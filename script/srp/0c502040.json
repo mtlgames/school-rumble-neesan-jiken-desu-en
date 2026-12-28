@@ -1,0 +1,191 @@
+[
+ {
+  "id": "0c502040:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   16,
+   20
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「そうね。だから、すぐ傘を買ったわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502040:0002",
+  "slots": [
+   2,
+   14
+  ],
+  "offset": 50,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 59,
+  "jp": "「雨が降ってる時は傘が値上がりするのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 104,
+  "jp": "「値上がり？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502040:0006",
+  "slots": [
+   6,
+   10,
+   18,
+   22
+  ],
+  "offset": 123,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 132,
+  "jp": "「そーそー。要するにな。\n沢近みてーに傘を持ってない人は、\nさっきみたいな夕立は困るだろ？\nすぐにでも傘が欲しくなるワケだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 258,
+  "jp": "「確かにね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 275,
+  "jp": "「いつもは売れない１００円の傘が、\n２００円、３００円でもバンバン売れるって、\nそーゆー理屈」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 372,
+  "jp": "「あ～、なるほどね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 397,
+  "jp": "「愛理ちゃん、気付かなかったの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 436,
+  "jp": "「値段なんて気にしてなかったもの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 475,
+  "jp": "「ははっ。沢近らしーな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 504,
+  "jp": "「そ……それより、お店の人が\nクレジットカードの扱い方も知らなくって\nそっちの方が困ったわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 601,
+  "jp": "「傘もカードでお買い物か……すげぇ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

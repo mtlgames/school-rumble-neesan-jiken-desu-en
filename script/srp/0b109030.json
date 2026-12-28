@@ -1,0 +1,152 @@
+[
+ {
+  "id": "0b109030:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   14
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「てことは、事件は迷宮入りってことか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109030:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   12
+  ],
+  "offset": 54,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 63,
+  "jp": "「！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 74,
+  "jp": "「そうだろ？\n肝心かなめの死体は消えちまったんだから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 132,
+  "jp": "「そんな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 151,
+  "jp": "「女子高生探偵・塚本天満の力を持ってしても、\n解けない謎……か」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 219,
+  "jp": "「播磨君……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 238,
+  "jp": "「……知らなかった？\nわたしに解けない謎はないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 292,
+  "jp": "「！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109030:0010",
+  "slots": [
+   16
+  ],
+  "offset": 305,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b109030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 316,
+  "jp": "「な、なんだ、そのふてぶてしいまでの自信は？\nつい今までパニクってたくせに……！\nしかも、さっきまで落ち込んでたくせに……。\nだが、そんなキミもステキだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

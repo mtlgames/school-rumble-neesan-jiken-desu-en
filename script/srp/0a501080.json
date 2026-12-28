@@ -1,0 +1,273 @@
+[
+ {
+  "id": "0a501080:0000",
+  "slots": [
+   0,
+   4,
+   12,
+   16,
+   18,
+   28,
+   36,
+   39
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「か、烏丸君！　もう作んなくていいよ！\nだってこんなにたくさんカレーが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501080:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   20,
+   22,
+   24,
+   26,
+   30,
+   32,
+   34
+  ],
+  "offset": 89,
+  "jp": "【烏丸】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 98,
+  "jp": "「２人で食べたらすぐなくなるよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 135,
+  "jp": "「でも！　わたしそんなにたくさんは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 180,
+  "jp": "「遠慮しないで」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501080:0008",
+  "slots": [
+   8
+  ],
+  "offset": 201,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 212,
+  "jp": "「遠慮じゃなくて……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 239,
+  "jp": "「いただきます」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 260,
+  "jp": "「え？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 273,
+  "jp": "「いらっしゃいませ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501080:0011",
+  "slots": [
+   17
+  ],
+  "offset": 298,
+  "jp": "「……ええっ！？　烏丸君が２人！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501080:0013",
+  "slots": [
+   19
+  ],
+  "offset": 339,
+  "jp": "「食べる烏丸君と、作る烏丸君……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501080:0015",
+  "slots": [
+   21
+  ],
+  "offset": 380,
+  "jp": "「いっぱい食べて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501080:0017",
+  "slots": [
+   23
+  ],
+  "offset": 403,
+  "jp": "「早く食べないと」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501080:0019",
+  "slots": [
+   25
+  ],
+  "offset": 426,
+  "jp": "「たくさん作るから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501080:001b",
+  "slots": [
+   27
+  ],
+  "offset": 451,
+  "jp": "「間に合わないよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501080:001d",
+  "slots": [
+   29
+  ],
+  "offset": 474,
+  "jp": "「ちょ、ちょっと待っ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501080:001f",
+  "slots": [
+   31,
+   33,
+   35
+  ],
+  "offset": 505,
+  "jp": "「早く」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501080:0025",
+  "slots": [
+   37
+  ],
+  "offset": 518,
+  "jp": "「い、い……いやあぁぁぁ～～～～～～！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a501080:0026",
+  "slots": [
+   38
+  ],
+  "offset": 565,
+  "jp": "播磨君の声が聞こえてくる\n八雲の声が聞こえてくる{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

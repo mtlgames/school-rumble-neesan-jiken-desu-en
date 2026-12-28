@@ -1,0 +1,382 @@
+[
+ {
+  "id": "0c204010:0000",
+  "slots": [
+   0,
+   48,
+   49
+  ],
+  "offset": 0,
+  "jp": "夏のＹＡＧＡＭＩ銀座で",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204010:0001",
+  "slots": [
+   1,
+   7,
+   11,
+   15,
+   23,
+   35
+  ],
+  "offset": 23,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 32,
+  "jp": "「とうちゃーーく！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204010:0003",
+  "slots": [
+   3,
+   19,
+   29,
+   33,
+   37,
+   41
+  ],
+  "offset": 57,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 64,
+  "jp": "「にぎやかね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204010:0005",
+  "slots": [
+   5,
+   13,
+   21,
+   27,
+   39
+  ],
+  "offset": 83,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 92,
+  "jp": "「うまそーな匂い。腹へってきたな～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 133,
+  "jp": "「愛理ちゃんは、どの辺で烏丸君を見たの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204010:0009",
+  "slots": [
+   9,
+   25,
+   31,
+   45
+  ],
+  "offset": 180,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 189,
+  "jp": "「ちょうど、この辺りよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 218,
+  "jp": "「こ、ここで！？　でも、いないよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 259,
+  "jp": "「あたりめーだろ……。\nだいたい、まだＹＡＧＡＭＩ銀座に\nいるとは限らねーしな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 342,
+  "jp": "「だけど～、歩き回れるはずがないよ～！\n死んでるんだもーん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204010:0011",
+  "slots": [
+   17,
+   43
+  ],
+  "offset": 408,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 419,
+  "jp": "「天満ったら、そうとう混乱してるわね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 466,
+  "jp": "「ま、どっちにしても……\nまずは手分けして聞き込みね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 524,
+  "jp": "「セオリー通りっちゃあセオリー通りだけど\nうん。それでいーんじゃねーの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 602,
+  "jp": "「わたしも賛成！　愛理ちゃんは？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 641,
+  "jp": "「そうね。そうしましょ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 670,
+  "jp": "「よし。\nきれいに意見が一致したとこで\n分担を決めよーか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 733,
+  "jp": "「この界隈を区切るとすると……\nだいたい３つに分ければ効率的かと」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 803,
+  "jp": "「と言うと？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 822,
+  "jp": "「ＹＡＧＡＭＩ銀座一帯、\n住宅街、それに学校の周辺」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 878,
+  "jp": "「なるほどー。でも人数と合わないよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 921,
+  "jp": "「住宅街は広いから、二人で回る方がいいわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 968,
+  "jp": "「だな。んじゃー、\n次はそれぞれの担当だけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204010:002a",
+  "slots": [
+   42
+  ],
+  "offset": 1022,
+  "jp": "「愛理はどうすればいいと思う？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204010:002c",
+  "slots": [
+   44
+  ],
+  "offset": 1059,
+  "jp": "「えっ……私が提案していいのかしら。\nそれとも……任せちゃった方が……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204010:002e",
+  "slots": [
+   46
+  ],
+  "offset": 1135,
+  "jp": "「んー……そうね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c204010:002f",
+  "slots": [
+   47
+  ],
+  "offset": 1158,
+  "jp": "振り分けを提案する\n晶に任せる\nためしに天満に任せる{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

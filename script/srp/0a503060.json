@@ -1,0 +1,280 @@
+[
+ {
+  "id": "0a503060:0000",
+  "slots": [
+   0,
+   10,
+   14,
+   16,
+   20,
+   22,
+   24,
+   28,
+   30,
+   32,
+   34
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「どうも変なのは、今鳥君の事件なのよね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503060:0002",
+  "slots": [
+   2,
+   6,
+   26
+  ],
+  "offset": 56,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 65,
+  "jp": "「え～？　オレの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503060:0004",
+  "slots": [
+   4
+  ],
+  "offset": 90,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 99,
+  "jp": "「美琴がかかと落としお見舞いしたやつね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 146,
+  "jp": "「美コちんたら乱暴なんだもんな～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503060:0008",
+  "slots": [
+   8,
+   12,
+   18
+  ],
+  "offset": 185,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 194,
+  "jp": "「だからそれはぁ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 221,
+  "jp": "「そう、美コちゃんは今鳥君を気絶させたかも\nしれないものの、その後のスパイスまみれの状態は、\nわたしたちと一緒に発見するまで知らなかった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 366,
+  "jp": "「そうだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 383,
+  "jp": "「要するに、問題はそこなのよ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 424,
+  "jp": "「美コちゃんがやったのは\nかかと落としだけだったとして……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 488,
+  "jp": "「ほんとだからなっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 515,
+  "jp": "「誰が今鳥君をスパイスまみれにしたのか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 562,
+  "jp": "「しかも、それは烏丸君が倒れていた状況と\nまるで同じ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503060:0019",
+  "slots": [
+   25
+  ],
+  "offset": 622,
+  "jp": "「これが単なる偶然なのだとしたら、\nわたしは必然の意味を\n問い直さなくてはならなくなってしまうわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503060:001b",
+  "slots": [
+   27
+  ],
+  "offset": 725,
+  "jp": "「何言ってんだ～？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503060:001d",
+  "slots": [
+   29
+  ],
+  "offset": 750,
+  "jp": "「う～ん、自分でもよくわかんなくなっちゃったよ…\nえっと結局何が言いたいかというと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503060:001f",
+  "slots": [
+   31
+  ],
+  "offset": 842,
+  "jp": "「犯人は同一犯に間違いないってことよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503060:0021",
+  "slots": [
+   33
+  ],
+  "offset": 887,
+  "jp": "「見えてきたわよ、犯人像！\n犯人は烏丸君の事件の状況を知り、かつ、\nわたしたちと一緒に海に来ていた人！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a503060:0023",
+  "slots": [
+   35
+  ],
+  "offset": 994,
+  "jp": "「つまり……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

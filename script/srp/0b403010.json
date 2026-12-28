@@ -1,0 +1,243 @@
+[
+ {
+  "id": "0b403010:0000",
+  "slots": [
+   0,
+   30,
+   31
+  ],
+  "offset": 0,
+  "jp": "明るい要素？",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403010:0001",
+  "slots": [
+   1,
+   3,
+   5,
+   21,
+   23,
+   25,
+   27
+  ],
+  "offset": 13,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 24,
+  "jp": "「明るい要素ってもなぁ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 57,
+  "jp": "「これには、俺の気持ちが込められてるんだ……。\nそんな話になるワケないだろ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 139,
+  "jp": "「っても、俺が目指してるのはプロだ。\n編集さんの要求に、対応できるようにならねぇと」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403010:0007",
+  "slots": [
+   7,
+   11,
+   13,
+   19
+  ],
+  "offset": 227,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 236,
+  "jp": "「明るい要素……明るい要素……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403010:0009",
+  "slots": [
+   9,
+   15,
+   17
+  ],
+  "offset": 273,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 282,
+  "jp": "「えっ、烏丸君のコト……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 315,
+  "jp": "「ああ……。\nどうしてアイツのために、\nあんな一生懸命になれるのかなって、な……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 400,
+  "jp": "「もし……あれだ……。\nアイツのコトが好きなら、応援……するぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 468,
+  "jp": "「イヤだなぁ、播磨君。\n烏丸君は、わたしのお父さんだよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 530,
+  "jp": "「見た目は若いんだけど、体は無理が利かなくてねぇ。\nホント、いつも心配なんだよ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 616,
+  "jp": "「な～んだ、俺の勘違いってヤツ？\nハッハッハ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 672,
+  "jp": "「ンな展開があるか～～～っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 709,
+  "jp": "「俺が描きたいのは、シュール系じゃねぇ！\n本格ラブストーリーだ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 779,
+  "jp": "「はぁ……。\n己の引き出しのなさに、マジでヘコむぜ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 839,
+  "jp": "「こういうときは……\n第三者の意見を聞くのが一番だよな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403010:001d",
+  "slots": [
+   29
+  ],
+  "offset": 899,
+  "jp": "天満ちゃんの妹さん\nお姉さん\n絃子{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

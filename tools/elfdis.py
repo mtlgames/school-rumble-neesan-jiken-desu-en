@@ -8,20 +8,19 @@ import struct
 import sys
 from pathlib import Path
 
-from capstone import CS_ARCH_MIPS, CS_MODE_LITTLE_ENDIAN, CS_MODE_MIPS32, Cs
-
 BOOT = Path(__file__).resolve().parents[1] / "work/disc/PSP_GAME/SYSDIR/BOOT.BIN"
 
 
 class Elf:
-    def __init__(self, path=BOOT):
-        d = self.d = path.read_bytes()
+    def __init__(self, path=BOOT, *, data=None):
+        d = self.d = path.read_bytes() if data is None else data
         phoff, shoff = struct.unpack_from("<II", d, 28)
         phent, phnum, shent, shnum, stx = struct.unpack_from("<HHHHH", d, 42)
         self.seg = [struct.unpack_from("<8I", d, phoff + i * phent) for i in range(phnum)]
         self.sec = [struct.unpack_from("<10I", d, shoff + i * shent) for i in range(shnum)]
         names = self.sec[stx][4]
         self.sec = {d[names + s[0]:d.index(b"\0", names + s[0])].decode(): s for s in self.sec}
+        self.low_only = set()
         self.refs = self._relocs()
 
     def off(self, va):
@@ -65,7 +64,9 @@ class Elf:
                     for hsite, hw in hi:
                         refs[hsite] = refs[site] = (base + ((hw & 0xFFFF) << 16) + lo) & 0xFFFFFFFF
                     if not hi:
-                        refs[site] = (base + lo) & 0xFFFFFFFF
+                        # Reused high register. Assuming zero turns BSS accesses into
+                        # spurious string references in the middle of .data.
+                        self.low_only.add(site)
                     hi = []
         return refs
 
@@ -84,6 +85,8 @@ class Elf:
         return t if all(c.isprintable() or c == "\n" for c in t) else None
 
     def dis(self, va, count=60):
+        from capstone import CS_ARCH_MIPS, CS_MODE_LITTLE_ENDIAN, CS_MODE_MIPS32, Cs
+
         md = Cs(CS_ARCH_MIPS, CS_MODE_MIPS32 | CS_MODE_LITTLE_ENDIAN)
         for a in range(va, va + 4 * count, 4):
             o = self.off(a)
@@ -93,6 +96,8 @@ class Elf:
                 t = self.refs[a]
                 s = self.cstr(t)
                 text += f"    ; {t:#x}" + (f" {s!r}" if s else "")
+            elif a in self.low_only:
+                text += "    ; LO16 (shared high register)"
             print(f"{a:06x}: {text}")
 
 

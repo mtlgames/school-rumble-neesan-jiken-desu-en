@@ -1,0 +1,204 @@
+[
+ {
+  "id": "0b110080:0000",
+  "slots": [
+   0,
+   6,
+   10,
+   14,
+   22
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「うるせーな、誤解だ！\nただの事故に、そう目くじらたてるんじゃねーよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110080:0002",
+  "slots": [
+   2,
+   8,
+   12,
+   16,
+   20
+  ],
+  "offset": 83,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 92,
+  "jp": "「とぼけるな！\nただの事故で、\nあ、あんな……あんな破廉恥な体勢になるわけがない！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110080:0004",
+  "slots": [
+   4,
+   18,
+   24
+  ],
+  "offset": 179,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 188,
+  "jp": "「あ、あの、でも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 215,
+  "jp": "「なっちまったんだから、仕方ねーだろーが！\n偶然だ、偶然！\n分かったらごちゃごちゃ言ってねーで、そこを退け！\n俺は今、急いでんだからよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 355,
+  "jp": "「通すわけにはいかない。\n八雲君に土下座して詫びるまでな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 419,
+  "jp": "「はぁ？\nなんで謝んなきゃいけねーんだよ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 467,
+  "jp": "「そうでなきゃ、僕の気持ちが済まないからだ！\n嫁入り前の大事な身体に狼藉を働いたんだからな！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 565,
+  "jp": "「フン……やなこった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110080:0011",
+  "slots": [
+   17
+  ],
+  "offset": 592,
+  "jp": "「――ならば、力ずくで謝らせてやる」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110080:0013",
+  "slots": [
+   19
+  ],
+  "offset": 633,
+  "jp": "「あの、私、別に……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110080:0015",
+  "slots": [
+   21
+  ],
+  "offset": 660,
+  "jp": "「八雲君！　君は下がっていたまえ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110080:0017",
+  "slots": [
+   23
+  ],
+  "offset": 701,
+  "jp": "「……そうしとけ。\n不本意だが、相手してやらねーと\nコイツの気が済まねぇらしいからな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110080:0019",
+  "slots": [
+   25
+  ],
+  "offset": 790,
+  "jp": "「……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

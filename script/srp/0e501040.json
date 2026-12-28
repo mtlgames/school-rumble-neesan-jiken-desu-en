@@ -1,0 +1,191 @@
+[
+ {
+  "id": "0e501040:0000",
+  "slots": [
+   0,
+   2,
+   6,
+   10,
+   14,
+   18,
+   23
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「……じゃまするぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 34,
+  "jp": "「……よいしょ、っと」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501040:0004",
+  "slots": [
+   4,
+   8,
+   12,
+   16
+  ],
+  "offset": 61,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 70,
+  "jp": "「えっと、とりあえずそこに座らせてください」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 119,
+  "jp": "「お、おう。ここでいいんだな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 156,
+  "jp": "「はい、今ここに布団を敷きますから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 197,
+  "jp": "「おう、布団はどこだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 226,
+  "jp": "「えっ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 241,
+  "jp": "「布団ぐらい俺が敷いてやるから、妹さんは休んでな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 296,
+  "jp": "「い、いえ、そんなことまで……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 333,
+  "jp": "「遠慮しないで、さあ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501040:0014",
+  "slots": [
+   20
+  ],
+  "offset": 360,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 371,
+  "jp": "「どうしよう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e501040:0016",
+  "slots": [
+   22
+  ],
+  "offset": 394,
+  "jp": "播磨さんに頼む\n自分で敷く{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

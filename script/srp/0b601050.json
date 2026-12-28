@@ -1,0 +1,164 @@
+[
+ {
+  "id": "0b601050:0000",
+  "slots": [
+   0,
+   2,
+   6,
+   10,
+   17,
+   18
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「いいですか、皆さん。\n最初の事件は……この教室で起こりました」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 77,
+  "jp": "「教室内で、血まみれで倒れている烏丸君……\n第一発見者は、わたしと晶ちゃん、\nそして播磨君でした」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601050:0004",
+  "slots": [
+   4,
+   14
+  ],
+  "offset": 178,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 189,
+  "jp": "「そうだったな……。\n今となっちゃ、遠い思い出だが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 249,
+  "jp": "「烏丸君をあんな目に遭わせた極悪非道な犯人……\nそれは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601050:0008",
+  "slots": [
+   8
+  ],
+  "offset": 313,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 322,
+  "jp": "「それは……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 343,
+  "jp": "「今鳥君！　あなたよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601050:000c",
+  "slots": [
+   12
+  ],
+  "offset": 372,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 381,
+  "jp": "「へっ？　オレ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 404,
+  "jp": "「えっ……今鳥が！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b601050:0010",
+  "slots": [
+   16
+  ],
+  "offset": 431,
+  "jp": "天満ちゃん…\n今鳥は関係ないだろ\nそ、そうだったのか！？{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,618 @@
+[
+ {
+  "id": "0e105050:0000",
+  "slots": [
+   0,
+   12,
+   72,
+   86
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「さっきいれた、高野先輩の差し入れのお茶をお出し\nしよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:0002",
+  "slots": [
+   2,
+   6,
+   14,
+   20,
+   24,
+   30,
+   38,
+   54
+  ],
+  "offset": 73,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 82,
+  "jp": "「じゃあ、二人にはとっておきのお茶をお出しします」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:0004",
+  "slots": [
+   4,
+   16,
+   22,
+   26,
+   34,
+   44,
+   48,
+   52,
+   58,
+   62,
+   68,
+   76,
+   80
+  ],
+  "offset": 137,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 146,
+  "jp": "「うわあ、それっておいしいの！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 185,
+  "jp": "「え、えっと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:0008",
+  "slots": [
+   8,
+   60,
+   64,
+   70,
+   84
+  ],
+  "offset": 208,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 215,
+  "jp": "「私が秘かに入手した幻の茶葉でいれたお茶だ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:000a",
+  "slots": [
+   10,
+   18,
+   28,
+   32,
+   36,
+   40,
+   42,
+   46,
+   50,
+   56,
+   66,
+   74,
+   78,
+   82
+  ],
+  "offset": 264,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 273,
+  "jp": "「おっ、それはなんかすげぇな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 308,
+  "jp": "「気に入ってくれるといいんだけれど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 353,
+  "jp": "「お待たせしました、どうぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 386,
+  "jp": "「いただきま～す」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:0013",
+  "slots": [
+   19,
+   29
+  ],
+  "offset": 409,
+  "jp": "「………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 424,
+  "jp": "「……どうかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 447,
+  "jp": "「うん……なんか不思議な味だよね、コレ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 492,
+  "jp": "「やっぱり……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 513,
+  "jp": "「播磨君はどう？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:001f",
+  "slots": [
+   31
+  ],
+  "offset": 536,
+  "jp": "「……播磨、さん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:0021",
+  "slots": [
+   33
+  ],
+  "offset": 561,
+  "jp": "「………お星様がキレイ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:0023",
+  "slots": [
+   35
+  ],
+  "offset": 594,
+  "jp": "「へ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:0025",
+  "slots": [
+   37
+  ],
+  "offset": 607,
+  "jp": "「それに……な～んてキレイなお花畑なんだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:0027",
+  "slots": [
+   39
+  ],
+  "offset": 658,
+  "jp": "「は、播磨さん……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:0029",
+  "slots": [
+   41
+  ],
+  "offset": 685,
+  "jp": "「おや……{T:BC828080}お花畑の先にある川の向こう岸から、\n誰かが手を振ってるぞ……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:002b",
+  "slots": [
+   43
+  ],
+  "offset": 769,
+  "jp": "「あれは……天満ちゃんじゃねぇか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:002d",
+  "slots": [
+   45
+  ],
+  "offset": 812,
+  "jp": "「えっ……ええーっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:002f",
+  "slots": [
+   47
+  ],
+  "offset": 841,
+  "jp": "「おーい、天満ちゃ～ん、そんなとこで何してるん\nだ～？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:0031",
+  "slots": [
+   49
+  ],
+  "offset": 901,
+  "jp": "「何言ってるの、播磨君！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:0033",
+  "slots": [
+   51
+  ],
+  "offset": 934,
+  "jp": "「え？　こっちに来い、だって……？　ああ、今すぐ\n行くよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:0035",
+  "slots": [
+   53
+  ],
+  "offset": 1000,
+  "jp": "「ど、どうしよう、八雲、晶ちゃん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1041,
+  "jp": "「えっ？　ど、どうしようと言われても……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1088,
+  "jp": "「あはは、待ってくれよ、天満ちゃ～ん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:003b",
+  "slots": [
+   59
+  ],
+  "offset": 1135,
+  "jp": "「し、しっかりして、播磨君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:003d",
+  "slots": [
+   61
+  ],
+  "offset": 1170,
+  "jp": "「……どいてて、天満」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:003f",
+  "slots": [
+   63
+  ],
+  "offset": 1197,
+  "jp": "「晶ちゃん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:0041",
+  "slots": [
+   65
+  ],
+  "offset": 1216,
+  "jp": "「……よいしょ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:0043",
+  "slots": [
+   67
+  ],
+  "offset": 1237,
+  "jp": "「ぬあっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:0045",
+  "slots": [
+   69
+  ],
+  "offset": 1256,
+  "jp": "「は、播磨君！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:0047",
+  "slots": [
+   71
+  ],
+  "offset": 1279,
+  "jp": "{T:BD828080}「心配ない。峰打ちだ」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:0049",
+  "slots": [
+   73
+  ],
+  "offset": 1314,
+  "jp": "「そ、そのわりには思い切り後頭部を殴っていたような」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:004b",
+  "slots": [
+   75
+  ],
+  "offset": 1371,
+  "jp": "「ぐ……うう……ん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:004d",
+  "slots": [
+   77
+  ],
+  "offset": 1396,
+  "jp": "「播磨君、だいじょうぶ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:004f",
+  "slots": [
+   79
+  ],
+  "offset": 1427,
+  "jp": "「つ、塚本！？　俺はいったい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:0051",
+  "slots": [
+   81
+  ],
+  "offset": 1462,
+  "jp": "「よかった……元に戻ったんだね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:0053",
+  "slots": [
+   83
+  ],
+  "offset": 1501,
+  "jp": "「は？　はあ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:0055",
+  "slots": [
+   85
+  ],
+  "offset": 1524,
+  "jp": "「……どうやら人によっては、{T:BE828080}服用すると幻覚症状が\n現われるようだな……メモメモ、っと」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e105050:0057",
+  "slots": [
+   87
+  ],
+  "offset": 1622,
+  "jp": "「た、高野先輩……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

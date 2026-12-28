@@ -1,0 +1,113 @@
+[
+ {
+  "id": "0b402020:0000",
+  "slots": [
+   0,
+   2,
+   4
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「でも……\nこういうコトって、現実にもありますよね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 67,
+  "jp": "「好きなコが自分のコトをどう思ってるのか、\nそれを考えると不安でどーしようもない……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 157,
+  "jp": "「俺としては、\nそういうヤツらに共感してもらえれば……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402020:0006",
+  "slots": [
+   6,
+   8
+  ],
+  "offset": 217,
+  "jp": "【編集者】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 228,
+  "jp": "「ウチはメジャー誌だからさ。\nもっと広い対象を相手にしてるんだよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 300,
+  "jp": "「君のやる気は認めるから、\nもう少しサービス精神を持ちなよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402020:000a",
+  "slots": [
+   10
+  ],
+  "offset": 364,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b402020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 375,
+  "jp": "「サービス精神か……。\n漫画の中で天満ちゃんと結ばれても、\n余計虚しくなるだけだぜ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

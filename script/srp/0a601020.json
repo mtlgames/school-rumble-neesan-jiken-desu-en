@@ -1,0 +1,89 @@
+[
+ {
+  "id": "0a601020:0000",
+  "slots": [
+   0,
+   4,
+   8
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「この学校の生徒なのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601020:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 40,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 49,
+  "jp": "「なんだって！？　ホントか塚本！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 90,
+  "jp": "「ホントよ\nだって一番自然じゃない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 130,
+  "jp": "「そりゃそうだが……で、犯人は誰なんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 177,
+  "jp": "「落ち着いて、順番に話すから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

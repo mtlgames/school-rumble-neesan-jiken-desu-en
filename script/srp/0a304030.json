@@ -1,0 +1,198 @@
+[
+ {
+  "id": "0a304030:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「八雲、花井君を狙ってサーブよ！\n日頃の恨みをここで晴らすのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304030:0002",
+  "slots": [
+   2
+  ],
+  "offset": 79,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 88,
+  "jp": "「うん……でも、恨みなんてないよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304030:0004",
+  "slots": [
+   4,
+   6
+  ],
+  "offset": 127,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 136,
+  "jp": "「き、きたっ！　八雲君のサーブがこの僕に！\nこれは受けないといけない！\nレシーブすることこそ男の礼儀だ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 245,
+  "jp": "「だーーーっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304030:0008",
+  "slots": [
+   8,
+   18
+  ],
+  "offset": 266,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 275,
+  "jp": "「返した！　いいサーブだったのに！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304030:000a",
+  "slots": [
+   10,
+   16
+  ],
+  "offset": 316,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 323,
+  "jp": "「でも、弱いわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304030:000c",
+  "slots": [
+   12,
+   14
+  ],
+  "offset": 344,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 353,
+  "jp": "「塚本・八雲ペア、ポイント！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 388,
+  "jp": "「いつもの花井なら返せるはずなのに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 433,
+  "jp": "「心の隙をついたわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a304030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 460,
+  "jp": "「運が良かったってコト？　天満、救われたわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

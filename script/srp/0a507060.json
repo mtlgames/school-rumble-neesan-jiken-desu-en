@@ -1,0 +1,380 @@
+[
+ {
+  "id": "0a507060:0000",
+  "slots": [
+   0,
+   6,
+   10,
+   16,
+   18,
+   26,
+   30,
+   32,
+   38,
+   42,
+   46
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「話しかけてみようかぁ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507060:0002",
+  "slots": [
+   2,
+   12,
+   20,
+   24,
+   40
+  ],
+  "offset": 42,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 51,
+  "jp": "「やめとけって！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507060:0004",
+  "slots": [
+   4
+  ],
+  "offset": 74,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 83,
+  "jp": "「そうだよ、あぶね～よ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 112,
+  "jp": "「う～ん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507060:0008",
+  "slots": [
+   8
+  ],
+  "offset": 131,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 142,
+  "jp": "「そうよね……\n下手に話しかけてわたしまでスパイスまみれに\nされちゃったらイヤだし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 233,
+  "jp": "「やっぱりやめた！\nもうしばらく様子見てみよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 285,
+  "jp": "「それがいいよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507060:000e",
+  "slots": [
+   14,
+   28,
+   34
+  ],
+  "offset": 306,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 315,
+  "jp": "「な～んだ、つまんないわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 348,
+  "jp": "「あっ！　いま見た？\nまたチラッとこっちを見たよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 404,
+  "jp": "「怪しい！　絶対に怪しい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 437,
+  "jp": "「あたしは別に怪しいと思わねーんだけどなあ……\nどうだ、高野？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507060:0016",
+  "slots": [
+   22,
+   36,
+   44
+  ],
+  "offset": 505,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 512,
+  "jp": "「ただの通行人だと思う」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507060:0019",
+  "slots": [
+   25
+  ],
+  "offset": 541,
+  "jp": "「だよなあ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507060:001b",
+  "slots": [
+   27
+  ],
+  "offset": 562,
+  "jp": "「あっ！　早足になったよ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507060:001d",
+  "slots": [
+   29
+  ],
+  "offset": 597,
+  "jp": "「ほんと！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507060:001f",
+  "slots": [
+   31
+  ],
+  "offset": 614,
+  "jp": "「花井君が危ない！　どんどん近づいてる！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507060:0021",
+  "slots": [
+   33
+  ],
+  "offset": 663,
+  "jp": "「ど、どうしよう！　追いかけないと！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507060:0023",
+  "slots": [
+   35
+  ],
+  "offset": 708,
+  "jp": "「でも追いかけてどうするの！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507060:0025",
+  "slots": [
+   37
+  ],
+  "offset": 745,
+  "jp": "「あ、あの女の人、花井君を追い越したよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507060:0027",
+  "slots": [
+   39
+  ],
+  "offset": 794,
+  "jp": "「あ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507060:0029",
+  "slots": [
+   41
+  ],
+  "offset": 811,
+  "jp": "「やっぱりな、なんでもなかったろ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507060:002b",
+  "slots": [
+   43
+  ],
+  "offset": 852,
+  "jp": "「え～？　じゃあなんでこっちを盗み見したり\n早足で逃げたりしたの～？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507060:002d",
+  "slots": [
+   45
+  ],
+  "offset": 926,
+  "jp": "「噂されてるって気づいたんでしょ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507060:002f",
+  "slots": [
+   47
+  ],
+  "offset": 965,
+  "jp": "「なんだぁ……がっかり」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

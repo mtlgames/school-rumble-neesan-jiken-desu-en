@@ -1,0 +1,74 @@
+[
+ {
+  "id": "0d407030:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「カレー屋巡りで張り切りすぎて、限界も考えずに食い\nまくったのか……それで、とうとう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407030:0002",
+  "slots": [
+   2
+  ],
+  "offset": 103,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 112,
+  "jp": "「そうだったのか！！\nてん……いや塚本。お前はカレーにそれほどの愛を抱い\nていたのか！　同じカレー好きとして尊敬するぜ！\nビバ！　カレー好き！ ビバ！　カレー食いだおれ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407030:0004",
+  "slots": [
+   4
+  ],
+  "offset": 287,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 298,
+  "jp": "「違うって……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

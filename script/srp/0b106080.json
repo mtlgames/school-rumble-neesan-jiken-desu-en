@@ -1,0 +1,113 @@
+[
+ {
+  "id": "0b106080:0000",
+  "slots": [
+   0,
+   4,
+   6
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「天満ちゃんの言うとおりだと思うぜ。\n幽霊怖ぇーからな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106080:0002",
+  "slots": [
+   2,
+   10
+  ],
+  "offset": 69,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 78,
+  "jp": "「へぇ……ちょっと意外。\n播磨君が、幽霊を怖がるなんて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 138,
+  "jp": "「俺にだって、怖いモンくらいあるさ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 179,
+  "jp": "「なんたって、幽霊は人間と違って、\n腕力でなんとかなる相手じゃねーからな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106080:0008",
+  "slots": [
+   8
+  ],
+  "offset": 257,
+  "jp": "【姉ヶ崎】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 268,
+  "jp": "「へぇ……。\nそれって、烏丸君とは正反対の意見だねー」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b106080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 326,
+  "jp": "「えっ！？\nそれって、どういうことですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

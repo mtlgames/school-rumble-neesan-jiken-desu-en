@@ -1,0 +1,434 @@
+[
+ {
+  "id": "0d407010:0000",
+  "slots": [
+   0,
+   56,
+   57
+  ],
+  "offset": 0,
+  "jp": "播磨たちと合流",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407010:0001",
+  "slots": [
+   1,
+   5,
+   11,
+   17,
+   21,
+   25,
+   31,
+   33,
+   45
+  ],
+  "offset": 15,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 24,
+  "jp": "「担当とか捜査とか……お前たち、いったい何をやって\nいるのだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407010:0003",
+  "slots": [
+   3,
+   7,
+   29,
+   37,
+   39,
+   43,
+   49,
+   53
+  ],
+  "offset": 92,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 101,
+  "jp": "「あ、ああ……実はな、カレー屋を……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 144,
+  "jp": "「すまん、ちょっと待て！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 175,
+  "jp": "「あ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407010:0009",
+  "slots": [
+   9,
+   13
+  ],
+  "offset": 188,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 199,
+  "jp": "「んだよ、人がせっかく説明してやろうと思って……。\nって、急にかしこまって、どうしたんだ、\n花井のヤツ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 310,
+  "jp": "「や、やあ！！　そこに見えるのは、塚本八雲君ではな\nいか！！　ぐーぜんだなー！！　はっはっはっ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 414,
+  "jp": "「八雲ちゃんを見つけたわけか……現金なヤツだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407010:000f",
+  "slots": [
+   15,
+   19,
+   41,
+   51
+  ],
+  "offset": 467,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 476,
+  "jp": "「花井先輩……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 497,
+  "jp": "「どうしたんだね、八雲君？\n少し元気がないように見受けられるが……。\n悩みがあるなら話したまえ。この花井春樹が聞いてあげ\nよう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 629,
+  "jp": "「実は……姉さんが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 658,
+  "jp": "「塚本君が、どうかしたのか？\nそもそも、塚本君は今どこに！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407010:0017",
+  "slots": [
+   23,
+   27,
+   35,
+   47
+  ],
+  "offset": 724,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 733,
+  "jp": "「ここだぁ～～～っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 762,
+  "jp": "「は、播磨！　いつの間に！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 797,
+  "jp": "「さっきから、ここにいるじゃねーか！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 842,
+  "jp": "「花井。アンタの目には八雲ちゃんしか映っていな\nかったんだろうけど、播磨は八雲ちゃんと一緒に歩\nいてきたんだぜ。で、塚本は播磨の背中の上に……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 989,
+  "jp": "「なんと！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 1006,
+  "jp": "「播磨、貴様ぁ、僕の八雲君に何をしたぁ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 1055,
+  "jp": "「何もしてねーわ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 1082,
+  "jp": "「ああ、鬱陶しい！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 1109,
+  "jp": "「八雲ちゃん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407010:002a",
+  "slots": [
+   42
+  ],
+  "offset": 1132,
+  "jp": "「あ……はい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407010:002c",
+  "slots": [
+   44
+  ],
+  "offset": 1155,
+  "jp": "「よかったら話してくれねーか？\nその……何で塚本が播磨の背中にいるのか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407010:002e",
+  "slots": [
+   46
+  ],
+  "offset": 1235,
+  "jp": "「おおっ！　そんなところにいたのか、塚本君！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407010:0030",
+  "slots": [
+   48
+  ],
+  "offset": 1288,
+  "jp": "「今頃、何を言ってやがる！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407010:0032",
+  "slots": [
+   50
+  ],
+  "offset": 1321,
+  "jp": "「アンタら、鬱陶しいって言ってんだろ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407010:0034",
+  "slots": [
+   52
+  ],
+  "offset": 1366,
+  "jp": "「姉さんがカレーショップで倒れてしまって……。\n播磨さんが、姉さんを背負ってきてくれたんです」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407010:0036",
+  "slots": [
+   54
+  ],
+  "offset": 1464,
+  "jp": "「何だって！　塚本も！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d407010:0037",
+  "slots": [
+   55
+  ],
+  "offset": 1495,
+  "jp": "とうとう塚本も犠牲に！？\nカレーの食い過ぎか！？\n万石を見て失神したか！？{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

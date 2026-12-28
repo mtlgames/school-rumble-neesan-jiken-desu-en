@@ -1,0 +1,141 @@
+[
+ {
+  "id": "0d406040:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   16
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「一条がケンカを売ってくるから……つい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406040:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14
+  ],
+  "offset": 58,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 67,
+  "jp": "「つい？　それだけで決闘か？\nお前なぁ、軽はずみな行動は慎めよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 135,
+  "jp": "「で……でも……一条の方から突っかかって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 186,
+  "jp": "「お前、一条君に恨まれるようなことでもやらかしたの\nか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 248,
+  "jp": "「知らねーよ。\n理由が知りたければ勝ってみろって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 306,
+  "jp": "「それで、あんなところで異種格闘戦か……。\n周防も周防なら、一条君も一条君だ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 388,
+  "jp": "「ご……ごめん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 413,
+  "jp": "「まぁ、お前に怪我がなくて良かった。\nあまり心配かけるんじゃないぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d406040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 485,
+  "jp": "「お……おう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

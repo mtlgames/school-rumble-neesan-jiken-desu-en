@@ -1,0 +1,356 @@
+[
+ {
+  "id": "0a206080:0000",
+  "slots": [
+   0,
+   4,
+   6,
+   10,
+   14
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「こうなったら、アレを使うしかないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206080:0002",
+  "slots": [
+   2,
+   8,
+   12,
+   38,
+   42
+  ],
+  "offset": 52,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 61,
+  "jp": "「あれ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 76,
+  "jp": "「こんな時のために肌身離さず持っていたスペシャルア\nイテム……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 144,
+  "jp": "「ドジビロンのマスクを！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 175,
+  "jp": "{T:93808080}「ド、ドジビロン？　何だそれ？」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 220,
+  "jp": "{T:94808080}「このマスクを被れば勇気百倍！\n身体の奥から湧き上がってくる力で、悪を成敗するんだ\nから！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 323,
+  "jp": "「おい、塚本……ちょっと待った……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 364,
+  "jp": "{T:95808080}「マスク・イン！」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206080:0010",
+  "slots": [
+   16,
+   20,
+   24,
+   26,
+   28,
+   32,
+   36,
+   40,
+   44
+  ],
+  "offset": 395,
+  "jp": "【ドジビロン】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206080:0011",
+  "slots": [
+   17
+  ],
+  "offset": 410,
+  "jp": "「今鳥君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206080:0012",
+  "slots": [
+   18,
+   22,
+   30
+  ],
+  "offset": 427,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206080:0013",
+  "slots": [
+   19
+  ],
+  "offset": 436,
+  "jp": "「んー？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206080:0015",
+  "slots": [
+   21
+  ],
+  "offset": 451,
+  "jp": "「あなたの悪事は全てこのドジビロンがお見通しよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206080:0017",
+  "slots": [
+   23
+  ],
+  "offset": 504,
+  "jp": "「な、なんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206080:0019",
+  "slots": [
+   25
+  ],
+  "offset": 525,
+  "jp": "「正義の鉄槌を受けてみろ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206080:001b",
+  "slots": [
+   27
+  ],
+  "offset": 558,
+  "jp": "「トォーッ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206080:001d",
+  "slots": [
+   29
+  ],
+  "offset": 577,
+  "jp": "「ドロップキーック！！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206080:001f",
+  "slots": [
+   31
+  ],
+  "offset": 608,
+  "jp": "「ぐわっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206080:0021",
+  "slots": [
+   33
+  ],
+  "offset": 623,
+  "jp": "「正義は勝つ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206080:0022",
+  "slots": [
+   34
+  ],
+  "offset": 644,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206080:0023",
+  "slots": [
+   35
+  ],
+  "offset": 651,
+  "jp": "「見事なドロップキックね、天満」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206080:0025",
+  "slots": [
+   37
+  ],
+  "offset": 688,
+  "jp": "「な、何のことかな、お嬢さん……。\nわたしは正義の使者、ドジビロン……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206080:0027",
+  "slots": [
+   39
+  ],
+  "offset": 764,
+  "jp": "「塚本、やりすぎだぞ。\nあ～あ～、今鳥のヤツ、完全にノビてるよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206080:0029",
+  "slots": [
+   41
+  ],
+  "offset": 832,
+  "jp": "{T:96808080}「もう、正義の味方の正体は誰にも秘密なのに……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206080:002b",
+  "slots": [
+   43
+  ],
+  "offset": 893,
+  "jp": "「いいから、マスク脱げ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a206080:002d",
+  "slots": [
+   45
+  ],
+  "offset": 922,
+  "jp": "「う、うん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

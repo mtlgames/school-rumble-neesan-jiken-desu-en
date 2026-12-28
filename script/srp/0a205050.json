@@ -1,0 +1,293 @@
+[
+ {
+  "id": "0a205050:0000",
+  "slots": [
+   0,
+   4,
+   10,
+   24,
+   36
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「アグレッシブだよね……凄いな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205050:0002",
+  "slots": [
+   2,
+   6,
+   20,
+   26,
+   30,
+   34
+  ],
+  "offset": 46,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 55,
+  "jp": "「凄い？　今鳥が？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 80,
+  "jp": "「だって好きなことのためなら、\nあんなにも一生懸命になれるんだもん。\n感心しちゃうよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 169,
+  "jp": "「確かに……常軌を逸した行動力ではあるがな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205050:0008",
+  "slots": [
+   8,
+   12,
+   16,
+   32
+  ],
+  "offset": 218,
+  "jp": "【姉ヶ崎】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 229,
+  "jp": "「あら、みんな。こんにちは」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 262,
+  "jp": "「先生、こんなところで何してるんですか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 307,
+  "jp": "「別に、ただ通りかかっただけよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205050:000e",
+  "slots": [
+   14,
+   18,
+   22,
+   28
+  ],
+  "offset": 344,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 353,
+  "jp": "「先生はこれからオレとデートなんだよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 398,
+  "jp": "「あら、そうなの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 423,
+  "jp": "「そうなんです」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 444,
+  "jp": "「お前な……いいかげんにしろよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 481,
+  "jp": "「もしかして美コちん、やきもち妬いてくれてんの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 536,
+  "jp": "「えっ！　そうなの、美コちゃん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 573,
+  "jp": "「違う違う」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205050:001d",
+  "slots": [
+   29
+  ],
+  "offset": 590,
+  "jp": "「美コちんがデートしてくれるなら、\nもうナンパ止める～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205050:001f",
+  "slots": [
+   31
+  ],
+  "offset": 650,
+  "jp": "「するか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205050:0021",
+  "slots": [
+   33
+  ],
+  "offset": 667,
+  "jp": "「あらあら、二人とも仲がいいのね。\nじゃ、わたしはお邪魔でしょうからもう行くね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205050:0023",
+  "slots": [
+   35
+  ],
+  "offset": 751,
+  "jp": "「ちょ、ちょっと、だから違うっての」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205050:0025",
+  "slots": [
+   37
+  ],
+  "offset": 792,
+  "jp": "「行っちゃった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

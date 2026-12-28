@@ -1,0 +1,604 @@
+[
+ {
+  "id": "0a205010:0000",
+  "slots": [
+   0,
+   84
+  ],
+  "offset": 0,
+  "jp": "天満＆美琴捜査開始",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:0001",
+  "slots": [
+   1,
+   5,
+   9,
+   13,
+   17,
+   21,
+   25,
+   29,
+   39,
+   47,
+   51,
+   57,
+   69,
+   73,
+   81
+  ],
+  "offset": 19,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 28,
+  "jp": "「美コちゃん、聞き込みを始めよっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:0003",
+  "slots": [
+   3,
+   7,
+   11,
+   15,
+   19,
+   23,
+   27,
+   35,
+   41,
+   45,
+   55,
+   61,
+   67,
+   77
+  ],
+  "offset": 67,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 76,
+  "jp": "「聞き込みって、誰に聞くんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 113,
+  "jp": "「通行人とか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 132,
+  "jp": "「まじか。通行人は烏丸のことなんて知らないだろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 185,
+  "jp": "「それでも、やるのよ。\n誰がどんな手掛かりを持っているか分からないもの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 261,
+  "jp": "「かんべんしてくれよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 288,
+  "jp": "「あれ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 303,
+  "jp": "「どうした？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 322,
+  "jp": "「ほら、あそこを見て……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 353,
+  "jp": "「ん、あれは……刑部先生と……げっ！　今鳥」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 402,
+  "jp": "「こんなところで何をやってるのかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 445,
+  "jp": "「あいつのことだ、どうせナンパだろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 486,
+  "jp": "「今鳥君に烏丸君のこと聞いてみよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 527,
+  "jp": "「無駄だと思うけどな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 558,
+  "jp": "「おーい、今鳥く～ん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:001f",
+  "slots": [
+   31,
+   33,
+   37,
+   65,
+   71,
+   75,
+   79
+  ],
+  "offset": 585,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 594,
+  "jp": "「ん……あっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 615,
+  "jp": "「美コち～ん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 634,
+  "jp": "「イキナリそれか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 659,
+  "jp": "「あう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 676,
+  "jp": "{T:8B808080}「美コちゃん、ナイスパンチ」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:002a",
+  "slots": [
+   42
+  ],
+  "offset": 717,
+  "jp": "「まったく……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:002b",
+  "slots": [
+   43,
+   49,
+   53,
+   59,
+   63
+  ],
+  "offset": 738,
+  "jp": "【絃子】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:002c",
+  "slots": [
+   44
+  ],
+  "offset": 747,
+  "jp": "「相変わらずだなキミ達は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:002e",
+  "slots": [
+   46
+  ],
+  "offset": 782,
+  "jp": "「刑部先生……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:0030",
+  "slots": [
+   48
+  ],
+  "offset": 803,
+  "jp": "「先生、今鳥君と何を話してたんですか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:0032",
+  "slots": [
+   50
+  ],
+  "offset": 848,
+  "jp": "「補習を受けるように指導していたんだが……。\n{T:8C808080}そういえば、塚本君も補習を逃げ出したんだったね」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:0034",
+  "slots": [
+   52
+  ],
+  "offset": 954,
+  "jp": "「あ、あの補習は今度改めてちゃんと受けますから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:0036",
+  "slots": [
+   54
+  ],
+  "offset": 1007,
+  "jp": "「それがいいだろうな。\n二人とも、夏休みだからって、あまりハメを外しすぎな\nいようにな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:0038",
+  "slots": [
+   56
+  ],
+  "offset": 1098,
+  "jp": "「はい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:003a",
+  "slots": [
+   58
+  ],
+  "offset": 1111,
+  "jp": "「は、はい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:003c",
+  "slots": [
+   60
+  ],
+  "offset": 1128,
+  "jp": "「倒れている彼にもそう伝えておいてくれ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:003e",
+  "slots": [
+   62
+  ],
+  "offset": 1173,
+  "jp": "「はい、今鳥にもきつく言っときます」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:0040",
+  "slots": [
+   64
+  ],
+  "offset": 1214,
+  "jp": "「じゃ、楽しい休日を」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:0042",
+  "slots": [
+   66
+  ],
+  "offset": 1241,
+  "jp": "「ふう～、やっと行ったか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:0044",
+  "slots": [
+   68
+  ],
+  "offset": 1276,
+  "jp": "「お前、気絶したフリしてやがったな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:0046",
+  "slots": [
+   70
+  ],
+  "offset": 1317,
+  "jp": "「ねえ、今鳥君。烏丸君見かけなかった？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:0048",
+  "slots": [
+   72
+  ],
+  "offset": 1362,
+  "jp": "「烏丸？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:004a",
+  "slots": [
+   74
+  ],
+  "offset": 1377,
+  "jp": "「うん、この辺りを通らなかったかな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:004c",
+  "slots": [
+   76
+  ],
+  "offset": 1418,
+  "jp": "{T:8D808080}「烏丸って誰？」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:004e",
+  "slots": [
+   78
+  ],
+  "offset": 1447,
+  "jp": "「クラスメートだろうが！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:0050",
+  "slots": [
+   80
+  ],
+  "offset": 1478,
+  "jp": "「どんなヤツだっけ。何か特徴とかないの」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:0052",
+  "slots": [
+   82
+  ],
+  "offset": 1523,
+  "jp": "「えっとね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205010:0053",
+  "slots": [
+   83
+  ],
+  "offset": 1544,
+  "jp": "リアルに伝える\n面白おかしく伝える{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

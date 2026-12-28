@@ -1,0 +1,191 @@
+[
+ {
+  "id": "0c208040:0000",
+  "slots": [
+   0,
+   12,
+   16,
+   20
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「静かなのがそんなに気になるなら、\n自分のことでも話せばいいじゃない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208040:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   18,
+   22
+  ],
+  "offset": 83,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 92,
+  "jp": "「む……それもそーだな。\nんー、何を話そーかな～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208040:0004",
+  "slots": [
+   4,
+   8
+  ],
+  "offset": 146,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 157,
+  "jp": "「ご自由に……どうせ聞かないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 194,
+  "jp": "「まー……強いて言えばアレだ。\n俺はこーゆー話をしたことがねぇってこった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 272,
+  "jp": "「……ん……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 293,
+  "jp": "「つまり……\n自分のことを他人に話して聞かすっつーことがな\nまーまったくゼロじゃねーだろうが\n覚えがねェんだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 407,
+  "jp": "「さみしい奴ね……友だちいないの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 448,
+  "jp": "「う……いるぞ。例えば」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208040:0011",
+  "slots": [
+   17
+  ],
+  "offset": 477,
+  "jp": "「キリン以外でよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208040:0013",
+  "slots": [
+   19
+  ],
+  "offset": 500,
+  "jp": "「キ、キリン以外！？\nえーっと……じゃあ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208040:0015",
+  "slots": [
+   21
+  ],
+  "offset": 546,
+  "jp": "「動物以外」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c208040:0017",
+  "slots": [
+   23
+  ],
+  "offset": 563,
+  "jp": "「なっ！？　……ん～と……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

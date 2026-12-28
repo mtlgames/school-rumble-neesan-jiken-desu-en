@@ -1,0 +1,215 @@
+[
+ {
+  "id": "0b301070:0000",
+  "slots": [
+   0,
+   6,
+   18,
+   20
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「いや……弾けるばかりが能じゃないぜ。\n妹さんは、そういうタイプじゃなさそうだしな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301070:0002",
+  "slots": [
+   2,
+   14,
+   24
+  ],
+  "offset": 97,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 106,
+  "jp": "「言われてみれば、そうかなぁ……。\nイェ～イ！　なんて弾ける八雲、\nあまり想像できないかも」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301070:0004",
+  "slots": [
+   4,
+   8,
+   10,
+   16,
+   22
+  ],
+  "offset": 201,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 210,
+  "jp": "「姉さん……できれば想像しないで」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 249,
+  "jp": "「妹さんが弾けたトコか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 282,
+  "jp": "「姉さん、播磨さん……こっちこっち」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 323,
+  "jp": "「ねえ、みんなで沖まで競争しようよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301070:000c",
+  "slots": [
+   12
+  ],
+  "offset": 364,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 375,
+  "jp": "「まあ、見た感じ無理だろーな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 414,
+  "jp": "「八雲……どうしてもダメ？\n一緒に海を楽しもうよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 468,
+  "jp": "「でも……あんなに人が多いし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 507,
+  "jp": "「なあ、塚本……。\n人によっちゃ、浜辺に落ち着いて座ってる方が、\n性に合ってるってこともあるぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 606,
+  "jp": "「どうだい、妹さん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 633,
+  "jp": "「そうですね……。\n私としては、そっちの方が……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b301070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 687,
+  "jp": "「う～ん……。\n八雲がそう言うんなら、仕方ないね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

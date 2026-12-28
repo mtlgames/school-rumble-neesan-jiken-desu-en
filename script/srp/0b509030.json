@@ -1,0 +1,217 @@
+[
+ {
+  "id": "0b509030:0000",
+  "slots": [
+   0,
+   24,
+   26
+  ],
+  "offset": 0,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「もう一度、アドレスを調べ直してみるか。\nひょっとしたら、誰かの番号が……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509030:0002",
+  "slots": [
+   2,
+   4,
+   6,
+   10,
+   14,
+   20,
+   22
+  ],
+  "offset": 91,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 100,
+  "jp": "「チッ……やっぱりねぇか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 135,
+  "jp": "「誰だ、こんな非常時に？\nしかも、番号非通知かよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 193,
+  "jp": "「もしも～し、こちら播磨ッスけど？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509030:0008",
+  "slots": [
+   8,
+   12,
+   16,
+   18
+  ],
+  "offset": 234,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 241,
+  "jp": "「あ、播磨君？\nその様子だと、目を覚ましたようね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 297,
+  "jp": "「って、高野！？\nオメー、どうして俺の番号を……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 353,
+  "jp": "「まあ、細かいことはいいじゃない。\nそれより、これから大変なことが起きるから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 435,
+  "jp": "「なにっ！　それってまさか、塚本の身に！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 484,
+  "jp": "「それは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 503,
+  "jp": "「あ……バイト先からキャッチが入ったみたい。\nじゃ、切るわね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 569,
+  "jp": "「おい！　言いかけて切るんじゃねー！\n聞いてンのか、高野！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 635,
+  "jp": "「あっさり切りやがった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509030:0019",
+  "slots": [
+   25
+  ],
+  "offset": 668,
+  "jp": "「だが、高野はこの街にいるハズ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b509030:001b",
+  "slots": [
+   27
+  ],
+  "offset": 709,
+  "jp": "「電話口から、何かヒントになるような音は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,280 @@
+[
+ {
+  "id": "0c510020:0000",
+  "slots": [
+   0,
+   4,
+   10,
+   20,
+   22,
+   26,
+   34
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「晶、私に何か手伝えることない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510020:0002",
+  "slots": [
+   2,
+   14,
+   18,
+   28,
+   32
+  ],
+  "offset": 48,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 55,
+  "jp": "「ん……そうね……。\nじゃあ花井君の鼓動を確認できる？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 115,
+  "jp": "「分かったわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510020:0006",
+  "slots": [
+   6,
+   12,
+   16,
+   24,
+   30
+  ],
+  "offset": 134,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 143,
+  "jp": "「……くっ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510020:0008",
+  "slots": [
+   8
+  ],
+  "offset": 164,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 175,
+  "jp": "「美琴を安心させてあげなきゃ……。\n花井君の心臓、まさかとは思うけど」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 249,
+  "jp": "「あっ！　間違いない、動いてる！\n美琴、晶。\n花井君の心臓、ちゃんと動いてるわよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 334,
+  "jp": "「えっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 349,
+  "jp": "「良かった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510020:0011",
+  "slots": [
+   17
+  ],
+  "offset": 366,
+  "jp": "「……わ、分かってるって……。\nだ、誰も花井が死んだなんて思ってねーよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510020:0013",
+  "slots": [
+   19
+  ],
+  "offset": 442,
+  "jp": "「もう一ついい？\n花井君の口の中、見てほしいんだけど」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510020:0015",
+  "slots": [
+   21
+  ],
+  "offset": 500,
+  "jp": "「口の中？　ええ、いいわ。\nえっと、どれどれ……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510020:0017",
+  "slots": [
+   23
+  ],
+  "offset": 556,
+  "jp": "「わわーっ！！\nな、ナニ、この匂い～！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510020:0019",
+  "slots": [
+   25
+  ],
+  "offset": 602,
+  "jp": "「ど、どーした、沢近？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510020:001b",
+  "slots": [
+   27
+  ],
+  "offset": 631,
+  "jp": "「ももも物凄い匂いが……\nコホッ、コホッ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510020:001d",
+  "slots": [
+   29
+  ],
+  "offset": 681,
+  "jp": "「やっぱり……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510020:001f",
+  "slots": [
+   31
+  ],
+  "offset": 702,
+  "jp": "「え……高野、分かってたのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510020:0021",
+  "slots": [
+   33
+  ],
+  "offset": 739,
+  "jp": "「ううん。でも今鳥君の時と同じね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c510020:0023",
+  "slots": [
+   35
+  ],
+  "offset": 778,
+  "jp": "「んもー、先に言ってよ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

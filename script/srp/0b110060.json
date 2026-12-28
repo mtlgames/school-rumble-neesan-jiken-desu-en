@@ -1,0 +1,139 @@
+[
+ {
+  "id": "0b110060:0000",
+  "slots": [
+   0,
+   10
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「うるせーな、やるか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110060:0002",
+  "slots": [
+   2,
+   6,
+   14
+  ],
+  "offset": 38,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 47,
+  "jp": "「望むところだ。\n君とはいつか決着をつけなければならないと\n思っていた……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110060:0004",
+  "slots": [
+   4,
+   8,
+   12
+  ],
+  "offset": 126,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 135,
+  "jp": "「あ、あの、播磨さん、花井先輩……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 176,
+  "jp": "「下がっていたまえ、八雲君。\n君の受けた屈辱は、この僕が晴らす！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 246,
+  "jp": "「でも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 263,
+  "jp": "「いいから、どっか行ってな。\n怪我したくねぇだろ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 319,
+  "jp": "「…………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b110060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 336,
+  "jp": "「八雲君に狼藉を働いた罪、\n今ここで、償ってもらう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

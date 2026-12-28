@@ -1,0 +1,137 @@
+[
+ {
+  "id": "0b510090:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「それに、フラフラどっか行ってた\n今鳥だって悪いだろ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510090:0002",
+  "slots": [
+   2,
+   4
+  ],
+  "offset": 69,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 78,
+  "jp": "「え～、\nンなこと言われても、しょーがないじゃん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 132,
+  "jp": "「だって、花井なんか捜すより\n可愛い女の子探す方が楽しいしぃ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510090:0006",
+  "slots": [
+   6,
+   10
+  ],
+  "offset": 200,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 209,
+  "jp": "「ああいう姿を見ると、\nヒゲの意見を支持したくなるわね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510090:0008",
+  "slots": [
+   8,
+   12
+  ],
+  "offset": 273,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 282,
+  "jp": "「そうだよ！\n今鳥君はホントにお猿さんなんだから！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 338,
+  "jp": "「天満も少しは反省なさい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b510090:000d",
+  "slots": [
+   13
+  ],
+  "offset": 369,
+  "jp": "「はい……反省してマス……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

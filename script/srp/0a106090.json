@@ -1,0 +1,113 @@
+[
+ {
+  "id": "0a106090:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   8
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「もしかして……。\n烏丸君、重い病に冒されていたんじゃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 73,
+  "jp": "「そして、自分の命が残り僅かだと知って、\n思い出のいっぱい詰まった教室を最後の場所に\n選んだんじゃ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 180,
+  "jp": "「そうよ、きっとそうなんだわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106090:0006",
+  "slots": [
+   6
+  ],
+  "offset": 215,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 224,
+  "jp": "「アイツ、夏休み前は元気そうだったけどな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 271,
+  "jp": "「クラスメートのみんなに心配かけまいと無理してたん\nだよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106090:000a",
+  "slots": [
+   10
+  ],
+  "offset": 333,
+  "jp": "【姉ヶ崎】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106090:000b",
+  "slots": [
+   11
+  ],
+  "offset": 344,
+  "jp": "「でも、健康診断では特に異常なかったはずよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

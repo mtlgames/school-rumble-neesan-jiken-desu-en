@@ -1,0 +1,76 @@
+[
+ {
+  "id": "0d404060:0000",
+  "slots": [
+   0,
+   4,
+   7
+  ],
+  "offset": 0,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「いや、手を出したらダメだ。\nとにかく話し合わねーと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404060:0002",
+  "slots": [
+   2
+  ],
+  "offset": 73,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 82,
+  "jp": "「たあぁぁぁぁぁぁ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 111,
+  "jp": "「くっ！　タックルで倒そうってのか！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404060:0006",
+  "slots": [
+   6
+  ],
+  "offset": 156,
+  "jp": "かわす\n受け身を取る{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

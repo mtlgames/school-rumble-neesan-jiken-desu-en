@@ -1,0 +1,298 @@
+[
+ {
+  "id": "0e101050:0000",
+  "slots": [
+   0,
+   6,
+   10,
+   14,
+   18,
+   22,
+   26,
+   32,
+   36,
+   41,
+   42
+  ],
+  "offset": 0,
+  "jp": "【サラ】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「じゃあ、八雲はお茶をいれる準備をしてくれるかな？\n私はお茶菓子を用意するから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101050:0002",
+  "slots": [
+   2,
+   4,
+   8,
+   12,
+   16,
+   20,
+   28,
+   34,
+   38
+  ],
+  "offset": 93,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 102,
+  "jp": "「うん、わかった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 125,
+  "jp": "「カップは四人分でいいんだよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 162,
+  "jp": "「あれ？　五人分じゃないの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 197,
+  "jp": "「えっ……刑部先生、高野先輩、サラ、それに私……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 252,
+  "jp": "「ほら、あともう一人忘れてる」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101050:000d",
+  "slots": [
+   13,
+   35
+  ],
+  "offset": 287,
+  "jp": "「えっ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 302,
+  "jp": "「花井先輩の分……でしょ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 335,
+  "jp": "「えっ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101050:0013",
+  "slots": [
+   19
+  ],
+  "offset": 352,
+  "jp": "「おやおや、顔が真っ赤だよ、八雲？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101050:0015",
+  "slots": [
+   21
+  ],
+  "offset": 393,
+  "jp": "「そ、そんな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101050:0017",
+  "slots": [
+   23
+  ],
+  "offset": 416,
+  "jp": "「ふふっ、冗談ジョーダン♪」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101050:0018",
+  "slots": [
+   24,
+   30
+  ],
+  "offset": 449,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101050:0019",
+  "slots": [
+   25
+  ],
+  "offset": 460,
+  "jp": "「もう、サラったら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101050:001b",
+  "slots": [
+   27
+  ],
+  "offset": 489,
+  "jp": "「夏休み中の活動は花井先輩にはナイショだから、心配\nしなくてもだいじょうぶだよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101050:001d",
+  "slots": [
+   29
+  ],
+  "offset": 573,
+  "jp": "「べ、別にそういうわけじゃなくて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101050:001f",
+  "slots": [
+   31
+  ],
+  "offset": 612,
+  "jp": "「まぁ、たしかに少し気が楽といえば楽だけれど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101050:0021",
+  "slots": [
+   33
+  ],
+  "offset": 667,
+  "jp": "「……それで、ホントのところはどうなの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101050:0025",
+  "slots": [
+   37
+  ],
+  "offset": 714,
+  "jp": "「花井先輩のこと、八雲はどう思ってるの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101050:0027",
+  "slots": [
+   39
+  ],
+  "offset": 761,
+  "jp": "「そ、それは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e101050:0028",
+  "slots": [
+   40
+  ],
+  "offset": 784,
+  "jp": "別になんとも思わない\nやっぱり苦手\n…………{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

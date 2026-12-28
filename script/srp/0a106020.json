@@ -1,0 +1,139 @@
+[
+ {
+  "id": "0a106020:0000",
+  "slots": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10
+  ],
+  "offset": 0,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「幼い頃、生き別れになった姉弟だったりして……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 64,
+  "jp": "「まさかね……。\nでも、考えられないことじゃないわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 120,
+  "jp": "「偶然この学校で出会った男と女……。\n一人は生徒、もう一人は保健医……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 196,
+  "jp": "「いつしかお互いを意識しだし、\n気がつくとそれは恋心に……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 260,
+  "jp": "「しかし、運命の悪戯か、はたまた神の気まぐれか\nある日、二人が血を分けた姉弟だということが\n判明するの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 371,
+  "jp": "「果たして、二人の未来はどうなるのか……。\n続きは次週、こうご期待……なんちゃって」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106020:000c",
+  "slots": [
+   12
+  ],
+  "offset": 459,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 468,
+  "jp": "「どうした塚本？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106020:000e",
+  "slots": [
+   14
+  ],
+  "offset": 491,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a106020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 500,
+  "jp": "「な、なんでもないよ。\nちょっと事件のことを考えてただけ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

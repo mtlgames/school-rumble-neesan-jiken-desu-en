@@ -1,0 +1,191 @@
+[
+ {
+  "id": "0c502030:0000",
+  "slots": [
+   0,
+   6,
+   12,
+   18,
+   22
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「そうなのよ。\nもう少しメルカドにいれば良かったわ。\nそしたら、もっと早く仲直りできたかも」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502030:0002",
+  "slots": [
+   2,
+   8,
+   14,
+   20
+  ],
+  "offset": 104,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 113,
+  "jp": "「あ、そーよね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502030:0004",
+  "slots": [
+   4,
+   10,
+   16
+  ],
+  "offset": 136,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 145,
+  "jp": "「って……ケンカしてたんだろ？\n話がつけばいーけど、こじれたら\n他のお客が迷惑するぞ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 234,
+  "jp": "「え……あ、そっか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 259,
+  "jp": "「こじれないよぉ～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 284,
+  "jp": "「いや、だから……こじれたから\n今になって沢近が謝ってんじゃねーの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 358,
+  "jp": "「あはは……そうでした」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 387,
+  "jp": "「愛理ちゃん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 410,
+  "jp": "「あー、わりぃわりぃ！\n蒸し返しちまった！　今のナシ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 470,
+  "jp": "「ううん、美琴の言うとおりよ。\nとにかく私、これからは気をつけるわ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 542,
+  "jp": "「愛理ちゃん、太っ腹ァ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c502030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 573,
+  "jp": "「太っ……え……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

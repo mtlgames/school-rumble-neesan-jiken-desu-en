@@ -1,0 +1,139 @@
+[
+ {
+  "id": "0a205020:0000",
+  "slots": [
+   0,
+   6,
+   12
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205020:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ほら、わたしの後ろの席に座ってる……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205020:0002",
+  "slots": [
+   2,
+   8,
+   14
+  ],
+  "offset": 54,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205020:0003",
+  "slots": [
+   3
+  ],
+  "offset": 63,
+  "jp": "「前髪が一直線のヤツいるだろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205020:0004",
+  "slots": [
+   4,
+   10
+  ],
+  "offset": 98,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205020:0005",
+  "slots": [
+   5
+  ],
+  "offset": 107,
+  "jp": "「んー、分からん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205020:0007",
+  "slots": [
+   7
+  ],
+  "offset": 130,
+  "jp": "「いつも遠くを見つめているような感じの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205020:0009",
+  "slots": [
+   9
+  ],
+  "offset": 179,
+  "jp": "「何を考えてるか分からない感じの……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205020:000b",
+  "slots": [
+   11
+  ],
+  "offset": 222,
+  "jp": "「そんなヤツ、うちのクラスにいたか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205020:000d",
+  "slots": [
+   13
+  ],
+  "offset": 265,
+  "jp": "「いるよぉ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a205020:000f",
+  "slots": [
+   15
+  ],
+  "offset": 282,
+  "jp": "「お前、女しか見てないだろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

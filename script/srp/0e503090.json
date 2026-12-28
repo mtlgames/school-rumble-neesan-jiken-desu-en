@@ -1,0 +1,89 @@
+[
+ {
+  "id": "0e503090:0000",
+  "slots": [
+   0,
+   4,
+   8
+  ],
+  "offset": 0,
+  "jp": "【八雲★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503090:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「播磨さんあんなに落ち込んで……なんだかちょっと\nかわいそうだな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503090:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 85,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503090:0003",
+  "slots": [
+   3
+  ],
+  "offset": 94,
+  "jp": "「うう………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503090:0005",
+  "slots": [
+   5
+  ],
+  "offset": 113,
+  "jp": "「でも、こういうときは\n下手に言葉をかけると\nかえって余計落ち込ませてしまうものだよね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503090:0007",
+  "slots": [
+   7
+  ],
+  "offset": 204,
+  "jp": "「………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0e503090:0009",
+  "slots": [
+   9
+  ],
+  "offset": 219,
+  "jp": "「播磨さんだって一人になりたいときは\nあるんだろうから、声をかけないで\nそっとしておこう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

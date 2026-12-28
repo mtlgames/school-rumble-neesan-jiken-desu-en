@@ -1,0 +1,76 @@
+[
+ {
+  "id": "0d404080:0000",
+  "slots": [
+   0,
+   4,
+   6
+  ],
+  "offset": 0,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 11,
+  "jp": "「！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404080:0002",
+  "slots": [
+   2
+  ],
+  "offset": 24,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 33,
+  "jp": "「だんだん余裕がなくなってきましたね……。\n今度は逃しません！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 101,
+  "jp": "「ちぃっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d404080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 120,
+  "jp": "「今度攻撃されたら、かわしきれねーかもしれない。\nなら、こっちから！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

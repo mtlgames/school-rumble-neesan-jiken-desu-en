@@ -1,0 +1,137 @@
+[
+ {
+  "id": "0a204080:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「美コちゃん、一緒に烏丸君を捜そっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204080:0002",
+  "slots": [
+   2,
+   6,
+   12
+  ],
+  "offset": 52,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 61,
+  "jp": "「おう、いいよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204080:0004",
+  "slots": [
+   4,
+   8
+  ],
+  "offset": 82,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 91,
+  "jp": "「天満と美琴が組むのね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 120,
+  "jp": "「ああ、沢近は高野と組んでくれ。\nそれで二手に分かれて烏丸を捜索しよう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 196,
+  "jp": "「私は一人でいいわ。\n三方に分かれたほうが見つけやすいだろうし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204080:000a",
+  "slots": [
+   10
+  ],
+  "offset": 264,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 271,
+  "jp": "「同感」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a204080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 284,
+  "jp": "「そうか。じゃあ、そうしてくれ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

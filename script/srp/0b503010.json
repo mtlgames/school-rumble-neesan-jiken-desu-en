@@ -1,0 +1,521 @@
+[
+ {
+  "id": "0b503010:0000",
+  "slots": [
+   0,
+   66,
+   67
+  ],
+  "offset": 0,
+  "jp": "居間に大集合",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:0001",
+  "slots": [
+   1,
+   3,
+   5,
+   9,
+   11,
+   31,
+   51
+  ],
+  "offset": 13,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 24,
+  "jp": "「ああ、天満ちゃん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 53,
+  "jp": "「あどけない君の寝顔が見られるなんて……\n俺の方が、夢を見てるんじゃないよな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 137,
+  "jp": "「できることなら、\nこうしてずっと君の寝顔を見つめていたいが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:0007",
+  "slots": [
+   7,
+   15,
+   17
+  ],
+  "offset": 207,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 216,
+  "jp": "「姉さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 235,
+  "jp": "「これ以上心配させちゃ、妹さんが可哀想だ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 286,
+  "jp": "「それに……俺だって早く、\n天満ちゃんの元気な姿を見たいからな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:000d",
+  "slots": [
+   13,
+   19,
+   21,
+   23,
+   27,
+   55,
+   63
+  ],
+  "offset": 354,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 363,
+  "jp": "「妹さん……塚本の様子はどうなんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 406,
+  "jp": "「はい……\nとりあえず、落ち着いたみたいです」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 456,
+  "jp": "「目が覚めれば、胃薬を飲ませられるんですけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 511,
+  "jp": "「そうか……それを聞いて安心したぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 552,
+  "jp": "「それから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 573,
+  "jp": "「どうしてオメーらまでいる？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:0019",
+  "slots": [
+   25,
+   29
+  ],
+  "offset": 608,
+  "jp": "【今鳥】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 617,
+  "jp": "「オレは高野から連絡を受けたのサ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 656,
+  "jp": "「つーかオメー、生きてたのな？\n心の底から残念だぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 712,
+  "jp": "「ハハハ……サンキュー、播磨！\nたしかに死ぬかと思ったゼ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 774,
+  "jp": "「コイツ、確実に前よりネジが緩んだな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:0021",
+  "slots": [
+   33,
+   37,
+   39,
+   49
+  ],
+  "offset": 821,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 828,
+  "jp": "{T:9E818080}「私は八雲から連絡を受けたの。\nで、バイトを早引けしてきた」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:0023",
+  "slots": [
+   35,
+   41,
+   43,
+   47,
+   53,
+   59
+  ],
+  "offset": 900,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 909,
+  "jp": "「ちょっと、晶……！\nカレーショップ巡りはどうしたのよ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 973,
+  "jp": "「チッ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 990,
+  "jp": "「……もとい。\nカレーショップ巡りを早引けしてきた」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:002a",
+  "slots": [
+   42
+  ],
+  "offset": 1046,
+  "jp": "「今頃リテイクしたって遅いわよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:002c",
+  "slots": [
+   44
+  ],
+  "offset": 1085,
+  "jp": "「ってゆーか、さっき一瞬、『しまった』って\n顔したでしょ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:002d",
+  "slots": [
+   45,
+   57,
+   61
+  ],
+  "offset": 1151,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:002e",
+  "slots": [
+   46
+  ],
+  "offset": 1160,
+  "jp": "{T:9F818080}「まーまー、落ち着けって。\n沢近だって、途中でサボってただろ？」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:0030",
+  "slots": [
+   48
+  ],
+  "offset": 1236,
+  "jp": "「うっ……！　それはそうだけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:0032",
+  "slots": [
+   50
+  ],
+  "offset": 1277,
+  "jp": "「藪をつついたわね、愛理」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:0034",
+  "slots": [
+   52
+  ],
+  "offset": 1308,
+  "jp": "「はぁ……。他のヤツらはまだしも、\n金髪だけは勘弁してほしかったぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:0036",
+  "slots": [
+   54
+  ],
+  "offset": 1380,
+  "jp": "{T:A0818080}「なに見てるのよ……ヒゲ」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:0038",
+  "slots": [
+   56
+  ],
+  "offset": 1419,
+  "jp": "「自意識過剰な女だな！\n誰がオメーなんか見るかよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:003a",
+  "slots": [
+   58
+  ],
+  "offset": 1473,
+  "jp": "「お前ら、どーしたんだよ？\nケンカでもしてんのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:003c",
+  "slots": [
+   60
+  ],
+  "offset": 1529,
+  "jp": "「さあ……？　ヒゲに聞いてみれば？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:003e",
+  "slots": [
+   62
+  ],
+  "offset": 1570,
+  "jp": "「なんだなんだ……？　原因は播磨なのか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:0040",
+  "slots": [
+   64
+  ],
+  "offset": 1617,
+  "jp": "「それは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503010:0041",
+  "slots": [
+   65
+  ],
+  "offset": 1636,
+  "jp": "自分にある\n金髪にある\n理由はない{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

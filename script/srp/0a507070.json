@@ -1,0 +1,293 @@
+[
+ {
+  "id": "0a507070:0000",
+  "slots": [
+   0,
+   14,
+   22,
+   32,
+   37
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「なあ、塚本、\nただの通行人疑ってたらキリがないぞ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507070:0002",
+  "slots": [
+   2,
+   4,
+   6,
+   8,
+   12,
+   18,
+   26,
+   34
+  ],
+  "offset": 67,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 76,
+  "jp": "「そうだよね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 99,
+  "jp": "「でも、みんな犯人に見えてくるんだもん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 148,
+  "jp": "「だいたい、犯人がさっさと出てこないから\nいけないのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 210,
+  "jp": "「だからこんな罪のない一般市民が\n疑惑の目にさらされてしまって……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507070:000a",
+  "slots": [
+   10,
+   20,
+   24,
+   28
+  ],
+  "offset": 282,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 291,
+  "jp": "「ねぇ～、それよりのど渇かない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 330,
+  "jp": "「うん、渇いたぁ！\nジュース飲もっ、ジュースっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 384,
+  "jp": "「たまに本気で犯人捜ししてんだか分かんなくなるよ、\nこいつは……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507070:0010",
+  "slots": [
+   16,
+   30
+  ],
+  "offset": 454,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 461,
+  "jp": "「自販機ならあそこにあるよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507070:0013",
+  "slots": [
+   19
+  ],
+  "offset": 494,
+  "jp": "「ナイスリサーチ、晶ちゃん！\n今すぐ水分補給しなきゃ干からびちゃう！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507070:0015",
+  "slots": [
+   21
+  ],
+  "offset": 568,
+  "jp": "「大げさね～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507070:0017",
+  "slots": [
+   23
+  ],
+  "offset": 587,
+  "jp": "「でもま、ちょうど良かったな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507070:0019",
+  "slots": [
+   25
+  ],
+  "offset": 622,
+  "jp": "「あ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507070:001b",
+  "slots": [
+   27
+  ],
+  "offset": 637,
+  "jp": "「どーしたの？　愛理ちゃん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507070:001d",
+  "slots": [
+   29
+  ],
+  "offset": 670,
+  "jp": "「小銭がないわ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507070:001f",
+  "slots": [
+   31
+  ],
+  "offset": 695,
+  "jp": "「私は自分の分の小銭しかないよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507070:0021",
+  "slots": [
+   33
+  ],
+  "offset": 736,
+  "jp": "「わりい、あたしもないや……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507070:0023",
+  "slots": [
+   35
+  ],
+  "offset": 771,
+  "jp": "「じゃあ愛理ちゃんの分は……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a507070:0024",
+  "slots": [
+   36
+  ],
+  "offset": 806,
+  "jp": "わたしが出す\n今鳥君に出させる{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

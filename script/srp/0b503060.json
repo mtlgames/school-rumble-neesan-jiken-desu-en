@@ -1,0 +1,264 @@
+[
+ {
+  "id": "0b503060:0000",
+  "slots": [
+   0,
+   2,
+   29,
+   30
+  ],
+  "offset": 0,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503060:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「八雲君、タオルを冷やしてきたぞ。\nさあ、思う存分使ってくれたまえ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503060:0003",
+  "slots": [
+   3
+  ],
+  "offset": 83,
+  "jp": "「フゥ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503060:0004",
+  "slots": [
+   4,
+   12,
+   20
+  ],
+  "offset": 100,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503060:0005",
+  "slots": [
+   5
+  ],
+  "offset": 109,
+  "jp": "「花井先輩っ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503060:0006",
+  "slots": [
+   6,
+   8
+  ],
+  "offset": 132,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503060:0007",
+  "slots": [
+   7
+  ],
+  "offset": 141,
+  "jp": "「ったく、無理すっから……。\nまだ休んでなきゃダメだろーが」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503060:0009",
+  "slots": [
+   9
+  ],
+  "offset": 205,
+  "jp": "「ちょうどいいや。\nこのタオル、使わせてもらうとすっか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503060:000a",
+  "slots": [
+   10,
+   22,
+   24,
+   26
+  ],
+  "offset": 265,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503060:000b",
+  "slots": [
+   11
+  ],
+  "offset": 276,
+  "jp": "「おい！　どいつもこいつも、やかましーな！\nこれじゃ、天満ちゃんがゆっくり休めねーだろ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503060:000d",
+  "slots": [
+   13
+  ],
+  "offset": 368,
+  "jp": "「あっ！？　姉さんが……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503060:000e",
+  "slots": [
+   14,
+   18
+  ],
+  "offset": 401,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503060:000f",
+  "slots": [
+   15
+  ],
+  "offset": 410,
+  "jp": "「塚本がどうしたっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503060:0010",
+  "slots": [
+   16
+  ],
+  "offset": 439,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503060:0011",
+  "slots": [
+   17
+  ],
+  "offset": 448,
+  "jp": "「う……ん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503060:0013",
+  "slots": [
+   19
+  ],
+  "offset": 469,
+  "jp": "「おっ……！　意識が戻ってるみたいだぜ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503060:0015",
+  "slots": [
+   21
+  ],
+  "offset": 516,
+  "jp": "「そうですね……。\n呼びかければ、目を覚ますかも……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503060:0017",
+  "slots": [
+   23
+  ],
+  "offset": 574,
+  "jp": "「ここで一発、ビシッと呼びかければ……\n天満ちゃんの目には、まず俺の顔が映るハズ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503060:0019",
+  "slots": [
+   25
+  ],
+  "offset": 660,
+  "jp": "「それって、スゲェ格好いいよな！\n天満ちゃんは、間違いなく俺に惚れる！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503060:001b",
+  "slots": [
+   27
+  ],
+  "offset": 738,
+  "jp": "「いける……いけるぜ！\nさーて、なんて声を掛けようか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b503060:001c",
+  "slots": [
+   28
+  ],
+  "offset": 798,
+  "jp": "カレーができたぞ\n妹さんが心配してるぞ\n学校に行く時間だぞ{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

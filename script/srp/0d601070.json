@@ -1,0 +1,163 @@
+[
+ {
+  "id": "0d601070:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601070:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「だけど、今鳥事件のとき、播磨は塚本と\n一緒にいたんだろう？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601070:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14
+  ],
+  "offset": 75,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601070:0003",
+  "slots": [
+   3
+  ],
+  "offset": 84,
+  "jp": "「そ、そーだ、そーだよな！\n塚本、思い出してくれよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601070:0004",
+  "slots": [
+   4,
+   8,
+   12
+  ],
+  "offset": 144,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601070:0005",
+  "slots": [
+   5
+  ],
+  "offset": 153,
+  "jp": "「播磨君、あなたは確かにわたしと一緒にいたわ！\nでも、それはアリバイを手に入れるためだったのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601070:0007",
+  "slots": [
+   7
+  ],
+  "offset": 253,
+  "jp": "「そ、そんな……俺はずっとお前のそばに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601070:0009",
+  "slots": [
+   9
+  ],
+  "offset": 302,
+  "jp": "「ジュース！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601070:000b",
+  "slots": [
+   11
+  ],
+  "offset": 321,
+  "jp": "「……あっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601070:000d",
+  "slots": [
+   13
+  ],
+  "offset": 342,
+  "jp": "「気がついたようね。\nジュースを取りに行くと言って、あなたは\n私の前から姿を消した。\nつまり、その間、播磨君のアリバイはないのよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601070:000f",
+  "slots": [
+   15
+  ],
+  "offset": 476,
+  "jp": "「うううっ……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601070:0010",
+  "slots": [
+   16
+  ],
+  "offset": 499,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d601070:0011",
+  "slots": [
+   17
+  ],
+  "offset": 510,
+  "jp": "「これまた、すごいこじつけだ。\nアンタも本気で悩むなよ、播磨……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

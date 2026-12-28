@@ -1,0 +1,166 @@
+[
+ {
+  "id": "0d403050:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   14,
+   19,
+   20
+  ],
+  "offset": 0,
+  "jp": "【一条】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403050:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「カレー屋さんを廻ることが、\nそんなに大切なんですか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403050:0002",
+  "slots": [
+   2,
+   6,
+   12,
+   16
+  ],
+  "offset": 71,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403050:0003",
+  "slots": [
+   3
+  ],
+  "offset": 80,
+  "jp": "「いや、だから、これには事情が……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403050:0005",
+  "slots": [
+   5
+  ],
+  "offset": 121,
+  "jp": "「事情って何です？\n私には、周防さんが、ただ逃げているようにしか\n見えません！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403050:0007",
+  "slots": [
+   7
+  ],
+  "offset": 204,
+  "jp": "「何だと……このあたしが逃げてるって！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403050:0009",
+  "slots": [
+   9
+  ],
+  "offset": 251,
+  "jp": "「違うとでも言いたいんですか？\nまぁ、逃げたいのも無理ないですけど。\nカレーの食べ歩きなんかして遊び呆けている周防さんに\nは、これっぽっちも勝ち目はないですから」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403050:000a",
+  "slots": [
+   10
+  ],
+  "offset": 415,
+  "jp": "【美琴★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403050:000b",
+  "slots": [
+   11
+  ],
+  "offset": 426,
+  "jp": "「こ……こいつ……！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403050:000d",
+  "slots": [
+   13
+  ],
+  "offset": 455,
+  "jp": "「アンタ、あたしにケンカ売ってるね？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403050:000f",
+  "slots": [
+   15
+  ],
+  "offset": 498,
+  "jp": "「よく分かりましたね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403050:0011",
+  "slots": [
+   17
+  ],
+  "offset": 527,
+  "jp": "「上等じゃねーか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0d403050:0012",
+  "slots": [
+   18
+  ],
+  "offset": 552,
+  "jp": "相手になってやる\n挑発に乗ったらダメだ\nそれよりカレー屋だ{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

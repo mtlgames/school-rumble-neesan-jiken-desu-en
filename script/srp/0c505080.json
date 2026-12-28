@@ -1,0 +1,200 @@
+[
+ {
+  "id": "0c505080:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「えっと……ごめんなさい。\nここで少し休ませてくれる？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505080:0002",
+  "slots": [
+   2
+  ],
+  "offset": 69,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 78,
+  "jp": "「うん。\n何だか愛理ちゃん、顔色良くないもん。\nそのほーがいいよ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505080:0004",
+  "slots": [
+   4,
+   8
+  ],
+  "offset": 149,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 156,
+  "jp": "「播磨君は、花井君たちが\n運んでくれるそうだから……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505080:0006",
+  "slots": [
+   6
+  ],
+  "offset": 214,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 223,
+  "jp": "「……お掃除の準備ができました」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 260,
+  "jp": "「あとは私たちに任せて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505080:000a",
+  "slots": [
+   10,
+   12,
+   14,
+   16,
+   18,
+   20
+  ],
+  "offset": 289,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 300,
+  "jp": "「まいったなぁ……。\nこんなことになるなんて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 350,
+  "jp": "「今日は何かっていうと\nヒゲに怒ってるのよね、私……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 408,
+  "jp": "「そりゃーさっきのは、さすがに\nやり過ぎたと思うけど……\nそれも今までの怒りが\n爆発しちゃったってゆーか……そんな感じ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505080:0011",
+  "slots": [
+   17
+  ],
+  "offset": 530,
+  "jp": "「でも、そのせいでみんなに迷惑かけて……\n何やってんのかしら」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505080:0013",
+  "slots": [
+   19
+  ],
+  "offset": 596,
+  "jp": "「うーん……どう考えても……\nヒゲが天満の部屋にいた理由が分からない」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505080:0015",
+  "slots": [
+   21
+  ],
+  "offset": 670,
+  "jp": "「でも分からないまま不意打ちかけた私も……\nちょっとは悪いよーな気が……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,469 @@
+[
+ {
+  "id": "0c505010:0000",
+  "slots": [
+   0,
+   58,
+   59
+  ],
+  "offset": 0,
+  "jp": "倒れたヒゲ",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:0001",
+  "slots": [
+   1,
+   27,
+   31,
+   39,
+   47,
+   51
+  ],
+  "offset": 11,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 20,
+  "jp": "「播磨君、播磨君！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:0003",
+  "slots": [
+   3
+  ],
+  "offset": 47,
+  "jp": "【晶】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 54,
+  "jp": "「すごい血」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:0005",
+  "slots": [
+   5,
+   19,
+   25,
+   35,
+   43
+  ],
+  "offset": 71,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 80,
+  "jp": "「まさか……死んでるのか！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:0007",
+  "slots": [
+   7,
+   21,
+   33,
+   55
+  ],
+  "offset": 115,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 124,
+  "jp": "{T:F0818080}「……えっと……その……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:0009",
+  "slots": [
+   9,
+   17,
+   23,
+   29,
+   45,
+   49
+  ],
+  "offset": 163,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 172,
+  "jp": "「騒々しくてかなわんな。\n今度はいったい何だと言うんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:000b",
+  "slots": [
+   11,
+   15,
+   41
+  ],
+  "offset": 234,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 243,
+  "jp": "「あの……何か……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:000d",
+  "slots": [
+   13,
+   37,
+   53
+  ],
+  "offset": 270,
+  "jp": "【愛理★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:000e",
+  "slots": [
+   14
+  ],
+  "offset": 281,
+  "jp": "「……ど、どうしたら……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 312,
+  "jp": "「……えっ！？　播磨さん？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 345,
+  "jp": "「なッ！？\n{T:F1818080}僕以外に播磨を葬り去ることのできる\n使い手が潜んでいたのかッ！？」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 434,
+  "jp": "「おい、みんな落ち着けって！！\n播磨は死んじゃいねぇ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 494,
+  "jp": "「えっ！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 511,
+  "jp": "「本当か、周防！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 536,
+  "jp": "{T:F2818080}「ああ。息をしている、ゆっくりとな」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 585,
+  "jp": "「よ、良かったァ～……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 614,
+  "jp": "「フッ……コイツは殺しても死なん。\nそう、ゴキブリのよーな男だったな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 688,
+  "jp": "「あわわ……ゴキブリやだ～っ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 723,
+  "jp": "「た……確かなの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 748,
+  "jp": "「確かだ……けど、\nこの血の量は普通じゃねえ。\nいったい何が……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 819,
+  "jp": "{T:F3818080}「……はあ……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 848,
+  "jp": "「ねえ、早く手当をしないと！\n八雲っ、特大のバンソーコー持ってきて！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:002a",
+  "slots": [
+   42
+  ],
+  "offset": 924,
+  "jp": "「そんなのないよ……姉さん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:002c",
+  "slots": [
+   44
+  ],
+  "offset": 957,
+  "jp": "「あったらそれで済ますつもりか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:002e",
+  "slots": [
+   46
+  ],
+  "offset": 996,
+  "jp": "「ところで第一発見者は誰だ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:0030",
+  "slots": [
+   48
+  ],
+  "offset": 1031,
+  "jp": "「あ、愛理ちゃんよね！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:0032",
+  "slots": [
+   50
+  ],
+  "offset": 1060,
+  "jp": "「そうか……ショックが大きいだろう。\n落ち着いたら\n状況を聞かせてもらえるかな？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:0034",
+  "slots": [
+   52
+  ],
+  "offset": 1145,
+  "jp": "「花井君、\nそれはわたしが言いたかったのにー！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:0036",
+  "slots": [
+   54
+  ],
+  "offset": 1197,
+  "jp": "「ああ～、どうしよう……。\n何て言えば良いのかしら？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:0038",
+  "slots": [
+   56
+  ],
+  "offset": 1255,
+  "jp": "「え、えっと～…」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0c505010:0039",
+  "slots": [
+   57
+  ],
+  "offset": 1278,
+  "jp": "正直に白状！\n推理するフリ\nとりあえず泣く{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

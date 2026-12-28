@@ -1,0 +1,248 @@
+[
+ {
+  "id": "0b304300:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304300:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「ということで……白熱の第一試合は、\n美コちゃん・花井君ペアの勝利です！\nおめでとうございま～す」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304300:0002",
+  "slots": [
+   2
+  ],
+  "offset": 110,
+  "jp": "【★　　】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304300:0003",
+  "slots": [
+   3
+  ],
+  "offset": 121,
+  "jp": "「第一試合\n愛理・播磨ペア　敗退」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304300:0004",
+  "slots": [
+   4,
+   14,
+   18,
+   22
+  ],
+  "offset": 159,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304300:0005",
+  "slots": [
+   5
+  ],
+  "offset": 168,
+  "jp": "「………………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304300:0006",
+  "slots": [
+   6,
+   8
+  ],
+  "offset": 189,
+  "jp": "【花井】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304300:0007",
+  "slots": [
+   7
+  ],
+  "offset": 198,
+  "jp": "「勝負あったな、播磨！\n楽しませてもらったぞ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304300:0009",
+  "slots": [
+   9
+  ],
+  "offset": 250,
+  "jp": "「見ててくれたかい、八雲君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304300:000a",
+  "slots": [
+   10
+  ],
+  "offset": 285,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304300:000b",
+  "slots": [
+   11
+  ],
+  "offset": 294,
+  "jp": "「はー、汗かいた！\nなかなかいい試合だったな！\nお疲れ☆」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304300:000c",
+  "slots": [
+   12,
+   16,
+   20
+  ],
+  "offset": 355,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304300:000d",
+  "slots": [
+   13
+  ],
+  "offset": 364,
+  "jp": "「……ヒゲ。\nこの始末、どーしてくれんのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304300:000f",
+  "slots": [
+   15
+  ],
+  "offset": 412,
+  "jp": "「あ、ああ、その……\nスマン……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304300:0011",
+  "slots": [
+   17
+  ],
+  "offset": 450,
+  "jp": "「スマンで済むわけがないでしょ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304300:0013",
+  "slots": [
+   19
+  ],
+  "offset": 491,
+  "jp": "「う、うう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304300:0015",
+  "slots": [
+   21
+  ],
+  "offset": 512,
+  "jp": "「後でドリンク奢りなさいよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304300:0017",
+  "slots": [
+   23
+  ],
+  "offset": 545,
+  "jp": "「……はい」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304300:0018",
+  "slots": [
+   24
+  ],
+  "offset": 562,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b304300:0019",
+  "slots": [
+   25
+  ],
+  "offset": 573,
+  "jp": "「結局――\n第二試合で妹さんと今鳥ペアを破った\n天満ちゃんと高野ペアが、\n海の家サービスチケットを勝ち取ったのだった……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

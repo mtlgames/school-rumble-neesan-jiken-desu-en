@@ -1,0 +1,213 @@
+[
+ {
+  "id": "0a306080:0000",
+  "slots": [
+   0,
+   4,
+   12,
+   14,
+   16,
+   22
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306080:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「烏丸君を手に入れるコトよ！！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306080:0002",
+  "slots": [
+   2,
+   6
+  ],
+  "offset": 48,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306080:0003",
+  "slots": [
+   3
+  ],
+  "offset": 57,
+  "jp": "「かかか、烏丸を手に入れるぅ！！？？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306080:0005",
+  "slots": [
+   5
+  ],
+  "offset": 100,
+  "jp": "「そうよ！　なんとしても\nこの手に入れてみせるわ～～～～っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306080:0007",
+  "slots": [
+   7
+  ],
+  "offset": 168,
+  "jp": "「そうか……そうなのか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306080:0008",
+  "slots": [
+   8,
+   18
+  ],
+  "offset": 201,
+  "jp": "【美琴】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306080:0009",
+  "slots": [
+   9
+  ],
+  "offset": 210,
+  "jp": "「おいおい、かなり大胆発言してないか？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306080:000a",
+  "slots": [
+   10
+  ],
+  "offset": 255,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306080:000b",
+  "slots": [
+   11
+  ],
+  "offset": 264,
+  "jp": "「姉さん、言葉がちょっと違うと思う……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306080:000d",
+  "slots": [
+   13
+  ],
+  "offset": 309,
+  "jp": "「なにを言っている八雲！\nわたしはここに誓う！\n烏丸君を手に入れてみせると！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306080:000f",
+  "slots": [
+   15
+  ],
+  "offset": 390,
+  "jp": "「…………………………あっ……………………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306080:0011",
+  "slots": [
+   17
+  ],
+  "offset": 439,
+  "jp": "「……訂正します。烏丸君を見つけ出します……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306080:0013",
+  "slots": [
+   19
+  ],
+  "offset": 490,
+  "jp": "「まーまー落ち着けよ。意気込みだけは\n伝わったからさ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306080:0014",
+  "slots": [
+   20
+  ],
+  "offset": 548,
+  "jp": "【愛理】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306080:0015",
+  "slots": [
+   21
+  ],
+  "offset": 557,
+  "jp": "「…で、これからどうするのよ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a306080:0017",
+  "slots": [
+   23
+  ],
+  "offset": 592,
+  "jp": "「えっと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

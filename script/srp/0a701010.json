@@ -1,0 +1,944 @@
+[
+ {
+  "id": "0a701010:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "烏丸君…聞いて…",
+  "box": "scene_title",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0001",
+  "slots": [
+   1,
+   11,
+   15,
+   21,
+   25,
+   29,
+   33,
+   41,
+   51,
+   53,
+   65,
+   71,
+   77,
+   81,
+   85,
+   91,
+   97,
+   101,
+   109,
+   113,
+   117,
+   121,
+   125,
+   133
+  ],
+  "offset": 17,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0002",
+  "slots": [
+   2
+  ],
+  "offset": 26,
+  "jp": "「はぁ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0003",
+  "slots": [
+   3,
+   5,
+   7,
+   9,
+   19,
+   35,
+   39,
+   43,
+   45,
+   47,
+   49,
+   55,
+   57,
+   59,
+   61,
+   63,
+   69,
+   79,
+   87,
+   89,
+   93,
+   103,
+   107,
+   129,
+   137
+  ],
+  "offset": 43,
+  "jp": "【天満★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0004",
+  "slots": [
+   4
+  ],
+  "offset": 54,
+  "jp": "「わたし、なにやってたんだろ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0006",
+  "slots": [
+   6
+  ],
+  "offset": 93,
+  "jp": "「勝手に騒いで、勝手に烏丸君を追いかけて……\n見当違いな推理ばっかりで……恥ずかしい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0008",
+  "slots": [
+   8
+  ],
+  "offset": 187,
+  "jp": "「せめて推理が当たっていればなぁ～～」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:000a",
+  "slots": [
+   10
+  ],
+  "offset": 230,
+  "jp": "「そう言うコトじゃないか……{T:D3808080}えへへ…」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:000c",
+  "slots": [
+   12
+  ],
+  "offset": 281,
+  "jp": "「誰？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:000d",
+  "slots": [
+   13,
+   17,
+   23,
+   27,
+   31,
+   37
+  ],
+  "offset": 294,
+  "jp": "【烏丸】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:000e",
+  "slots": [
+   14,
+   84
+  ],
+  "offset": 303,
+  "jp": "「…………」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0010",
+  "slots": [
+   16
+  ],
+  "offset": 320,
+  "jp": "「……烏丸君……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0012",
+  "slots": [
+   18
+  ],
+  "offset": 343,
+  "jp": "「塚本さん、これ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0014",
+  "slots": [
+   20
+  ],
+  "offset": 370,
+  "jp": "「それは……烏丸君が\nみんなに味見させていたスパイス……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0016",
+  "slots": [
+   22
+  ],
+  "offset": 432,
+  "jp": "「……わたしに？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0018",
+  "slots": [
+   24
+  ],
+  "offset": 455,
+  "jp": "「うん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:001a",
+  "slots": [
+   26
+  ],
+  "offset": 468,
+  "jp": "「ありがと……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:001c",
+  "slots": [
+   28
+  ],
+  "offset": 489,
+  "jp": "「塚本さん」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:001e",
+  "slots": [
+   30
+  ],
+  "offset": 506,
+  "jp": "「えっ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0020",
+  "slots": [
+   32
+  ],
+  "offset": 519,
+  "jp": "「このスパイスが完成したのは\n塚本さんのおかげだよ……\nありがとう……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0022",
+  "slots": [
+   34
+  ],
+  "offset": 594,
+  "jp": "「烏丸君……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0024",
+  "slots": [
+   36
+  ],
+  "offset": 613,
+  "jp": "「きっと、わたしのことを気遣ってくれてるんだ……\nやっぱり烏丸君はやさしい……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0026",
+  "slots": [
+   38
+  ],
+  "offset": 697,
+  "jp": "「塚本さん……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0028",
+  "slots": [
+   40
+  ],
+  "offset": 718,
+  "jp": "「味見してもいいのね……\nうん、喜んで味見させてもらうね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:002a",
+  "slots": [
+   42
+  ],
+  "offset": 784,
+  "jp": "「……あっ……美味しい！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:002c",
+  "slots": [
+   44
+  ],
+  "offset": 815,
+  "jp": "「辛いの苦手だけど、これはすごく美味しい！\n強烈なほど……\n烏丸君は、こんな美味しいスパイスを作るために\nがんばっていたんだね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:002e",
+  "slots": [
+   46
+  ],
+  "offset": 949,
+  "jp": "「好きなもののためには一生懸命がんばる……\nそれはわたしも同じだよ！\nわたしも烏丸君のことは\n凄くがんばってるもん！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0030",
+  "slots": [
+   48
+  ],
+  "offset": 1069,
+  "jp": "{T:D4808080}「……はっ！　もしかしたら烏丸君は\nそれを教えるために、わたしにスパイスを……」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0032",
+  "slots": [
+   50
+  ],
+  "offset": 1161,
+  "jp": "「へこんでないでがんばれって言うのね……\nうん、わたしがんばる！\nこの想いを烏丸君に伝えなきゃ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0034",
+  "slots": [
+   52
+  ],
+  "offset": 1264,
+  "jp": "「烏丸君…聞いて…」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0036",
+  "slots": [
+   54
+  ],
+  "offset": 1289,
+  "jp": "「…わたし……わたし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0038",
+  "slots": [
+   56
+  ],
+  "offset": 1320,
+  "jp": "「……あなたのことが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:003a",
+  "slots": [
+   58
+  ],
+  "offset": 1351,
+  "jp": "「あれ……声が出ない……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:003c",
+  "slots": [
+   60
+  ],
+  "offset": 1382,
+  "jp": "「……なんか……ぼ～っとして……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:003e",
+  "slots": [
+   62
+  ],
+  "offset": 1421,
+  "jp": "「から……すま、くん……わた…し……\nあなたの……ことが……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0040",
+  "slots": [
+   64
+  ],
+  "offset": 1487,
+  "jp": "「……烏丸君……わたし……わたし……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0042",
+  "slots": [
+   66
+  ],
+  "offset": 1530,
+  "jp": "「わたし、あなたのことが……！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0043",
+  "slots": [
+   67,
+   73,
+   75,
+   83,
+   95,
+   99,
+   105,
+   111,
+   115,
+   119,
+   123,
+   127,
+   131,
+   135
+  ],
+  "offset": 1567,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0044",
+  "slots": [
+   68
+  ],
+  "offset": 1576,
+  "jp": "「つ…塚本……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0046",
+  "slots": [
+   70
+  ],
+  "offset": 1597,
+  "jp": "「えっ？　烏丸君じゃない！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0048",
+  "slots": [
+   72
+  ],
+  "offset": 1632,
+  "jp": "「きゃーーーーーーーーーーっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:004a",
+  "slots": [
+   74
+  ],
+  "offset": 1671,
+  "jp": "「うごっ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:004c",
+  "slots": [
+   76
+  ],
+  "offset": 1690,
+  "jp": "「ううっ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:004e",
+  "slots": [
+   78
+  ],
+  "offset": 1709,
+  "jp": "「は……播磨君……！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0050",
+  "slots": [
+   80
+  ],
+  "offset": 1738,
+  "jp": "「えっ、えっ、どういうコト？　わたしがやったの！？\nわたしが突き飛ばしちゃったの！？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0052",
+  "slots": [
+   82
+  ],
+  "offset": 1828,
+  "jp": "「あの……は…播磨君……？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0056",
+  "slots": [
+   86
+  ],
+  "offset": 1861,
+  "jp": "「あわわわわわ……ご、ご、ごめんなさい！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0058",
+  "slots": [
+   88
+  ],
+  "offset": 1910,
+  "jp": "「何で烏丸君がいないの？　何で播磨君がいるの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:005a",
+  "slots": [
+   90
+  ],
+  "offset": 1963,
+  "jp": "「わたし、気を失ってた？\n烏丸君のスパイスを食べて気を失ってた？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:005c",
+  "slots": [
+   92
+  ],
+  "offset": 2033,
+  "jp": "「は、は、は、恥ずかし～～～～～～～～～～っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:005e",
+  "slots": [
+   94
+  ],
+  "offset": 2088,
+  "jp": "「う～～補習だから学校に来なきゃいけないんだけど\n播磨君と顔を合わせるのがつらいよ……\n突き飛ばしたまま逃げて来ちゃったもの。\n怒ってるよね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0060",
+  "slots": [
+   96
+  ],
+  "offset": 2236,
+  "jp": "「おう、塚本！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0062",
+  "slots": [
+   98
+  ],
+  "offset": 2257,
+  "jp": "「は、播磨君っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0064",
+  "slots": [
+   100
+  ],
+  "offset": 2280,
+  "jp": "「い、いい天気だな……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0066",
+  "slots": [
+   102
+  ],
+  "offset": 2309,
+  "jp": "「そ、そうだね……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0068",
+  "slots": [
+   104
+  ],
+  "offset": 2334,
+  "jp": "「播磨君に謝らなきゃ！\n突き飛ばしちゃったこと\n謝らなきゃ……！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:006a",
+  "slots": [
+   106
+  ],
+  "offset": 2405,
+  "jp": "「どうした塚本？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:006c",
+  "slots": [
+   108
+  ],
+  "offset": 2428,
+  "jp": "「……言わなきゃ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:006e",
+  "slots": [
+   110
+  ],
+  "offset": 2453,
+  "jp": "「あ、あのね、播磨君！　昨日のことなんだけど……\nごめんなさい！　わたし、ヒドイことした！\n許して貰えるわけないと思うけど……ごめんなさい！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0070",
+  "slots": [
+   112
+  ],
+  "offset": 2600,
+  "jp": "「ああ、気にすんなって。\nけっこう面白かったぜ。\n海に行ったりしてよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0072",
+  "slots": [
+   114
+  ],
+  "offset": 2677,
+  "jp": "「怒ってないの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0074",
+  "slots": [
+   116
+  ],
+  "offset": 2700,
+  "jp": "「あん？　なんで怒らないといけねーんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0076",
+  "slots": [
+   118
+  ],
+  "offset": 2747,
+  "jp": "「だって屋上で……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0078",
+  "slots": [
+   120
+  ],
+  "offset": 2772,
+  "jp": "「屋上？　なんで俺が屋上で寝てたこと知ってんだ？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:007a",
+  "slots": [
+   122
+  ],
+  "offset": 2827,
+  "jp": "「寝てた？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:007c",
+  "slots": [
+   124
+  ],
+  "offset": 2844,
+  "jp": "「いつの間にか屋上で寝てたんだよ。\nなんでそこにいたのか覚えてねーんだけどよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:007e",
+  "slots": [
+   126
+  ],
+  "offset": 2930,
+  "jp": "「覚えてない？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0080",
+  "slots": [
+   128
+  ],
+  "offset": 2951,
+  "jp": "「目が覚めたら、後頭部がすげー痛くてよ……\n{T:D5808080}やっぱ屋上なんかで寝るもんじゃねーな」{K}{L}{t}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0082",
+  "slots": [
+   130
+  ],
+  "offset": 3045,
+  "jp": "「播磨君、わたしが突き飛ばしたこと\n覚えてないんだ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0084",
+  "slots": [
+   132
+  ],
+  "offset": 3105,
+  "jp": "「塚本……補習なんてつまらねぇモンは\nさっさと終わらしちまおうぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0086",
+  "slots": [
+   134
+  ],
+  "offset": 3175,
+  "jp": "「う、うん……わかった、行こう播磨君！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:0088",
+  "slots": [
+   136
+  ],
+  "offset": 3220,
+  "jp": "「お、おう」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a701010:008a",
+  "slots": [
+   138
+  ],
+  "offset": 3237,
+  "jp": "「播磨君、覚えてないなら…………ま、いいか！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

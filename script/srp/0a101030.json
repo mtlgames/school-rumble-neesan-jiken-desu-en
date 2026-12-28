@@ -1,0 +1,284 @@
+[
+ {
+  "id": "0a101030:0000",
+  "slots": [
+   0,
+   4,
+   8,
+   12,
+   16,
+   20,
+   24,
+   28,
+   32,
+   36
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101030:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「もしかして播磨君、これから部活？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101030:0002",
+  "slots": [
+   2,
+   6,
+   10,
+   14,
+   18,
+   22,
+   26,
+   30,
+   34,
+   38
+  ],
+  "offset": 50,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101030:0003",
+  "slots": [
+   3
+  ],
+  "offset": 59,
+  "jp": "「いや、部活はやってねえけど……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101030:0005",
+  "slots": [
+   5
+  ],
+  "offset": 98,
+  "jp": "「えっ、そうなの。運動得意なのに勿体ないなあ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101030:0007",
+  "slots": [
+   7
+  ],
+  "offset": 153,
+  "jp": "「まあ、確かに俺の実力をもってすれば、運動部の\nレギュラーなんて、チョロイもんだけどな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101030:0009",
+  "slots": [
+   9
+  ],
+  "offset": 245,
+  "jp": "「なんでやらないの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101030:000b",
+  "slots": [
+   11
+  ],
+  "offset": 272,
+  "jp": "「集団行動ってのが、デーキレーだからな。俺には一匹\n狼が似合ってるぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101030:000d",
+  "slots": [
+   13
+  ],
+  "offset": 346,
+  "jp": "「わたしも好きだよ、オオカミ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101030:000f",
+  "slots": [
+   15
+  ],
+  "offset": 381,
+  "jp": "「えっ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101030:0011",
+  "slots": [
+   17
+  ],
+  "offset": 396,
+  "jp": "「だって犬に似ててカワイイもんね。八雲は苦手だって\n言うんだけど、わたしは犬も好きだな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101030:0013",
+  "slots": [
+   19
+  ],
+  "offset": 488,
+  "jp": "「はあ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101030:0015",
+  "slots": [
+   21
+  ],
+  "offset": 505,
+  "jp": "「あ、ごめんね。勝手に盛り上がっちゃって……。\nつまらないよね、こんな話」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101030:0017",
+  "slots": [
+   23
+  ],
+  "offset": 583,
+  "jp": "「そ、そんなことねえよ。俺も動物好きだし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101030:0019",
+  "slots": [
+   25
+  ],
+  "offset": 630,
+  "jp": "「ほんと！　よかった」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101030:001b",
+  "slots": [
+   27
+  ],
+  "offset": 657,
+  "jp": "「ああ、俺たち気が合うな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101030:001d",
+  "slots": [
+   29
+  ],
+  "offset": 688,
+  "jp": "「そうだね。二人とも動物好きだし」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101030:001f",
+  "slots": [
+   31
+  ],
+  "offset": 727,
+  "jp": "「二人とも補習だしな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101030:0021",
+  "slots": [
+   33
+  ],
+  "offset": 754,
+  "jp": "「えっ、播磨君も補習なの？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101030:0023",
+  "slots": [
+   35
+  ],
+  "offset": 787,
+  "jp": "「まあな」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101030:0025",
+  "slots": [
+   37
+  ],
+  "offset": 802,
+  "jp": "「そうなんだ。よろしくね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a101030:0027",
+  "slots": [
+   39
+  ],
+  "offset": 833,
+  "jp": "「ああ、こちらこそよろしく頼むぜ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,139 @@
+[
+ {
+  "id": "0b403040:0000",
+  "slots": [
+   0
+  ],
+  "offset": 0,
+  "jp": "【播磨】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「たまには、絃子の世話になるか……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403040:0002",
+  "slots": [
+   2,
+   12,
+   14
+  ],
+  "offset": 50,
+  "jp": "【播磨★】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 61,
+  "jp": "「いや、待てよ……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403040:0004",
+  "slots": [
+   4,
+   6,
+   8,
+   10
+  ],
+  "offset": 86,
+  "jp": "【絃子】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 95,
+  "jp": "「なるほど……明るい要素、ね。\n編集者も無茶なことを言うものだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 163,
+  "jp": "「考えてもみたまえ。\n拳児君の人生に、華やかな恋の記憶などないだろう？」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 239,
+  "jp": "「だが……漫画はしょせんフィクションだ。\n頭を固くせず、塚本君と結ばれればいいじゃないか」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 333,
+  "jp": "「できれば、その漫画を見せてもらいたいよ。\n人の弱みは、どれだけ握っておいても損はないからね」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403040:000d",
+  "slots": [
+   13
+  ],
+  "offset": 431,
+  "jp": "「……やめとこう。\nさっきのコトもあるし……\nこれ以上、恥を上塗りするのはゴメンだ」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0b403040:000f",
+  "slots": [
+   15
+  ],
+  "offset": 518,
+  "jp": "「ま、ここはいつも通り妹さんに……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

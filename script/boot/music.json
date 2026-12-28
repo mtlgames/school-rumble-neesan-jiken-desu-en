@@ -1,0 +1,347 @@
+[
+ {
+  "id": "boot:0438bc",
+  "offset": 276668,
+  "base": 276668,
+  "refs": [
+   276976
+  ],
+  "encoding": "cp932",
+  "max": 11,
+  "jp": "01  OPENING",
+  "box": "music",
+  "en": "",
+  "status": "keep",
+  "notes": ""
+ },
+ {
+  "id": "boot:0438c8",
+  "offset": 276680,
+  "base": 276680,
+  "refs": [
+   276980
+  ],
+  "encoding": "cp932",
+  "max": 23,
+  "jp": "02  YAGAMI HIGH SCHOOL",
+  "box": "music",
+  "en": "",
+  "status": "keep",
+  "notes": ""
+ },
+ {
+  "id": "boot:0438e0",
+  "offset": 276704,
+  "base": 276704,
+  "refs": [
+   276984
+  ],
+  "encoding": "cp932",
+  "max": 23,
+  "jp": "03  THE TEA CEREMONY",
+  "box": "music",
+  "en": "",
+  "status": "keep",
+  "notes": ""
+ },
+ {
+  "id": "boot:0438f8",
+  "offset": 276728,
+  "base": 276728,
+  "refs": [
+   276988
+  ],
+  "encoding": "cp932",
+  "max": 19,
+  "jp": "04  YAGAMI STREET",
+  "box": "music",
+  "en": "",
+  "status": "keep",
+  "notes": ""
+ },
+ {
+  "id": "boot:04390c",
+  "offset": 276748,
+  "base": 276748,
+  "refs": [
+   276992
+  ],
+  "encoding": "cp932",
+  "max": 23,
+  "jp": "05  WALK IN THE TOWN",
+  "box": "music",
+  "en": "",
+  "status": "keep",
+  "notes": ""
+ },
+ {
+  "id": "boot:043924",
+  "offset": 276772,
+  "base": 276772,
+  "refs": [
+   276996
+  ],
+  "encoding": "cp932",
+  "max": 19,
+  "jp": "06  STING OPERATION",
+  "box": "music",
+  "en": "",
+  "status": "keep",
+  "notes": ""
+ },
+ {
+  "id": "boot:043938",
+  "offset": 276792,
+  "base": 276792,
+  "refs": [
+   277000
+  ],
+  "encoding": "cp932",
+  "max": 27,
+  "jp": "07  WELCOME TO MY HOME !!",
+  "box": "music",
+  "en": "",
+  "status": "keep",
+  "notes": ""
+ },
+ {
+  "id": "boot:043954",
+  "offset": 276820,
+  "base": 276820,
+  "refs": [
+   277004
+  ],
+  "encoding": "cp932",
+  "max": 19,
+  "jp": "08  SUMMER VACATION",
+  "box": "music",
+  "en": "",
+  "status": "keep",
+  "notes": ""
+ },
+ {
+  "id": "boot:043968",
+  "offset": 276840,
+  "base": 276840,
+  "refs": [
+   277008
+  ],
+  "encoding": "cp932",
+  "max": 15,
+  "jp": "09  SMOOTH SEA",
+  "box": "music",
+  "en": "",
+  "status": "keep",
+  "notes": ""
+ },
+ {
+  "id": "boot:043978",
+  "offset": 276856,
+  "base": 276856,
+  "refs": [
+   277012
+  ],
+  "encoding": "cp932",
+  "max": 15,
+  "jp": "10  CURRY PARTY",
+  "box": "music",
+  "en": "",
+  "status": "keep",
+  "notes": ""
+ },
+ {
+  "id": "boot:043988",
+  "offset": 276872,
+  "base": 276872,
+  "refs": [
+   277016
+  ],
+  "encoding": "cp932",
+  "max": 23,
+  "jp": "11  PUBLISHING COMPANY",
+  "box": "music",
+  "en": "",
+  "status": "keep",
+  "notes": ""
+ },
+ {
+  "id": "boot:0439a0",
+  "offset": 276896,
+  "base": 276896,
+  "refs": [
+   277020
+  ],
+  "encoding": "cp932",
+  "max": 15,
+  "jp": "12  REAL FIGHT",
+  "box": "music",
+  "en": "",
+  "status": "keep",
+  "notes": ""
+ },
+ {
+  "id": "boot:0439b0",
+  "offset": 276912,
+  "base": 276912,
+  "refs": [
+   277024
+  ],
+  "encoding": "cp932",
+  "max": 15,
+  "jp": "13  SILENT RAIN",
+  "box": "music",
+  "en": "",
+  "status": "keep",
+  "notes": ""
+ },
+ {
+  "id": "boot:0439c0",
+  "offset": 276928,
+  "base": 276928,
+  "refs": [
+   277028
+  ],
+  "encoding": "cp932",
+  "max": 15,
+  "jp": "14  ARE～～!?",
+  "box": "music",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "boot:0439d0",
+  "offset": 276944,
+  "base": 276944,
+  "refs": [
+   277032
+  ],
+  "encoding": "cp932",
+  "max": 15,
+  "jp": "15  CAUTION !!",
+  "box": "music",
+  "en": "",
+  "status": "keep",
+  "notes": ""
+ },
+ {
+  "id": "boot:0439e0",
+  "offset": 276960,
+  "base": 276960,
+  "refs": [
+   277036
+  ],
+  "encoding": "cp932",
+  "max": 23,
+  "jp": "16  TIME OF REASONING",
+  "box": "music",
+  "en": "",
+  "status": "keep",
+  "notes": ""
+ },
+ {
+  "id": "boot:0439f8",
+  "offset": 276984,
+  "base": 276984,
+  "refs": [
+   277040
+  ],
+  "encoding": "cp932",
+  "max": 15,
+  "jp": "17  COMEDY100%",
+  "box": "music",
+  "en": "",
+  "status": "keep",
+  "notes": ""
+ },
+ {
+  "id": "boot:043a08",
+  "offset": 277000,
+  "base": 277000,
+  "refs": [
+   277044
+  ],
+  "encoding": "cp932",
+  "max": 11,
+  "jp": "18  DREAMER",
+  "box": "music",
+  "en": "",
+  "status": "keep",
+  "notes": ""
+ },
+ {
+  "id": "boot:043a14",
+  "offset": 277012,
+  "base": 277012,
+  "refs": [
+   277048
+  ],
+  "encoding": "cp932",
+  "max": 23,
+  "jp": "19  CHARACTER SELECTION",
+  "box": "music",
+  "en": "",
+  "status": "keep",
+  "notes": ""
+ },
+ {
+  "id": "boot:043a2c",
+  "offset": 277036,
+  "base": 277036,
+  "refs": [
+   277052
+  ],
+  "encoding": "cp932",
+  "max": 19,
+  "jp": "20  HAPPY END !?",
+  "box": "music",
+  "en": "",
+  "status": "keep",
+  "notes": ""
+ },
+ {
+  "id": "boot:043a40",
+  "offset": 277056,
+  "base": 277056,
+  "refs": [
+   277056
+  ],
+  "encoding": "cp932",
+  "max": 15,
+  "jp": "21  NEXT RUMBLE",
+  "box": "music",
+  "en": "",
+  "status": "keep",
+  "notes": ""
+ },
+ {
+  "id": "boot:043a50",
+  "offset": 277072,
+  "base": 277072,
+  "refs": [
+   277060
+  ],
+  "encoding": "cp932",
+  "max": 11,
+  "jp": "22  ENDING",
+  "box": "music",
+  "en": "",
+  "status": "keep",
+  "notes": ""
+ },
+ {
+  "id": "boot:043a5c",
+  "offset": 277084,
+  "base": 277084,
+  "refs": [
+   277064
+  ],
+  "encoding": "cp932",
+  "max": 19,
+  "jp": "00  スクランブル",
+  "box": "music",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

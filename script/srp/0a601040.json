@@ -1,0 +1,113 @@
+[
+ {
+  "id": "0a601040:0000",
+  "slots": [
+   0,
+   6,
+   10
+  ],
+  "offset": 0,
+  "jp": "【天満】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601040:0001",
+  "slots": [
+   1
+  ],
+  "offset": 9,
+  "jp": "「やっぱりわからないわ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601040:0002",
+  "slots": [
+   2
+  ],
+  "offset": 40,
+  "jp": "【全員】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601040:0003",
+  "slots": [
+   3
+  ],
+  "offset": 49,
+  "jp": "「あのな～～～～～～～～～～～～～～っ！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601040:0004",
+  "slots": [
+   4,
+   8
+  ],
+  "offset": 96,
+  "jp": "【八雲】",
+  "box": "speaker",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601040:0005",
+  "slots": [
+   5
+  ],
+  "offset": 105,
+  "jp": "「みなさん、すみません、すみません……」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601040:0007",
+  "slots": [
+   7
+  ],
+  "offset": 150,
+  "jp": "「みみみみみ、みんなぁ……\nお、落ち着いて、落ち着いて……\nこれから、これから面白くなるから……ホント！\nね、ね、お願いです～～っ！！」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601040:0009",
+  "slots": [
+   9
+  ],
+  "offset": 288,
+  "jp": "「姉さんが落ち着いて」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "0a601040:000b",
+  "slots": [
+   11
+  ],
+  "offset": 315,
+  "jp": "「そうね……コホン！\n順を追って話します」{K}{L}",
+  "box": "dialogue",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]
