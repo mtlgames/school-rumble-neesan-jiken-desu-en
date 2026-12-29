@@ -12,12 +12,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
   normal play. The full script tour forces branches. Independent Codex review approved the release tool after
   it required explicit verdicts, validated README tokens and switched to replacing a single verified ZIP.
 - **Published:** v1.0 on GitHub, 2026-12-29 (D17): `https://github.com/mtlgames/school-rumble-neesan-jiken-desu-en/releases/tag/v1.0`.
-- **Next:** None scheduled. The disk was cleaned after the release with `clean.py`, except `work/playtest/`,
-  `work/qa/tour/` and `work/qa/menus/`, which `clean.py` would also delete. Before the next build: `fetch_emu.py ppsspp`
-  and `xdelta3` into `tools/`, unpack the disc to `work/disc/` (AGENTS.md, Paths), then `tools/build.py`.
+- **Next:** None scheduled. The disk was cleaned after the release with `clean.py`, tour frames, menu shots and
+  playtests included (the owner agreed). Before the next build: `fetch_emu.py ppsspp` and `xdelta3` into `tools/`, unpack
+  the disc to `work/disc/` (AGENTS.md, Paths), then `tools/build.py`. The phase 8 and 9 checks fail until `tour.py`
+  and `menus.py` have run whole again and the playtests are redone.
 - **Release procedure:** `python -X utf8 tools/release.py --version 1.0 --force` rebuilds, checks and replaces
-  only the local ZIP. Keep the tours, reviewed sheets and `work/playtest/rc1/` for the harness. A different
-  ISO needs new playtests. Run `python -X utf8 tools/debug/playstarts.py work/playtest/rc2` for fresh states,
+  only the local ZIP. It needs the tours, reviewed sheets and playtests of the ISO being released (v1.0's tours and
+  playtests are deleted). Run `python -X utf8 tools/debug/playstarts.py work/playtest/rc2` for fresh states,
   check step 0000 of each, then dispatch per `docs/playtester-brief.md`. The first 22 sessions each start
   on a choice in the corresponding story chapter, the 23rd on the pause menu. Evidence stays under `work/`.
 - **Phase 8 done:** `tools/qa.py` is the gate (its docstring lists what it proves; it needs `work/qa/`, which git ignores).
