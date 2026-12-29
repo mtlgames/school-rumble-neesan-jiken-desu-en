@@ -11,7 +11,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   and opened Relationships from pause, then returned (23 passing reports, `docs/bugs.md`). These checks sample
   normal play. The full script tour forces branches. Independent Codex review approved the release tool after
   it required explicit verdicts, validated README tokens and switched to replacing a single verified ZIP.
-- **Next:** None scheduled. The archive stays local and unpublished under D6.
+- **Published:** v1.0 on GitHub, 2026-12-29 (D17): `https://github.com/mtlgames/school-rumble-neesan-jiken-desu-en/releases/tag/v1.0`.
+- **Next:** None scheduled. The disk was cleaned after the release with `clean.py`: rebuild with `tools/build.py`
+  (fetch the emulator again with `fetch_emu.py` if it is missing).
 - **Release procedure:** `python -X utf8 tools/release.py --version 1.0 --force` rebuilds, checks and replaces
   only the local ZIP. Keep the tours, reviewed sheets and `work/playtest/rc1/` for the harness. A different
   ISO needs new playtests. Run `python -X utf8 tools/debug/playstarts.py work/playtest/rc2` for fresh states,

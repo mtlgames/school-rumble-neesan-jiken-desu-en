@@ -5,7 +5,7 @@ Bandai, 2005): the source text and tools that build the patch.
 
 **English title** — *School Rumble: Sis, We've Got a Case!*
 
-The v1.0 patch is packaged locally. It has not been published. The patch requires your own Japanese PSP disc
+**[Download the v1.0 patch](../../releases/latest).** It requires your own Japanese PSP disc
 dump. Please share only the patch and its README. Never distribute pre-patched ISOs.
 
 ![Title screen](docs/screenshots/01-title.png)
